@@ -3,126 +3,154 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>شیرفهم | کتاب‌های تعاملی پایه هشتم</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;700;800;900&display=swap" rel="stylesheet">
-  <style>
-    :root {
-      --bg: #F4F6F9;
-      --card: #FFFFFF;
-      --ink: #0F172A;
-      --muted: #475569;
-      --border: #E2E8F0;
-      --riazi: #1D4ED8;
-      --arabi: #881337;
-      --font: 'Vazirmatn', Tahoma, sans-serif;
-    }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body {
-      font-family: var(--font);
-      background: var(--bg);
-      color: var(--ink);
-      min-height: 100vh;
-      direction: rtl;
-      padding: 28px 18px 48px;
-    }
-    .wrap { max-width: 960px; margin: 0 auto; }
-    header.hero {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 22px;
-      padding: 32px 28px;
-      margin-bottom: 24px;
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-    }
-    .tag {
-      display: inline-flex;
-      align-self: flex-start;
-      background: #EFF6FF;
-      color: var(--riazi);
-      font-weight: 800;
-      font-size: 0.85rem;
-      padding: 5px 12px;
-      border-radius: 999px;
-    }
-    h1 { font-size: 2rem; font-weight: 900; }
-    .hero p { color: var(--muted); font-size: 1.02rem; max-width: 680px; line-height: 1.85; }
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-      gap: 20px;
-    }
-    .book-card {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 22px;
-      padding: 26px;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      gap: 20px;
-      transition: transform 0.18s ease, box-shadow 0.18s ease;
-    }
-    .book-card:hover { transform: translateY(-3px); box-shadow: 0 14px 30px rgba(15, 23, 42, 0.08); }
-    .book-card.riazi { border-top: 6px solid var(--riazi); }
-    .book-card.arabi { border-top: 6px solid var(--arabi); }
-    .book-card h2 { font-size: 1.45rem; font-weight: 900; margin: 8px 0; }
-    .book-card p { color: var(--muted); font-size: 0.95rem; line-height: 1.8; }
-    .cta {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-      text-decoration: none;
-      font-weight: 800;
-      font-size: 0.98rem;
-      padding: 12px 18px;
-      border-radius: 12px;
-      color: #fff;
-    }
-    .riazi .cta { background: var(--riazi); }
-    .arabi .cta { background: var(--arabi); }
-    footer {
-      margin-top: 28px;
-      text-align: center;
-      color: var(--muted);
-      font-size: 0.85rem;
-    }
-  </style>
+  <title>شیرفهم | کتابخانه تعاملی دروس</title>
+  <meta name="description" content="مجموعه کتاب‌های تعاملی شیرفهم شامل ارائه اسلایدی، درسنامه قابل چاپ و آزمایشگاه‌های تعاملی.">
+  <meta property="og:title" content="شیرفهم | کتابخانه تعاملی دروس">
+  <meta property="og:description" content="مجموعه کتاب‌های تعاملی شیرفهم شامل ارائه اسلایدی، درسنامه قابل چاپ و آزمایشگاه‌های تعاملی.">
   <link rel="stylesheet" href="assets/ui.css?v=9">
 </head>
 <body class="ui-home">
-  <div class="wrap">
-    <header class="hero">
-      <span class="tag">مجموعه آموزشی شیرفهم • پایه هشتم</span>
-      <h1>انتخاب کتاب درسی</h1>
-      <p>ریاضی و عربی پایه هشتم، با درسنامه، ارائه کلاسی و تمرین.</p>
-    </header>
+  <header class="topbar">
+    <div class="topbar-right">
+      <div class="ch-badge">شیرفهم</div>
+    </div>
+    <div class="topbar-tools">
+      <a class="btn-home" href="#books-grid">کتاب‌ها</a>
+    </div>
+  </header>
 
-    <main class="grid">
-      <section class="book-card riazi">
-        <div>
-          <span style="font-size:0.85rem;font-weight:800;color:var(--riazi)">فصل ۱ تا ۹</span>
-          <h2>ریاضی پایه هشتم</h2>
-          <p>درسنامه، ارائه و آزمایشگاه برای هر ۹ فصل کتاب.</p>
+  <main class="wrap">
+    <section class="sf-progress-banner" aria-label="خلاصه پیشرفت">
+      <div class="sf-banner-copy">
+        <h2>کتابخانه تعاملی شیرفهم</h2>
+        <p>مجموعه‌ای رو به گسترش از کتاب‌های تعاملی با ارائه اسلایدی، درسنامه قابل چاپ و آزمایشگاه‌های عملی — همه در یک جا.</p>
+        <div class="sf-banner-actions">
+          <a class="sf-btn-yellow" href="#books-grid">مشاهده کتاب‌ها</a>
+          <a class="sf-btn-ghost-light" href="#quick-access">دسترسی سریع</a>
         </div>
-        <a class="cta" href="riazi8/index.html">ورود به ریاضی هشتم ←</a>
-      </section>
+      </div>
 
-      <section class="book-card arabi">
-        <div>
-          <span style="font-size:0.85rem;font-weight:800;color:var(--arabi)">درس ۱ تا ۱۰</span>
-          <h2>عربی پایه هشتم</h2>
-          <p>متن درس‌ها، ترجمه، صرف فعل و جدول افعال.</p>
+      <div class="sf-banner-stats" data-sf-banner-stats>
+        <div class="sf-stat-tile">
+          <span class="sf-stat-label">ریاضی هشتم</span>
+          <span class="sf-stat-num" data-sf-math-count>۰ از ۹</span>
+          <span class="sf-stat-sub">فصل مرور شده</span>
+          <div class="sf-mini-bar"><span data-sf-math-bar style="width:0%"></span></div>
         </div>
-        <a class="cta" href="arabi8/index.html">ورود به عربی هشتم ←</a>
-      </section>
-    </main>
-  </div>
-<script src="assets/ui.js?v=3"></script>
-<nav class="ui-nav" aria-label="پیمایش"><span class="off ">→ قبلی</span><a class="home" title="صفحه اصلی" href="index.html">🏠</a><a class="" href="riazi8/index.html">بعدی ←</a></nav>
-<script src="assets/sf-persist.js?v=9"></script>
+        <div class="sf-stat-tile amber">
+          <span class="sf-stat-label">عربی هشتم</span>
+          <span class="sf-stat-num" data-sf-arabi-count>۰ از ۱۰</span>
+          <span class="sf-stat-sub">درس مرور شده</span>
+          <div class="sf-mini-bar"><span data-sf-arabi-bar style="width:0%"></span></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="sf-section-head" id="books-grid">
+      <h2>کتاب‌ها و دروس</h2>
+      <span class="sf-book-count" data-sf-total-count>۲ کتاب · ۰ از ۱۹</span>
+    </div>
+
+    <section class="grid">
+      <a class="book-card riazi" href="riazi8/index.html" data-sf-subject="riazi8">
+        <div class="book-card-media">
+          <img src="assets/art/riazi.jpg" alt="کتاب ریاضی پایه هشتم">
+        </div>
+        <div class="book-card-body">
+          <div class="book-card-top">
+            <span class="book-card-meta">۹ فصل · ارائه، درسنامه و آزمایشگاه</span>
+            <h2>ریاضی پایه هشتم</h2>
+            <p>عددهای گویا، عددهای اول، چندضلعی‌ها، جبر، بردار، مثلث، توان و جذر، آمار و دایره.</p>
+          </div>
+          <div class="book-card-foot">
+            <span class="cta">مشاهده فصل‌ها</span>
+          </div>
+        </div>
+      </a>
+
+      <a class="book-card arabi" href="arabi8/index.html" data-sf-subject="arabi8">
+        <div class="book-card-media">
+          <img src="assets/art/arabi.jpg" alt="کتاب عربی پایه هشتم">
+        </div>
+        <div class="book-card-body">
+          <div class="book-card-top">
+            <span class="book-card-meta">۱۰ درس · ترجمه، صرف فعل و جدول مرجع</span>
+            <h2>عربی پایه هشتم</h2>
+            <p>متن درس‌ها، واژه‌نامه، فلش‌کارت، آزمایشگاه صرف ماضی و مضارع و جدول کامل ۱۴ صیغه.</p>
+          </div>
+          <div class="book-card-foot">
+            <span class="cta">مشاهده درس‌ها</span>
+          </div>
+        </div>
+      </a>
+    </section>
+
+    <div class="sf-section-head" id="quick-access">
+      <h2>دسترسی سریع</h2>
+    </div>
+
+    <section class="sf-quick-grid">
+      <div class="sf-quick-panel">
+        <div class="sf-quick-panel-head">
+          <h3>ریاضی هشتم</h3>
+          <a href="riazi8/index.html">همه ۹ فصل</a>
+        </div>
+        <div class="sf-quick-list">
+          <a class="sf-quick-row" data-sf-done-math="1" href="riazi8/chapter1.html">
+            <span class="sf-quick-row-right"><span class="sf-quick-num">۱</span><span class="sf-quick-title">عددهای صحیح و گویا</span></span>
+            <span class="sf-quick-arrow">باز کردن</span>
+          </a>
+          <a class="sf-quick-row" data-sf-done-math="2" href="riazi8/chapter2.html">
+            <span class="sf-quick-row-right"><span class="sf-quick-num">۲</span><span class="sf-quick-title">عددهای اول</span></span>
+            <span class="sf-quick-arrow">باز کردن</span>
+          </a>
+          <a class="sf-quick-row" data-sf-done-math="3" href="riazi8/chapter3.html">
+            <span class="sf-quick-row-right"><span class="sf-quick-num">۳</span><span class="sf-quick-title">چندضلعی‌ها</span></span>
+            <span class="sf-quick-arrow">باز کردن</span>
+          </a>
+          <a class="sf-quick-row" data-sf-done-math="4" href="riazi8/chapter4.html">
+            <span class="sf-quick-row-right"><span class="sf-quick-num">۴</span><span class="sf-quick-title">جبر و معادله</span></span>
+            <span class="sf-quick-arrow">باز کردن</span>
+          </a>
+          <a class="sf-quick-row" data-sf-done-math="5" href="riazi8/chapter5.html">
+            <span class="sf-quick-row-right"><span class="sf-quick-num">۵</span><span class="sf-quick-title">بردار و مختصات</span></span>
+            <span class="sf-quick-arrow">باز کردن</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="sf-quick-panel">
+        <div class="sf-quick-panel-head">
+          <h3>عربی هشتم</h3>
+          <a href="arabi8/index.html">همه ۱۰ درس</a>
+        </div>
+        <div class="sf-quick-list">
+          <a class="sf-quick-row" data-sf-done-arabi="1" href="arabi8/lesson1.html">
+            <span class="sf-quick-row-right"><span class="sf-quick-num">۱</span><span class="sf-quick-title">مُراجَعَةُ دُروسِ الصَّفِّ السّابِعِ</span></span>
+            <span class="sf-quick-arrow">باز کردن</span>
+          </a>
+          <a class="sf-quick-row" data-sf-done-arabi="2" href="arabi8/lesson2.html">
+            <span class="sf-quick-row-right"><span class="sf-quick-num">۲</span><span class="sf-quick-title">أَهَمِّيَّةُ اللُّغَةِ العَرَبِيَّةِ</span></span>
+            <span class="sf-quick-arrow">باز کردن</span>
+          </a>
+          <a class="sf-quick-row" data-sf-done-arabi="3" href="arabi8/lesson3.html">
+            <span class="sf-quick-row-right"><span class="sf-quick-num">۳</span><span class="sf-quick-title">مِهْنَتُكَ فِي المُسْتَقْبَلِ</span></span>
+            <span class="sf-quick-arrow">باز کردن</span>
+          </a>
+          <a class="sf-quick-row" data-sf-done-arabi="4" href="arabi8/lesson4.html">
+            <span class="sf-quick-row-right"><span class="sf-quick-num">۴</span><span class="sf-quick-title">التَّجْرِبَةُ الجَديدَةُ</span></span>
+            <span class="sf-quick-arrow">باز کردن</span>
+          </a>
+          <a class="sf-quick-row" data-sf-done-arabi="5" href="arabi8/lesson5.html">
+            <span class="sf-quick-row-right"><span class="sf-quick-num">۵</span><span class="sf-quick-title">الصَّداقَةُ</span></span>
+            <span class="sf-quick-arrow">باز کردن</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="assets/ui.js?v=3"></script>
+  <script src="assets/sf-persist.js?v=9"></script>
 </body>
 </html>

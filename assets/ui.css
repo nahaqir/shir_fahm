@@ -1,329 +1,2323 @@
-@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;700;800;900&display=swap');
-:root{--ink:#35305a;--ink-muted:#726d91;--border:#ece9f8;--border-strong:#dcd7f2;--bg-soft:#f7f5fd;--font:'Vazirmatn',Tahoma,sans-serif;--sh:0 24px 44px -30px #6b5bb066,inset 0 -4px 10px #6b5bb00d}
-html,body,body.ui-home,body.ui-book{font-family:var(--font);color:var(--ink);background:#f9f7ff linear-gradient(160deg,#f1edff,#fff6f1 48%,#ecfaf6) fixed;padding:0}
-.topbar{position:sticky;top:8px;margin:8px auto;width:min(1140px,calc(100% - 16px));border:0;border-radius:24px;background:#ffffffe8;box-shadow:var(--sh);padding:10px 14px}
-.btn-home,.icon-btn,.btn,.chip,.mode-tab,.mode-tabs,.lab-pill{border-radius:99px}
-.mode-tabs{background:var(--bg-soft);border:0}.mode-tab.active,.btn-primary,.btn-primary:hover,.lab-pill.active{background:#7b68d9;color:#fff;border-color:transparent}
-.container,.wrap{max-width:1140px;margin:auto;padding:14px 14px 48px}
-.ui-home .hero,.ui-book .hero{background:none;border:0;box-shadow:none;text-align:center;align-items:center;max-width:none;padding:42px 12px 22px;margin:0;display:flex;flex-direction:column;gap:8px}
-.hero h1{font-size:clamp(1.9rem,5vw,3rem);font-weight:900;line-height:1.5}.hero p{color:var(--ink-muted)}
-.tag{background:#fff;border-radius:99px;padding:5px 16px;font-weight:800;font-size:.85rem;box-shadow:var(--sh)}
-.ui-home .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:24px}
-.book-card{display:flex;flex-direction:column;align-items:flex-start;gap:14px;padding:0 30px 30px;border-radius:40px;overflow:hidden;box-shadow:var(--sh)}
-.book-card::before{content:"";align-self:stretch;aspect-ratio:4/3;margin:0 -30px -10px;background:url(art/riazi.jpg) center/cover}
-.book-card.arabi::before{background-image:url(art/arabi.jpg)}
-.book-card h2{font-size:1.7rem;margin:4px 0}.book-card p{color:var(--ink-muted)}.book-card span{font-weight:800}
-.cta{text-decoration:none;background:var(--ink);color:#fff;font-weight:800;border-radius:99px;padding:11px 24px}
-.chapters-grid{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-flow:dense;gap:18px;margin-top:20px}
-.chapters-grid .chapter-card{display:flex;flex-direction:column;gap:12px;background:#fff!important;color:var(--ink)!important;border:0!important;border-radius:34px;padding:10px 16px 18px;box-shadow:var(--sh);overflow:hidden}
-.chapter-card::before{content:"";display:block;flex:none;height:178px;margin:0 -6px;border-radius:26px;background:var(--c,#f1edff) var(--img) center/auto 86% no-repeat;background-blend-mode:var(--bl,normal)}
-.chapter-card:hover::before{background-size:auto 96%}
-.chapter-card:first-child{grid-area:span 2/span 2}.chapter-card:nth-child(n+10){grid-column:span 2}
-.chapter-card:first-child::before{flex:1;height:auto;min-height:300px;margin:-10px -16px 0;border-radius:0;background-size:cover;background-blend-mode:normal}
-.chapter-card h2{font-size:1.2rem;line-height:1.7;margin:6px 0;color:var(--ink)!important}.chapter-card p{font-size:.9rem;color:var(--ink-muted)!important}
-.ch-num{background:var(--bg-soft)!important;color:#6650c8!important;border:0!important;border-radius:99px;padding:3px 12px;font-weight:800;font-size:.8rem}
-.done-badge span{margin-inline-start:6px}
-.ch-actions{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto}.ch-actions a{text-decoration:none;border:0;border-radius:99px;padding:6px 12px;font-weight:700;font-size:.82rem;background:var(--bg-soft);color:var(--ink)!important}
-.ch-actions a.primary{background:#7b68d9!important;color:#fff!important}
-.ui-search{display:block;width:min(460px,100%);margin:0 auto;padding:12px 24px!important;font:700 1rem var(--font);border:2px solid var(--border-strong)!important;border-radius:99px!important;background:#fff;text-align:right!important;outline:0}
-.ui-search:focus{border-color:#7b68d9!important}
-.slide-shell,.lab-panel,.notes-header,.notes-section{background:#fff;border:0;border-radius:32px;box-shadow:var(--sh)}
-.slide-header{background:linear-gradient(120deg,#e8e2ff,#ffe5ec);border:0;padding:22px 26px}.slide-title{font-size:1.45rem}.slide-counter{background:#fff}
-.slide-body{font-size:1.12rem;line-height:2.1}.slide-footer{background:var(--bg-soft);border:0}
-.notes-card{background:none;border:0;box-shadow:none;padding:0}.notes-header,.notes-section{padding:24px;margin-bottom:18px}
-.slide-body li,.notes-section li{list-style:none;background:var(--bg-soft);border-radius:18px;padding:9px 16px;margin:8px 0}
-.callout{border:0;border-radius:24px;padding:18px 20px}.ar-block,.math-block,.qa-row,.reveal-box,.lab-controls,.lab-stage,.fc-card{border-radius:22px}
-.ar-block,.math-block{background:#f5f2ff;border:0}table.clean-table{border-radius:18px;overflow:hidden}table.clean-table th{background:#e8e2ff;color:var(--ink)}
-.vis-grid{grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px}.vis-card{background:linear-gradient(170deg,#fff,#f2effd);border:0;border-radius:28px;box-shadow:var(--sh);transition:transform .3s}
-.vis-card:hover{transform:translateY(-6px)}.vis3d{margin:0;text-align:center}.vis3d img{width:100%;height:150px;object-fit:contain;mix-blend-mode:multiply;animation:float 5s ease-in-out infinite}.vis3d figcaption{font-weight:800;font-size:.8rem;color:#6650c8}
-.ui-nav{display:inline-flex;gap:2px;padding:3px;border-radius:99px;background:var(--bg-soft)}.ui-nav>*{padding:2px 9px;border-radius:99px;font-size:.75rem;font-weight:700;color:var(--ink-muted);text-decoration:none}.ui-nav a:hover{background:#fff}.ui-nav .off{opacity:.35}
-.ui-home>.ui-nav{position:absolute;top:12px;left:12px}
-.ui-bar{position:fixed;top:0;right:0;height:4px;width:0;background:#7b68d9;z-index:99}.ui-top{position:fixed;left:18px;bottom:18px;width:44px;height:44px;border:0;border-radius:50%;background:var(--ink);color:#fff;z-index:60;cursor:pointer}.ui-top[hidden]{display:none}
-.ui-bit{position:fixed;width:10px;height:10px;border-radius:3px;z-index:200;pointer-events:none}
-.result-banner.ok{animation:pop .5s}.result-banner.bad{animation:shake .4s}
-a:focus-visible,button:focus-visible{outline:3px solid #7b68d9;outline-offset:3px}
-@keyframes float{50%{transform:translateY(-7px)}}@keyframes pop{from{transform:scale(.8)}}@keyframes shake{25%{transform:translateX(8px)}75%{transform:translateX(-8px)}}
-@media(max-width:1000px){.chapters-grid{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:620px){.chapters-grid{grid-template-columns:1fr}.chapters-grid .chapter-card:nth-child(n){grid-area:auto}.topbar{position:static}}
-@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
-@media print{.topbar,.ui-nav,.ui-bar,.ui-top,.ui-search,.chapter-card::before{display:none!important}body{background:#fff!important}}
-.ui-riazi .chapter-card:nth-child(1){--img:url(art/riazi.jpg);--c:#def1fd;--bl:normal}
-.ui-riazi .chapter-card:nth-child(2){--img:url(clay/ops.webp);--c:#eee9ff;--bl:normal}
-.ui-riazi .chapter-card:nth-child(3){--img:url(clay/shapes.webp);--c:#ffeee6;--bl:normal}
-.ui-riazi .chapter-card:nth-child(4){--img:url(art/calc.webp);--c:#fff3d6;--bl:multiply}
-.ui-riazi .chapter-card:nth-child(5){--img:url(art/voxel.webp);--c:#3a9fcb;--bl:normal}
-.ui-riazi .chapter-card:nth-child(6){--img:url(art/ruler.webp);--c:#e4f7ee;--bl:multiply}
-.ui-riazi .chapter-card:nth-child(7){--img:url(clay/root.webp);--c:#ffe8ee;--bl:normal}
-.ui-riazi .chapter-card:nth-child(8){--img:url(clay/dice.webp);--c:#e8f1ff;--bl:normal}
-.ui-riazi .chapter-card:nth-child(9){--img:url(clay/circle.webp);--c:#f0ebff;--bl:normal}
-.ui-arabi .chapter-card:nth-child(1){--img:url(art/arabi.jpg);--c:#fbd9cc;--bl:normal}
-.ui-arabi .chapter-card:nth-child(2){--img:url(clay/teacher_f.webp);--c:#fff0e6;--bl:normal}
-.ui-arabi .chapter-card:nth-child(3){--img:url(clay/doctor_f.webp);--c:#e6f3ff;--bl:normal}
-.ui-arabi .chapter-card:nth-child(4){--img:url(clay/book.webp);--c:#e4f7ee;--bl:normal}
-.ui-arabi .chapter-card:nth-child(5){--img:url(clay/two_girls.webp);--c:#f0ebff;--bl:normal}
-.ui-arabi .chapter-card:nth-child(6){--img:url(clay/bus.webp);--c:#e8f1ff;--bl:normal}
-.ui-arabi .chapter-card:nth-child(7){--img:url(art/house.webp);--c:#fbf0df;--bl:multiply}
-.ui-arabi .chapter-card:nth-child(8){--img:url(clay/bird.webp);--c:#ffe8ee;--bl:normal}
-.ui-arabi .chapter-card:nth-child(9){--img:url(clay/mountain.webp);--c:#e4f7ee;--bl:normal}
-.ui-arabi .chapter-card:nth-child(10){--img:url(clay/sparkles.webp);--c:#fff3d6;--bl:normal}
-.ui-arabi .chapter-card:nth-child(11){--img:url(clay/ain.webp);--c:#eee9ff;--bl:normal}
-.ui-riazi .chapter-card:nth-child(5)::before{background-size:cover}
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap');
 
-/* تصاویر درس‌های عربی */
-.ar-lesson .slide-header::after{content:"";width:92px;height:80px;flex:none;border-radius:20px;background:var(--hi) center/contain no-repeat;background-blend-mode:var(--hb,normal);animation:float 5s ease-in-out infinite}
-.ui-arabi .chapter-card:nth-child(2){--img:url(art/chat.webp);--c:#e3f6ea;--bl:normal}
-.ar-lesson[data-ch="2"]{--hi:#e3f6ea url(art/chat.webp);--hb:normal}
-.ui-arabi .chapter-card:nth-child(3){--img:url(art/face.webp);--c:#accbe7;--bl:normal}
-.ar-lesson[data-ch="3"]{--hi:#accbe7 url(art/face.webp);--hb:normal}
-.ui-arabi .chapter-card:nth-child(4){--img:url(art/drum.webp);--c:#fff0e6;--bl:normal}
-.ar-lesson[data-ch="4"]{--hi:#fff0e6 url(art/drum.webp);--hb:normal}
-.ui-arabi .chapter-card:nth-child(6){--img:url(art/teapot.webp);--c:#fff5d9;--bl:normal}
-.ar-lesson[data-ch="6"]{--hi:#fff5d9 url(art/teapot.webp);--hb:normal}
-.ui-arabi .chapter-card:nth-child(9){--img:url(art/mat.webp);--c:#edf8dc;--bl:normal}
-.ar-lesson[data-ch="9"]{--hi:#edf8dc url(art/mat.webp);--hb:normal}
-.ui-arabi .chapter-card:nth-child(10){--img:url(art/clock.webp);--c:#fff1e4;--bl:normal}
-.ar-lesson[data-ch="10"]{--hi:#fff1e4 url(art/clock.webp);--hb:normal}
-.ui-arabi .chapter-card:nth-child(11){--img:url(art/tasbih.webp);--c:#e8f6e4;--bl:normal}
-.ar-lesson[data-ch="1"]{--hi:#fbd9cc url(art/arabi.jpg);--hb:normal}
-.ar-lesson[data-ch="5"]{--hi:#f0ebff url(clay/two_girls.webp);--hb:normal}
-.ar-lesson[data-ch="7"]{--hi:#fbf0df url(art/house.webp);--hb:multiply}
-.ar-lesson[data-ch="8"]{--hi:#ffe8ee url(clay/bird.webp);--hb:normal}
+/* =====================================================================
+   شیرفهم — سیستم طراحی یکپارچه دسکتاپ و موبایل
+   پالت ۶۰-۳۰-۱۰: بوم خنثی (#F4F6F5)، ساختار سبز زمردی تیره (#0C4A36)،
+   سطوح سفید با حاشیه ظریف (#E3E8E5) و اکسنت هدفمند (#0D8A57 / #2563EB / #B8405E)
+   ===================================================================== */
 
-/* آیکون‌های ارسالی */
-.ma-lesson .slide-header::after{content:"";width:92px;height:80px;flex:none;border-radius:20px;background:var(--hi) center/contain no-repeat;animation:float 5s ease-in-out infinite}
-.ar-lesson .slide-header::after{background-blend-mode:var(--hb,normal)}
-.ui-arabi .chapter-card:nth-child(5){--img:url(art/friends.webp);--c:#e8f1ff;--bl:normal}
-.ar-lesson[data-ch="5"]{--hi:#e8f1ff url(art/friends.webp);--hb:normal}
-.ui-arabi .chapter-card:nth-child(8){--img:url(art/brain.webp);--c:#ffe8ee;--bl:normal}
-.ar-lesson[data-ch="8"]{--hi:#ffe8ee url(art/brain.webp);--hb:normal}
-.ui-riazi .chapter-card:nth-child(1){--img:url(art/check.webp);--c:#e6f6e9;--bl:normal}
-.ui-riazi .chapter-card:first-child::before{background:var(--c) var(--img) center/auto 72% no-repeat;margin:0 -6px;border-radius:26px}
-.ma-lesson[data-ch="1"]{--hi:#e6f6e9 url(art/check.webp);--hb:normal}
-.ui-riazi .chapter-card:nth-child(2){--img:url(art/two.webp);--c:#ffebeb;--bl:normal}
-.ma-lesson[data-ch="2"]{--hi:#ffebeb url(art/two.webp);--hb:normal}
-.ui-riazi .chapter-card:nth-child(3){--img:url(art/corner.webp);--c:#fff0e4;--bl:normal}
-.ma-lesson[data-ch="3"]{--hi:#fff0e4 url(art/corner.webp);--hb:normal}
-.ui-riazi .chapter-card:nth-child(7){--img:url(art/mathbook.webp);--c:#eef7dc;--bl:normal}
-.ma-lesson[data-ch="7"]{--hi:#eef7dc url(art/mathbook.webp);--hb:normal}
-.ui-riazi .chapter-card:nth-child(8){--img:url(art/dice.webp);--c:#e8f1ff;--bl:normal}
-.ma-lesson[data-ch="8"]{--hi:#e8f1ff url(art/dice.webp);--hb:normal}
-.ui-riazi .chapter-card:nth-child(9){--img:url(art/torus.webp);--c:#f3eaff;--bl:normal}
-.ma-lesson[data-ch="9"]{--hi:#f3eaff url(art/torus.webp);--hb:normal}
-.ma-lesson[data-ch="4"]{--hi:#ffffff url(art/calc.webp)}
-.ma-lesson[data-ch="5"]{--hi:#3a9fcb url(art/voxel.webp)}
-.ma-lesson[data-ch="6"]{--hi:#ffffff url(art/ruler.webp)}
+:root {
+  /* رنگ‌های پایه */
+  --sf-canvas: #F4F6F5;
+  --sf-surface: #FFFFFF;
+  --sf-surface-2: #F8FAF9;
+  --sf-surface-3: #EEF2F0;
+  --sf-border: #E2E7E4;
+  --sf-border-strong: #CBD4CF;
 
+  /* تایپوگرافی و جوهر */
+  --sf-ink: #111F19;
+  --sf-ink-2: #3A4B44;
+  --sf-muted: #5F7068;
 
-/* =========================================================
-   استانداردسازی موبایل (v7) — آیکون‌ها، کارت‌ها و تایپوگرافی
-   ========================================================= */
-.ar-vis-box {
-  display: inline-flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 6px;
-  padding: 12px 14px;
-  border-radius: 14px;
-  min-width: 108px;
-  max-width: 100%;
-  transition: transform 0.16s ease, box-shadow 0.16s ease;
-}
-.ar-vis-svg {
-  width: 38px;
-  height: 38px;
-  flex-shrink: 0;
-}
-.ar-vis-label {
-  font-size: 0.78rem;
-  font-weight: 800;
-  line-height: 1.35;
-  text-align: center;
+  /* هویت زمردی اصلی */
+  --sf-emerald-950: #083326;
+  --sf-emerald-900: #0C4A36;
+  --sf-emerald-800: #115E45;
+  --sf-emerald-700: #0E764E;
+  --sf-emerald-600: #0D8A57;
+  --sf-emerald-500: #10A367;
+  --sf-emerald-100: #DCF4E8;
+  --sf-emerald-50: #F0FAF5;
+
+  /* رنگ‌های موضوعی (محدود به ۱۰٪ تأکید) */
+  --sf-math: #2563EB;
+  --sf-math-soft: #EFF4FF;
+  --sf-math-dark: #1D4ED8;
+  --sf-arabi: #A63653;
+  --sf-arabi-soft: #FDF2F4;
+  --sf-arabi-dark: #882640;
+  --sf-amber: #D97706;
+  --sf-amber-soft: #FFFBEB;
+  --sf-danger: #C82D3B;
+  --sf-danger-soft: #FEF2F2;
+  --sf-success: #0D8A57;
+  --sf-success-soft: #ECFDF5;
+
+  /* مقیاس گوشه‌های متناسب و هماهنگ (nested radius math) */
+  --r-xl: 18px;
+  --r-lg: 14px;
+  --r-md: 10px;
+  --r-sm: 8px;
+  --r-xs: 6px;
+
+  /* سایه تک‌سطحی ظریف */
+  --sf-shadow-xs: 0 1px 2px rgba(17, 31, 25, 0.04);
+  --sf-shadow-sm: 0 2px 8px rgba(17, 31, 25, 0.05), 0 1px 2px rgba(17, 31, 25, 0.03);
+  --sf-shadow-md: 0 10px 28px -12px rgba(17, 31, 25, 0.12);
+
+  /* ابعاد ساختار */
+  --sf-sidebar-w: 256px;
+  --sf-header-h: 64px;
+  --sf-mobile-top: 52px;
+  --sf-mobile-bottom: 62px;
+
+  /* نگاشت متغیرهای صفحات قدیمی */
+  --bg-paper: var(--sf-canvas);
+  --bg-card: var(--sf-surface);
+  --bg-soft: var(--sf-surface-3);
+  --ink: var(--sf-ink);
+  --ink-muted: var(--sf-muted);
+  --border: var(--sf-border);
+  --border-strong: var(--sf-border-strong);
+  --accent: var(--sf-emerald-600);
+  --accent-soft: var(--sf-emerald-50);
+  --accent-dark: var(--sf-emerald-800);
+  --success: var(--sf-success);
+  --success-soft: var(--sf-success-soft);
+  --danger: var(--sf-danger);
+  --danger-soft: var(--sf-danger-soft);
+  --warn: var(--sf-amber);
+  --warn-soft: var(--sf-amber-soft);
+  --shadow-sm: var(--sf-shadow-xs);
+  --shadow-md: var(--sf-shadow-sm);
+  --radius: var(--r-lg);
+  --radius-sm: var(--r-md);
+  --font: 'Vazirmatn', system-ui, -apple-system, Tahoma, sans-serif;
+
+  /* انتقال سریع و فقط compositor */
+  --sf-ease: cubic-bezier(0.16, 1, 0.3, 1);
 }
 
-@media (max-width: 640px) {
-  html, body {
-    font-size: 15px;
-    line-height: 1.82;
-    overflow-x: hidden;
+/* رنگ تأکیدی ظریف برای درس‌های ریاضی و عربی */
+body.ma-lesson, body.ui-riazi {
+  --accent: var(--sf-math);
+  --accent-soft: var(--sf-math-soft);
+  --accent-dark: var(--sf-math-dark);
+}
+body.ar-lesson, body.ui-arabi {
+  --accent: var(--sf-emerald-700);
+  --accent-soft: var(--sf-emerald-50);
+  --accent-dark: var(--sf-emerald-900);
+}
+body.ma-lesson[data-ch="1"],
+body.ma-lesson[data-ch="2"],
+body.ma-lesson[data-ch="3"],
+body.ma-lesson[data-ch="4"],
+body.ma-lesson[data-ch="5"],
+body.ma-lesson[data-ch="6"],
+body.ma-lesson[data-ch="7"],
+body.ma-lesson[data-ch="8"],
+body.ma-lesson[data-ch="9"] {
+  --accent: var(--sf-math);
+  --accent-soft: var(--sf-math-soft);
+  --accent-dark: var(--sf-math-dark);
+}
+body.ar-lesson[data-ch="1"],
+body.ar-lesson[data-ch="2"],
+body.ar-lesson[data-ch="3"],
+body.ar-lesson[data-ch="4"],
+body.ar-lesson[data-ch="5"],
+body.ar-lesson[data-ch="6"],
+body.ar-lesson[data-ch="7"],
+body.ar-lesson[data-ch="8"],
+body.ar-lesson[data-ch="9"],
+body.ar-lesson[data-ch="10"] {
+  --accent: var(--sf-emerald-700);
+  --accent-soft: var(--sf-emerald-50);
+  --accent-dark: var(--sf-emerald-900);
+}
+
+/* پایه و ریست ایمن */
+*, *::before, *::after { box-sizing: border-box; }
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+}
+html, body, body.ui-home, body.ui-book, body.ma-lesson, body.ar-lesson {
+  font-family: var(--font);
+  background: var(--sf-canvas);
+  background-image: none;
+  color: var(--sf-ink);
+  line-height: 1.75;
+  direction: rtl;
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+/* اعداد جدول‌وار در جداول و آمار */
+table, .sf-stat-num, .slide-counter, .sf-progress-num, .sf-side-count, .ch-num {
+  font-variant-numeric: tabular-nums;
+}
+
+a { color: inherit; }
+button, input, select { font-family: var(--font); }
+a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+/* نوار پیشرفت اسکرول بسیار باریک در بالا */
+.ui-bar {
+  position: fixed;
+  top: 0;
+  right: 0;
+  height: 2px;
+  width: 0;
+  background: var(--accent);
+  z-index: 120;
+  pointer-events: none;
+}
+
+/* دکمه بازگشت به بالا */
+.ui-top {
+  position: fixed;
+  left: 24px;
+  bottom: 24px;
+  width: 40px;
+  height: 40px;
+  border-radius: var(--r-md);
+  border: 1px solid var(--sf-border-strong);
+  background: var(--sf-surface);
+  color: var(--sf-ink);
+  font-size: 1rem;
+  font-weight: 700;
+  box-shadow: var(--sf-shadow-sm);
+  cursor: pointer;
+  z-index: 55;
+  transition: transform 0.16s var(--sf-ease), border-color 0.16s var(--sf-ease), color 0.16s var(--sf-ease);
+}
+.ui-top:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+  transform: translateY(-2px);
+}
+.ui-top[hidden] { display: none; }
+
+/* =====================================================================
+   ساختار دسکتاپ: نوار کناری سبز زمردی + بوم اصلی (الهام از داشبورد Eduvance)
+   ===================================================================== */
+.sf-sidebar {
+  display: none;
+}
+
+@media (min-width: 1024px) {
+  body.sf-has-sidebar {
+    padding-right: var(--sf-sidebar-w);
   }
-  .topbar {
-    padding: 8px 10px;
-    gap: 8px;
+  body.sf-has-sidebar.sf-desktop-mode {
+    padding-right: 0;
   }
-  .topbar-right {
-    width: 100%;
-    justify-content: space-between;
+  body.sf-has-sidebar.sf-desktop-mode .sf-sidebar {
+    transform: translateX(100%);
   }
-  .ch-badge {
-    font-size: 0.88rem;
-    white-space: nowrap;
-    overflow: hidden;
-    text-overflow: ellipsis;
-    max-width: 66vw;
+
+  .sf-sidebar {
+    display: flex;
+    flex-direction: column;
+    position: fixed;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    width: var(--sf-sidebar-w);
+    background: var(--sf-emerald-900);
+    color: #ECF5F0;
+    padding: 20px 16px 18px;
+    z-index: 70;
+    overflow-y: auto;
+    scrollbar-width: thin;
+    scrollbar-color: rgba(255, 255, 255, 0.2) transparent;
+    transition: transform 0.22s var(--sf-ease);
   }
-  .mode-tabs {
-    width: 100%;
-    justify-content: space-between;
-    overflow-x: auto;
-    -webkit-overflow-scrolling: touch;
-    scrollbar-width: none;
+
+  .sf-brand {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    text-decoration: none;
+    color: #FFFFFF;
+    padding: 4px 6px 18px;
+    margin-bottom: 14px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
   }
-  .mode-tabs::-webkit-scrollbar { display: none; }
-  .mode-tab {
-    flex: 1 0 auto;
-    padding: 7px 10px;
-    font-size: 0.8rem;
-    white-space: nowrap;
-  }
-  .btn-home, .icon-btn {
-    min-height: 36px;
-    padding: 6px 10px;
-    font-size: 0.8rem;
-  }
-  .container {
-    padding: 12px 10px 32px;
-  }
-  .hero {
-    padding: 18px 10px 12px;
-  }
-  .hero h1 {
-    font-size: 1.45rem;
-    line-height: 1.45;
-  }
-  .hero p {
-    font-size: 0.92rem;
-  }
-  .chapters-grid {
-    grid-template-columns: 1fr;
-    gap: 12px;
-    margin-top: 12px;
-  }
-  .chapter-card {
-    padding: 16px;
-    border-radius: 14px;
-    gap: 12px;
-  }
-  .chapter-card h2 {
-    font-size: 1.12rem;
-  }
-  .ch-actions a {
-    flex: 1 1 auto;
-    text-align: center;
-    min-height: 38px;
+  .sf-brand-mark {
+    width: 36px;
+    height: 36px;
+    border-radius: var(--r-md);
+    background: #F4C430;
+    color: var(--sf-emerald-950);
     display: inline-flex;
     align-items: center;
     justify-content: center;
+    flex-shrink: 0;
+  }
+  .sf-brand-text {
+    font-size: 1.2rem;
+    font-weight: 800;
+    letter-spacing: -0.01em;
+    white-space: nowrap;
+  }
+
+  .sf-side-group {
+    margin-bottom: 18px;
+  }
+  .sf-side-label {
+    font-size: 0.72rem;
+    font-weight: 600;
+    color: rgba(236, 245, 240, 0.56);
+    padding: 0 10px 8px;
+    margin: 0;
+  }
+  .sf-side-nav {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+  }
+  .sf-side-link {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 9px 11px;
+    border-radius: var(--r-md);
+    text-decoration: none;
+    color: rgba(236, 245, 240, 0.86);
+    font-size: 0.9rem;
+    font-weight: 600;
+    white-space: nowrap;
+    transition: background-color 0.15s var(--sf-ease), color 0.15s var(--sf-ease);
+  }
+  .sf-side-link-main {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    min-width: 0;
+    overflow: hidden;
+  }
+  .sf-side-link-main span {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+  .sf-side-link svg {
+    width: 18px;
+    height: 18px;
+    flex-shrink: 0;
+    opacity: 0.85;
+  }
+  .sf-side-link:hover {
+    background: rgba(255, 255, 255, 0.08);
+    color: #FFFFFF;
+  }
+  .sf-side-link.active {
+    background: #F4C430;
+    color: var(--sf-emerald-950);
+    font-weight: 700;
+  }
+  .sf-side-link.active svg {
+    opacity: 1;
+  }
+  .sf-side-count {
+    font-size: 0.74rem;
+    font-weight: 700;
+    color: rgba(236, 245, 240, 0.65);
+  }
+  .sf-side-link.active .sf-side-count {
+    color: rgba(8, 51, 38, 0.78);
+  }
+
+  /* لیست فصول / درس‌ها درون نوار کناری */
+  .sf-side-chapters {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+  }
+  .sf-side-ch {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    padding: 7px 10px;
+    border-radius: var(--r-sm);
+    text-decoration: none;
+    color: rgba(236, 245, 240, 0.76);
     font-size: 0.82rem;
+    font-weight: 500;
+    transition: background-color 0.14s var(--sf-ease), color 0.14s var(--sf-ease);
   }
-  .slide-shell {
-    min-height: auto;
-    border-radius: 14px;
+  .sf-side-ch:hover {
+    background: rgba(255, 255, 255, 0.07);
+    color: #FFFFFF;
   }
-  .slide-header {
-    padding: 12px 14px 10px;
+  .sf-side-ch.active {
+    background: rgba(255, 255, 255, 0.15);
+    color: #FFFFFF;
+    font-weight: 700;
+  }
+  .sf-side-ch-title {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+  .sf-side-ch-check {
+    color: #6EE7B7;
+    font-size: 0.8rem;
+    flex-shrink: 0;
+  }
+
+  /* کارت پیشرفت در پایین نوار کناری */
+  .sf-side-progress {
+    margin-top: auto;
+    padding: 14px;
+    border-radius: var(--r-lg);
+    background: rgba(255, 255, 255, 0.07);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+  }
+  .sf-side-prog-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 0.8rem;
+    color: rgba(236, 245, 240, 0.88);
+    margin-bottom: 6px;
+  }
+  .sf-side-prog-track {
+    height: 6px;
+    border-radius: 99px;
+    background: rgba(255, 255, 255, 0.14);
+    overflow: hidden;
+    margin-bottom: 10px;
+  }
+  .sf-side-prog-track:last-child { margin-bottom: 0; }
+  .sf-side-prog-fill {
+    height: 100%;
+    border-radius: 99px;
+    background: #34D399;
+    transition: width 0.3s var(--sf-ease);
+  }
+  .sf-side-prog-fill.arabi { background: #F4C430; }
+}
+
+/* =====================================================================
+   نوار بالایی (Topbar) — تک‌ردیف، تمیز، سفید با خط جداکننده ظریف
+   ===================================================================== */
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  height: var(--sf-header-h);
+  width: 100%;
+  margin: 0;
+  padding: 0 28px;
+  background: rgba(255, 255, 255, 0.94);
+  backdrop-filter: blur(12px);
+  border: 0;
+  border-bottom: 1px solid var(--sf-border);
+  border-radius: 0;
+  box-shadow: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: nowrap;
+}
+
+.topbar-right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+  flex: 1 1 auto;
+}
+
+.ch-badge {
+  display: block;
+  min-width: 0;
+  max-width: 100%;
+  font-size: 0.98rem;
+  font-weight: 800;
+  color: var(--sf-ink);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.topbar-tools {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+  flex-wrap: nowrap;
+}
+
+/* حذف نوارهای پیمایش تکراری و شلوغ از هدر */
+.topbar-tools .ui-nav,
+.ui-home > .ui-nav {
+  display: none;
+}
+
+/* دکمه‌های داخل هدر — تک‌خطی و مرتب */
+.btn-home, .icon-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  height: 38px;
+  padding: 0 13px;
+  border-radius: var(--r-sm);
+  border: 1px solid var(--sf-border);
+  background: var(--sf-surface);
+  color: var(--sf-ink-2);
+  font-size: 0.84rem;
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+  flex-shrink: 0;
+  cursor: pointer;
+  transition: border-color 0.15s var(--sf-ease), color 0.15s var(--sf-ease), background-color 0.15s var(--sf-ease);
+}
+.btn-home:hover, .icon-btn:hover {
+  border-color: var(--sf-border-strong);
+  background: var(--sf-surface-2);
+  color: var(--sf-ink);
+}
+.icon-btn.active {
+  background: var(--accent-soft);
+  border-color: color-mix(in srgb, var(--accent) 30%, transparent);
+  color: var(--accent-dark);
+}
+.btn-home.sf-hide-desktop {
+  display: inline-flex;
+}
+@media (min-width: 1024px) {
+  body.sf-has-sidebar:not(.sf-desktop-mode) .btn-home.sf-hide-desktop {
+    display: none;
+  }
+}
+
+/* سوییچر ۳ حالته (ارائه | درسنامه | آزمایشگاه) */
+.mode-tabs {
+  display: inline-flex;
+  align-items: center;
+  background: var(--sf-surface-3);
+  border: 1px solid var(--sf-border);
+  border-radius: var(--r-md);
+  padding: 3px;
+  gap: 2px;
+  flex-shrink: 0;
+}
+.mode-tab {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  height: 32px;
+  padding: 0 14px;
+  border: 0;
+  border-radius: calc(var(--r-md) - 3px);
+  background: transparent;
+  color: var(--sf-muted);
+  font-size: 0.84rem;
+  font-weight: 600;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background-color 0.15s var(--sf-ease), color 0.15s var(--sf-ease), box-shadow 0.15s var(--sf-ease);
+}
+.mode-tab:hover {
+  color: var(--sf-ink);
+}
+.mode-tab.active {
+  background: var(--sf-surface);
+  color: var(--sf-ink);
+  font-weight: 700;
+  box-shadow: var(--sf-shadow-xs);
+}
+
+/* =====================================================================
+   کانتینر اصلی محتوا
+   ===================================================================== */
+.container, .wrap {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 28px 28px 56px;
+}
+
+body.sf-desktop-mode .container,
+body.sf-desktop-mode .wrap {
+  max-width: 1400px;
+}
+
+/* =====================================================================
+   صفحه اصلی (Hub) — طراحی تمیز شبیه داشبورد آموزشی مدرن
+   ===================================================================== */
+.sf-home-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+.sf-home-top h1 {
+  font-size: clamp(1.45rem, 2.4vw, 1.95rem);
+  font-weight: 800;
+  color: var(--sf-ink);
+  line-height: 1.35;
+  margin: 0;
+  text-wrap: balance;
+}
+.sf-home-top p {
+  color: var(--sf-muted);
+  font-size: 0.94rem;
+  margin: 4px 0 0;
+}
+
+/* بنر پیشرفت سبز زمردی (الهام مستقیم از تصویر مرجع موبایل و دسکتاپ) */
+.sf-progress-banner {
+  background: var(--sf-emerald-900);
+  color: #FFFFFF;
+  border-radius: var(--r-xl);
+  padding: 28px 32px;
+  margin-bottom: 24px;
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+  gap: 36px;
+  align-items: center;
+  text-align: right;
+  position: relative;
+  overflow: hidden;
+}
+.sf-progress-banner::after {
+  content: "";
+  position: absolute;
+  left: -60px;
+  top: -60px;
+  width: 240px;
+  height: 240px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(52, 211, 153, 0.18) 0%, transparent 70%);
+  pointer-events: none;
+}
+.sf-banner-copy h2 {
+  font-size: clamp(1.35rem, 2.2vw, 1.85rem);
+  font-weight: 800;
+  margin: 0 0 8px;
+  line-height: 1.4;
+  text-wrap: balance;
+}
+.sf-banner-copy p {
+  font-size: 0.96rem;
+  color: rgba(236, 245, 240, 0.82);
+  margin: 0 0 20px;
+  max-width: 48ch;
+  line-height: 1.75;
+}
+.sf-banner-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.sf-btn-yellow {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  height: 44px;
+  padding: 0 20px;
+  border-radius: var(--r-md);
+  background: #F4C430;
+  color: var(--sf-emerald-950);
+  font-weight: 700;
+  font-size: 0.92rem;
+  text-decoration: none;
+  border: 0;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: transform 0.15s var(--sf-ease), background-color 0.15s var(--sf-ease);
+}
+.sf-btn-yellow:hover {
+  background: #F8D04E;
+  transform: translateY(-1px);
+}
+.sf-btn-ghost-light {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  height: 44px;
+  padding: 0 18px;
+  border-radius: var(--r-md);
+  background: rgba(255, 255, 255, 0.1);
+  color: #FFFFFF;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  font-weight: 600;
+  font-size: 0.92rem;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background-color 0.15s var(--sf-ease);
+}
+.sf-btn-ghost-light:hover {
+  background: rgba(255, 255, 255, 0.18);
+}
+
+.sf-banner-stats {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  position: relative;
+  z-index: 1;
+}
+.sf-stat-tile {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: var(--r-lg);
+  padding: 16px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.sf-stat-label {
+  font-size: 0.78rem;
+  color: rgba(236, 245, 240, 0.74);
+  font-weight: 500;
+}
+.sf-stat-num {
+  font-size: 1.55rem;
+  font-weight: 800;
+  color: #FFFFFF;
+  line-height: 1.2;
+}
+.sf-stat-sub {
+  font-size: 0.76rem;
+  color: rgba(236, 245, 240, 0.72);
+}
+.sf-mini-bar {
+  height: 5px;
+  border-radius: 99px;
+  background: rgba(255, 255, 255, 0.16);
+  overflow: hidden;
+  margin-top: 2px;
+}
+.sf-mini-bar > span {
+  display: block;
+  height: 100%;
+  border-radius: 99px;
+  background: #34D399;
+}
+.sf-stat-tile.amber .sf-mini-bar > span {
+  background: #F4C430;
+}
+
+/* کارت‌های دو کتاب در صفحه اصلی */
+.sf-section-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 28px 0 14px;
+}
+.sf-section-head h2 {
+  font-size: 1.15rem;
+  font-weight: 800;
+  color: var(--sf-ink);
+  margin: 0;
+}
+.sf-section-head a {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--sf-emerald-700);
+  text-decoration: none;
+}
+.sf-section-head a:hover { text-decoration: underline; text-underline-offset: 4px; }
+
+.ui-home .grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(430px, 1fr));
+  gap: 20px;
+}
+.book-card {
+  background: var(--sf-surface);
+  border: 1px solid var(--sf-border);
+  border-radius: 20px;
+  padding: 14px;
+  box-shadow: var(--sf-shadow-xs);
+  display: grid;
+  grid-template-columns: 188px minmax(0, 1fr);
+  gap: 20px;
+  align-items: stretch;
+  min-height: 208px;
+  text-decoration: none;
+  color: var(--sf-ink);
+  transition: transform 0.18s var(--sf-ease), box-shadow 0.18s var(--sf-ease), border-color 0.18s var(--sf-ease);
+}
+.book-card.riazi, .book-card.arabi {
+  border-top: 1px solid var(--sf-border);
+}
+.book-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--sf-shadow-md);
+  border-color: var(--sf-border-strong);
+}
+.book-card-media {
+  width: 100%;
+  min-height: 178px;
+  height: 100%;
+  border-radius: 8px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--sf-math-soft);
+}
+.book-card.arabi .book-card-media {
+  background: #FDECE5;
+}
+.book-card-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+.book-card-body {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: stretch;
+  text-align: right;
+  gap: 14px;
+  min-width: 0;
+  height: 100%;
+  padding: 8px 2px 6px 6px;
+}
+.book-card-top {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: right;
+  gap: 6px;
+  min-width: 0;
+}
+.book-card-meta {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--sf-subtle);
+}
+.book-card h2 {
+  font-size: 1.38rem;
+  font-weight: 800;
+  margin: 0;
+  color: var(--sf-ink);
+  line-height: 1.35;
+}
+.book-card p {
+  font-size: 0.92rem;
+  color: var(--sf-muted);
+  margin: 2px 0 0;
+  line-height: 1.7;
+}
+.book-card-foot {
+  margin-top: auto;
+  padding-top: 4px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+}
+.cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-width: 132px;
+  height: 42px;
+  padding: 0 20px;
+  border-radius: 12px;
+  background: var(--sf-math);
+  color: #FFFFFF;
+  font-weight: 700;
+  font-size: 0.9rem;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: opacity 0.15s var(--sf-ease), transform 0.15s var(--sf-ease);
+}
+.book-card.arabi .cta {
+  background: var(--sf-emerald-700);
+}
+.cta:hover {
+  opacity: 0.92;
+  transform: translateY(-1px);
+}
+
+/* بخش دسترسی سریع به فصل‌ها و درس‌ها در صفحه اصلی */
+.sf-quick-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+.sf-quick-panel {
+  background: var(--sf-surface);
+  border: 1px solid var(--sf-border);
+  border-radius: var(--r-xl);
+  padding: 20px;
+  box-shadow: var(--sf-shadow-xs);
+}
+.sf-quick-panel-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 12px;
+  margin-bottom: 10px;
+  border-bottom: 1px solid var(--sf-border);
+}
+.sf-quick-panel-head h3 {
+  font-size: 1rem;
+  font-weight: 800;
+  margin: 0;
+  color: var(--sf-ink);
+}
+.sf-quick-panel-head a {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--sf-emerald-700);
+  text-decoration: none;
+}
+.sf-quick-list {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.sf-quick-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 10px;
+  border-radius: var(--r-md);
+  text-decoration: none;
+  color: var(--sf-ink);
+  transition: background-color 0.14s var(--sf-ease);
+}
+.sf-quick-row:hover {
+  background: var(--sf-surface-2);
+}
+.sf-quick-row-right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+}
+.sf-quick-num {
+  width: 30px;
+  height: 30px;
+  border-radius: var(--r-sm);
+  background: var(--sf-surface-3);
+  color: var(--sf-ink-2);
+  font-size: 0.82rem;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+.sf-quick-row.done .sf-quick-num {
+  background: var(--sf-emerald-100);
+  color: var(--sf-emerald-800);
+}
+.sf-quick-title {
+  font-size: 0.9rem;
+  font-weight: 600;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.sf-quick-arrow {
+  color: var(--sf-muted);
+  font-size: 0.82rem;
+  flex-shrink: 0;
+}
+
+/* =====================================================================
+   صفحات فهرست کتاب‌ها (riazi8/index.html & arabi8/index.html)
+   ===================================================================== */
+.ui-book .hero {
+  background: var(--sf-surface);
+  border: 1px solid var(--sf-border);
+  border-radius: var(--r-xl);
+  padding: 24px 28px;
+  margin: 0 0 22px;
+  max-width: none;
+  text-align: right;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  box-shadow: var(--sf-shadow-xs);
+}
+.ui-book .hero > div {
+  flex: 1 1 auto;
+  min-width: 0;
+  text-align: right;
+}
+.ui-book .hero h1 {
+  font-size: clamp(1.45rem, 2.5vw, 1.9rem);
+  font-weight: 800;
+  color: var(--sf-ink);
+  margin: 0 0 6px;
+  line-height: 1.35;
+  text-align: right;
+}
+.ui-book .hero p {
+  font-size: 0.94rem;
+  color: var(--sf-muted);
+  margin: 0;
+  max-width: 58ch;
+  text-align: right;
+}
+
+.sf-book-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  margin-bottom: 18px;
+  flex-wrap: wrap;
+}
+.sf-search-wrap {
+  position: relative;
+  flex: 1 1 280px;
+  max-width: 440px;
+}
+.sf-search-wrap svg {
+  position: absolute;
+  right: 13px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 17px;
+  height: 17px;
+  color: var(--sf-muted);
+  pointer-events: none;
+  z-index: 2;
+}
+.sf-search-wrap input[type="text"].ui-search {
+  width: 100%;
+  height: 44px;
+  margin: 0;
+  padding: 0 42px 0 38px;
+  border: 1px solid var(--sf-border-strong);
+  border-radius: var(--r-md);
+  background: var(--sf-surface);
+  color: var(--sf-ink);
+  font-size: 0.92rem;
+  font-weight: 500;
+  text-align: right;
+  outline: 0;
+  transition: border-color 0.15s var(--sf-ease), box-shadow 0.15s var(--sf-ease);
+}
+.sf-search-wrap input[type="text"].ui-search::placeholder { color: var(--sf-muted); }
+.sf-search-wrap input[type="text"].ui-search:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 14%, transparent);
+}
+.sf-search-clear {
+  position: absolute;
+  left: 8px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 28px;
+  height: 28px;
+  border: 0;
+  border-radius: var(--r-xs);
+  background: transparent;
+  color: var(--sf-muted);
+  cursor: pointer;
+  display: none;
+  align-items: center;
+  justify-content: center;
+}
+.sf-search-clear.visible { display: inline-flex; }
+.sf-search-clear:hover { background: var(--sf-surface-3); color: var(--sf-ink); }
+
+.sf-book-count {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--sf-muted);
+  white-space: nowrap;
+}
+
+.sf-empty-search {
+  display: none;
+  padding: 40px 24px;
+  text-align: center;
+  background: var(--sf-surface);
+  border: 1px dashed var(--sf-border-strong);
+  border-radius: var(--r-lg);
+  color: var(--sf-muted);
+  margin-top: 12px;
+}
+.sf-empty-search.visible { display: block; }
+
+/* گرید یکدست و متوازن فصل‌ها و درس‌ها */
+.chapters-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+  margin-top: 0;
+}
+.chapters-grid .chapter-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 14px;
+  background: var(--sf-surface);
+  color: var(--sf-ink);
+  border: 1px solid var(--sf-border);
+  border-top: 1px solid var(--sf-border);
+  border-radius: var(--r-xl);
+  padding: 16px;
+  box-shadow: var(--sf-shadow-xs);
+  overflow: hidden;
+  transition: transform 0.18s var(--sf-ease), box-shadow 0.18s var(--sf-ease), border-color 0.18s var(--sf-ease);
+}
+.chapters-grid .chapter-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--sf-shadow-md);
+  border-color: var(--sf-border-strong);
+}
+
+/* تصویر بالای کارت با گوشه هم‌مرکز (r_inner = 18 - 10 = 8px یا 10px) */
+.chapter-card::before {
+  content: "";
+  display: block;
+  flex: none;
+  height: 138px;
+  border-radius: calc(var(--r-xl) - 8px);
+  background-color: var(--c, var(--sf-surface-3));
+  background-image: var(--img);
+  background-position: center;
+  background-size: auto 76%;
+  background-repeat: no-repeat;
+  background-blend-mode: var(--bl, normal);
+}
+.ui-riazi .chapter-card:nth-child(5)::before,
+.ui-arabi .chapter-card:nth-child(1)::before {
+  background-size: cover;
+}
+
+.chapter-card-meta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+.ch-num {
+  display: inline-block;
+  font-size: 0.78rem;
+  font-weight: 700;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  color: var(--accent-dark);
+  background: transparent;
+  margin: 0;
+}
+.done-badge {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--sf-emerald-700);
+}
+.done-badge span { color: var(--sf-emerald-700) !important; font-size: 0.78rem !important; }
+
+.chapter-card h2 {
+  font-size: 1.08rem;
+  font-weight: 800;
+  line-height: 1.5;
+  margin: 4px 0 6px;
+  color: var(--sf-ink);
+}
+.chapter-card p {
+  font-size: 0.87rem;
+  line-height: 1.65;
+  color: var(--sf-muted);
+  margin: 0;
+}
+
+.ch-actions {
+  display: grid;
+  grid-template-columns: 1.15fr 1fr 1fr;
+  gap: 6px;
+  margin-top: auto;
+  padding-top: 6px;
+}
+.ch-actions:has(a:only-child) {
+  grid-template-columns: 1fr;
+}
+.ch-actions a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 36px;
+  padding: 0 8px;
+  border-radius: var(--r-sm);
+  border: 1px solid var(--sf-border);
+  background: var(--sf-surface-2);
+  color: var(--sf-ink-2);
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background-color 0.14s var(--sf-ease), border-color 0.14s var(--sf-ease), color 0.14s var(--sf-ease);
+}
+.ch-actions a:hover {
+  border-color: var(--sf-border-strong);
+  background: var(--sf-surface-3);
+  color: var(--sf-ink);
+}
+.ch-actions a.primary {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #FFFFFF;
+}
+.ch-actions a.primary:hover {
+  background: var(--accent-dark);
+  border-color: var(--accent-dark);
+  color: #FFFFFF;
+}
+
+/* نگاشت تصاویر نرم و هماهنگ فصل‌های ریاضی */
+.ui-riazi .chapter-card:nth-child(1) { --img: url(art/check.webp); --c: #ECF6EE; --bl: normal; }
+.ui-riazi .chapter-card:nth-child(2) { --img: url(art/two.webp); --c: #FCEFEF; --bl: normal; }
+.ui-riazi .chapter-card:nth-child(3) { --img: url(art/corner.webp); --c: #FDF2EA; --bl: normal; }
+.ui-riazi .chapter-card:nth-child(4) { --img: url(art/calc.webp); --c: #FBF4E4; --bl: multiply; }
+.ui-riazi .chapter-card:nth-child(5) { --img: url(art/voxel.webp); --c: #3A9FCB; --bl: normal; }
+.ui-riazi .chapter-card:nth-child(6) { --img: url(art/ruler.webp); --c: #EDF6F2; --bl: multiply; }
+.ui-riazi .chapter-card:nth-child(7) { --img: url(art/mathbook.webp); --c: #F1F6EA; --bl: normal; }
+.ui-riazi .chapter-card:nth-child(8) { --img: url(art/dice.webp); --c: #EDF2FC; --bl: normal; }
+.ui-riazi .chapter-card:nth-child(9) { --img: url(art/torus.webp); --c: #F2EEFB; --bl: normal; }
+
+/* نگاشت تصاویر نرم و هماهنگ درس‌های عربی */
+.ui-arabi .chapter-card:nth-child(1) { --img: url(art/arabi.jpg); --c: #F8DFD4; --bl: normal; }
+.ui-arabi .chapter-card:nth-child(2) { --img: url(art/chat.webp); --c: #E8F5ED; --bl: normal; }
+.ui-arabi .chapter-card:nth-child(3) { --img: url(art/face.webp); --c: #DDEAF6; --bl: normal; }
+.ui-arabi .chapter-card:nth-child(4) { --img: url(art/drum.webp); --c: #FBF1E8; --bl: normal; }
+.ui-arabi .chapter-card:nth-child(5) { --img: url(art/friends.webp); --c: #ECF2FC; --bl: normal; }
+.ui-arabi .chapter-card:nth-child(6) { --img: url(art/teapot.webp); --c: #FCF6E5; --bl: normal; }
+.ui-arabi .chapter-card:nth-child(7) { --img: url(art/house.webp); --c: #F9F2E7; --bl: multiply; }
+.ui-arabi .chapter-card:nth-child(8) { --img: url(art/brain.webp); --c: #FCEEF2; --bl: normal; }
+.ui-arabi .chapter-card:nth-child(9) { --img: url(art/mat.webp); --c: #F0F6E7; --bl: normal; }
+.ui-arabi .chapter-card:nth-child(10) { --img: url(art/clock.webp); --c: #FCF1E8; --bl: normal; }
+.ui-arabi .chapter-card:nth-child(11) { --img: url(art/tasbih.webp); --c: #EBF5E8; --bl: normal; }
+
+/* =====================================================================
+   کارت مرجع جدول افعال عربی (جایگزین کارت زرشکی خشن)
+   ===================================================================== */
+.ui-arabi .chapter-card.verbs-ref-card {
+  background: var(--sf-emerald-900);
+  border-color: var(--sf-emerald-900);
+  color: #FFFFFF;
+}
+@media (min-width: 1181px) {
+  .ui-arabi .chapter-card.verbs-ref-card {
+    grid-column: span 2;
+    padding: 28px 34px;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 32px;
+  }
+  .ui-arabi .chapter-card.verbs-ref-card::before {
+    display: none;
+  }
+  .ui-arabi .chapter-card.verbs-ref-card > div:first-child {
+    flex: 1 1 auto;
+    min-width: 0;
+  }
+  .ui-arabi .chapter-card.verbs-ref-card h2 {
+    font-size: 1.5rem;
+    margin: 6px 0 10px;
+  }
+  .ui-arabi .chapter-card.verbs-ref-card p {
+    font-size: 0.96rem;
+    line-height: 1.75;
+    max-width: 44ch;
+    margin: 0;
+  }
+  .ui-arabi .chapter-card.verbs-ref-card .ch-actions {
+    flex: none;
+    grid-template-columns: auto;
+    justify-content: end;
+    margin: 0;
+    padding: 0;
+  }
+  .ui-arabi .chapter-card.verbs-ref-card .ch-actions a.primary {
+    padding: 0 24px;
+    height: 44px;
+    font-size: 0.88rem;
+  }
+}
+.ui-arabi .chapter-card.verbs-ref-card .ch-num {
+  color: #F4C430;
+}
+.ui-arabi .chapter-card.verbs-ref-card h2 {
+  color: #FFFFFF;
+}
+.ui-arabi .chapter-card.verbs-ref-card p {
+  color: rgba(236, 245, 240, 0.8);
+}
+.ui-arabi .chapter-card.verbs-ref-card .ch-actions a.primary {
+  background: #F4C430;
+  border-color: #F4C430;
+  color: var(--sf-emerald-950);
+}
+
+/* =====================================================================
+   بخش ارائه کلاسی (Slides) — خوانا از فاصله کلاس و روی گوشی
+   ===================================================================== */
+.slide-shell {
+  background: var(--sf-surface);
+  border: 1px solid var(--sf-border);
+  border-radius: var(--r-xl);
+  box-shadow: var(--sf-shadow-xs);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  min-height: 540px;
+}
+body.sf-desktop-mode .slide-shell {
+  min-height: calc(100vh - 128px);
+}
+.slide-progress-bar {
+  height: 4px;
+  background: var(--sf-surface-3);
+  width: 100%;
+}
+.slide-progress-fill {
+  height: 100%;
+  background: var(--accent);
+  transition: width 0.22s var(--sf-ease);
+}
+.slide-header {
+  padding: 20px 28px;
+  background: var(--sf-surface);
+  border-bottom: 1px solid var(--sf-border);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+.slide-title {
+  flex: 1 1 auto;
+  min-width: 0;
+  text-align: right;
+  font-size: clamp(1.18rem, 2vw, 1.5rem);
+  font-weight: 800;
+  color: var(--sf-ink);
+  margin: 0;
+  line-height: 1.45;
+  text-wrap: balance;
+}
+.slide-counter {
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--sf-muted);
+  background: transparent;
+  padding: 0;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+/* تصویر کوچک کنار هدر اسلاید (بی‌حاشیه و ثابت، بدون پرش مزاحم) */
+.ar-lesson .slide-header::after,
+.ma-lesson .slide-header::after {
+  content: "";
+  width: 56px;
+  height: 56px;
+  flex: none;
+  border-radius: var(--r-md);
+  background: var(--hi) center / 82% no-repeat;
+  background-blend-mode: var(--hb, normal);
+  order: -1;
+}
+.ar-lesson[data-ch="1"] { --hi: #F8DFD4 url(art/arabi.jpg); --hb: normal; }
+.ar-lesson[data-ch="2"] { --hi: #E8F5ED url(art/chat.webp); --hb: normal; }
+.ar-lesson[data-ch="3"] { --hi: #DDEAF6 url(art/face.webp); --hb: normal; }
+.ar-lesson[data-ch="4"] { --hi: #FBF1E8 url(art/drum.webp); --hb: normal; }
+.ar-lesson[data-ch="5"] { --hi: #ECF2FC url(art/friends.webp); --hb: normal; }
+.ar-lesson[data-ch="6"] { --hi: #FCF6E5 url(art/teapot.webp); --hb: normal; }
+.ar-lesson[data-ch="7"] { --hi: #F9F2E7 url(art/house.webp); --hb: multiply; }
+.ar-lesson[data-ch="8"] { --hi: #FCEEF2 url(art/brain.webp); --hb: normal; }
+.ar-lesson[data-ch="9"] { --hi: #F0F6E7 url(art/mat.webp); --hb: normal; }
+.ar-lesson[data-ch="10"] { --hi: #FCF1E8 url(art/clock.webp); --hb: normal; }
+.ma-lesson[data-ch="1"] { --hi: #ECF6EE url(art/check.webp); --hb: normal; }
+.ma-lesson[data-ch="2"] { --hi: #FCEFEF url(art/two.webp); --hb: normal; }
+.ma-lesson[data-ch="3"] { --hi: #FDF2EA url(art/corner.webp); --hb: normal; }
+.ma-lesson[data-ch="4"] { --hi: #FBF4E4 url(art/calc.webp); --hb: multiply; }
+.ma-lesson[data-ch="5"] { --hi: #3A9FCB url(art/voxel.webp); --hb: normal; }
+.ma-lesson[data-ch="6"] { --hi: #EDF6F2 url(art/ruler.webp); --hb: multiply; }
+.ma-lesson[data-ch="7"] { --hi: #F1F6EA url(art/mathbook.webp); --hb: normal; }
+.ma-lesson[data-ch="8"] { --hi: #EDF2FC url(art/dice.webp); --hb: normal; }
+.ma-lesson[data-ch="9"] { --hi: #F2EEFB url(art/torus.webp); --hb: normal; }
+
+.slide-body {
+  padding: 28px 32px;
+  flex: 1;
+  font-size: 1.06rem;
+  line-height: 1.95;
+  color: var(--sf-ink-2);
+}
+.slide-body p { margin-bottom: 12px; }
+.slide-body ul, .notes-section ul {
+  padding: 0;
+  margin: 12px 0;
+  list-style: none;
+}
+.slide-body li, .notes-section li {
+  list-style: none;
+  background: var(--sf-surface-2);
+  border: 1px solid var(--sf-border);
+  border-radius: var(--r-md);
+  padding: 11px 16px;
+  margin: 8px 0;
+}
+
+.slide-footer {
+  padding: 16px 28px;
+  background: var(--sf-surface-2);
+  border-top: 1px solid var(--sf-border);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+}
+.slide-dots {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.slide-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 99px;
+  background: var(--sf-border-strong);
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+  transition: width 0.2s var(--sf-ease), background-color 0.2s var(--sf-ease);
+}
+.slide-dot.active {
+  width: 24px;
+  background: var(--accent);
+}
+
+/* باکس‌های آموزشی: بدون حاشیه ضخیم کناری — سطح نرم و کادر مویین */
+.callout {
+  border: 1px solid color-mix(in srgb, var(--accent) 22%, transparent);
+  border-right: 1px solid color-mix(in srgb, var(--accent) 22%, transparent);
+  border-radius: var(--r-md);
+  padding: 14px 18px;
+  margin: 14px 0;
+  background: var(--accent-soft);
+  color: var(--sf-ink-2);
+  font-size: 0.96rem;
+}
+.callout-title {
+  font-weight: 700;
+  color: var(--accent-dark);
+  margin-bottom: 4px;
+  font-size: 0.92rem;
+}
+.callout.trap {
+  border-color: #F5C2C7;
+  background: var(--sf-danger-soft);
+}
+.callout.trap .callout-title { color: var(--sf-danger); }
+.callout.why {
+  border-color: #BBE7D2;
+  background: var(--sf-success-soft);
+}
+.callout.why .callout-title { color: var(--sf-emerald-800); }
+.callout.tip {
+  border-color: #F6DF9F;
+  background: var(--sf-amber-soft);
+}
+.callout.tip .callout-title { color: #9A5506; }
+.callout .ar, .callout .math {
+  background: rgba(255, 255, 255, 0.78);
+  border: 1px solid rgba(17, 31, 25, 0.06);
+}
+
+.qa-row {
+  background: var(--sf-surface-2);
+  border: 1px solid var(--sf-border);
+  border-right: 1px solid var(--sf-border);
+  border-radius: var(--r-md);
+  padding: 12px 16px;
+  margin: 8px 0;
+}
+
+.ar-block, .math-block {
+  background: var(--sf-surface-2);
+  border: 1px solid var(--sf-border);
+  border-radius: var(--r-md);
+  padding: 16px 20px;
+  margin: 14px 0;
+  color: var(--sf-ink);
+}
+.ar {
+  background: var(--accent-soft);
+  color: var(--accent-dark);
+  border-radius: var(--r-xs);
+  padding: 1px 7px;
+  font-weight: 700;
+}
+.math {
+  background: var(--sf-math-soft);
+  color: var(--sf-math-dark);
+  border-radius: var(--r-xs);
+  padding: 1px 7px;
+  font-weight: 700;
+}
+.reveal-box {
+  background: var(--sf-surface-2);
+  border: 1px dashed var(--sf-border-strong);
+  border-radius: var(--r-md);
+  padding: 14px 18px;
+  margin-top: 14px;
+}
+
+/* دکمه‌های استاندارد */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  height: 42px;
+  padding: 0 20px;
+  border-radius: var(--r-md);
+  font-size: 0.9rem;
+  font-weight: 700;
+  border: 1px solid transparent;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color 0.15s var(--sf-ease), border-color 0.15s var(--sf-ease), color 0.15s var(--sf-ease);
+}
+.btn-primary {
+  background: var(--accent);
+  color: #FFFFFF;
+}
+.btn-primary:hover {
+  background: var(--accent-dark);
+}
+.btn-primary:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+.btn-secondary {
+  background: var(--sf-surface);
+  color: var(--sf-ink-2);
+  border-color: var(--sf-border-strong);
+}
+.btn-secondary:hover {
+  border-color: var(--accent);
+  color: var(--accent-dark);
+  background: var(--sf-surface-2);
+}
+.btn-sm {
+  height: 36px;
+  padding: 0 14px;
+  font-size: 0.84rem;
+}
+
+/* =====================================================================
+   درسنامه (Notes) — خوانا و تمیز با فاصله‌گذاری استاندارد
+   ===================================================================== */
+.notes-card {
+  background: var(--sf-surface);
+  border: 1px solid var(--sf-border);
+  border-radius: var(--r-xl);
+  padding: 28px 32px;
+  box-shadow: var(--sf-shadow-xs);
+}
+.notes-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  padding-bottom: 18px;
+  margin-bottom: 22px;
+  border-bottom: 1px solid var(--sf-border);
+}
+.notes-header h1, .notes-header h2 {
+  font-size: 1.38rem;
+  font-weight: 800;
+  color: var(--sf-ink);
+  margin: 0 0 4px;
+}
+.notes-section {
+  background: transparent;
+  border: 0;
+  border-bottom: 1px solid var(--sf-border);
+  border-radius: 0;
+  padding: 0 0 22px;
+  margin: 0 0 22px;
+  box-shadow: none;
+}
+.notes-section:last-child {
+  border-bottom: 0;
+  margin-bottom: 0;
+  padding-bottom: 0;
+}
+.notes-section h3 {
+  font-size: 1.12rem;
+  font-weight: 800;
+  color: var(--sf-ink);
+  margin: 0 0 10px;
+}
+
+/* =====================================================================
+   آزمایشگاه‌های تعاملی (Labs) — چیدمان دو‌ستونه شفاف
+   ===================================================================== */
+.sf-lab-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 14px;
+  margin-bottom: 12px;
+  background: var(--sf-surface);
+  border: 1px solid var(--sf-border);
+  border-radius: var(--r-lg);
+  box-shadow: var(--sf-shadow-xs);
+  scroll-margin-top: calc(var(--sf-topbar-h) + 12px);
+}
+.sf-lab-bar-info {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+}
+.sf-lab-counter {
+  flex: none;
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--sf-emerald-900);
+  background: var(--sf-emerald-50);
+  border: 1px solid color-mix(in srgb, var(--sf-emerald-700) 20%, transparent);
+  padding: 4px 10px;
+  border-radius: 8px;
+  white-space: nowrap;
+}
+.sf-lab-current {
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: var(--sf-ink);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.sf-lab-bar-btns {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex: none;
+}
+.sf-lab-step-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  height: 36px;
+  padding: 0 12px;
+  border-radius: var(--r-sm);
+  border: 1px solid var(--sf-border);
+  background: var(--sf-surface-2);
+  color: var(--sf-ink-2);
+  font-size: 0.82rem;
+  font-weight: 700;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color 0.14s var(--sf-ease), border-color 0.14s var(--sf-ease), color 0.14s var(--sf-ease);
+}
+.sf-lab-step-btn svg {
+  width: 15px;
+  height: 15px;
+  flex: none;
+}
+.sf-lab-step-btn:hover:not(:disabled) {
+  border-color: var(--sf-border-strong);
+  background: var(--sf-surface-3);
+  color: var(--sf-ink);
+}
+.sf-lab-step-btn.sf-lab-step-next:not(:disabled) {
+  background: var(--sf-emerald-900);
+  border-color: var(--sf-emerald-900);
+  color: #FFFFFF;
+}
+.sf-lab-step-btn.sf-lab-step-next:hover:not(:disabled) {
+  background: var(--sf-emerald-800);
+  border-color: var(--sf-emerald-800);
+}
+.sf-lab-step-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.lab-pills {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 14px;
+}
+.lab-pill {
+  min-height: 40px;
+  padding: 6px 14px;
+  border-radius: var(--r-md);
+  border: 1px solid var(--sf-border);
+  background: var(--sf-surface);
+  color: var(--sf-ink-2);
+  font-size: 0.84rem;
+  font-weight: 600;
+  line-height: 1.4;
+  cursor: pointer;
+  transition: background-color 0.14s var(--sf-ease), border-color 0.14s var(--sf-ease), color 0.14s var(--sf-ease);
+}
+.lab-pill:hover {
+  border-color: var(--sf-border-strong);
+  color: var(--sf-ink);
+}
+.lab-pill.active {
+  background: var(--sf-emerald-900);
+  border-color: var(--sf-emerald-900);
+  color: #FFFFFF;
+}
+
+.sf-lab-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 14px;
+  padding: 14px 18px;
+  background: var(--sf-surface);
+  border: 1px solid var(--sf-border);
+  border-radius: var(--r-xl);
+  box-shadow: var(--sf-shadow-xs);
+}
+.sf-lab-footer .btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+}
+.sf-lab-footer .btn svg {
+  width: 16px;
+  height: 16px;
+  flex: none;
+}
+.sf-lab-footer .btn:disabled {
+  opacity: 0.42;
+  cursor: not-allowed;
+}
+.sf-lab-dots {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.lab-panel {
+  background: var(--sf-surface);
+  border: 1px solid var(--sf-border);
+  border-radius: var(--r-xl);
+  padding: 24px;
+  box-shadow: var(--sf-shadow-xs);
+}
+.lab-grid {
+  display: grid;
+  grid-template-columns: 310px minmax(0, 1fr);
+  gap: 20px;
+  align-items: start;
+}
+.lab-controls {
+  background: var(--sf-surface-2);
+  border: 1px solid var(--sf-border);
+  border-radius: var(--r-lg);
+  padding: 18px;
+}
+.lab-stage {
+  background: var(--sf-surface);
+  border: 1px solid var(--sf-border);
+  border-radius: var(--r-lg);
+  padding: 20px;
+  min-height: 300px;
+}
+.chip {
+  height: 34px;
+  padding: 0 12px;
+  border-radius: var(--r-sm);
+  border: 1px solid var(--sf-border-strong);
+  background: var(--sf-surface);
+  color: var(--sf-ink-2);
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: border-color 0.14s var(--sf-ease), background-color 0.14s var(--sf-ease), color 0.14s var(--sf-ease);
+}
+.chip:hover, .chip.active {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+  color: var(--accent-dark);
+}
+input[type="text"], input[type="number"], select {
+  border: 1px solid var(--sf-border-strong);
+  border-radius: var(--r-sm);
+  background: var(--sf-surface);
+  color: var(--sf-ink);
+  padding: 8px 12px;
+  font-size: 0.92rem;
+}
+input[type="text"]:focus, input[type="number"]:focus, select:focus {
+  outline: none;
+  border-color: var(--accent);
+}
+
+/* فلش‌کارت و کارت‌های تصویری آموزشی */
+.vis-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  gap: 12px;
+  margin: 14px 0;
+}
+.vis-card {
+  background: var(--sf-surface);
+  border: 1px solid var(--sf-border);
+  border-radius: var(--r-lg);
+  padding: 14px 12px;
+  text-align: center;
+  box-shadow: none;
+  transition: transform 0.15s var(--sf-ease), border-color 0.15s var(--sf-ease);
+}
+.vis-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--sf-border-strong);
+}
+.vis3d { margin: 0; text-align: center; }
+.vis3d img {
+  width: 100%;
+  height: 128px;
+  object-fit: contain;
+  mix-blend-mode: multiply;
+}
+.vis3d figcaption {
+  font-weight: 700;
+  font-size: 0.8rem;
+  color: var(--sf-muted);
+  margin-top: 6px;
+}
+
+.fc-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(148px, 1fr));
+  gap: 10px;
+}
+.fc-card {
+  background: var(--sf-surface);
+  border: 1px solid var(--sf-border);
+  border-radius: var(--r-md);
+  padding: 14px 10px;
+  min-height: 88px;
+  transition: border-color 0.14s var(--sf-ease), background-color 0.14s var(--sf-ease);
+}
+.fc-card:hover { border-color: var(--accent); }
+.fc-card.flipped {
+  background: var(--accent-soft);
+  border-color: color-mix(in srgb, var(--accent) 45%, transparent);
+}
+
+/* جداول تمیز و مدرن (از جمله جدول ۱۴ صیغه افعال عربی) */
+table.clean-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  border: 1px solid var(--sf-border);
+  border-radius: var(--r-lg);
+  overflow: hidden;
+  font-size: 0.9rem;
+  margin: 12px 0;
+}
+table.clean-table th,
+table.clean-table td {
+  border: 0;
+  border-bottom: 1px solid var(--sf-border);
+  border-left: 1px solid var(--sf-border);
+  padding: 11px 12px;
+  text-align: center;
+}
+table.clean-table th:last-child,
+table.clean-table td:last-child { border-left: 0; }
+table.clean-table tbody tr:last-child td { border-bottom: 0; }
+table.clean-table th {
+  background: var(--sf-surface-2);
+  color: var(--sf-ink);
+  font-weight: 700;
+  font-size: 0.84rem;
+}
+
+/* پالت آرام و خوانا برای گروه‌های جدول افعال عربی */
+.vt-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin: 0 0 14px;
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: var(--sf-muted);
+}
+.vt-legend-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.vt-swatch {
+  width: 10px;
+  height: 10px;
+  border-radius: 3px;
+  display: inline-block;
+}
+tr.vt-sec-row td {
+  text-align: right !important;
+  font-weight: 700;
+  font-size: 0.86rem;
+  padding: 10px 16px !important;
+  color: #FFFFFF !important;
+}
+tr.vt-sec-ghayeb td { background: #1D4ED8 !important; }
+tr.vt-sec-mokhatab td { background: #9A5506 !important; }
+tr.vt-sec-motakallem td { background: #0C4A36 !important; }
+tr.vt-group-ghayeb td { background: #F7FAFF; }
+tr.vt-group-ghayeb:nth-child(even) td { background: #EFF5FF; }
+tr.vt-group-mokhatab td { background: #FFFDF7; }
+tr.vt-group-mokhatab:nth-child(even) td { background: #FEF7E8; }
+tr.vt-group-motakallem td { background: #F5FBF8; }
+tr.vt-group-motakallem:nth-child(even) td { background: #EBF6F0; }
+
+/* مودال واژه‌نامه */
+.modal-backdrop {
+  background: rgba(17, 31, 25, 0.45);
+  backdrop-filter: blur(4px);
+}
+.modal-box {
+  border: 1px solid var(--sf-border);
+  border-radius: var(--r-xl);
+  box-shadow: 0 24px 60px rgba(17, 31, 25, 0.22);
+  padding: 24px;
+}
+.modal-head {
+  border-bottom: 1px solid var(--sf-border);
+  padding-bottom: 14px;
+  margin-bottom: 14px;
+}
+
+/* بازخورد پاسخ */
+.result-banner {
+  border-radius: var(--r-md);
+  border: 1px solid var(--sf-border);
+  padding: 12px 16px;
+}
+.result-banner.ok {
+  background: var(--sf-success-soft);
+  border-color: #A7E3C6;
+  color: var(--sf-emerald-800);
+}
+.result-banner.bad {
+  background: var(--sf-danger-soft);
+  border-color: #F4BEC3;
+  color: var(--sf-danger);
+}
+
+/* نوار ناوبری پایین موبایل (اپ‌گونه، ارتفاع کنترل‌شده <= 15% همراه هدر) */
+.sf-bottom-nav {
+  display: none;
+}
+
+/* =====================================================================
+   واکنش‌گرایی تبلت (768px–1023px)
+   ===================================================================== */
+@media (max-width: 1180px) {
+  .chapters-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .book-card {
+    grid-template-columns: 164px minmax(0, 1fr);
+    gap: 16px;
+    min-height: 192px;
+  }
+}
+
+@media (max-width: 1023px) {
+  .topbar {
+    height: var(--sf-mobile-top);
+    padding: 0 14px;
+    gap: 10px;
+  }
+  .ch-badge {
+    font-size: 0.9rem;
+  }
+  .container, .wrap {
+    padding: 18px 16px calc(var(--sf-mobile-bottom) + 28px);
+  }
+  .sf-progress-banner {
+    grid-template-columns: 1fr;
+    padding: 22px 20px;
+    gap: 18px;
+  }
+  .sf-quick-grid {
+    grid-template-columns: 1fr;
+  }
+  .lab-grid {
+    grid-template-columns: 1fr;
+  }
+
+  /* نوار تب ثابت پایین صفحه — ارگونومی شست دست */
+  .sf-bottom-nav {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    position: fixed;
+    right: 0;
+    left: 0;
+    bottom: 0;
+    height: var(--sf-mobile-bottom);
+    background: rgba(255, 255, 255, 0.96);
+    backdrop-filter: blur(12px);
+    border-top: 1px solid var(--sf-border);
+    z-index: 80;
+    padding: 4px 6px env(safe-area-inset-bottom, 0px);
+  }
+  .sf-bnav-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 3px;
+    min-height: 44px;
+    border: 0;
+    background: transparent;
+    color: var(--sf-muted);
+    font-size: 0.72rem;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+    border-radius: var(--r-sm);
+    padding: 2px 4px;
+    transition: color 0.14s var(--sf-ease), background-color 0.14s var(--sf-ease);
+  }
+  .sf-bnav-item svg {
+    width: 20px;
+    height: 20px;
+    stroke-width: 1.9;
+  }
+  .sf-bnav-item.active {
+    color: var(--sf-emerald-700);
+    font-weight: 700;
+  }
+  .sf-bnav-item:active {
+    background: var(--sf-surface-3);
+  }
+
+  .ui-top {
+    bottom: calc(var(--sf-mobile-bottom) + 14px);
+    left: 14px;
+  }
+
+  /* پنهان‌کردن تب‌های تکراری بالای صفحه در صفحات درس وقتی تب پایین هست */
+  body.ma-lesson .topbar .mode-tabs,
+  body.ar-lesson .topbar .mode-tabs {
+    display: none;
+  }
+  body.sf-has-sidebar .topbar .icon-btn[data-sf-desktop],
+  .topbar .icon-btn#btnFullscreen {
+    display: none;
+  }
+}
+
+/* =====================================================================
+   موبایل (≤767px) — تجربه روان و تمیز شبیه اپلیکیشن آموزشی
+   ===================================================================== */
+@media (max-width: 767px) {
+  html, body {
+    font-size: 15px;
+  }
+  .topbar {
+    height: var(--sf-mobile-top);
+    padding: 0 12px;
+    gap: 8px;
+  }
+  .topbar .btn-home {
+    height: 34px;
+    padding: 0 10px;
+    font-size: 0.78rem;
+  }
+  .topbar .icon-btn {
+    height: 34px;
+    padding: 0 10px;
+    font-size: 0.76rem;
+  }
+  /* روی موبایل دکمه‌های اضافی فهرست را پنهان می‌کنیم تا عنوان تمیز و خوانا بماند */
+  body.ui-book .topbar .btn-home,
+  body.ui-book .topbar #btnTeacherGuide {
+    display: none;
+  }
+  body.ma-lesson .topbar .btn-home,
+  body.ar-lesson .topbar .btn-home {
+    display: none;
+  }
+  .ch-badge {
+    font-size: 0.88rem;
+    max-width: 100%;
+  }
+  .container, .wrap {
+    padding: 16px 14px calc(var(--sf-mobile-bottom) + 28px);
+  }
+
+  .sf-home-top {
     flex-direction: column;
     align-items: flex-start;
-    gap: 6px;
+    margin-bottom: 16px;
+  }
+  .sf-progress-banner {
+    border-radius: var(--r-lg);
+    padding: 20px 18px;
+    margin-bottom: 18px;
+  }
+  .sf-banner-copy p {
+    font-size: 0.88rem;
+    margin-bottom: 14px;
+  }
+  .sf-btn-yellow, .sf-btn-ghost-light {
+    height: 44px;
+    flex: 1 1 auto;
+    font-size: 0.86rem;
+    padding: 0 14px;
+  }
+  .sf-banner-stats {
+    gap: 10px;
+  }
+  .sf-stat-tile {
+    padding: 12px 14px;
+  }
+  .sf-stat-num {
+    font-size: 1.32rem;
+  }
+
+  .ui-home .grid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+  .book-card {
+    grid-template-columns: 120px minmax(0, 1fr);
+    gap: 14px;
+    padding: 12px;
+    border-radius: 18px;
+    min-height: 164px;
+    align-items: stretch;
+  }
+  .book-card-media {
+    min-height: 140px;
+    height: 100%;
+    border-radius: 6px;
+  }
+  .book-card-body {
+    padding: 4px 0 2px 2px;
+    gap: 10px;
+  }
+  .book-card-meta {
+    font-size: 0.72rem;
+    line-height: 1.45;
+  }
+  .book-card h2 {
+    font-size: 1.08rem;
+  }
+  .book-card p {
+    font-size: 0.81rem;
+    line-height: 1.55;
+  }
+  .book-card-foot {
+    padding-top: 2px;
+    justify-content: flex-end;
+  }
+  .cta {
+    min-width: 112px;
+    height: 36px;
+    padding: 0 14px;
+    border-radius: 10px;
+    font-size: 0.82rem;
+  }
+
+  .ui-book .hero {
+    flex-direction: row;
+    align-items: flex-start;
+    padding: 18px;
+    gap: 12px;
+    border-radius: var(--r-lg);
+    margin-bottom: 14px;
+  }
+  .ui-book .hero h1 { font-size: 1.28rem; }
+  .ui-book .hero p { font-size: 0.84rem; }
+  .ui-book .hero .sf-book-count {
+    font-size: 0.8rem;
+    margin-top: 4px;
+  }
+
+  .sf-book-toolbar {
+    gap: 10px;
+    margin-bottom: 14px;
+  }
+  .sf-search-wrap {
+    max-width: none;
+    width: 100%;
+  }
+
+  .chapters-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+  .chapters-grid .chapter-card {
+    padding: 14px;
+    border-radius: var(--r-lg);
+    gap: 12px;
+  }
+  .chapter-card::before {
+    height: 112px;
+    border-radius: var(--r-md);
+    background-size: auto 82%;
+  }
+  .chapter-card h2 {
+    font-size: 1.04rem;
+  }
+  .ch-actions a {
+    height: 40px;
+    font-size: 0.82rem;
+  }
+
+  /* اسلایدها و درسنامه در موبایل */
+  .slide-shell {
+    min-height: auto;
+    border-radius: var(--r-lg);
+  }
+  .slide-header {
+    padding: 14px 16px;
+    gap: 12px;
+    flex-wrap: nowrap;
+  }
+  .ar-lesson .slide-header::after,
+  .ma-lesson .slide-header::after {
+    width: 44px;
+    height: 44px;
   }
   .slide-title {
-    font-size: 1.05rem;
-    line-height: 1.5;
+    font-size: 1.04rem;
+  }
+  .slide-counter {
+    font-size: 0.76rem;
   }
   .slide-body {
-    padding: 14px 12px;
-    font-size: 0.95rem;
+    padding: 16px;
+    font-size: 0.96rem;
+    line-height: 1.85;
   }
   .slide-footer {
-    padding: 10px 12px;
+    padding: 12px 14px;
     flex-wrap: wrap;
-    gap: 8px;
+    gap: 10px;
   }
   .slide-dots {
     order: 3;
     width: 100%;
     justify-content: center;
-    gap: 5px;
-  }
-  .slide-dot {
-    width: 8px;
-    height: 8px;
-  }
-  .slide-dot.active {
-    width: 20px;
   }
   .slide-footer .btn {
-    flex: 1 1 45%;
-    min-height: 40px;
-    padding: 8px 12px;
+    flex: 1 1 44%;
+    height: 44px;
+    padding: 0 12px;
     font-size: 0.86rem;
   }
   .notes-card {
-    padding: 16px 14px;
-    border-radius: 14px;
+    padding: 18px 16px;
+    border-radius: var(--r-lg);
   }
-  .notes-section h3 {
-    font-size: 1.04rem;
-  }
-  .ar-block {
-    font-size: 1rem;
-    padding: 11px 12px;
-    line-height: 1.95;
-  }
-  .vis-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+  .sf-lab-bar {
+    padding: 10px 12px;
     gap: 8px;
+    border-radius: var(--r-md);
+    scroll-margin-top: calc(var(--sf-mobile-top) + 10px);
   }
-  .vis-card {
-    padding: 10px 8px;
-    border-radius: 12px;
+  .sf-lab-current {
+    display: none;
   }
-  .ar-vis-box {
-    min-width: 0;
-    width: 100%;
-    padding: 10px 8px;
-    border-radius: 12px;
-  }
-  .ar-vis-svg {
-    width: 30px;
-    height: 30px;
-  }
-  .ar-vis-label {
-    font-size: 0.72rem;
+  .sf-lab-step-btn {
+    height: 36px;
+    padding: 0 10px;
+    font-size: 0.78rem;
   }
   .lab-pills {
-    gap: 6px;
-    flex-wrap: nowrap;
-    overflow-x: auto;
-    -webkit-overflow-scrolling: touch;
-    padding-bottom: 4px;
-    scrollbar-width: none;
-  }
-  .lab-pills::-webkit-scrollbar { display: none; }
-  .lab-pill {
-    flex: 0 0 auto;
-    font-size: 0.8rem;
-    padding: 7px 12px;
-    min-height: 36px;
-  }
-  .lab-panel {
-    padding: 14px 12px;
-    border-radius: 14px;
-  }
-  .lab-stage {
-    padding: 12px 10px;
-    min-height: 220px;
-  }
-  .fc-grid {
+    display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 8px;
+    overflow: visible;
+    padding-bottom: 0;
+    margin-bottom: 12px;
   }
-  .fc-card {
-    min-height: 76px;
-    padding: 10px 8px;
+  .lab-pill {
+    width: 100%;
+    min-height: 44px;
+    height: auto;
+    padding: 8px 10px;
+    font-size: 0.78rem;
+    line-height: 1.38;
+    white-space: normal;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: var(--r-md);
   }
-  .fc-ar { font-size: 1rem; }
-  .fc-fa { font-size: 0.82rem; }
+  .lab-pills > .lab-pill:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+  }
+  .lab-panel {
+    padding: 16px;
+    border-radius: var(--r-lg);
+  }
+  .lab-controls, .lab-stage {
+    padding: 14px;
+    border-radius: var(--r-md);
+  }
+  .sf-lab-footer {
+    padding: 12px 14px;
+    flex-wrap: wrap;
+    gap: 10px;
+    border-radius: var(--r-lg);
+  }
+  .sf-lab-dots {
+    order: 3;
+    width: 100%;
+    justify-content: center;
+  }
+  .sf-lab-footer .btn {
+    flex: 1 1 44%;
+    height: 44px;
+    padding: 0 12px;
+    font-size: 0.86rem;
+  }
+  .vis-grid, .fc-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
   table.clean-table {
     display: block;
     overflow-x: auto;
@@ -331,272 +2325,40 @@ a:focus-visible,button:focus-visible{outline:3px solid #7b68d9;outline-offset:3p
     font-size: 0.82rem;
   }
   table.clean-table th, table.clean-table td {
-    padding: 6px 7px;
+    padding: 8px 10px;
     white-space: nowrap;
   }
-  input[type="text"] {
-    font-size: 0.96rem;
-    min-height: 42px;
-  }
-  .btn {
-    min-height: 40px;
-    padding: 8px 14px;
-    font-size: 0.88rem;
+}
+
+/* احترام به تنظیمات کاهش حرکت */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
   }
 }
 
-@media (max-width: 380px) {
-  .vis-grid, .fc-grid {
-    grid-template-columns: 1fr;
-  }
-}
-
-
-/* =========================================================
-   رفع قطعی مشکل نوار ابزار موبایل (v8) - تصویر image_69cf11.png
-   ========================================================= */
-.topbar-tools {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  flex-wrap: wrap;
-}
-.topbar-tools .ui-nav {
-  display: inline-flex;
-  align-items: center;
-  flex-direction: row;
-  flex-wrap: nowrap;
-  white-space: nowrap;
-  gap: 4px;
-  padding: 4px 8px;
-  border-radius: 999px;
-}
-.topbar-tools .ui-nav > * {
-  white-space: nowrap;
-  flex-shrink: 0;
-  line-height: 1.4;
-}
-.topbar-tools .icon-btn,
-.topbar-tools .btn-home {
-  display: inline-flex;
-  flex-direction: row;
-  align-items: center;
-  justify-content: center;
-  gap: 5px;
-  white-space: nowrap;
-  flex-shrink: 0;
-  width: auto !important;
-  height: auto !important;
-  aspect-ratio: auto !important;
-  border-radius: 999px !important;
-  padding: 7px 12px !important;
-  min-height: 36px;
-}
-
-@media (max-width: 720px) {
-  .topbar {
-    flex-direction: column;
-    align-items: stretch;
-    gap: 8px;
-    padding: 10px 12px;
-    border-radius: 18px;
-    position: static;
-  }
-  .topbar-right {
-    width: 100%;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 8px;
-  }
-  .topbar-tools {
-    width: 100%;
-    display: flex;
-    flex-wrap: nowrap;
-    overflow-x: auto;
-    -webkit-overflow-scrolling: touch;
-    scrollbar-width: none;
-    gap: 6px;
-    padding-bottom: 2px;
-  }
-  .topbar-tools::-webkit-scrollbar { display: none; }
-  .topbar-tools .ui-nav {
-    flex: 0 0 auto;
-    padding: 3px 6px;
-    font-size: 0.76rem;
-  }
-  .topbar-tools .ui-nav > * {
-    padding: 4px 8px;
-    font-size: 0.76rem;
-  }
-  .topbar-tools .icon-btn,
-  .topbar-tools .btn-home {
-    flex: 0 0 auto;
-    font-size: 0.78rem;
-    padding: 6px 10px !important;
-    min-height: 34px;
-  }
-}
-
-/* =========================================================
-   اصلاح قطعی گرید موبایل، فاصله کارتها و یکپارچه‌سازی پیمایش (v10)
-   ========================================================= */
-.sf-bottom-pager {
-  position: sticky;
-  bottom: 0;
-  z-index: 60;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 8px;
-  padding: 10px 14px;
-  background: rgba(255, 255, 255, 0.96);
-  backdrop-filter: blur(12px);
-  border-top: 1px solid var(--border-strong, #dcd7f2);
-  box-shadow: 0 -6px 20px rgba(15, 23, 42, 0.08);
-}
-.sf-bottom-pager .sf-pg-btn {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 5px;
-  min-height: 38px;
-  padding: 7px 13px;
-  border-radius: 999px;
-  border: 1px solid var(--border-strong, #dcd7f2);
-  background: #fff;
-  color: var(--ink, #1e293b);
-  font-family: var(--font, 'Vazirmatn', Tahoma, sans-serif);
-  font-size: 0.84rem;
-  font-weight: 800;
-  text-decoration: none;
-  cursor: pointer;
-  white-space: nowrap;
-}
-.sf-bottom-pager .sf-pg-btn.primary {
-  background: var(--accent, #7b68d9);
-  border-color: transparent;
-  color: #fff;
-}
-.sf-bottom-pager .sf-pg-btn.off {
-  opacity: 0.4;
-  pointer-events: none;
-}
-.sf-bottom-pager .sf-pg-center {
-  display: flex;
-  align-items: center;
-  gap: 6px;
-}
-.sf-bottom-pager .sf-pg-home {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 36px;
-  height: 36px;
-  border-radius: 999px;
-  background: var(--bg-soft, #f3efe6);
-  color: var(--ink, #1e293b);
-  text-decoration: none;
-  font-size: 1rem;
-}
-
-@media (max-width: 760px) {
-  .topbar-tools .ui-nav,
-  .ui-home > .ui-nav {
+/* چاپ تمیز درسنامه و جدول افعال */
+@media print {
+  .sf-sidebar, .sf-bottom-nav, .topbar, .ui-bar, .ui-top, .sf-book-toolbar,
+  .slide-footer, .lab-pills, .sf-lab-bar, .sf-lab-footer, .no-print, .chapter-card::before {
     display: none !important;
   }
-  .topbar {
-    position: sticky !important;
-    top: 0;
-    width: calc(100% - 16px) !important;
-    margin: 8px auto !important;
-    border-radius: 18px !important;
-    padding: 8px 10px !important;
-    gap: 6px !important;
+  body, body.sf-has-sidebar {
+    padding: 0 !important;
+    background: #FFFFFF !important;
   }
   .container, .wrap {
-    padding: 12px 14px 82px !important;
-    max-width: 100% !important;
+    max-width: none !important;
+    padding: 0 !important;
   }
-  .ui-home .grid,
-  .chapters-grid {
-    display: grid !important;
-    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
-    gap: 12px !important;
-    margin-top: 12px !important;
-  }
-  .chapters-grid .chapter-card,
-  .chapters-grid .chapter-card:first-child,
-  .chapters-grid .chapter-card:nth-child(n) {
-    grid-column: auto !important;
-    grid-row: auto !important;
-    padding: 10px 12px 14px !important;
-    border-radius: 20px !important;
-    gap: 8px !important;
-  }
-  .chapter-card::before,
-  .chapters-grid .chapter-card:first-child::before {
-    height: 92px !important;
-    min-height: 92px !important;
-    flex: none !important;
-    margin: 0 !important;
-    border-radius: 14px !important;
-    background-size: cover !important;
-  }
-  .chapter-card h2 {
-    font-size: 0.96rem !important;
-    line-height: 1.45 !important;
-    margin: 2px 0 !important;
-  }
-  .chapter-card p {
-    font-size: 0.76rem !important;
-    line-height: 1.5 !important;
-    display: -webkit-box;
-    -webkit-line-clamp: 2;
-    -webkit-box-orient: vertical;
-    overflow: hidden;
-  }
-  .ch-actions {
-    gap: 4px !important;
-  }
-  .ch-actions a {
-    padding: 5px 8px !important;
-    font-size: 0.74rem !important;
-    min-height: 30px !important;
-    flex: 1 1 auto !important;
-  }
-  .book-card {
-    padding: 0 14px 16px !important;
-    border-radius: 22px !important;
-    gap: 10px !important;
-  }
-  .book-card::before {
-    margin: 0 -14px -4px !important;
-    aspect-ratio: 16/10 !important;
-  }
-  .book-card h2 { font-size: 1.15rem !important; }
-  .book-card p { font-size: 0.82rem !important; }
-  .cta { padding: 8px 14px !important; font-size: 0.84rem !important; }
-  .slide-shell { border-radius: 18px !important; min-height: auto !important; }
-  .slide-header { padding: 12px 14px !important; flex-direction: column; align-items: flex-start !important; gap: 6px; }
-  .slide-header::after { width: 52px !important; height: 44px !important; align-self: flex-end; }
-  .slide-title { font-size: 1.04rem !important; }
-  .slide-body { padding: 12px !important; font-size: 0.94rem !important; }
-  .slide-footer { display: none !important; }
-  .vis-grid, .fc-grid { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; gap: 8px !important; }
-  .lab-pills { flex-wrap: nowrap !important; overflow-x: auto; -webkit-overflow-scrolling: touch; scrollbar-width: none; }
-  .lab-pills::-webkit-scrollbar { display: none; }
-  .lab-pill { flex: 0 0 auto; font-size: 0.8rem !important; }
-  table.clean-table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; font-size: 0.8rem !important; }
-}
-
-@media (max-width: 440px) {
-  .ui-home .grid {
-    grid-template-columns: 1fr !important;
+  .notes-card {
+    border: 0 !important;
+    box-shadow: none !important;
+    padding: 0 !important;
   }
 }
 
-/* حالت دسکتاپ/پروژکتور پایدار بین درس‌ها */
-body.sf-desktop-mode .topbar { width: min(1440px, calc(100% - 24px)); }
-body.sf-desktop-mode .container, body.sf-desktop-mode .wrap { max-width: 1440px; }
-body.sf-desktop-mode .slide-shell { min-height: calc(100vh - 150px); }
+/* رفع استایل‌های قدیمی دسکتاپ/پیمایش پایین قبلی */
+.sf-bottom-pager { display: none !important; }
