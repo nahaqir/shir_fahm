@@ -437,3 +437,166 @@ a:focus-visible,button:focus-visible{outline:3px solid #7b68d9;outline-offset:3p
     min-height: 34px;
   }
 }
+
+/* =========================================================
+   اصلاح قطعی گرید موبایل، فاصله کارتها و یکپارچه‌سازی پیمایش (v10)
+   ========================================================= */
+.sf-bottom-pager {
+  position: sticky;
+  bottom: 0;
+  z-index: 60;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 10px 14px;
+  background: rgba(255, 255, 255, 0.96);
+  backdrop-filter: blur(12px);
+  border-top: 1px solid var(--border-strong, #dcd7f2);
+  box-shadow: 0 -6px 20px rgba(15, 23, 42, 0.08);
+}
+.sf-bottom-pager .sf-pg-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  min-height: 38px;
+  padding: 7px 13px;
+  border-radius: 999px;
+  border: 1px solid var(--border-strong, #dcd7f2);
+  background: #fff;
+  color: var(--ink, #1e293b);
+  font-family: var(--font, 'Vazirmatn', Tahoma, sans-serif);
+  font-size: 0.84rem;
+  font-weight: 800;
+  text-decoration: none;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.sf-bottom-pager .sf-pg-btn.primary {
+  background: var(--accent, #7b68d9);
+  border-color: transparent;
+  color: #fff;
+}
+.sf-bottom-pager .sf-pg-btn.off {
+  opacity: 0.4;
+  pointer-events: none;
+}
+.sf-bottom-pager .sf-pg-center {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.sf-bottom-pager .sf-pg-home {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 999px;
+  background: var(--bg-soft, #f3efe6);
+  color: var(--ink, #1e293b);
+  text-decoration: none;
+  font-size: 1rem;
+}
+
+@media (max-width: 760px) {
+  .topbar-tools .ui-nav,
+  .ui-home > .ui-nav {
+    display: none !important;
+  }
+  .topbar {
+    position: sticky !important;
+    top: 0;
+    width: calc(100% - 16px) !important;
+    margin: 8px auto !important;
+    border-radius: 18px !important;
+    padding: 8px 10px !important;
+    gap: 6px !important;
+  }
+  .container, .wrap {
+    padding: 12px 14px 82px !important;
+    max-width: 100% !important;
+  }
+  .ui-home .grid,
+  .chapters-grid {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 12px !important;
+    margin-top: 12px !important;
+  }
+  .chapters-grid .chapter-card,
+  .chapters-grid .chapter-card:first-child,
+  .chapters-grid .chapter-card:nth-child(n) {
+    grid-column: auto !important;
+    grid-row: auto !important;
+    padding: 10px 12px 14px !important;
+    border-radius: 20px !important;
+    gap: 8px !important;
+  }
+  .chapter-card::before,
+  .chapters-grid .chapter-card:first-child::before {
+    height: 92px !important;
+    min-height: 92px !important;
+    flex: none !important;
+    margin: 0 !important;
+    border-radius: 14px !important;
+    background-size: cover !important;
+  }
+  .chapter-card h2 {
+    font-size: 0.96rem !important;
+    line-height: 1.45 !important;
+    margin: 2px 0 !important;
+  }
+  .chapter-card p {
+    font-size: 0.76rem !important;
+    line-height: 1.5 !important;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+  .ch-actions {
+    gap: 4px !important;
+  }
+  .ch-actions a {
+    padding: 5px 8px !important;
+    font-size: 0.74rem !important;
+    min-height: 30px !important;
+    flex: 1 1 auto !important;
+  }
+  .book-card {
+    padding: 0 14px 16px !important;
+    border-radius: 22px !important;
+    gap: 10px !important;
+  }
+  .book-card::before {
+    margin: 0 -14px -4px !important;
+    aspect-ratio: 16/10 !important;
+  }
+  .book-card h2 { font-size: 1.15rem !important; }
+  .book-card p { font-size: 0.82rem !important; }
+  .cta { padding: 8px 14px !important; font-size: 0.84rem !important; }
+  .slide-shell { border-radius: 18px !important; min-height: auto !important; }
+  .slide-header { padding: 12px 14px !important; flex-direction: column; align-items: flex-start !important; gap: 6px; }
+  .slide-header::after { width: 52px !important; height: 44px !important; align-self: flex-end; }
+  .slide-title { font-size: 1.04rem !important; }
+  .slide-body { padding: 12px !important; font-size: 0.94rem !important; }
+  .slide-footer { display: none !important; }
+  .vis-grid, .fc-grid { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; gap: 8px !important; }
+  .lab-pills { flex-wrap: nowrap !important; overflow-x: auto; -webkit-overflow-scrolling: touch; scrollbar-width: none; }
+  .lab-pills::-webkit-scrollbar { display: none; }
+  .lab-pill { flex: 0 0 auto; font-size: 0.8rem !important; }
+  table.clean-table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; font-size: 0.8rem !important; }
+}
+
+@media (max-width: 440px) {
+  .ui-home .grid {
+    grid-template-columns: 1fr !important;
+  }
+}
+
+/* حالت دسکتاپ/پروژکتور پایدار بین درس‌ها */
+body.sf-desktop-mode .topbar { width: min(1440px, calc(100% - 24px)); }
+body.sf-desktop-mode .container, body.sf-desktop-mode .wrap { max-width: 1440px; }
+body.sf-desktop-mode .slide-shell { min-height: calc(100vh - 150px); }
