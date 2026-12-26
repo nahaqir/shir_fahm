@@ -680,3 +680,241 @@ table.clean-table th {
   body { background: #fff; }
   .notes-card { border: none; box-shadow: none; padding: 0; }
 }
+
+
+/* =========================================================
+   استانداردسازی موبایل (v7) — آیکون‌ها، کارت‌ها و تایپوگرافی
+   ========================================================= */
+.ar-vis-box {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 12px 14px;
+  border-radius: 14px;
+  min-width: 108px;
+  max-width: 100%;
+  transition: transform 0.16s ease, box-shadow 0.16s ease;
+}
+.ar-vis-svg {
+  width: 38px;
+  height: 38px;
+  flex-shrink: 0;
+}
+.ar-vis-label {
+  font-size: 0.78rem;
+  font-weight: 800;
+  line-height: 1.35;
+  text-align: center;
+}
+
+@media (max-width: 640px) {
+  html, body {
+    font-size: 15px;
+    line-height: 1.82;
+    overflow-x: hidden;
+  }
+  .topbar {
+    padding: 8px 10px;
+    gap: 8px;
+  }
+  .topbar-right {
+    width: 100%;
+    justify-content: space-between;
+  }
+  .ch-badge {
+    font-size: 0.88rem;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    max-width: 66vw;
+  }
+  .mode-tabs {
+    width: 100%;
+    justify-content: space-between;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+  .mode-tabs::-webkit-scrollbar { display: none; }
+  .mode-tab {
+    flex: 1 0 auto;
+    padding: 7px 10px;
+    font-size: 0.8rem;
+    white-space: nowrap;
+  }
+  .btn-home, .icon-btn {
+    min-height: 36px;
+    padding: 6px 10px;
+    font-size: 0.8rem;
+  }
+  .container {
+    padding: 12px 10px 32px;
+  }
+  .hero {
+    padding: 18px 10px 12px;
+  }
+  .hero h1 {
+    font-size: 1.45rem;
+    line-height: 1.45;
+  }
+  .hero p {
+    font-size: 0.92rem;
+  }
+  .chapters-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+    margin-top: 12px;
+  }
+  .chapter-card {
+    padding: 16px;
+    border-radius: 14px;
+    gap: 12px;
+  }
+  .chapter-card h2 {
+    font-size: 1.12rem;
+  }
+  .ch-actions a {
+    flex: 1 1 auto;
+    text-align: center;
+    min-height: 38px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.82rem;
+  }
+  .slide-shell {
+    min-height: auto;
+    border-radius: 14px;
+  }
+  .slide-header {
+    padding: 12px 14px 10px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+  }
+  .slide-title {
+    font-size: 1.05rem;
+    line-height: 1.5;
+  }
+  .slide-body {
+    padding: 14px 12px;
+    font-size: 0.95rem;
+  }
+  .slide-footer {
+    padding: 10px 12px;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .slide-dots {
+    order: 3;
+    width: 100%;
+    justify-content: center;
+    gap: 5px;
+  }
+  .slide-dot {
+    width: 8px;
+    height: 8px;
+  }
+  .slide-dot.active {
+    width: 20px;
+  }
+  .slide-footer .btn {
+    flex: 1 1 45%;
+    min-height: 40px;
+    padding: 8px 12px;
+    font-size: 0.86rem;
+  }
+  .notes-card {
+    padding: 16px 14px;
+    border-radius: 14px;
+  }
+  .notes-section h3 {
+    font-size: 1.04rem;
+  }
+  .ar-block {
+    font-size: 1rem;
+    padding: 11px 12px;
+    line-height: 1.95;
+  }
+  .vis-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+  }
+  .vis-card {
+    padding: 10px 8px;
+    border-radius: 12px;
+  }
+  .ar-vis-box {
+    min-width: 0;
+    width: 100%;
+    padding: 10px 8px;
+    border-radius: 12px;
+  }
+  .ar-vis-svg {
+    width: 30px;
+    height: 30px;
+  }
+  .ar-vis-label {
+    font-size: 0.72rem;
+  }
+  .lab-pills {
+    gap: 6px;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    padding-bottom: 4px;
+    scrollbar-width: none;
+  }
+  .lab-pills::-webkit-scrollbar { display: none; }
+  .lab-pill {
+    flex: 0 0 auto;
+    font-size: 0.8rem;
+    padding: 7px 12px;
+    min-height: 36px;
+  }
+  .lab-panel {
+    padding: 14px 12px;
+    border-radius: 14px;
+  }
+  .lab-stage {
+    padding: 12px 10px;
+    min-height: 220px;
+  }
+  .fc-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+  }
+  .fc-card {
+    min-height: 76px;
+    padding: 10px 8px;
+  }
+  .fc-ar { font-size: 1rem; }
+  .fc-fa { font-size: 0.82rem; }
+  table.clean-table {
+    display: block;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    font-size: 0.82rem;
+  }
+  table.clean-table th, table.clean-table td {
+    padding: 6px 7px;
+    white-space: nowrap;
+  }
+  input[type="text"] {
+    font-size: 0.96rem;
+    min-height: 42px;
+  }
+  .btn {
+    min-height: 40px;
+    padding: 8px 14px;
+    font-size: 0.88rem;
+  }
+}
+
+@media (max-width: 380px) {
+  .vis-grid, .fc-grid {
+    grid-template-columns: 1fr;
+  }
+}
