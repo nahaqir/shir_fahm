@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>فصل 2: عددهای اول | ریاضی هشتم</title>
+  <link rel="stylesheet" href="assets/style.css">
+  <link rel="stylesheet" href="../assets/ui.css?v=9">
+</head>
+<body class="ma-lesson" data-ch="2">
+  <header class="topbar">
+    <div class="topbar-right">
+      <a class="btn-home" href="index.html">🏠 فهرست</a>
+      <div class="ch-badge">فصل 2: عددهای اول</div>
+    </div>
+
+    <nav class="mode-tabs" aria-label="حالت نمایش">
+      <button class="mode-tab active" data-mode="slides">📽 ارائه کلاسی</button>
+      <button class="mode-tab" data-mode="notes">📄 درسنامه</button>
+      <button class="mode-tab" data-mode="lab">🔬 آزمایشگاه‌ها</button>
+    </nav>
+
+    <div class="topbar-tools">
+      <nav class="ui-nav" aria-label="پیمایش"><a class="" href="chapter1.html">→ فصل قبلی</a><a class="home" title="صفحه اصلی" href="../index.html">🏠</a><a class="" href="chapter3.html">فصل بعدی ←</a></nav>
+      <button class="icon-btn" id="btnGlossary">📖 واژه‌نامه</button>
+      <button class="icon-btn" id="btnSound">🔊 صدا</button>
+      <button class="icon-btn" id="btnFullscreen">⛶</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- ۱. بخش ارائه کلاسی -->
+    <section id="view-slides" class="view-section active">
+      <div class="slide-shell">
+        <div class="slide-progress-bar"><div class="slide-progress-fill" id="slideProgressFill"></div></div>
+        <div class="slide-header">
+          <h1 class="slide-title" id="slideTitle"></h1>
+          <span class="slide-counter" id="slideCounter"></span>
+        </div>
+        <div class="slide-body" id="slideBody"></div>
+        <div class="slide-footer">
+          <button class="btn btn-secondary" id="btnPrevSlide">→ اسلاید قبل</button>
+          <div class="slide-dots" id="slideDots"></div>
+          <button class="btn btn-primary" id="btnNextSlide">اسلاید بعد ←</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ۲. بخش درسنامه کامل -->
+    <section id="view-notes" class="view-section">
+      <article class="notes-card">
+        <div class="notes-header">
+          <div>
+            <h1 style="font-size:1.5rem">درسنامه کامل فصل 2: عددهای اول</h1>
+            <p style="color:var(--ink-muted);font-size:0.92rem">توضیح ساده و گام‌به‌گام همه مفاهیم فصل برای مطالعه قبل از امتحان</p>
+          </div>
+          <button class="btn btn-secondary btn-sm no-print" onclick="window.print()">🖨 چاپ درسنامه</button>
+        </div>
+        
+<div class="notes-section">
+  <h3>۱. شمارنده، عدد اول و عدد مرکب</h3>
+  <p>هر عدد طبیعی بزرگ‌تر از ۱ که فقط بر ۱ و خودش بخش‌پذیر باشد (دقیقاً ۲ شمارنده داشته باشد)، <strong>اول</strong> است. اگر بیش از ۲ شمارنده داشته باشد، <strong>مرکب</strong> است. عدد <strong>۱</strong> نه اول است نه مرکب. تنها عدد اول زوج، عدد <strong>۲</strong> است.</p>
+</div>
+<div class="notes-section">
+  <h3>۲. دو عدد نسبت به هم اول</h3>
+  <p>اگر <span class="math rtl" dir="rtl">ب.م.م(a, b) = 1</span> باشد، می‌گوییم <span class="math" dir="ltr">a</span> و <span class="math" dir="ltr">b</span> نسبت به هم اول‌اند. هر دو عدد اول متفاوت و هر دو عدد طبیعی متوالی نسبت به هم اول‌اند. اگر دو عدد نسبت به هم اول باشند، ک.م.م آن‌ها برابر حاصل‌ضربشان است.</p>
+</div>
+<div class="notes-section">
+  <h3>۳. روش غربال (ص ۲۴-۲۵)</h3>
+  <p>برای یافتن اعداد اول از ۱ تا <span class="math" dir="ltr">n</span>، ابتدا ۱ و سپس مضرب‌های مرکبِ ۲، ۳، ۵، ۷ و... را خط می‌زنیم. در هر مرحله، اولین عدد جدیدی که خط می‌خورد مربع همان عدد اول (<span class="math" dir="ltr">p²</span>) است. کار زمانی تمام می‌شود که به عدد اولی برسیم که مربعش از <span class="math" dir="ltr">n</span> بزرگ‌تر باشد.</p>
+</div>
+<div class="notes-section">
+  <h3>۴. تشخیص اول بودن یک عدد (ص ۲۶)</h3>
+  <p>جذر تقریبی عدد را می‌گیریم و عدد را فقط بر عددهای اول کوچک‌تر یا مساوی جذر تقسیم می‌کنیم. اگر همه تقسیم‌ها باقی‌مانده داشتند، عدد اول است.</p>
+</div>
+
+      </article>
+    </section>
+
+    <!-- ۳. بخش آزمایشگاه‌های تعاملی -->
+    <section id="view-lab" class="view-section">
+      <div class="lab-pills">
+        
+<button class="lab-pill active" data-lab="lab2-rect">🧱 آرایش مستطیلی (شمارنده‌ها)</button>
+<button class="lab-pill" data-lab="lab2-sieve">🕸 غربال متحرک (۵۰ و ۱۰۰)</button>
+<button class="lab-pill" data-lab="lab2-check">🔍 آزمایشگر اول بودن (۱۴۳، ۹۷...)</button>
+<button class="lab-pill" data-lab="lab2-coprime">🤝 نسبت به هم اول + معمای ۹۹</button>
+
+      </div>
+      
+<!-- آزمایشگاه ۱: آرایش مستطیلی -->
+<div id="lab2-rect" class="lab-panel active">
+  <div class="lab-grid">
+    <div class="lab-controls">
+      <h3 style="margin-bottom:10px">تعداد سربازان / صندلی‌ها</h3>
+      <div class="control-row">
+        <label>عدد انتخابی: <span id="rc_v" style="font-size:1.1rem;color:var(--accent-dark)">12</span></label>
+        <input type="range" id="rc_n" min="1" max="24" value="12">
+      </div>
+      <div class="preset-row">
+        <button class="chip" onclick="setRect(1)">۱ (نه اول نه مرکب)</button>
+        <button class="chip" onclick="setRect(7)">۷ (اول)</button>
+        <button class="chip" onclick="setRect(12)">۱۲ (مرکب)</button>
+        <button class="chip" onclick="setRect(19)">۱۹ (فعالیت ص ۲۰)</button>
+      </div>
+      <div id="rc_divisors" class="callout" style="margin-top:12px"></div>
+    </div>
+    <div class="lab-stage">
+      <div id="rc_stage" style="display:flex;flex-wrap:wrap;gap:14px;justify-content:center;align-items:center;width:100%"></div>
+      <div class="result-banner" id="rc_result"></div>
+    </div>
+  </div>
+</div>
+
+<!-- آزمایشگاه ۲: غربال متحرک -->
+<div id="lab2-sieve" class="lab-panel">
+  <div class="lab-grid">
+    <div class="lab-controls">
+      <h3 style="margin-bottom:10px">کنترل غربال اراتستن</h3>
+      <div class="control-row">
+        <label>سقف جدول:</label>
+        <select id="sv_max" style="width:100%" onchange="initSieve()">
+          <option value="50">۱ تا ۵۰ (فعالیت ص ۲۴)</option>
+          <option value="100">۱ تا ۱۰۰ (تمرین ص ۲۷)</option>
+        </select>
+      </div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px">
+        <button class="btn btn-primary btn-sm" onclick="stepSieve()">گام بعدی ▶</button>
+        <button class="btn btn-secondary btn-sm" onclick="autoSieve()">پخش خودکار ⏯</button>
+        <button class="btn btn-secondary btn-sm" onclick="initSieve()">شروع مجدد</button>
+      </div>
+      <div id="sv_log" class="callout why" style="font-size:0.9rem">
+        روی <strong>«گام بعدی»</strong> بزن تا مرحله‌به‌مرحله خط زدن مضرب‌ها را ببینی.
+      </div>
+    </div>
+    <div class="lab-stage">
+      <div id="sv_grid" style="display:grid;grid-template-columns:repeat(10,1fr);gap:5px;width:100%;max-width:520px;direction:ltr"></div>
+    </div>
+  </div>
+</div>
+
+<!-- آزمایشگاه ۳: تشخیص اول بودن -->
+<div id="lab2-check" class="lab-panel">
+  <div class="lab-grid">
+    <div class="lab-controls">
+      <h3 style="margin-bottom:10px">بررسی اول یا مرکب بودن عدد</h3>
+      <div class="control-row">
+        <label>عدد طبیعی (۲ تا ۹۹۹):</label>
+        <div style="display:flex;gap:8px">
+          <input type="number" id="pr_in" min="2" max="999" value="143" style="flex:1">
+          <button class="btn btn-primary btn-sm" onclick="checkPrime()">بررسی</button>
+        </div>
+      </div>
+      <div class="preset-row">
+        <button class="chip" onclick="runPrime(47)">۴۷</button>
+        <button class="chip" onclick="runPrime(97)">۹۷</button>
+        <button class="chip" onclick="runPrime(131)">۱۳۱</button>
+        <button class="chip" onclick="runPrime(143)">۱۴۳ (تله!)</button>
+        <button class="chip" onclick="runPrime(251)">۲۵۱</button>
+      </div>
+    </div>
+    <div class="lab-stage" style="align-items:stretch">
+      <div id="pr_steps" style="width:100%"></div>
+    </div>
+  </div>
+</div>
+
+<!-- آزمایشگاه ۴: نسبت به هم اول -->
+<div id="lab2-coprime" class="lab-panel">
+  <div class="lab-grid">
+    <div class="lab-controls">
+      <h3 style="margin-bottom:10px">آزمایش نسبت به هم اول</h3>
+      <div style="display:flex;gap:10px;margin-bottom:10px">
+        <div style="flex:1"><label>عدد اول:</label><input type="number" id="cp_a" min="1" max="100" value="8" style="width:100%"></div>
+        <div style="flex:1"><label>عدد دوم:</label><input type="number" id="cp_b" min="1" max="100" value="9" style="width:100%"></div>
+      </div>
+      <button class="btn btn-primary btn-sm" onclick="checkCoprime()">مقایسه شمارنده‌ها</button>
+      <div class="preset-row">
+        <button class="chip" onclick="setCoprime(8,9)">۸ و ۹</button>
+        <button class="chip" onclick="setCoprime(18,25)">۱۸ و ۲۵</button>
+        <button class="chip" onclick="setCoprime(12,18)">۱۲ و ۱۸</button>
+        <button class="chip" onclick="setCoprime(24,25)">۲۴ و ۲۵</button>
+      </div>
+    </div>
+    <div class="lab-stage" style="align-items:stretch">
+      <div id="cp_out" style="width:100%"></div>
+    </div>
+  </div>
+</div>
+
+    </section>
+  </main>
+
+  <script>
+    window.CHAPTER_SLIDES = [
+  {
+    title: "۱. شمارنده چیست و چه فرقی بین اول و مرکب هست؟",
+    html: `
+      <p><span class="term">شمارنده</span> (مقسوم‌علیه) یعنی عددهایی که عددِ ما بدون باقی‌مانده بر آن‌ها تقسیم می‌شود. اگر بخواهیم تعدادی صندلی را در ردیف‌های مساوی بچینیم:</p>
+      <ul style="padding-right:22px;margin:10px 0">
+        <li><strong>عدد ۶:</strong> ردیف‌های ۱×۶، ۲×۳، ۳×۲، ۶×۱ ← <strong>۴ شمارنده</strong> دارد ← <span class="term">عدد مرکب</span></li>
+        <li><strong>عدد ۷:</strong> فقط ۱×۷ و ۷×۱ ← دقیقاً <strong>۲ شمارنده</strong> (۱ و خودش) ← <span class="term">عدد اول</span></li>
+      </ul>
+      <div class="callout trap">
+        <div class="callout-title">⚠️ جایگاه ویژه عدد ۱</div>
+        عدد <strong>۱</strong> فقط یک شمارنده دارد (خودش)؛ پس <strong>نه اول است و نه مرکب!</strong><br>
+        عددهای طبیعی به ۳ دسته تقسیم می‌شوند: <strong>عدد ۱</strong>، <strong>عددهای اول</strong> و <strong>عددهای مرکب</strong>.
+      </div>`
+  },
+  {
+    title: "۲. «نسبت به هم اول» یعنی چه؟",
+    html: `
+      <p>این یک ویژگی برای <strong>دو عدد در کنار هم</strong> است، نه یک عدد تنها!</p>
+      <div class="math-block" dir="rtl">اگر ب.م.م (a , b) = 1 باشد ← a و b نسبت به هم اول‌اند</div>
+      <div class="callout why">
+        <div class="callout-title">💡 آیا باید خودشان اول باشند؟ خیر!</div>
+        مثلاً عددهای <strong>۸</strong> و <strong>۹</strong> هر دو مرکب‌اند:<br>
+        شمارنده‌های ۸: {۱، ۲، ۴، ۸} &nbsp;|&nbsp; شمارنده‌های ۹: {۱، ۳، ۹}<br>
+        تنها شمارنده مشترکشان عدد <strong>۱</strong> است ← پس ۸ و ۹ <span class="term">نسبت به هم اول</span> هستند!
+      </div>
+      <p><strong>نکته سریع:</strong> هر دو عدد طبیعی متوالی (مثل ۱۴ و ۱۵) همیشه نسبت به هم اول‌اند.</p>`
+  },
+  {
+    title: "۳. منطق روش غربال (چرا اصلاً کار می‌کند؟)",
+    html: `
+      <p>در <span class="term">روش غربال</span> برای پیدا کردن عددهای اول از ۱ تا ۵۰:</p>
+      <ol style="padding-right:22px;margin:10px 0">
+        <li>عدد ۱ را خط می‌زنیم (چون اول نیست).</li>
+        <li>۲ اول است ← همه مضرب‌های بزرگ‌تر از ۲ را خط می‌زنیم (۴، ۶، ۸، ...).</li>
+        <li>عدد خط‌نخورده بعدی ۳ است ← مضرب‌هایش را خط می‌زنیم. (اولین عدد <strong>جدیدی</strong> که خط می‌خورد <span class="math" dir="ltr">3×3 = 9</span> است).</li>
+        <li>۵ اول است ← اولین عدد جدید <span class="math" dir="ltr">5×5 = 25</span>.</li>
+        <li>۷ اول است ← اولین عدد جدید <span class="math" dir="ltr">7×7 = 49</span>.</li>
+      </ol>
+      <div class="callout why">
+        <div class="callout-title">💡 چرا بعد از ۷ متوقف می‌شویم؟</div>
+        عدد اول بعدی ۱۱ است و <span class="math" dir="ltr">11 × 11 = 121 > 50</span>. هر عدد مرکبِ کوچک‌تر از ۵۰ حتماً حداقل یک عامل اول کوچک‌تر یا مساوی ۷ دارد؛ پس دیگر هیچ عدد مرکبی زنده نمانده است!
+      </div>`
+  },
+  {
+    title: "۴. تشخیص اول یا مرکب بودن یک عدد بزرگ",
+    html: `
+      <p>به‌جای تقسیم کردن عدد بر همه عددها، از همان منطق غربال استفاده می‌کنیم:</p>
+      <div class="math-block" dir="rtl">۱. جذر تقریبی بگیر &nbsp;←&nbsp; ۲. فقط بر عددهای اولِ کوچک‌تر یا مساوی جذر تقسیم کن</div>
+      <div class="reveal-box">
+        <strong>تله معروف کتاب (ص ۲۶):</strong> آیا عدد <strong>۱۴۳</strong> اول است یا مرکب؟
+        <div style="margin-top:8px"><button class="btn btn-secondary btn-sm" data-reveal>نمایش گام‌به‌گام</button></div>
+        <div class="reveal-content">
+          جذر تقریبی: <span class="math" dir="ltr">√143 ≈ 11.9</span><br>
+          عددهای اول لازم برای آزمایش: <strong>۲، ۳، ۵، ۷ و ۱۱</strong>.<br>
+          بر ۲، ۳، ۵ و ۷ بخش‌پذیر نیست (خیلی‌ها همین‌جا گول می‌خورند!).<br>
+          اما بر ۱۱: <span class="math" dir="ltr">143 ÷ 11 = 13</span> ← پس <strong>۱۴۳ مرکب است!</strong>
+        </div>
+      </div>`
+  },
+  {
+    title: "۵. معمای کلاسیک کتاب (تمرین ۵ ص ۲۳)",
+    html: `
+      <p>یکی از زیباترین سؤال‌های فصل ۲ که با منطق زوج و فرد در ۱۰ ثانیه حل می‌شود:</p>
+      <div class="callout tip">
+        <div class="callout-title">🧩 معما: مجموع دو عدد اول ۹۹ شده است. آن دو عدد کدام‌اند؟</div>
+        بدون اینکه همه اعداد را بگردی، فقط به زوج و فرد بودن ۹۹ فکر کن!
+      </div>
+      <div class="reveal-box">
+        <strong>راهنمایی و پاسخ:</strong>
+        <div style="margin-top:8px"><button class="btn btn-secondary btn-sm" data-reveal>نمایش راز حل معما</button></div>
+        <div class="reveal-content">
+          چون ۹۹ یک عدد <strong>فرد</strong> است، باید حاصل‌جمع یک عدد <strong>زوج</strong> و یک عدد <strong>فرد</strong> باشد.<br>
+          تنها عدد اول زوج در کل دنیا عدد <strong>۲</strong> است!<br>
+          پس عدد دوم می‌شود: <span class="math" dir="ltr">99 - 2 = 97</span> (که اول است). جواب: <strong>۲ و ۹۷</strong>.
+        </div>
+      </div>`
+  }
+];
+  </script>
+  <script src="assets/common.js"></script>
+  <script>
+    
+// ۱. آرایش مستطیلی
+function renderRect() {
+  const n = +document.getElementById('rc_n').value;
+  document.getElementById('rc_v').textContent = n;
+  const divs = [];
+  for (let i = 1; i <= n; i++) if (n % i === 0) divs.push(i);
+
+  document.getElementById('rc_divisors').innerHTML = `<strong>شمارنده‌های ${n}:</strong> { ${divs.join(' ، ')} } (${divs.length} شمارنده)`;
+
+  const stage = document.getElementById('rc_stage');
+  stage.innerHTML = divs.map(r => {
+    const c = n / r;
+    let dots = '';
+    for (let k = 0; k < n; k++) dots += `<span style="width:10px;height:10px;border-radius:50%;background:var(--accent);display:block"></span>`;
+    return `<div style="background:var(--bg-soft);border:1px solid var(--border);border-radius:10px;padding:10px;text-align:center">
+      <div style="display:grid;grid-template-columns:repeat(${c},10px);gap:4px;justify-content:center;margin-bottom:6px">${dots}</div>
+      <div class="math" style="font-size:0.85rem">${r} × ${c}</div>
+    </div>`;
+  }).join('');
+
+  const res = document.getElementById('rc_result');
+  if (n === 1) {
+    res.className = 'result-banner';
+    res.textContent = 'عدد ۱ فقط یک آرایش (یک شمارنده) دارد ← نه اول است و نه مرکب!';
+  } else if (divs.length === 2) {
+    res.className = 'result-banner ok';
+    res.textContent = `عدد ${n} فقط ۲ آرایش مستطیلی دارد (۱×${n} و ${n}×۱) ← پس عددی اول است!`;
+  } else {
+    res.className = 'result-banner';
+    res.textContent = `عدد ${n} تعداد ${divs.length} آرایش مستطیلی دارد ← پس عددی مرکب است.`;
+  }
+}
+window.setRect = function (n) { playTone('click'); document.getElementById('rc_n').value = n; renderRect(); };
+document.getElementById('rc_n').addEventListener('input', renderRect);
+renderRect();
+
+// ۲. غربال متحرک
+let svMax = 50, svStep = 0, svTimer = null;
+const svColors = { 1: '#CBD5E1', 2: '#DBEAFE', 3: '#FEF3C7', 5: '#FCE7F3', 7: '#E0E7FF' };
+const svStepsList = [1, 2, 3, 5, 7];
+
+window.initSieve = function () {
+  clearInterval(svTimer); svTimer = null;
+  svMax = +document.getElementById('sv_max').value;
+  svStep = 0;
+  const g = document.getElementById('sv_grid');
+  let html = '';
+  for (let i = 1; i <= svMax; i++) {
+    html += `<div id="sv_c_${i}" style="padding:7px 2px;text-align:center;border:1px solid var(--border);border-radius:7px;font-weight:700;font-size:0.9rem;background:#fff;transition:0.2s">${i}</div>`;
+  }
+  g.innerHTML = html;
+  document.getElementById('sv_log').innerHTML = `جدول ۱ تا ${svMax} آماده است. روی <strong>«گام بعدی»</strong> بزن!`;
+};
+
+window.stepSieve = function () {
+  if (svStep >= svStepsList.length) {
+    // پایان غربال: سبز کردن اول‌ها
+    let count = 0;
+    for (let i = 2; i <= svMax; i++) {
+      const el = document.getElementById('sv_c_' + i);
+      if (!el.dataset.crossed) {
+        el.style.background = '#059669';
+        el.style.color = '#fff';
+        el.style.borderColor = '#047857';
+        count++;
+      }
+    }
+    playTone('ok');
+    document.getElementById('sv_log').innerHTML = `🎉 <strong>پایان غربال!</strong> چون عدد اول بعدی ۱۱ است و <span class="math" dir="ltr">11² = 121 > ${svMax}</span>، کار تمام است. تعداد <strong>${count} عدد اول</strong> باقی ماندند!`;
+    clearInterval(svTimer); svTimer = null;
+    return;
+  }
+
+  playTone('click');
+  const p = svStepsList[svStep];
+  if (p === 1) {
+    const c1 = document.getElementById('sv_c_1');
+    c1.dataset.crossed = '1';
+    c1.style.background = '#E2E8F0';
+    c1.style.textDecoration = 'line-through';
+    c1.style.color = '#64748B';
+    document.getElementById('sv_log').innerHTML = `<strong>گام ۱:</strong> عدد ۱ را خط می‌زنیم چون نه اول است و نه مرکب.`;
+  } else {
+    let firstNew = null, newlyCrossed = 0;
+    const pEl = document.getElementById('sv_c_' + p);
+    pEl.style.background = '#059669'; pEl.style.color = '#fff';
+    for (let m = p * 2; m <= svMax; m += p) {
+      const el = document.getElementById('sv_c_' + m);
+      if (!el.dataset.crossed) {
+        if (!firstNew) firstNew = m;
+        newlyCrossed++;
+        el.dataset.crossed = p;
+        el.style.background = svColors[p];
+        el.style.textDecoration = 'line-through';
+        el.style.color = '#64748B';
+      }
+    }
+    document.getElementById('sv_log').innerHTML = `<strong>مضرب‌های ${p}:</strong> تعداد ${newlyCrossed} عدد جدید خط خورد. اولین عدد جدیدی که خط خورد: <span class="math" dir="ltr">${p} × ${p} = ${firstNew}</span>.`;
+  }
+  svStep++;
+};
+
+window.autoSieve = function () {
+  if (svTimer) { clearInterval(svTimer); svTimer = null; return; }
+  stepSieve();
+  svTimer = setInterval(() => {
+    if (svStep > svStepsList.length) { clearInterval(svTimer); svTimer = null; }
+    else stepSieve();
+  }, 1100);
+};
+initSieve();
+
+// ۳. تشخیص اول بودن
+const primesList = [2,3,5,7,11,13,17,19,23,29,31];
+window.checkPrime = function () {
+  const n = Math.max(2, Math.min(999, Number(document.getElementById('pr_in').value) || 2));
+  const sq = Math.floor(Math.sqrt(n));
+  const toTest = primesList.filter(p => p <= sq);
+  let rows = '', factor = null;
+  for (const p of toTest) {
+    const rem = n % p;
+    const hit = rem === 0;
+    if (hit && !factor) factor = p;
+    rows += `<tr style="${hit ? 'background:#FEF2F2;font-weight:800;color:#DC2626' : ''}">
+      <td><span class="math" dir="ltr">${n} ÷ ${p}</span></td>
+      <td>باقی‌مانده: <strong>${rem}</strong></td>
+      <td>${hit ? '❌ بخش‌پذیر است!' : '✓ بخش‌پذیر نیست'}</td>
+    </tr>`;
+    if (hit) break;
+  }
+  const banner = factor
+    ? `<div class="result-banner bad">نتیجه: عدد ${n} <strong>مرکب</strong> است چون <span class="math" dir="ltr">${n} = ${factor} × ${n/factor}</span></div>`
+    : `<div class="result-banner ok">نتیجه: عدد ${n} <strong>اول</strong> است (بر هیچ عدد اول ≤ ${sq} بخش‌پذیر نبود).</div>`;
+  playTone(factor ? 'bad' : 'ok');
+  document.getElementById('pr_steps').innerHTML = `
+    <div class="callout">جذر تقریبی: <span class="math" dir="ltr">√${n} ≈ ${Math.sqrt(n).toFixed(1)}</span> ← پس فقط عددهای اول <strong>{ ${toTest.join(' ، ') || 'ندارد'} }</strong> را امتحان می‌کنیم.</div>
+    <table class="clean-table"><tr><th>تقسیم</th><th>باقی‌مانده</th><th>وضعیت</th></tr>${rows}</table>
+    ${banner}`;
+};
+window.runPrime = function (n) { document.getElementById('pr_in').value = n; checkPrime(); };
+checkPrime();
+
+// ۴. نسبت به هم اول
+window.checkCoprime = function () {
+  const a = Math.max(1, Number(document.getElementById('cp_a').value) || 1);
+  const b = Math.max(1, Number(document.getElementById('cp_b').value) || 1);
+  const da = [], db = [];
+  for (let i = 1; i <= a; i++) if (a % i === 0) da.push(i);
+  for (let i = 1; i <= b; i++) if (b % i === 0) db.push(i);
+  const common = da.filter(x => db.includes(x));
+  const gcd = common[common.length - 1];
+  const ok = gcd === 1;
+  playTone(ok ? 'ok' : 'click');
+  document.getElementById('cp_out').innerHTML = `
+    <div class="callout"><strong>شمارنده‌های ${a}:</strong> { ${da.join(' ، ')} }</div>
+    <div class="callout"><strong>شمارنده‌های ${b}:</strong> { ${db.join(' ، ')} }</div>
+    <div class="callout tip"><strong>شمارنده‌های مشترک:</strong> { ${common.join(' ، ')} } ← پس <span class="math rtl" dir="rtl">ب.م.م(${a}, ${b}) = ${gcd}</span></div>
+    <div class="result-banner ${ok ? 'ok' : 'bad'}">${ok ? `✅ بله! ${a} و ${b} نسبت به هم اول هستند.` : `❌ خیر! چون علاوه بر ۱، شمارنده مشترک ${gcd} دارند، نسبت به هم اول نیستند.`}</div>`;
+};
+window.setCoprime = function (a, b) {
+  document.getElementById('cp_a').value = a;
+  document.getElementById('cp_b').value = b;
+  checkCoprime();
+};
+checkCoprime();
+
+  </script>
+<script src="../assets/ui.js?v=3"></script>
+</body>
+</html>

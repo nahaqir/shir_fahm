@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>فصل 3: چندضلعی‌ها | ریاضی هشتم</title>
+  <link rel="stylesheet" href="assets/style.css">
+  <link rel="stylesheet" href="../assets/ui.css?v=9">
+</head>
+<body class="ma-lesson" data-ch="3">
+  <header class="topbar">
+    <div class="topbar-right">
+      <a class="btn-home" href="index.html">🏠 فهرست</a>
+      <div class="ch-badge">فصل 3: چندضلعی‌ها</div>
+    </div>
+
+    <nav class="mode-tabs" aria-label="حالت نمایش">
+      <button class="mode-tab active" data-mode="slides">📽 ارائه کلاسی</button>
+      <button class="mode-tab" data-mode="notes">📄 درسنامه</button>
+      <button class="mode-tab" data-mode="lab">🔬 آزمایشگاه‌ها</button>
+    </nav>
+
+    <div class="topbar-tools">
+      <nav class="ui-nav" aria-label="پیمایش"><a class="" href="chapter2.html">→ فصل قبلی</a><a class="home" title="صفحه اصلی" href="../index.html">🏠</a><a class="" href="chapter4.html">فصل بعدی ←</a></nav>
+      <button class="icon-btn" id="btnGlossary">📖 واژه‌نامه</button>
+      <button class="icon-btn" id="btnSound">🔊 صدا</button>
+      <button class="icon-btn" id="btnFullscreen">⛶</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="view-slides" class="view-section active">
+      <div class="slide-shell">
+        <div class="slide-progress-bar"><div class="slide-progress-fill" id="slideProgressFill"></div></div>
+        <div class="slide-header">
+          <h1 class="slide-title" id="slideTitle"></h1>
+          <span class="slide-counter" id="slideCounter"></span>
+        </div>
+        <div class="slide-body" id="slideBody"></div>
+        <div class="slide-footer">
+          <button class="btn btn-secondary" id="btnPrevSlide">→ اسلاید قبل</button>
+          <div class="slide-dots" id="slideDots"></div>
+          <button class="btn btn-primary" id="btnNextSlide">اسلاید بعد ←</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="view-notes" class="view-section">
+      <article class="notes-card">
+        <div class="notes-header">
+          <div>
+            <h1 style="font-size:1.5rem">درسنامه کامل فصل 3: چندضلعی‌ها</h1>
+            <p style="color:var(--ink-muted);font-size:0.92rem">توضیح ساده و گام‌به‌گام همه مفاهیم فصل برای مطالعه قبل از امتحان</p>
+          </div>
+          <button class="btn btn-secondary btn-sm no-print" onclick="window.print()">🖨 چاپ درسنامه</button>
+        </div>
+        
+<div class="notes-section">
+  <h3>۱. چندضلعی‌ها و تقارن</h3>
+  <p>چندضلعی خط شکسته بسته‌ای است که ضلع‌هایش یکدیگر را قطع نکنند. در چندضلعی منتظم تعداد محورهای تقارن برابر <span class="math" dir="ltr">n</span> است. اگر با دوران ۱۸۰ درجه حول نقطه O شکل روی خودش منطبق شود، O مرکز تقارن است. چندضلعی‌های منتظم با تعداد ضلع زوج مرکز تقارن دارند.</p>
+</div>
+<div class="notes-section">
+  <h3>۲. توازی و تعامد</h3>
+  <p>دو خط عمود بر یک خط با هم موازی‌اند. هر خطی که بر یکی از دو خط موازی عمود باشد، بر دیگری هم عمود است. در برخورد خط مورب با دو خط موازی، زوایای متناظر و متقابل به رأس برابر، و زوایای داخلی یک طرف مکمل (۱۸۰°) هستند.</p>
+</div>
+<div class="notes-section">
+  <h3>۳. چهارضلعی‌ها</h3>
+  <p>هر مستطیل، لوزی و مربع یک متوازی‌الاضلاع است؛ پس همه ویژگی‌های متوازی‌الاضلاع (تساوی و توازی اضلاع روبه‌رو، تساوی زوایای روبه‌رو، مکمل بودن زوایای مجاور و تنصیف قطرها) را به ارث می‌برند. در مستطیل قطرها برابرند، در لوزی قطرها بر هم عمودند و در مربع هر دو برقرار است.</p>
+</div>
+<div class="notes-section">
+  <h3>۴. زوایای داخلی و خارجی</h3>
+  <ul>
+    <li>مجموع زوایای داخلی <span class="math" dir="ltr">n</span>-ضلعی: <span class="math" dir="ltr">(n - 2) × 180°</span></li>
+    <li>مجموع زوایای خارجی هر چندضلعی محدب: همیشه <strong>۳۶۰°</strong></li>
+    <li>ترفند سریع برای پیدا کردن تعداد ضلع‌های یک چندضلعی منتظم (مثل بشقاب شکسته ۱۳۵°): اول زاویه خارجی را حساب کن (<span class="math" dir="ltr">180 - 135 = 45°</span>)، بعد ۳۶۰ را بر آن تقسیم کن (<span class="math" dir="ltr">360 ÷ 45 = 8</span> ← هشت‌ضلعی!).</li>
+  </ul>
+</div>
+
+      </article>
+    </section>
+
+    <section id="view-lab" class="view-section">
+      <div class="lab-pills">
+        
+<button class="lab-pill active" data-lab="lab3-rot">🔄 کاغذ پوستی دوران ۱۸۰°</button>
+<button class="lab-pill" data-lab="lab3-par">📐 دو خط موازی و مورب</button>
+<button class="lab-pill" data-lab="lab3-quad">🔷 خانواده چهارضلعی‌ها (ص ۵۰)</button>
+<button class="lab-pill" data-lab="lab3-turtle">🐢 لاک‌پشت باغچه و بشقاب ۱۳۵°</button>
+
+      </div>
+      
+<!-- آزمایشگاه ۱: کاغذ پوستی دوران ۱۸۰ درجه -->
+<div id="lab3-rot" class="lab-panel active">
+  <div class="lab-grid">
+    <div class="lab-controls">
+      <h3 style="margin-bottom:10px">آزمایش مرکز تقارن (ص ۳۱)</h3>
+      <div class="control-row">
+        <label>انتخاب شکل:</label>
+        <select id="rot_shape" style="width:100%" onchange="drawRot()">
+          <option value="rect">مستطیل</option>
+          <option value="tri">مثلث متساوی‌الاضلاع (۳ ضلعی)</option>
+          <option value="para">متوازی‌الاضلاع</option>
+          <option value="pent">پنج‌ضلعی منتظم</option>
+          <option value="hex">شش‌ضلعی منتظم</option>
+        </select>
+      </div>
+      <div class="control-row">
+        <label>زاویه چرخش کاغذ پوستی: <span id="rot_v">0°</span></label>
+        <input type="range" id="rot_deg" min="0" max="180" value="0">
+      </div>
+      <div style="display:flex;gap:8px">
+        <button class="btn btn-primary btn-sm" onclick="animateRot180()">بچرخان تا ۱۸۰° 🔄</button>
+        <button class="btn btn-secondary btn-sm" onclick="resetRot()">۰°</button>
+      </div>
+    </div>
+    <div class="lab-stage">
+      <svg id="rotSvg" viewBox="0 0 360 260" style="width:100%;max-width:360px"></svg>
+      <div class="result-banner" id="rotResult">کاغذ پوستی آبی را تا ۱۸۰ درجه بچرخان ببین روی شکل اصلی می‌افتد یا نه!</div>
+    </div>
+  </div>
+</div>
+
+<!-- آزمایشگاه ۲: خطوط موازی و مورب -->
+<div id="lab3-par" class="lab-panel">
+  <div class="lab-grid">
+    <div class="lab-controls">
+      <h3 style="margin-bottom:10px">خط مورب روی دو خط موازی</h3>
+      <div class="control-row">
+        <label>زاویه تند خط مورب: <span id="par_v">60°</span></label>
+        <input type="range" id="par_ang" min="25" max="89" value="60">
+      </div>
+      <div class="callout why" style="font-size:0.88rem">
+        زاویه‌های <strong style="color:#2563EB">آبی (تند)</strong> همه با هم برابرند، زاویه‌های <strong style="color:#D97706">نارنجی (باز)</strong> همه با هم برابرند و جمع هر آبی با هر نارنجی همیشه <strong>۱۸۰°</strong> است.
+      </div>
+    </div>
+    <div class="lab-stage">
+      <svg id="parSvg" viewBox="0 0 500 260" style="width:100%;max-width:500px"></svg>
+      <div class="result-banner" id="parResult"></div>
+    </div>
+  </div>
+</div>
+
+<!-- آزمایشگاه ۳: خانواده چهارضلعی‌ها -->
+<div id="lab3-quad" class="lab-panel">
+  <h3 style="margin-bottom:10px">جدول تطبیقی ویژگی‌های چهارضلعی‌ها (مرور فصل ص ۵۰)</h3>
+  <p style="font-size:0.92rem;color:var(--ink-muted);margin-bottom:12px">روی نام هر چهارضلعی کلیک کن تا ویژگی‌هایش برجسته شود:</p>
+  <div class="preset-row" style="margin-bottom:14px">
+    <button class="chip" onclick="highlightQuad(0)">متوازی‌الاضلاع</button>
+    <button class="chip" onclick="highlightQuad(1)">مستطیل</button>
+    <button class="chip" onclick="highlightQuad(2)">لوزی</button>
+    <button class="chip" onclick="highlightQuad(3)">مربع</button>
+  </div>
+  <table class="clean-table" id="quadTable">
+    <tr><th>چهارضلعی</th><th>ضلع‌های روبه‌رو موازی و برابر</th><th>زوایای روبه‌رو برابر</th><th>قطرها منصف هم</th><th>قطرها برابر</th><th>قطرها عمود</th></tr>
+    <tr data-q="0"><td><strong>متوازی‌الاضلاع</strong></td><td>✅</td><td>✅</td><td>✅</td><td>❌</td><td>❌</td></tr>
+    <tr data-q="1"><td><strong>مستطیل</strong></td><td>✅</td><td>✅ (همه ۹۰°)</td><td>✅</td><td>✅</td><td>❌</td></tr>
+    <tr data-q="2"><td><strong>لوزی</strong></td><td>✅ (هر ۴ ضلع برابر)</td><td>✅</td><td>✅</td><td>❌</td><td>✅</td></tr>
+    <tr data-q="3"><td><strong>مربع</strong></td><td>✅ (هر ۴ ضلع برابر)</td><td>✅ (همه ۹۰°)</td><td>✅</td><td>✅</td><td>✅</td></tr>
+  </table>
+  <div class="result-banner" id="quadInfo">متوازی‌الاضلاع پدر این خانواده است و مربع همه ویژگی‌های مستطیل و لوزی را یکجا دارد!</div>
+</div>
+
+<!-- آزمایشگاه ۴: لاک‌پشت باغچه و بشقاب ۱۳۵ درجه -->
+<div id="lab3-turtle" class="lab-panel">
+  <div class="lab-grid">
+    <div class="lab-controls">
+      <h3 style="margin-bottom:10px">چندضلعی منتظم و حرکت لاک‌پشت (ص ۴۹)</h3>
+      <div class="control-row">
+        <label>تعداد ضلع‌ها (n): <span id="tur_n_v">6</span></label>
+        <input type="range" id="tur_n" min="3" max="10" value="6">
+      </div>
+      <div style="display:flex;gap:8px;margin-bottom:10px">
+        <button class="btn btn-primary btn-sm" onclick="runTurtle()">▶ حرکت لاک‌پشت</button>
+        <button class="btn btn-secondary btn-sm" onclick="setPlate135()">🍽 بشقاب شکسته ۱۳۵°</button>
+      </div>
+      <div id="tur_stats" class="callout" style="font-size:0.9rem"></div>
+    </div>
+    <div class="lab-stage">
+      <canvas id="turtleCanvas" width="380" height="280" style="max-width:100%;border-radius:10px;background:#FFFEFC"></canvas>
+      <div class="result-banner" id="turResult">مجموع چرخش‌های لاک‌پشت همیشه ۳۶۰ درجه است!</div>
+    </div>
+  </div>
+</div>
+
+    </section>
+  </main>
+
+  <script>
+    window.CHAPTER_SLIDES = [
+  {
+    title: "۱. چندضلعی منتظم و راز مرکز تقارن",
+    html: `
+      <p>در یک <span class="term">چندضلعی منتظم</span> همه ضلع‌ها برابر و همه زاویه‌ها مساوی‌اند و تعداد خط‌های تقارنش دقیقاً برابر تعداد ضلع‌هایش (<span class="math" dir="ltr">n</span>) است.</p>
+      <div class="callout why">
+        <div class="callout-title">🔄 مرکز تقارن چیست؟ (آزمایش کاغذ پوستی ص ۳۱)</div>
+        اگر شکلی را <strong>۱۸۰ درجه</strong> حول یک نقطه بچرخانیم و دقیقاً روی خودش بیفتد، آن نقطه <span class="term">مرکز تقارن</span> شکل است.
+      </div>
+      <div class="callout tip">
+        <div class="callout-title">⚡ قلق سریع تشخیص در چندضلعی‌های منتظم</div>
+        چندضلعی‌های منتظم <strong>زوج‌ضلعی</strong> (مربع، شش‌ضلعی، هشت‌ضلعی، ...) مرکز تقارن <strong>دارند</strong>؛ ولی <strong>فردضلعی‌ها</strong> (مثلث متساوی‌الاضلاع، پنج‌ضلعی، ...) مرکز تقارن <strong>ندارند</strong>!
+      </div>`
+  },
+  {
+    title: "۲. دو خط موازی و خط مورب",
+    html: `
+      <p>وقتی یک <span class="term">خط مورب</span> دو خط موازی را قطع می‌کند، ۸ زاویه ساخته می‌شود که خیلی ساده فقط ۲ اندازه دارند:</p>
+      <ul style="padding-right:22px;margin:10px 0">
+        <li>همه زاویه‌های <strong>تند</strong> با هم برابرند.</li>
+        <li>همه زاویه‌های <strong>باز</strong> با هم برابرند.</li>
+        <li>هر زاویه تند با هر زاویه باز <strong>مکمل</strong> است (جمعشان ۱۸۰ درجه).</li>
+      </ul>
+      <div class="reveal-box">
+        <strong>مثال کتاب (ص ۳۷):</strong> اگر دو زاویه بین خطوط موازی <span class="math" dir="ltr">2x + 30°</span> و <span class="math" dir="ltr">130°</span> مکمل هم باشند، <span class="math" dir="ltr">x</span> چقدر است؟
+        <div style="margin-top:8px"><button class="btn btn-secondary btn-sm" data-reveal>نمایش حل</button></div>
+        <div class="reveal-content">
+          <span class="math" dir="ltr">2x + 30 + 130 = 180</span> ← <span class="math" dir="ltr">2x + 160 = 180</span> ← <span class="math" dir="ltr">2x = 20</span> ← <span class="math" dir="ltr">x = 10°</span>
+        </div>
+      </div>`
+  },
+  {
+    title: "۳. درخت خانواده چهارضلعی‌ها",
+    html: `
+      <p>ریشه‌ی خانواده چهارضلعی‌های خاص، <strong>متوازی‌الاضلاع</strong> است (ضلع‌های روبه‌رو دو به دو موازی‌اند):</p>
+      <table class="clean-table">
+        <tr><th>شکل</th><th>ویژگی اضافه نسبت به متوازی‌الاضلاع</th><th>ویژگی قطرها</th></tr>
+        <tr><td><strong>متوازی‌الاضلاع</strong></td><td>ضلع‌های روبه‌رو برابر، زوایای روبه‌رو برابر</td><td>یکدیگر را نصف می‌کنند</td></tr>
+        <tr><td><strong>مستطیل</strong></td><td>زاویه‌ها قائمه (۹۰°)</td><td>نصف می‌کنند + <strong>با هم برابرند</strong></td></tr>
+        <tr><td><strong>لوزی</strong></td><td>هر ۴ ضلع برابر</td><td>نصف می‌کنند + <strong>بر هم عمودند</strong></td></tr>
+        <tr><td><strong>مربع</strong></td><td>هم مستطیل است هم لوزی!</td><td>نصف + برابر + عمود (همه با هم!)</td></tr>
+      </table>`
+  },
+  {
+    title: "۴. مجموع زاویه‌های داخلی چندضلعی‌ها",
+    html: `
+      <p>هر <span class="math" dir="ltr">n</span>-ضلعی محدب را می‌توان از یک رأس به <span class="math" dir="ltr">n - 2</span> مثلث تقسیم کرد. چون مجموع زوایای هر مثلث ۱۸۰ درجه است:</p>
+      <div class="math-block" dir="rtl">مجموع زوایای داخلی = (n − 2) × 180°</div>
+      <div class="math-block" dir="rtl">هر زاویه داخلی منتظم = [(n − 2) × 180°] ÷ n</div>
+      <div class="reveal-box">
+        <strong>تمرین ص ۴۴:</strong> مجموع زوایای داخلی و اندازه هر زاویه یک <strong>هشت‌ضلعی منتظم</strong> چقدر است؟
+        <div style="margin-top:8px"><button class="btn btn-secondary btn-sm" data-reveal>نمایش پاسخ</button></div>
+        <div class="reveal-content">
+          مجموع: <span class="math" dir="ltr">(8 - 2) × 180° = 6 × 180° = 1080°</span><br>
+          هر زاویه: <span class="math" dir="ltr">1080° ÷ 8 = 135°</span>
+        </div>
+      </div>`
+  },
+  {
+    title: "۵. راز زاویه‌های خارجی (همیشه ۳۶۰ درجه!)",
+    html: `
+      <p><span class="term">زاویه خارجی</span> بین یک ضلع و امتداد ضلع مجاورش ساخته می‌شود (مکمل زاویه داخلی است).</p>
+      <div class="callout why">
+        <div class="callout-title">🐢 قاعده طلایی (داستان لاک‌پشت ص ۴۹)</div>
+        اگر لاک‌پشتی دور هر باغچه چندضلعی بگردد تا به نقطه شروع برگردد، در هر گوشه به اندازه <strong>زاویه خارجی</strong> می‌چرخد و در مجموع دقیقاً یک دور کامل یعنی <strong>۳۶۰ درجه</strong> می‌چرخد!
+      </div>
+      <div class="math-block" dir="rtl">مجموع زوایای خارجی هر چندضلعی محدب = 360° &nbsp;|&nbsp; هر زاویه خارجی منتظم = 360° ÷ n</div>
+      <p><strong>نکته ویژه مثلث (ص ۴۷):</strong> در هر مثلث، اندازه هر زاویه خارجی برابر است با <strong>مجموع دو زاویه داخلی غیرمجاور</strong>.</p>`
+  }
+];
+  </script>
+  <script src="assets/common.js"></script>
+  <script>
+    
+// ۱. دوران ۱۸۰ درجه کاغذ پوستی
+const rotMeta = {
+  rect: { sym: true, pts: [[-90,-50],[90,-50],[90,50],[-90,50]], name: 'مستطیل' },
+  tri: { sym: false, pts: [[0,-80],[72,48],[-72,48]], name: 'مثلث متساوی‌الاضلاع' },
+  para: { sym: true, pts: [[-65,-48],[105,-48],[65,48],[-105,48]], name: 'متوازی‌الاضلاع' },
+  pent: { sym: false, pts: Array.from({length:5}, (_,i)=>[75*Math.cos(-Math.PI/2+i*2*Math.PI/5), 75*Math.sin(-Math.PI/2+i*2*Math.PI/5)]), name: 'پنج‌ضلعی منتظم' },
+  hex: { sym: true, pts: Array.from({length:6}, (_,i)=>[76*Math.cos(i*2*Math.PI/6), 76*Math.sin(i*2*Math.PI/6)]), name: 'شش‌ضلعی منتظم' }
+};
+function drawRot() {
+  const key = document.getElementById('rot_shape').value;
+  const deg = +document.getElementById('rot_deg').value;
+  document.getElementById('rot_v').textContent = deg + '°';
+  const m = rotMeta[key];
+  const poly = m.pts.map(p => p.join(',')).join(' ');
+  const svg = document.getElementById('rotSvg');
+  svg.innerHTML = `
+    <g transform="translate(180,130)">
+      <polygon points="${poly}" fill="#FEF3C7" stroke="#92400E" stroke-width="2.5"/>
+      <g transform="rotate(${deg})">
+        <polygon points="${poly}" fill="rgba(37,99,235,0.22)" stroke="#2563EB" stroke-width="2.5" stroke-dasharray="6,4"/>
+        <circle cx="${m.pts[0][0]}" cy="${m.pts[0][1]}" r="5" fill="#DC2626"/>
+      </g>
+      <circle cx="0" cy="0" r="4.5" fill="#0F172A"/>
+      <text x="10" y="5" font-size="12" font-weight="800" fill="#0F172A">O</text>
+    </g>`;
+  const res = document.getElementById('rotResult');
+  if (deg === 180) {
+    res.className = m.sym ? 'result-banner ok' : 'result-banner bad';
+    res.textContent = m.sym
+      ? `✅ دقیقاً منطبق شد! پس ${m.name} مرکز تقارن دارد.`
+      : `❌ منطبق نشد! پس ${m.name} مرکز تقارن ندارد.`;
+  } else {
+    res.className = 'result-banner';
+    res.textContent = `زاویه فعلی: ${deg}° — تا ۱۸۰° بچرخان تا نتیجه را ببینی.`;
+  }
+}
+let rotAnim = null;
+window.animateRot180 = function () {
+  clearInterval(rotAnim);
+  let d = 0;
+  rotAnim = setInterval(() => {
+    d += 6;
+    if (d >= 180) { d = 180; clearInterval(rotAnim); playTone(rotMeta[document.getElementById('rot_shape').value].sym ? 'ok' : 'bad'); }
+    document.getElementById('rot_deg').value = d;
+    drawRot();
+  }, 20);
+};
+window.resetRot = function () { clearInterval(rotAnim); document.getElementById('rot_deg').value = 0; drawRot(); };
+document.getElementById('rot_deg').addEventListener('input', drawRot);
+drawRot();
+
+// ۲. دو خط موازی و خط مورب
+function drawPar() {
+  const a = +document.getElementById('par_ang').value;
+  const b = 180 - a;
+  document.getElementById('par_v').textContent = a + '°';
+  const rad = a * Math.PI / 180;
+  const dx = 110 / Math.tan(rad);
+  const svg = document.getElementById('parSvg');
+  svg.innerHTML = `
+    <line x1="40" y1="80" x2="460" y2="80" stroke="#1E293B" stroke-width="3"/>
+    <line x1="40" y1="190" x2="460" y2="190" stroke="#1E293B" stroke-width="3"/>
+    <line x1="${250 + dx*1.4}" y1="20" x2="${250 - dx*1.4}" y2="245" stroke="#0F766E" stroke-width="3"/>
+    <text x="${250 + dx*0.5 + 24}" y="72" font-size="14" font-weight="800" fill="#2563EB">${a}°</text>
+    <text x="${250 + dx*0.5 - 42}" y="72" font-size="14" font-weight="800" fill="#D97706">${b}°</text>
+    <text x="${250 + dx*0.5 - 38}" y="100" font-size="14" font-weight="800" fill="#2563EB">${a}°</text>
+    <text x="${250 + dx*0.5 + 16}" y="100" font-size="14" font-weight="800" fill="#D97706">${b}°</text>
+    <text x="${250 - dx*0.5 + 24}" y="182" font-size="14" font-weight="800" fill="#2563EB">${a}°</text>
+    <text x="${250 - dx*0.5 - 42}" y="182" font-size="14" font-weight="800" fill="#D97706">${b}°</text>
+    <text x="${250 - dx*0.5 - 38}" y="210" font-size="14" font-weight="800" fill="#2563EB">${a}°</text>
+    <text x="${250 - dx*0.5 + 16}" y="210" font-size="14" font-weight="800" fill="#D97706">${b}°</text>`;
+  document.getElementById('parResult').innerHTML = `زاویه‌های تند: <span class="math" dir="ltr">${a}°</span> &nbsp;|&nbsp; زاویه‌های باز: <span class="math" dir="ltr">${b}°</span> &nbsp;|&nbsp; جمعشان: <span class="math" dir="ltr">${a}° + ${b}° = 180°</span>`;
+}
+document.getElementById('par_ang').addEventListener('input', drawPar);
+drawPar();
+
+// ۳. خانواده چهارضلعی‌ها
+const quadDescs = [
+  'متوازی‌الاضلاع: ضلع‌های روبه‌رو موازی و برابرند و قطرها یکدیگر را نصف می‌کنند.',
+  'مستطیل: همان متوازی‌الاضلاع است که زاویه‌اش ۹۰° شده؛ در نتیجه قطرهایش با هم برابر می‌شوند.',
+  'لوزی: همان متوازی‌الاضلاع است که ۴ ضلعش برابر شده؛ در نتیجه قطرهایش بر هم عمود می‌شوند.',
+  'مربع: فرزند مستطیل و لوزی! هم قطرهای برابر دارد، هم عمود، هم ۴ ضلع مساوی و هم زاویه ۹۰°.'
+];
+window.highlightQuad = function (idx) {
+  playTone('click');
+  document.querySelectorAll('#quadTable tr[data-q]').forEach(r => {
+    r.style.background = Number(r.dataset.q) === idx ? 'var(--accent-soft)' : '';
+  });
+  document.getElementById('quadInfo').textContent = quadDescs[idx];
+};
+
+// ۴. لاک‌پشت باغچه و بشقاب ۱۳۵ درجه
+let turAnim = null;
+function drawTurtlePoly(progressEdge = -1) {
+  const n = +document.getElementById('tur_n').value;
+  document.getElementById('tur_n_v').textContent = n;
+  const sumInt = (n - 2) * 180;
+  const eachInt = +(sumInt / n).toFixed(1);
+  const eachExt = +(360 / n).toFixed(1);
+  document.getElementById('tur_stats').innerHTML = `
+    مجموع داخلی: <span class="math" dir="ltr">${sumInt}°</span><br>
+    هر زاویه داخلی: <span class="math" dir="ltr">${eachInt}°</span><br>
+    هر زاویه خارجی (چرخش لاک‌پشت): <span class="math" dir="ltr">${eachExt}°</span><br>
+    مجموع چرخش‌ها: <span class="math" dir="ltr">${n} × ${eachExt}° = 360°</span>`;
+
+  const c = document.getElementById('turtleCanvas');
+  const ctx = c.getContext('2d');
+  ctx.clearRect(0, 0, c.width, c.height);
+  const cx = 190, cy = 140, R = 95;
+  const pts = [];
+  for (let i = 0; i < n; i++) {
+    const th = -Math.PI / 2 + (i * 2 * Math.PI) / n;
+    pts.push([cx + R * Math.cos(th), cy + R * Math.sin(th)]);
+  }
+  ctx.beginPath();
+  pts.forEach((p, i) => i === 0 ? ctx.moveTo(p[0], p[1]) : ctx.lineTo(p[0], p[1]));
+  ctx.closePath();
+  ctx.fillStyle = '#FFFBEB';
+  ctx.fill();
+  ctx.strokeStyle = '#D97706';
+  ctx.lineWidth = 3;
+  ctx.stroke();
+
+  if (progressEdge >= 0) {
+    const idx = progressEdge % n;
+    const next = (idx + 1) % n;
+    // امتداد ضلع برای نشان دادن زاویه خارجی
+    const dx = pts[next][0] - pts[idx][0], dy = pts[next][1] - pts[idx][1];
+    ctx.beginPath();
+    ctx.moveTo(pts[next][0], pts[next][1]);
+    ctx.lineTo(pts[next][0] + dx * 0.35, pts[next][1] + dy * 0.35);
+    ctx.strokeStyle = '#DC2626';
+    ctx.setLineDash([5, 4]);
+    ctx.lineWidth = 2;
+    ctx.stroke();
+    ctx.setLineDash([]);
+
+    ctx.font = '22px sans-serif';
+    ctx.textAlign = 'center';
+    ctx.textBaseline = 'middle';
+    ctx.fillText('🐢', pts[next][0], pts[next][1]);
+  }
+}
+window.runTurtle = function () {
+  clearInterval(turAnim);
+  const n = +document.getElementById('tur_n').value;
+  const eachExt = +(360 / n).toFixed(1);
+  let step = 0;
+  turAnim = setInterval(() => {
+    playTone('click');
+    drawTurtlePoly(step);
+    const turned = Math.min(360, Math.round((step + 1) * eachExt));
+    document.getElementById('turResult').textContent = `گوشه ${step + 1} از ${n}: لاک‌پشت ${eachExt}° چرخید (مجموع چرخش تا الان: ${turned}°)`;
+    step++;
+    if (step >= n) {
+      clearInterval(turAnim);
+      playTone('ok');
+      document.getElementById('turResult').className = 'result-banner ok';
+      document.getElementById('turResult').textContent = `🎉 دور کامل تمام شد! مجموع زوایای خارجی = ۳۶۰°`;
+    }
+  }, 650);
+};
+window.setPlate135 = function () {
+  playTone('ok');
+  document.getElementById('tur_n').value = 8;
+  drawTurtlePoly(0);
+  document.getElementById('turResult').className = 'result-banner ok';
+  document.getElementById('turResult').textContent = '🍽 بشقاب شکسته ۱۳۵°: زاویه خارجی = ۱۸۰ − ۱۳۵ = ۴۵° ← تعداد ضلع‌ها = ۳۶۰ ÷ ۴۵ = ۸ (هشت‌ضلعی منتظم)!';
+};
+document.getElementById('tur_n').addEventListener('input', () => { clearInterval(turAnim); drawTurtlePoly(-1); });
+window.addEventListener('lab-shown', () => drawTurtlePoly(-1));
+drawTurtlePoly(-1);
+
+  </script>
+<script src="../assets/ui.js?v=3"></script>
+</body>
+</html>

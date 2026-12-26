@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>شیرفهم | کتاب‌های تعاملی پایه هشتم</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #F4F6F9;
+      --card: #FFFFFF;
+      --ink: #0F172A;
+      --muted: #475569;
+      --border: #E2E8F0;
+      --riazi: #1D4ED8;
+      --arabi: #881337;
+      --font: 'Vazirmatn', Tahoma, sans-serif;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: var(--font);
+      background: var(--bg);
+      color: var(--ink);
+      min-height: 100vh;
+      direction: rtl;
+      padding: 28px 18px 48px;
+    }
+    .wrap { max-width: 960px; margin: 0 auto; }
+    header.hero {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 32px 28px;
+      margin-bottom: 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .tag {
+      display: inline-flex;
+      align-self: flex-start;
+      background: #EFF6FF;
+      color: var(--riazi);
+      font-weight: 800;
+      font-size: 0.85rem;
+      padding: 5px 12px;
+      border-radius: 999px;
+    }
+    h1 { font-size: 2rem; font-weight: 900; }
+    .hero p { color: var(--muted); font-size: 1.02rem; max-width: 680px; line-height: 1.85; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 20px;
+    }
+    .book-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 26px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 20px;
+      transition: transform 0.18s ease, box-shadow 0.18s ease;
+    }
+    .book-card:hover { transform: translateY(-3px); box-shadow: 0 14px 30px rgba(15, 23, 42, 0.08); }
+    .book-card.riazi { border-top: 6px solid var(--riazi); }
+    .book-card.arabi { border-top: 6px solid var(--arabi); }
+    .book-card h2 { font-size: 1.45rem; font-weight: 900; margin: 8px 0; }
+    .book-card p { color: var(--muted); font-size: 0.95rem; line-height: 1.8; }
+    .cta {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      text-decoration: none;
+      font-weight: 800;
+      font-size: 0.98rem;
+      padding: 12px 18px;
+      border-radius: 12px;
+      color: #fff;
+    }
+    .riazi .cta { background: var(--riazi); }
+    .arabi .cta { background: var(--arabi); }
+    footer {
+      margin-top: 28px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+  </style>
+  <link rel="stylesheet" href="assets/ui.css?v=9">
+</head>
+<body class="ui-home">
+  <div class="wrap">
+    <header class="hero">
+      <span class="tag">مجموعه آموزشی شیرفهم • پایه هشتم</span>
+      <h1>انتخاب کتاب درسی</h1>
+      <p>ریاضی و عربی پایه هشتم، با درسنامه، ارائه کلاسی و تمرین.</p>
+    </header>
+
+    <main class="grid">
+      <section class="book-card riazi">
+        <div>
+          <span style="font-size:0.85rem;font-weight:800;color:var(--riazi)">فصل ۱ تا ۹</span>
+          <h2>ریاضی پایه هشتم</h2>
+          <p>درسنامه، ارائه و آزمایشگاه برای هر ۹ فصل کتاب.</p>
+        </div>
+        <a class="cta" href="riazi8/index.html">ورود به ریاضی هشتم ←</a>
+      </section>
+
+      <section class="book-card arabi">
+        <div>
+          <span style="font-size:0.85rem;font-weight:800;color:var(--arabi)">درس ۱ تا ۱۰</span>
+          <h2>عربی پایه هشتم</h2>
+          <p>متن درس‌ها، ترجمه، صرف فعل و جدول افعال.</p>
+        </div>
+        <a class="cta" href="arabi8/index.html">ورود به عربی هشتم ←</a>
+      </section>
+    </main>
+  </div>
+<script src="assets/ui.js?v=3"></script>
+<nav class="ui-nav" aria-label="پیمایش"><span class="off ">→ قبلی</span><a class="home" title="صفحه اصلی" href="index.html">🏠</a><a class="" href="riazi8/index.html">بعدی ←</a></nav>
+</body>
+</html>

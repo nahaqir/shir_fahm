@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>فصل 7: توان و جذر | ریاضی هشتم</title>
+  <link rel="stylesheet" href="assets/style.css">
+  <link rel="stylesheet" href="../assets/ui.css?v=9">
+</head>
+<body class="ma-lesson" data-ch="7">
+  <header class="topbar">
+    <div class="topbar-right">
+      <a class="btn-home" href="index.html">🏠 فهرست</a>
+      <div class="ch-badge">فصل 7: توان و جذر</div>
+    </div>
+
+    <nav class="mode-tabs" aria-label="حالت نمایش">
+      <button class="mode-tab active" data-mode="slides">📽 ارائه کلاسی</button>
+      <button class="mode-tab" data-mode="notes">📄 درسنامه</button>
+      <button class="mode-tab" data-mode="lab">🔬 آزمایشگاه‌ها</button>
+    </nav>
+
+    <div class="topbar-tools">
+      <nav class="ui-nav" aria-label="پیمایش"><a class="" href="chapter6.html">→ فصل قبلی</a><a class="home" title="صفحه اصلی" href="../index.html">🏠</a><a class="" href="chapter8.html">فصل بعدی ←</a></nav>
+      <button class="icon-btn" id="btnGlossary">📖 واژه‌نامه</button>
+      <button class="icon-btn" id="btnSound">🔊 صدا</button>
+      <button class="icon-btn" id="btnFullscreen">⛶</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="view-slides" class="view-section active">
+      <div class="slide-shell">
+        <div class="slide-progress-bar"><div class="slide-progress-fill" id="slideProgressFill"></div></div>
+        <div class="slide-header">
+          <h1 class="slide-title" id="slideTitle"></h1>
+          <span class="slide-counter" id="slideCounter"></span>
+        </div>
+        <div class="slide-body" id="slideBody"></div>
+        <div class="slide-footer">
+          <button class="btn btn-secondary" id="btnPrevSlide">→ اسلاید قبل</button>
+          <div class="slide-dots" id="slideDots"></div>
+          <button class="btn btn-primary" id="btnNextSlide">اسلاید بعد ←</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="view-notes" class="view-section">
+      <article class="notes-card">
+        <div class="notes-header">
+          <div>
+            <h1 style="font-size:1.5rem">درسنامه کامل فصل 7: توان و جذر</h1>
+            <p style="color:var(--ink-muted);font-size:0.92rem">توضیح ساده و گام‌به‌گام همه مفاهیم فصل برای مطالعه قبل از امتحان</p>
+          </div>
+          <button class="btn btn-secondary btn-sm no-print" onclick="window.print()">🖨 چاپ درسنامه</button>
+        </div>
+        
+<div class="notes-section">
+  <h3>۱. قوانین توان (ضرب، توانِ توان، تقسیم)</h3>
+  <ul>
+    <li>پایه‌های مساوی: در ضرب توان‌ها جمع (<span class="math" dir="ltr">aᵐ·aⁿ = aᵐ⁺ⁿ</span>) و در تقسیم توان‌ها کم (<span class="math" dir="ltr">aᵐ÷aⁿ = aᵐ⁻ⁿ</span>).</li>
+    <li>توان‌های مساوی: پایه‌ها در هم ضرب یا بر هم تقسیم می‌شوند (<span class="math" dir="ltr">aᵐ·bᵐ = (ab)ᵐ</span>).</li>
+    <li>توانِ توان: توان‌ها در هم ضرب می‌شوند (<span class="math" dir="ltr">(aᵐ)ⁿ = aᵐⁿ</span>).</li>
+    <li>مراقب علامت منفی باشید: <span class="math" dir="ltr">(-2)⁶ = +64</span> اما <span class="math" dir="ltr">-2⁶ = -64</span>.</li>
+  </ul>
+</div>
+<div class="notes-section">
+  <h3>۲. جذر تقریبی (ص ۱۱۰–۱۱۳)</h3>
+  <p>عدد را بین دو مربع کامل متوالی قرار می‌دهیم، نیمه بازه (مثلاً ۵.۵) را امتحان می‌کنیم تا بفهمیم جواب در نیمه اول است یا دوم، سپس مجذور یک رقم اعشارهای نزدیک را مقایسه می‌کنیم.</p>
+</div>
+<div class="notes-section">
+  <h3>۳. نمایش اعداد رادیکالی روی محور (ص ۱۱۴)</h3>
+  <p>عدد زیر رادیکال را به صورت جمع دو مربع کامل می‌نویسیم (مثلاً <span class="math" dir="ltr">13 = 3² + 2²</span>)، مثلث قائم‌الزاویه‌ای با آن اضلاع روی محور می‌کشیم و با پرگار طول وتر را روی محور منتقل می‌کنیم (به راست برای مثبت و به چپ برای منفی).</p>
+</div>
+<div class="notes-section">
+  <h3>۴. ضرب، تقسیم و ساده‌سازی رادیکال‌ها (ص ۱۱۵–۱۱۷)</h3>
+  <p><span class="math" dir="ltr">√(ab) = √a · √b</span> و <span class="math" dir="ltr">√(a/b) = √a / √b</span>. برای ساده‌سازی رادیکال، بزرگ‌ترین شمارنده مربع کامل آن را جدا کرده و از زیر رادیکال بیرون می‌آوریم. فراموش نکنید: <span class="math" dir="ltr">√(a + b) ≠ √a + √b</span>.</p>
+</div>
+
+      </article>
+    </section>
+
+    <section id="view-lab" class="view-section">
+      <div class="lab-pills">
+        
+<button class="lab-pill active" data-lab="lab7-pow">⚡ آزمایشگاه قوانین توان و تله‌ها</button>
+<button class="lab-pill" data-lab="lab7-sqrt">🎯 جذر تقریبی (روش نصف کردن ص ۱۱۰)</button>
+<button class="lab-pill" data-lab="lab7-axis">🧭 رسم رادیکال روی محور با پرگار</button>
+<button class="lab-pill" data-lab="lab7-rad">🧪 ساده‌ساز رادیکال + تله √(a+b)</button>
+
+      </div>
+      
+<!-- آزمایشگاه ۱: قوانین توان -->
+<div id="lab7-pow" class="lab-panel active">
+  <div class="lab-grid">
+    <div class="lab-controls">
+      <h3 style="margin-bottom:10px">ماشین قوانین توان</h3>
+      <div class="control-row">
+        <label>نوع قانون:</label>
+        <select id="pw_mode" style="width:100%" onchange="calcPow()">
+          <option value="powpow">توانِ توان: (aᵐ)ⁿ = aᵐ·ⁿ</option>
+          <option value="divbase">تقسیم پایه مساوی: aᵐ ÷ aⁿ = aᵐ⁻ⁿ</option>
+          <option value="divexp">تقسیم توان مساوی: aᵐ ÷ bᵐ = (a÷b)ᵐ</option>
+        </select>
+      </div>
+      <div class="control-row"><label>پایه اول (a): <span id="pw_a_v">2</span></label><input type="range" id="pw_a" min="2" max="12" value="2"></div>
+      <div class="control-row"><label>توان اول (m): <span id="pw_m_v">3</span></label><input type="range" id="pw_m" min="1" max="8" value="3"></div>
+      <div class="control-row"><label id="pw_n_lbl">توان دوم (n): <span id="pw_n_v">4</span></label><input type="range" id="pw_n" min="1" max="6" value="4"></div>
+    </div>
+    <div class="lab-stage" style="align-items:stretch">
+      <div class="math-block ltr" dir="ltr" id="pw_out" style="font-size:1.35rem"></div>
+      <div class="callout trap" style="margin-top:12px">
+        <div class="callout-title">⚡ چک‌لیست سریع تله‌های امتحانی ص ۱۰۴ و ۱۰۹</div>
+        <div class="preset-row">
+          <button class="chip" onclick="showPowTrap(0)">2⁷ + 2⁷ = ?</button>
+          <button class="chip" onclick="showPowTrap(1)">نصف 2⁹ = ?</button>
+          <button class="chip" onclick="showPowTrap(2)">(-2)⁶ با -2⁶</button>
+          <button class="chip" onclick="showPowTrap(3)">ربع 4⁷ = ?</button>
+        </div>
+        <div id="pw_trap_ans" style="margin-top:10px;font-weight:700">روی یکی از تله‌های بالا بزن تا جواب درستش را ببینی!</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- آزمایشگاه ۲: جذر تقریبی -->
+<div id="lab7-sqrt" class="lab-panel">
+  <div class="lab-grid">
+    <div class="lab-controls">
+      <h3 style="margin-bottom:10px">جذر تقریبی تا ۱ رقم اعشار (ص ۱۱۰)</h3>
+      <div class="control-row">
+        <label>عدد طبیعی (۲ تا ۴۰۰):</label>
+        <div style="display:flex;gap:8px">
+          <input type="number" id="sq_in" min="2" max="400" value="34" style="flex:1">
+          <button class="btn btn-primary btn-sm" onclick="runApproxSqrt()">محاسبه</button>
+        </div>
+      </div>
+      <div class="preset-row">
+        <button class="chip" onclick="setSqrt(34)">√34 (پل کانال ص ۱۱۰)</button>
+        <button class="chip" onclick="setSqrt(2)">√2 (ص ۱۱۱)</button>
+        <button class="chip" onclick="setSqrt(200)">√200 (ص ۱۱۱)</button>
+        <button class="chip" onclick="setSqrt(93)">√93 (ص ۱۱۸)</button>
+      </div>
+    </div>
+    <div class="lab-stage" style="align-items:stretch">
+      <div id="sq_out" style="width:100%"></div>
+    </div>
+  </div>
+</div>
+
+<!-- آزمایشگاه ۳: رسم رادیکال روی محور با پرگار -->
+<div id="lab7-axis" class="lab-panel">
+  <div class="lab-grid">
+    <div class="lab-controls">
+      <h3 style="margin-bottom:10px">نمایش رادیکال روی محور (ص ۱۱۴)</h3>
+      <div class="control-row">
+        <label>انتخاب عدد رادیکالی:</label>
+        <select id="ra_pick" style="width:100%" onchange="drawRadAxis(1)">
+          <option value="2,1,1,0,1">√2  (اضلاع ۱ و ۱ از صفر)</option>
+          <option value="2,1,1,0,-1">−√2 (اضلاع ۱ و ۱ به سمت چپ)</option>
+          <option value="5,2,1,0,1">√5  (اضلاع ۲ و ۱ از صفر)</option>
+          <option value="10,3,1,0,1">√10 (اضلاع ۳ و ۱ — روش سیما)</option>
+          <option value="2,1,1,1,1">1 + √2 (شروع از ۱)</option>
+          <option value="5,2,1,2,-1">2 − √5 (شروع از ۲ به سمت چپ)</option>
+        </select>
+      </div>
+      <button class="btn btn-primary btn-sm" onclick="animCompass()">▶ کشیدن کمان با پرگار</button>
+      <div id="ra_info" class="callout why" style="margin-top:12px;font-size:0.9rem"></div>
+    </div>
+    <div class="lab-stage">
+      <canvas id="radAxisCanvas" width="460" height="250" style="max-width:100%;border:1px solid var(--border);border-radius:10px;background:#fff"></canvas>
+      <div class="result-banner ok" id="raResult"></div>
+    </div>
+  </div>
+</div>
+
+<!-- آزمایشگاه ۴: ساده‌ساز رادیکال و تله جمع -->
+<div id="lab7-rad" class="lab-panel">
+  <div class="lab-grid">
+    <div class="lab-controls">
+      <h3 style="margin-bottom:10px">۱. ساده‌سازی رادیکال (ص ۱۱۵)</h3>
+      <div style="display:flex;gap:8px;margin-bottom:8px">
+        <input type="number" id="rd_in" min="2" max="500" value="50" style="flex:1">
+        <button class="btn btn-primary btn-sm" onclick="simplifyRad()">ساده کن</button>
+      </div>
+      <div class="preset-row">
+        <button class="chip" onclick="setRad(20)">√20</button>
+        <button class="chip" onclick="setRad(50)">√50</button>
+        <button class="chip" onclick="setRad(75)">√75</button>
+        <button class="chip" onclick="setRad(200)">√200</button>
+      </div>
+      <div id="rd_simple_out" class="result-banner ok" style="margin-top:12px"></div>
+    </div>
+    <div class="lab-stage" style="align-items:stretch">
+      <h3 style="margin-bottom:8px;color:var(--danger)">۲. آزمایشگر تله: √(a + b) با √a + √b</h3>
+      <div style="display:flex;gap:12px;margin-bottom:10px">
+        <div style="flex:1"><label>a (مربع کامل): <span id="rt_a_v">9</span></label>
+          <select id="rt_a" style="width:100%" onchange="checkRadTrap()">
+            <option value="4">4</option><option value="9" selected>9</option><option value="16">16</option><option value="25">25</option><option value="36">36</option>
+          </select>
+        </div>
+        <div style="flex:1"><label>b (مربع کامل): <span id="rt_b_v">16</span></label>
+          <select id="rt_b" style="width:100%" onchange="checkRadTrap()">
+            <option value="4">4</option><option value="9">9</option><option value="16" selected>16</option><option value="25">25</option><option value="64">64</option>
+          </select>
+        </div>
+      </div>
+      <div id="rt_out"></div>
+    </div>
+  </div>
+</div>
+
+    </section>
+  </main>
+
+  <script>
+    window.CHAPTER_SLIDES = [
+  {
+    title: "۱. قوانین طلایی ضرب و توانِ توان",
+    html: `
+      <p>یادآوری سال هفتم و قانون جدید هشتم (ص ۱۰۳):</p>
+      <div class="math-block ltr" dir="ltr">aᵐ × aⁿ = aᵐ⁺ⁿ &nbsp;|&nbsp; aᵐ × bᵐ = (a·b)ᵐ &nbsp;|&nbsp; (aᵐ)ⁿ = aᵐ·ⁿ</div>
+      <div class="callout trap">
+        <div class="callout-title">⚠️ دو تله بزرگ امتحانی فصل ۷!</div>
+        ۱) <span class="math" dir="ltr">(3²)⁴ = 3⁸</span> (توان‌ها <strong>ضرب</strong> می‌شوند، نه جمع!).<br>
+        ۲) در جمع اعداد توان‌دار مثل <span class="math" dir="ltr">2⁷ + 2⁷</span> توان‌ها جمع نمی‌شوند! می‌گوییم دو تا <span class="math" dir="ltr">2⁷</span> داریم: <span class="math" dir="ltr">2 × 2⁷ = 2⁸</span>!
+      </div>`
+  },
+  {
+    title: "۲. تقسیم اعداد توان‌دار (ص ۱۰۶–۱۰۸)",
+    html: `
+      <p>تقسیم دقیقاً قرینه ضرب است؛ دو قانون ساده داریم:</p>
+      <div class="math-block" dir="rtl">پایه‌ها مساوی: aᵐ ÷ aⁿ = aᵐ⁻ⁿ &nbsp;&nbsp;|&nbsp;&nbsp; توان‌ها مساوی: aᵐ ÷ bᵐ = (a ÷ b)ᵐ</div>
+      <div class="reveal-box">
+        <strong>سؤال پرتکرار امتحان (تمرین ۸ ص ۱۰۹):</strong> نصف <span class="math" dir="ltr">2⁹</span> و ربع <span class="math" dir="ltr">4⁷</span> چقدر است؟
+        <div style="margin-top:8px"><button class="btn btn-secondary btn-sm" data-reveal>نمایش پاسخ سریع</button></div>
+        <div class="reveal-content">
+          • نصف <span class="math" dir="ltr">2⁹</span> یعنی تقسیم بر ۲: <span class="math" dir="ltr">2⁹ ÷ 2¹ = 2⁸</span> (نه <span class="math" dir="ltr">1⁹</span> یا <span class="math" dir="ltr">2⁴·⁵</span>!)<br>
+          • ربع <span class="math" dir="ltr">4⁷</span> یعنی تقسیم بر ۴: <span class="math" dir="ltr">4⁷ ÷ 4¹ = 4⁶</span>.
+        </div>
+      </div>`
+  },
+  {
+    title: "۳. جذر تقریبی تا یک رقم اعشار (ص ۱۱۰)",
+    html: `
+      <p>چطور <span class="term">جذر تقریبی</span> عددی مثل <span class="math" dir="ltr">√34</span> را بدون ماشین‌حساب پیدا کنیم؟</p>
+      <ol style="padding-right:22px;margin:10px 0">
+        <li>بین دو مربع کامل متوالی قرارش بده: <span class="math" dir="ltr">25 < 34 < 36</span> ← پس <span class="math" dir="ltr">5 < √34 < 6</span>.</li>
+        <li>وسط بازه یعنی <span class="math" dir="ltr">5.5</span> را به توان ۲ برسان: <span class="math" dir="ltr">5.5² = 30.25</span> (از ۳۴ کمتر است ← پس جواب از ۵.۵ بیشتر است).</li>
+        <li>عددهای <span class="math" dir="ltr">5.8² = 33.64</span> و <span class="math" dir="ltr">5.9² = 34.81</span> را مقایسه کن ← چون ۳۳.۶۴ به ۳۴ نزدیک‌تر است، <span class="math" dir="ltr">√34 ≈ 5.8</span>.</li>
+      </ol>`
+  },
+  {
+    title: "۴. نمایش اعداد رادیکالی روی محور با پرگار (ص ۱۱۴)",
+    html: `
+      <p>عددهایی مثل <span class="math" dir="ltr">√2</span> یا <span class="math" dir="ltr">√5</span> را می‌توانیم با کمک <strong>فیثاغورس و پرگار</strong> دقیقاً روی محور نشان دهیم:</p>
+      <ul style="padding-right:22px;margin:10px 0">
+        <li>برای <span class="math" dir="ltr">√2</span>: مثلث قائم‌الزاویه با اضلاع <span class="math" dir="ltr">1</span> و <span class="math" dir="ltr">1</span> بساز (<span class="math" dir="ltr">1²+1²=2</span>) و با پرگار وترش را روی محور بخوابان!</li>
+        <li>برای <span class="math" dir="ltr">√5</span>: اضلاع <span class="math" dir="ltr">2</span> و <span class="math" dir="ltr">1</span> (<span class="math" dir="ltr">2²+1²=5</span>).</li>
+        <li>برای <span class="math" dir="ltr">√10</span>: اضلاع <span class="math" dir="ltr">3</span> و <span class="math" dir="ltr">1</span> (<span class="math" dir="ltr">3²+1²=10</span>).</li>
+        <li>برای <span class="math" dir="ltr">1 + √2</span>: شروع رسم را از نقطه <strong>۱</strong> (به‌جای صفر) می‌گذاریم!</li>
+      </ul>`
+  },
+  {
+    title: "۵. خواص ضرب و تقسیم رادیکال‌ها (و تله بزرگ جمع!)",
+    html: `
+      <p>برای عددهای مثبت <span class="math" dir="ltr">a</span> و <span class="math" dir="ltr">b</span>، <span class="term">رادیکال</span> روی ضرب و تقسیم پخش می‌شود:</p>
+      <div class="math-block ltr" dir="ltr">√(a × b) = √a × √b &nbsp;&nbsp;|&nbsp;&nbsp; √(a / b) = √a / √b</div>
+      <p><strong>کاربرد (ساده‌سازی):</strong> <span class="math" dir="ltr">√20 = √(4 × 5) = 2√5</span> &nbsp;|&nbsp; <span class="math" dir="ltr">√50 = √(25 × 2) = 5√2</span></p>
+      <div class="callout trap">
+        <div class="callout-title">🚨 خطرناک‌ترین تله فصل ۷!</div>
+        رادیکال هرگز روی <strong>جمع و تفریق</strong> پخش نمی‌شود:<br>
+        <div class="math-block ltr" dir="ltr">√(9 + 16) = √25 = 5 &nbsp;&nbsp;≠&nbsp;&nbsp; √9 + √16 = 3 + 4 = 7</div>
+      </div>`
+  }
+];
+  </script>
+  <script src="assets/common.js"></script>
+  <script>
+    
+// ۱. ماشین قوانین توان
+window.calcPow = function () {
+  const mode = document.getElementById('pw_mode').value;
+  const a = +document.getElementById('pw_a').value;
+  const m = +document.getElementById('pw_m').value;
+  const n = +document.getElementById('pw_n').value;
+  document.getElementById('pw_a_v').textContent = a;
+  document.getElementById('pw_m_v').textContent = m;
+  document.getElementById('pw_n_v').textContent = n;
+
+  const lbl = document.getElementById('pw_n_lbl');
+  const out = document.getElementById('pw_out');
+  if (mode === 'powpow') {
+    lbl.innerHTML = `توان دوم (n): <span id="pw_n_v">${n}</span>`;
+    out.textContent = `(${a}^${m})^${n} = ${a}^(${m} × ${n}) = ${a}^${m * n}`;
+  } else if (mode === 'divbase') {
+    lbl.innerHTML = `توان دوم (n): <span id="pw_n_v">${n}</span>`;
+    out.textContent = `${a}^${m} ÷ ${a}^${n} = ${a}^(${m} − ${n}) = ${a}^${m - n}`;
+  } else {
+    lbl.innerHTML = `پایه دوم (b): <span id="pw_n_v">${n}</span>`;
+    const ratio = (a % n === 0) ? (a / n) : `(${a}/${n})`;
+    out.textContent = `${a}^${m} ÷ ${n}^${m} = (${a} ÷ ${n})^${m} = ${ratio}^${m}`;
+  }
+};
+['pw_a','pw_m','pw_n'].forEach(id => document.getElementById(id).addEventListener('input', calcPow));
+calcPow();
+
+const powTraps = [
+  '✅ 2⁷ + 2⁷ = 2 × 2⁷ = 2⁸ (تله: هرگز 2¹⁴ نمی‌شود!)',
+  '✅ نصف 2⁹ یعنی 2⁹ ÷ 2¹ = 2⁸ (تله: توان نصف نمی‌شود، یک واحد کم می‌شود!)',
+  '✅ در (-2)⁶ منفی داخل پرانتز به توان زوج می‌رسد ← +64؛ اما در -2⁶ منفی بیرون است ← -64!',
+  '✅ ربع 4⁷ یعنی 4⁷ ÷ 4¹ = 4⁶ (معادل 2¹²).'
+];
+window.showPowTrap = function (i) {
+  playTone('click');
+  document.getElementById('pw_trap_ans').textContent = powTraps[i];
+};
+
+// ۲. جذر تقریبی
+window.runApproxSqrt = function () {
+  const n = Math.max(2, Math.min(400, Number(document.getElementById('sq_in').value) || 34));
+  const k = Math.floor(Math.sqrt(n));
+  if (k * k === n) {
+    playTone('ok');
+    document.getElementById('sq_out').innerHTML = `<div class="result-banner ok">✅ عدد ${n} خودش مربع کامل است: <span class="math" dir="ltr">√${n} = ${k}</span></div>`;
+    return;
+  }
+  const mid = k + 0.5;
+  const midSq = +(mid * mid).toFixed(2);
+  const goUp = n > midSq;
+  const candidates = goUp ? [k+0.5, k+0.6, k+0.7, k+0.8, k+0.9, k+1] : [k, k+0.1, k+0.2, k+0.3, k+0.4, k+0.5];
+  let best = candidates[0], bestDiff = Infinity;
+  let headRow = '<th>عدد</th>', valRow = '<th>مجذور</th>';
+  candidates.forEach(c => {
+    const sq = +(c * c).toFixed(2);
+    const diff = Math.abs(sq - n);
+    if (diff < bestDiff) { bestDiff = diff; best = c; }
+  });
+  candidates.forEach(c => {
+    const sq = +(c * c).toFixed(2);
+    const hi = c === best ? 'background:#ECFDF5;color:#059669;font-weight:900' : '';
+    headRow += `<th style="${hi}">${c.toFixed(1)}</th>`;
+    valRow += `<td style="${hi}">${sq}</td>`;
+  });
+  playTone('ok');
+  document.getElementById('sq_out').innerHTML = `
+    <div class="callout"><strong>گام ۱ (بازه):</strong> چون <span class="math" dir="ltr">${k*k} < ${n} < ${(k+1)*(k+1)}</span>، پس <span class="math" dir="ltr">${k} < √${n} < ${k+1}</span>.</div>
+    <div class="callout tip"><strong>گام ۲ (نصف کردن):</strong> <span class="math" dir="ltr">(${mid})² = ${midSq}</span> که از ${n} <strong>${goUp ? 'کمتر' : 'بیشتر'}</strong> است ← پس جواب در نیمه <strong>${goUp ? 'بالایی' : 'پایینی'}</strong> است.</div>
+    <table class="clean-table" style="direction:ltr"><tr>${headRow}</tr><tr>${valRow}</tr></table>
+    <div class="result-banner ok">نتیجه تا ۱ رقم اعشار: <span class="math" dir="ltr">√${n} ≈ ${best.toFixed(1)}</span> (مقدار دقیق ماشین‌حساب: ${Math.sqrt(n).toFixed(3)})</div>`;
+};
+window.setSqrt = function (n) { document.getElementById('sq_in').value = n; runApproxSqrt(); };
+runApproxSqrt();
+
+// ۳. رسم رادیکال با پرگار روی محور
+let cmpAnim = null;
+window.drawRadAxis = function (t = 1) {
+  const parts = document.getElementById('ra_pick').value.split(',').map(Number);
+  const [radVal, legX, legY, start, dir] = parts;
+  const hyp = Math.sqrt(radVal);
+  const target = start + dir * hyp;
+
+  const c = document.getElementById('radAxisCanvas');
+  const ctx = c.getContext('2d');
+  ctx.clearRect(0, 0, c.width, c.height);
+
+  const ox = 200, oy = 185, u = 54;
+  // محور اعداد
+  ctx.strokeStyle = '#334155'; ctx.lineWidth = 2.5;
+  ctx.beginPath(); ctx.moveTo(15, oy); ctx.lineTo(445, oy); ctx.stroke();
+  for (let i = -3; i <= 4; i++) {
+    const x = ox + i * u;
+    ctx.beginPath(); ctx.moveTo(x, oy - 7); ctx.lineTo(x, oy + 7); ctx.stroke();
+    ctx.fillStyle = '#1E293B'; ctx.font = 'bold 13px sans-serif'; ctx.textAlign = 'center';
+    ctx.fillText(i, x, oy + 24);
+  }
+
+  const sx = ox + start * u;
+  const bx = ox + (start + dir * legX) * u;
+  const by = oy - legY * u;
+
+  // مثلث قائم‌الزاویه
+  ctx.beginPath();
+  ctx.moveTo(sx, oy); ctx.lineTo(bx, oy); ctx.lineTo(bx, by); ctx.closePath();
+  ctx.fillStyle = 'rgba(190,18,60,0.12)'; ctx.fill();
+  ctx.strokeStyle = '#BE123C'; ctx.lineWidth = 2.5; ctx.stroke();
+
+  // کمان پرگار از رأس (bx, by) تا محور
+  const R = hyp * u;
+  const startAng = Math.atan2(by - oy, bx - sx);
+  const endAng = dir > 0 ? 0 : Math.PI;
+  const curAng = startAng + (endAng - startAng) * t;
+
+  ctx.beginPath();
+  ctx.arc(sx, oy, R, startAng, curAng, dir < 0);
+  ctx.strokeStyle = '#2563EB'; ctx.setLineDash([5, 4]); ctx.lineWidth = 2.5; ctx.stroke();
+  ctx.setLineDash([]);
+
+  // نقطه روی محور
+  const px = sx + R * Math.cos(curAng), py = oy + R * Math.sin(curAng);
+  ctx.beginPath(); ctx.arc(px, py, 6, 0, Math.PI * 2); ctx.fillStyle = '#059669'; ctx.fill();
+
+  const label = (start === 0 ? '' : start + (dir > 0 ? ' + ' : ' − ')) + (start === 0 && dir < 0 ? '−' : '') + `√${radVal}`;
+  document.getElementById('ra_info').innerHTML = `مثلث قائم‌الزاویه با اضلاع <span class="math" dir="ltr">${legX}</span> و <span class="math" dir="ltr">${legY}</span> ساختیم ← وتر = <span class="math" dir="ltr">√(${legX}²+${legY}²) = √${radVal}</span>.`;
+  document.getElementById('raResult').innerHTML = `مکان <span class="math" dir="ltr">${label} ≈ ${target.toFixed(2)}</span> روی محور مشخص شد!`;
+};
+window.animCompass = function () {
+  clearInterval(cmpAnim);
+  let t = 0;
+  playTone('click');
+  cmpAnim = setInterval(() => {
+    t += 0.05;
+    if (t >= 1) { t = 1; clearInterval(cmpAnim); playTone('ok'); }
+    drawRadAxis(t);
+  }, 25);
+};
+
+// ۴. ساده‌ساز رادیکال و تله جمع
+window.simplifyRad = function () {
+  const n = Math.max(2, Math.min(500, Number(document.getElementById('rd_in').value) || 50));
+  let bestSq = 1;
+  for (let i = Math.floor(Math.sqrt(n)); i >= 2; i--) {
+    if (n % (i * i) === 0) { bestSq = i * i; break; }
+  }
+  const out = document.getElementById('rd_simple_out');
+  if (bestSq === 1) {
+    out.className = 'result-banner';
+    out.innerHTML = `<span class="math" dir="ltr">√${n}</span> دیگر ساده‌تر نمی‌شود (هیچ عامل مربع کامل بزرگ‌تر از ۱ ندارد).`;
+  } else {
+    const k = Math.sqrt(bestSq), rem = n / bestSq;
+    playTone('ok');
+    out.className = 'result-banner ok';
+    out.innerHTML = rem === 1
+      ? `<span class="math" dir="ltr">√${n} = ${k}</span> (مربع کامل!)`
+      : `<span class="math" dir="ltr">√${n} = √(${bestSq} × ${rem}) = ${k}√${rem}</span>`;
+  }
+};
+window.setRad = function (n) { document.getElementById('rd_in').value = n; simplifyRad(); };
+simplifyRad();
+
+window.checkRadTrap = function () {
+  const a = +document.getElementById('rt_a').value;
+  const b = +document.getElementById('rt_b').value;
+  document.getElementById('rt_a_v').textContent = a;
+  document.getElementById('rt_b_v').textContent = b;
+  const sumVal = Math.sqrt(a + b).toFixed(2);
+  const sepVal = Math.sqrt(a) + Math.sqrt(b);
+  const mulVal = Math.sqrt(a * b);
+  document.getElementById('rt_out').innerHTML = `
+    <div class="callout trap"><strong>در جمع (اشتباه!):</strong><br>
+      <span class="math" dir="ltr">√(${a} + ${b}) = √${a+b} ≈ ${sumVal}</span> &nbsp;اما&nbsp; <span class="math" dir="ltr">√${a} + √${b} = ${Math.sqrt(a)} + ${Math.sqrt(b)} = ${sepVal}</span><br>
+      پس <strong>مساوی نیستند!</strong>
+    </div>
+    <div class="callout why"><strong>در ضرب (درست ✅):</strong><br>
+      <span class="math" dir="ltr">√(${a} × ${b}) = √${a*b} = ${mulVal}</span> &nbsp;و&nbsp; <span class="math" dir="ltr">√${a} × √${b} = ${Math.sqrt(a)} × ${Math.sqrt(b)} = ${mulVal}</span>
+    </div>`;
+};
+checkRadTrap();
+
+window.addEventListener('lab-shown', () => drawRadAxis(1));
+drawRadAxis(1);
+
+  </script>
+<script src="../assets/ui.js?v=3"></script>
+</body>
+</html>

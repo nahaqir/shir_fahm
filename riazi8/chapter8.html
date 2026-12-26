@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>فصل 8: آمار و احتمال | ریاضی هشتم</title>
+  <link rel="stylesheet" href="assets/style.css">
+  <link rel="stylesheet" href="../assets/ui.css?v=9">
+</head>
+<body class="ma-lesson" data-ch="8">
+  <header class="topbar">
+    <div class="topbar-right">
+      <a class="btn-home" href="index.html">🏠 فهرست</a>
+      <div class="ch-badge">فصل 8: آمار و احتمال</div>
+    </div>
+
+    <nav class="mode-tabs" aria-label="حالت نمایش">
+      <button class="mode-tab active" data-mode="slides">📽 ارائه کلاسی</button>
+      <button class="mode-tab" data-mode="notes">📄 درسنامه</button>
+      <button class="mode-tab" data-mode="lab">🔬 آزمایشگاه‌ها</button>
+    </nav>
+
+    <div class="topbar-tools">
+      <nav class="ui-nav" aria-label="پیمایش"><a class="" href="chapter7.html">→ فصل قبلی</a><a class="home" title="صفحه اصلی" href="../index.html">🏠</a><a class="" href="chapter9.html">فصل بعدی ←</a></nav>
+      <button class="icon-btn" id="btnGlossary">📖 واژه‌نامه</button>
+      <button class="icon-btn" id="btnSound">🔊 صدا</button>
+      <button class="icon-btn" id="btnFullscreen">⛶</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="view-slides" class="view-section active">
+      <div class="slide-shell">
+        <div class="slide-progress-bar"><div class="slide-progress-fill" id="slideProgressFill"></div></div>
+        <div class="slide-header">
+          <h1 class="slide-title" id="slideTitle"></h1>
+          <span class="slide-counter" id="slideCounter"></span>
+        </div>
+        <div class="slide-body" id="slideBody"></div>
+        <div class="slide-footer">
+          <button class="btn btn-secondary" id="btnPrevSlide">→ اسلاید قبل</button>
+          <div class="slide-dots" id="slideDots"></div>
+          <button class="btn btn-primary" id="btnNextSlide">اسلاید بعد ←</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="view-notes" class="view-section">
+      <article class="notes-card">
+        <div class="notes-header">
+          <div>
+            <h1 style="font-size:1.5rem">درسنامه کامل فصل 8: آمار و احتمال</h1>
+            <p style="color:var(--ink-muted);font-size:0.92rem">توضیح ساده و گام‌به‌گام همه مفاهیم فصل برای مطالعه قبل از امتحان</p>
+          </div>
+          <button class="btn btn-secondary btn-sm no-print" onclick="window.print()">🖨 چاپ درسنامه</button>
+        </div>
+        
+<div class="notes-section">
+  <h3>۱. دسته‌بندی داده‌ها و نمودارها (ص ۱۲۰–۱۲۳)</h3>
+  <p>نمودار خط شکسته برای نمایش تغییرات در زمان، نمودار میله‌ای برای مقایسه دسته‌ها، نمودار دایره‌ای برای نمایش سهم نسبت به کل و نمودار تصویری برای نمایش ساده با نماد به کار می‌رود. برای دسته‌بندی، ابتدا <span class="term">دامنه تغییرات</span> (بیشترین − کمترین) را یافته و بر تعداد دسته‌ها تقسیم می‌کنیم تا طول دسته به دست آید.</p>
+</div>
+<div class="notes-section">
+  <h3>۲. میانگین ساده و میانگین داده‌های دسته‌بندی‌شده (ص ۱۲۴–۱۲۷)</h3>
+  <p>میانگین ساده برابر «مجموع داده‌ها ÷ تعداد داده‌ها» است. در داده‌های دسته‌بندی‌شده، برای هر دسته <span class="term">مرکز دسته</span> را حساب می‌کنیم و در <span class="term">فراوانی</span> آن ضرب می‌کنیم؛ سپس مجموع حاصل‌ضرب‌ها را بر کل فراوانی تقسیم می‌کنیم.</p>
+</div>
+<div class="notes-section">
+  <h3>۳. احتمال و پیشامد متمم (ص ۱۲۸–۱۳۱)</h3>
+  <p>احتمال هر پیشامد بین ۰ (غیرممکن) و ۱ (حتماً رخ می‌دهد) است. شرط استفاده از کسر «مطلوب ÷ کل»، <strong>هم‌شانس بودن</strong> حالت‌هاست. مجموع احتمال رخ دادن و رخ ندادن یک پیشامد همیشه ۱ است.</p>
+</div>
+<div class="notes-section">
+  <h3>۴. جدول حالت‌های ممکن و نمودار درختی (ص ۱۳۲–۱۳۵)</h3>
+  <p>در پرتاب دو سکه ۴ حالت، سه سکه ۸ حالت (<span class="math" dir="ltr">2³</span>) و دو تاس ۳۶ حالت (<span class="math" dir="ltr">6×6</span>) وجود دارد. در مسائل چندمرحله‌ای مثل کارخانه دوچرخه‌سازی (۲ مدل × ۳ رنگ × ۲ سایز = ۱۲ نوع)، تعداد کل حالت‌ها برابر حاصل‌ضرب حالت‌های هر مرحله است.</p>
+</div>
+
+      </article>
+    </section>
+
+    <section id="view-lab" class="view-section">
+      <div class="lab-pills">
+        
+<button class="lab-pill active" data-lab="lab8-group">📊 جدول فراوانی و میانگین تقریبی</button>
+<button class="lab-pill" data-lab="lab8-spinner">🎡 چرخنده و کیسه مهره هم‌شانس</button>
+<button class="lab-pill" data-lab="lab8-coins">🪙 شبیه‌ساز بازی دو سکه (ص ۱۳۲)</button>
+<button class="lab-pill" data-lab="lab8-dice">🎲 جدول ۳۶ حالتی دو تاس (ص ۱۳۵)</button>
+
+      </div>
+      
+<!-- آزمایشگاه ۱: جدول فراوانی و میانگین تقریبی -->
+<div id="lab8-group" class="lab-panel active">
+  <div class="lab-grid">
+    <div class="lab-controls">
+      <h3 style="margin-bottom:8px">ویرایش فراوانی دسته‌ها (ص ۱۲۶)</h3>
+      <p style="font-size:0.86rem;color:var(--ink-muted);margin-bottom:10px">تعداد افراد هر دسته قد را تغییر بده تا نمودار میله‌ای و میانگین تقریبی زنده حساب شود:</p>
+      <div class="control-row"><label>۱۳۰ تا ۱۴۵ (مرکز ۱۳۷.۵): <span id="g0_v">5</span></label><input type="range" id="g0" min="0" max="18" value="5"></div>
+      <div class="control-row"><label>۱۴۵ تا ۱۶۰ (مرکز ۱۵۲.۵): <span id="g1_v">9</span></label><input type="range" id="g1" min="0" max="18" value="9"></div>
+      <div class="control-row"><label>۱۶۰ تا ۱۷۵ (مرکز ۱۶۷.۵): <span id="g2_v">14</span></label><input type="range" id="g2" min="0" max="18" value="14"></div>
+      <div class="control-row"><label>۱۷۵ تا ۱۹۰ (مرکز ۱۸۲.۵): <span id="g3_v">8</span></label><input type="range" id="g3" min="0" max="18" value="8"></div>
+      <div class="control-row"><label>۱۹۰ تا ۲۰۵ (مرکز ۱۹۷.۵): <span id="g4_v">4</span></label><input type="range" id="g4" min="0" max="18" value="4"></div>
+      <button class="chip" onclick="resetHeightPreset()">بازگردانی داده‌های ۴۰ نفر کتاب (ص ۱۲۱)</button>
+    </div>
+    <div class="lab-stage" style="align-items:stretch">
+      <canvas id="barCanvas" width="440" height="210" style="max-width:100%;margin:0 auto;display:block"></canvas>
+      <div id="groupTableOut" style="margin-top:10px"></div>
+      <div class="result-banner ok" id="groupMeanOut"></div>
+    </div>
+  </div>
+</div>
+
+<!-- آزمایشگاه ۲: چرخنده و مهره‌های هم‌شانس -->
+<div id="lab8-spinner" class="lab-panel">
+  <div class="lab-grid">
+    <div class="lab-controls">
+      <h3 style="margin-bottom:10px">کیسه مهره‌های هم‌شانس (ص ۱۲۸)</h3>
+      <div class="control-row"><label>تعداد مهره سبز: <span id="mb_g_v">3</span></label><input type="range" id="mb_g" min="0" max="8" value="3"></div>
+      <div class="control-row"><label>تعداد مهره آبی: <span id="mb_b_v">2</span></label><input type="range" id="mb_b" min="0" max="8" value="2"></div>
+      <div class="control-row"><label>تعداد مهره سفید: <span id="mb_w_v">1</span></label><input type="range" id="mb_w" min="0" max="8" value="1"></div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:8px">
+        <button class="btn btn-primary btn-sm" onclick="drawMarble()">🎲 برداشت تصادفی یک مهره</button>
+        <button class="chip" onclick="setMarblePreset(3,0,1)">مثال علی ص ۱۲۸ (۳ سبز، ۱ سفید)</button>
+      </div>
+    </div>
+    <div class="lab-stage">
+      <div id="marbleBag" style="display:flex;flex-wrap:wrap;gap:10px;justify-content:center;padding:14px;background:var(--bg-soft);border-radius:14px;min-height:84px;width:100%;max-width:420px"></div>
+      <div id="marbleStats" style="width:100%;margin-top:12px"></div>
+      <div class="result-banner" id="marblePickOut">روی «برداشت تصادفی» بزن تا یک مهره بیرون بیاید!</div>
+    </div>
+  </div>
+</div>
+
+<!-- آزمایشگاه ۳: شبیه‌ساز بازی دو سکه -->
+<div id="lab8-coins" class="lab-panel">
+  <div class="lab-grid">
+    <div class="lab-controls">
+      <h3 style="margin-bottom:8px">بازی سارا، ستاره و محدثه (ص ۱۳۲)</h3>
+      <p style="font-size:0.88rem;color:var(--ink-muted);margin-bottom:10px">دو سکه را هم‌زمان پرتاب می‌کنیم:<br>• هر دو رو ← امتیاز <strong>سارا</strong> (۱/۴)<br>• هر دو پشت ← امتیاز <strong>ستاره</strong> (۱/۴)<br>• یکی رو، یکی پشت ← امتیاز <strong>محدثه</strong> (۲/۴ = ۱/۲)</p>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px">
+        <button class="btn btn-primary btn-sm" onclick="tossCoins(1)">پرتاب ۱ بار</button>
+        <button class="btn btn-secondary btn-sm" onclick="tossCoins(20)">۲۰ آزمایش</button>
+        <button class="btn btn-secondary btn-sm" onclick="tossCoins(80)">۸۰ آزمایش</button>
+        <button class="btn btn-secondary btn-sm" onclick="resetCoins()">پاک کردن</button>
+      </div>
+      <div id="coinLast" class="callout" style="text-align:center;font-size:1.05rem">هنوز پرتابی انجام نشده است.</div>
+    </div>
+    <div class="lab-stage" style="align-items:stretch">
+      <table class="clean-table" id="coinTable">
+        <tr><th>بازیکن</th><th>شرط برد</th><th>احتمال تئوری</th><th>تعداد برد تجربی</th><th>درصد تجربی</th></tr>
+        <tr><td><strong>سارا</strong></td><td>هر دو رو</td><td>25% (1/4)</td><td id="c_hh">0</td><td id="p_hh">0%</td></tr>
+        <tr><td><strong>محدثه</strong></td><td>یکی رو، یکی پشت</td><td><strong>50% (1/2)</strong></td><td id="c_ht">0</td><td id="p_ht">0%</td></tr>
+        <tr><td><strong>ستاره</strong></td><td>هر دو پشت</td><td>25% (1/4)</td><td id="c_tt">0</td><td id="p_tt">0%</td></tr>
+      </table>
+      <div class="result-banner bad" id="coinVerdict">نتیجه: چون احتمال محدثه ۲ برابر سارا و ستاره است، این بازی عادلانه نیست!</div>
+    </div>
+  </div>
+</div>
+
+<!-- آزمایشگاه ۴: جدول ۳۶ حالتی دو تاس -->
+<div id="lab8-dice" class="lab-panel">
+  <div class="lab-grid">
+    <div class="lab-controls">
+      <h3 style="margin-bottom:10px">پیشامدهای دو تاس (تمرین ۴ ص ۱۳۵)</h3>
+      <div class="control-row">
+        <label>انتخاب پیشامد برای هایلایت در جدول:</label>
+        <select id="dc_event" style="width:100%" onchange="renderDiceGrid()">
+          <option value="both5">هر دو تاس ۵ بیاید (فقط ۱ حالت)</option>
+          <option value="3and5">یکی ۳ و دیگری ۵ بیاید (۲ حالت!)</option>
+          <option value="double">هر دو تاس یک عدد بیاید (جفت)</option>
+          <option value="sum7">مجموع دو تاس برابر ۷ شود</option>
+          <option value="sum10plus">مجموع دو تاس ۱۰ یا بیشتر شود</option>
+          <option value="bothEven">هر دو تاس زوج بیایند</option>
+        </select>
+      </div>
+      <div class="callout why" style="font-size:0.88rem">
+        در جدول ۳۶ حالتی، مقایسه کن چرا <span class="math" dir="ltr">(3, 5)</span> و <span class="math" dir="ltr">(5, 3)</span> دو حالت جداگانه هستند!
+      </div>
+    </div>
+    <div class="lab-stage">
+      <div id="diceGrid" style="display:grid;grid-template-columns:repeat(7,1fr);gap:4px;width:100%;max-width:440px;direction:ltr"></div>
+      <div class="result-banner ok" id="diceResult"></div>
+    </div>
+  </div>
+</div>
+
+    </section>
+  </main>
+
+  <script>
+    window.CHAPTER_SLIDES = [
+  {
+    title: "۱. دسته‌بندی داده‌ها (دامنه تغییرات، طول دسته و فراوانی)",
+    html: `
+      <p>وقتی تعداد داده‌ها زیاد و پراکنده است (مثل قد ۴۰ نفر در ص ۱۲۱)، آن‌ها را در چند دسته مساوی قرار می‌دهیم:</p>
+      <div class="math-block" dir="rtl">دامنه تغییرات = بیشترین داده − کمترین داده &nbsp;&nbsp;|&nbsp;&nbsp; طول دسته = دامنه تغییرات ÷ تعداد دسته‌ها</div>
+      <div class="callout trap">
+        <div class="callout-title">⚠️ تله علامت‌های < و ≤ در حدود دسته‌ها!</div>
+        در دسته‌ی <span class="math" dir="ltr">130 ≤ x < 145</span> عدد ۱۳۰ داخل این دسته است، اما عدد <strong>۱۴۵</strong> داخل دسته بعدی (<span class="math" dir="ltr">145 ≤ x < 160</span>) شمرده می‌شود تا هیچ داده‌ای دو بار حساب نشود! فقط در <strong>آخرین دسته</strong> هر دو سرش مساوی (<span class="math" dir="ltr">≤</span>) دارد.
+      </div>`
+  },
+  {
+    title: "۲. میانگین داده‌های دسته‌بندی‌شده (میانگین تقریبی)",
+    html: `
+      <p>اگر فقط جدول فراوانی دسته‌ها را داشته باشیم، به جای همه داده‌های یک دسته، <span class="term">مرکز دسته</span> را نماینده آن‌ها می‌گذاریم:</p>
+      <div class="math-block" dir="rtl">مرکز دسته = (حد پایین + حد بالا) ÷ 2</div>
+      <div class="math-block" dir="rtl">میانگین تقریبی = مجموع (مرکز دسته × فراوانی) ÷ مجموع فراوانی‌ها</div>
+      <div class="callout why">
+        <div class="callout-title">💡 تأثیر داده‌های پرت بر معدل (تمرین ۳ ص ۱۲۷)</div>
+        اگر نمره خیلی پایین (مثل ۳.۵) را از کلاس حذف کنیم، معدل کلاس <strong>بالا می‌رود</strong>؛ و اگر نمره خیلی بالا (مثل ۲۰) را حذف کنیم، معدل کلاس <strong>پایین می‌آید</strong>!
+      </div>`
+  },
+  {
+    title: "۳. احتمال و دامِ «حالت‌های هم‌شانس» (ص ۱۲۸)",
+    html: `
+      <p><span class="term">احتمال</span> یک پیشامد برابر است با نسبت تعداد حالت‌های مطلوب به تعداد کل <span class="term">حالت هم‌شانس</span> ممکن:</p>
+      <div class="math-block" dir="rtl">0 ≤ P(A) ≤ 1 &nbsp;&nbsp;|&nbsp;&nbsp; احتمال رخ ندادن = 1 − P(A)</div>
+      <div class="callout trap">
+        <div class="callout-title">⚠️ اشتباه شایان در ص ۱۲۸ (کیسه ۳ مهره سبز و ۱ سفید)</div>
+        شایان گفت: «۲ حالت داریم: سبز یا سفید!» اما این دو حالت <strong>هم‌شانس نیستند!</strong><br>
+        راه حل درست علی: مهره‌های سبز را شماره‌گذاری می‌کنیم (سبز۱، سبز۲، سبز۳، سفید) ← پس <strong>۴ حالت هم‌شانس</strong> داریم و احتمال سبز <span class="math" dir="ltr">3/4</span> است!
+      </div>`
+  },
+  {
+    title: "۴. تله سکه پنجم و بازی ناعادلانه دو سکه (ص ۱۳۱–۱۳۲)",
+    html: `
+      <p>دو سؤال بسیار معروف امتحانی که هر سال بچه‌ها را به چالش می‌کشد:</p>
+      <ul style="padding-right:22px;margin:10px 0">
+        <li><strong>سکه حافظه ندارد (تمرین ۶ ص ۱۳۱):</strong> اگر سکه‌ای ۴ بار پشت سر هم «رو» بیاید، در پرتاب پنجم احتمال «رو» و «پشت» باز هم دقیقاً <span class="math" dir="ltr">1/2</span> است!</li>
+        <li><strong>بازی سارا، ستاره و محدثه (ص ۱۳۲):</strong> در پرتاب دو سکه ۴ حالت داریم: <em>(رو-رو)، (پشت-پشت)، (رو-پشت)، (پشت-رو)</em>. پس شانس محدثه (یکی رو، یکی پشت) برابر <span class="math" dir="ltr">2/4 = 1/2</span> و دو برابر بقیه است؛ بازی <strong>عادلانه نیست!</strong></li>
+      </ul>`
+  },
+  {
+    title: "۵. شمارش همه حالت‌ها: جدول و نمودار درختی (ص ۱۳۳–۱۳۵)",
+    html: `
+      <p>برای آزمایش‌های دو مرحله‌ای (مثل دو تاس یا چرخنده و تاس) از <strong>جدول</strong> و برای چند مرحله‌ای (مثل ۳ سکه یا انتخاب دوچرخه) از <strong>نمودار درختی</strong> استفاده می‌کنیم.</p>
+      <div class="reveal-box">
+        <strong>تفاوت مهم در دو تاس (تمرین ۴ ص ۱۳۵):</strong> احتمال «هر دو تاس ۵ بیاید» با «یکی ۳ و دیگری ۵ بیاید» چه فرقی دارد؟
+        <div style="margin-top:8px"><button class="btn btn-secondary btn-sm" data-reveal>نمایش پاسخ</button></div>
+        <div class="reveal-content">
+          • هر دو ۵ بیاید: فقط ۱ حالت <span class="math" dir="ltr">(5, 5)</span> ← احتمال <span class="math" dir="ltr">1/36</span>.<br>
+          • یکی ۳ و یکی ۵: <strong>۲ حالت</strong> داریم! <span class="math" dir="ltr">(3, 5)</span> و <span class="math" dir="ltr">(5, 3)</span> ← احتمال <span class="math" dir="ltr">2/36 = 1/18</span>!
+        </div>
+      </div>`
+  }
+];
+  </script>
+  <script src="assets/common.js"></script>
+  <script>
+    
+// ۱. جدول فراوانی و میانگین تقریبی
+const mids = [137.5, 152.5, 167.5, 182.5, 197.5];
+const labelsG = ['130-145', '145-160', '160-175', '175-190', '190-205'];
+window.drawGroupLab = function () {
+  const freqs = [0,1,2,3,4].map(i => {
+    const v = +document.getElementById('g' + i).value;
+    document.getElementById('g' + i + '_v').textContent = v;
+    return v;
+  });
+  const totalF = freqs.reduce((a, b) => a + b, 0);
+  const sumMF = freqs.reduce((acc, f, i) => acc + f * mids[i], 0);
+  const mean = totalF ? (sumMF / totalF).toFixed(2) : '0';
+
+  const c = document.getElementById('barCanvas');
+  const ctx = c.getContext('2d');
+  ctx.clearRect(0, 0, c.width, c.height);
+  const maxF = Math.max(10, ...freqs);
+  const baseY = 175, maxH = 140;
+  ctx.strokeStyle = '#334155'; ctx.lineWidth = 2;
+  ctx.beginPath(); ctx.moveTo(35, 20); ctx.lineTo(35, baseY); ctx.lineTo(425, baseY); ctx.stroke();
+
+  freqs.forEach((f, i) => {
+    const bw = 54, bx = 54 + i * 74;
+    const bh = (f / maxF) * maxH;
+    ctx.fillStyle = '#4F46E5';
+    ctx.fillRect(bx, baseY - bh, bw, bh);
+    ctx.fillStyle = '#1E293B'; ctx.font = 'bold 12px sans-serif'; ctx.textAlign = 'center';
+    ctx.fillText(f, bx + bw/2, baseY - bh - 6);
+    ctx.fillText(labelsG[i], bx + bw/2, baseY + 18);
+  });
+
+  document.getElementById('groupMeanOut').innerHTML = `تعداد کل داده‌ها: <span class="math" dir="ltr">${totalF}</span> &nbsp;|&nbsp; مجموع (مرکز×فراوانی): <span class="math" dir="ltr">${sumMF}</span> &nbsp;|&nbsp; میانگین تقریبی: <span class="math" dir="ltr">${mean} cm</span>`;
+};
+window.resetHeightPreset = function () {
+  playTone('click');
+  [5, 9, 14, 8, 4].forEach((v, i) => document.getElementById('g' + i).value = v);
+  drawGroupLab();
+};
+[0,1,2,3,4].forEach(i => document.getElementById('g' + i).addEventListener('input', drawGroupLab));
+
+// ۲. کیسه مهره‌های هم‌شانس
+function renderMarbles() {
+  const g = +document.getElementById('mb_g').value;
+  const b = +document.getElementById('mb_b').value;
+  const w = +document.getElementById('mb_w').value;
+  document.getElementById('mb_g_v').textContent = g;
+  document.getElementById('mb_b_v').textContent = b;
+  document.getElementById('mb_w_v').textContent = w;
+  const tot = g + b + w;
+
+  let balls = '';
+  for (let i = 1; i <= g; i++) balls += `<span style="width:34px;height:34px;border-radius:50%;background:#059669;color:#fff;display:inline-flex;align-items:center;justify-content:center;font-weight:800;font-size:0.8rem">س${i}</span>`;
+  for (let i = 1; i <= b; i++) balls += `<span style="width:34px;height:34px;border-radius:50%;background:#2563EB;color:#fff;display:inline-flex;align-items:center;justify-content:center;font-weight:800;font-size:0.8rem">آ${i}</span>`;
+  for (let i = 1; i <= w; i++) balls += `<span style="width:34px;height:34px;border-radius:50%;background:#fff;border:2px solid #94A3B8;color:#334155;display:inline-flex;align-items:center;justify-content:center;font-weight:800;font-size:0.8rem">ف${i}</span>`;
+  document.getElementById('marbleBag').innerHTML = balls || '<span style="color:var(--ink-muted)">کیسه خالی است!</span>';
+
+  if (tot === 0) {
+    document.getElementById('marbleStats').innerHTML = '';
+    return;
+  }
+  document.getElementById('marbleStats').innerHTML = `
+    <table class="clean-table">
+      <tr><th>رنگ</th><th>احتمال رخ دادن P</th><th>احتمال رخ ندادن (1 − P)</th></tr>
+      <tr><td>🟢 سبز</td><td><span class="math" dir="ltr">${g}/${tot}</span></td><td><span class="math" dir="ltr">${tot - g}/${tot}</span></td></tr>
+      <tr><td>🔵 آبی</td><td><span class="math" dir="ltr">${b}/${tot}</span></td><td><span class="math" dir="ltr">${tot - b}/${tot}</span></td></tr>
+      <tr><td>⚪ سفید</td><td><span class="math" dir="ltr">${w}/${tot}</span></td><td><span class="math" dir="ltr">${tot - w}/${tot}</span></td></tr>
+    </table>`;
+}
+window.drawMarble = function () {
+  const g = +document.getElementById('mb_g').value;
+  const b = +document.getElementById('mb_b').value;
+  const w = +document.getElementById('mb_w').value;
+  const arr = [...Array(g).fill('🟢 مهره سبز'), ...Array(b).fill('🔵 مهره آبی'), ...Array(w).fill('⚪ مهره سفید')];
+  if (!arr.length) return;
+  playTone('ok');
+  const pick = arr[Math.floor(Math.random() * arr.length)];
+  document.getElementById('marblePickOut').className = 'result-banner ok';
+  document.getElementById('marblePickOut').textContent = `مهره انتخاب‌شده: ${pick} (از میان ${arr.length} حالت هم‌شانس)`;
+};
+window.setMarblePreset = function (g, b, w) {
+  playTone('click');
+  document.getElementById('mb_g').value = g;
+  document.getElementById('mb_b').value = b;
+  document.getElementById('mb_w').value = w;
+  renderMarbles();
+};
+['mb_g','mb_b','mb_w'].forEach(id => document.getElementById(id).addEventListener('input', renderMarbles));
+renderMarbles();
+
+// ۳. شبیه‌ساز دو سکه
+let cHH = 0, cHT = 0, cTT = 0;
+window.tossCoins = function (times) {
+  let last = '';
+  for (let i = 0; i < times; i++) {
+    const s1 = Math.random() < 0.5 ? 'رو' : 'پشت';
+    const s2 = Math.random() < 0.5 ? 'رو' : 'پشت';
+    if (s1 === 'رو' && s2 === 'رو') cHH++;
+    else if (s1 === 'پشت' && s2 === 'پشت') cTT++;
+    else cHT++;
+    last = `(${s1} ، ${s2})`;
+  }
+  playTone('click');
+  const tot = cHH + cHT + cTT;
+  document.getElementById('c_hh').textContent = cHH;
+  document.getElementById('c_ht').textContent = cHT;
+  document.getElementById('c_tt').textContent = cTT;
+  document.getElementById('p_hh').textContent = ((cHH / tot) * 100).toFixed(1) + '%';
+  document.getElementById('p_ht').textContent = ((cHT / tot) * 100).toFixed(1) + '%';
+  document.getElementById('p_tt').textContent = ((cTT / tot) * 100).toFixed(1) + '%';
+  document.getElementById('coinLast').textContent = `مجموع آزمایش‌ها: ${tot} | آخرین پرتاب: ${last}`;
+};
+window.resetCoins = function () {
+  cHH = cHT = cTT = 0;
+  ['c_hh','c_ht','c_tt'].forEach(id => document.getElementById(id).textContent = '0');
+  ['p_hh','p_ht','p_tt'].forEach(id => document.getElementById(id).textContent = '0%');
+  document.getElementById('coinLast').textContent = 'هنوز پرتابی انجام نشده است.';
+};
+
+// ۴. جدول ۳۶ حالتی دو تاس
+window.renderDiceGrid = function () {
+  const ev = document.getElementById('dc_event').value;
+  const g = document.getElementById('diceGrid');
+  let html = '<div style="font-weight:800;text-align:center;padding:5px">🎲</div>';
+  for (let j = 1; j <= 6; j++) html += `<div style="font-weight:800;text-align:center;padding:5px;background:var(--bg-soft);border-radius:6px">${j}</div>`;
+  let hits = 0;
+  for (let i = 1; i <= 6; i++) {
+    html += `<div style="font-weight:800;text-align:center;padding:5px;background:var(--bg-soft);border-radius:6px">${i}</div>`;
+    for (let j = 1; j <= 6; j++) {
+      let ok = false;
+      if (ev === 'both5') ok = (i === 5 && j === 5);
+      else if (ev === '3and5') ok = ((i === 3 && j === 5) || (i === 5 && j === 3));
+      else if (ev === 'double') ok = (i === j);
+      else if (ev === 'sum7') ok = (i + j === 7);
+      else if (ev === 'sum10plus') ok = (i + j >= 10);
+      else if (ev === 'bothEven') ok = (i % 2 === 0 && j % 2 === 0);
+      if (ok) hits++;
+      html += `<div style="text-align:center;padding:5px 2px;border-radius:6px;font-size:0.8rem;font-weight:700;border:1px solid ${ok ? '#4F46E5' : 'var(--border)'};background:${ok ? '#4F46E5' : '#fff'};color:${ok ? '#fff' : '#334155'}">(${i},${j})</div>`;
+    }
+  }
+  g.innerHTML = html;
+  const gcd = (a, b) => b ? gcd(b, a % b) : a;
+  const d = gcd(hits, 36);
+  const simp = d > 1 ? ` = ${hits/d}/${36/d}` : '';
+  document.getElementById('diceResult').innerHTML = `تعداد حالت‌های مطلوب: <strong>${hits} از ۳۶</strong> ← احتمال: <span class="math" dir="ltr">${hits}/36${simp}</span>`;
+};
+renderDiceGrid();
+
+window.addEventListener('lab-shown', () => drawGroupLab());
+drawGroupLab();
+
+  </script>
+<script src="../assets/ui.js?v=3"></script>
+</body>
+</html>

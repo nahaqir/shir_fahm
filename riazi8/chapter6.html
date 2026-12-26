@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>فصل 6: مثلث | ریاضی هشتم</title>
+  <link rel="stylesheet" href="assets/style.css">
+  <link rel="stylesheet" href="../assets/ui.css?v=9">
+</head>
+<body class="ma-lesson" data-ch="6">
+  <header class="topbar">
+    <div class="topbar-right">
+      <a class="btn-home" href="index.html">🏠 فهرست</a>
+      <div class="ch-badge">فصل 6: مثلث</div>
+    </div>
+
+    <nav class="mode-tabs" aria-label="حالت نمایش">
+      <button class="mode-tab active" data-mode="slides">📽 ارائه کلاسی</button>
+      <button class="mode-tab" data-mode="notes">📄 درسنامه</button>
+      <button class="mode-tab" data-mode="lab">🔬 آزمایشگاه‌ها</button>
+    </nav>
+
+    <div class="topbar-tools">
+      <nav class="ui-nav" aria-label="پیمایش"><a class="" href="chapter5.html">→ فصل قبلی</a><a class="home" title="صفحه اصلی" href="../index.html">🏠</a><a class="" href="chapter7.html">فصل بعدی ←</a></nav>
+      <button class="icon-btn" id="btnGlossary">📖 واژه‌نامه</button>
+      <button class="icon-btn" id="btnSound">🔊 صدا</button>
+      <button class="icon-btn" id="btnFullscreen">⛶</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="view-slides" class="view-section active">
+      <div class="slide-shell">
+        <div class="slide-progress-bar"><div class="slide-progress-fill" id="slideProgressFill"></div></div>
+        <div class="slide-header">
+          <h1 class="slide-title" id="slideTitle"></h1>
+          <span class="slide-counter" id="slideCounter"></span>
+        </div>
+        <div class="slide-body" id="slideBody"></div>
+        <div class="slide-footer">
+          <button class="btn btn-secondary" id="btnPrevSlide">→ اسلاید قبل</button>
+          <div class="slide-dots" id="slideDots"></div>
+          <button class="btn btn-primary" id="btnNextSlide">اسلاید بعد ←</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="view-notes" class="view-section">
+      <article class="notes-card">
+        <div class="notes-header">
+          <div>
+            <h1 style="font-size:1.5rem">درسنامه کامل فصل 6: مثلث</h1>
+            <p style="color:var(--ink-muted);font-size:0.92rem">توضیح ساده و گام‌به‌گام همه مفاهیم فصل برای مطالعه قبل از امتحان</p>
+          </div>
+          <button class="btn btn-secondary btn-sm no-print" onclick="window.print()">🖨 چاپ درسنامه</button>
+        </div>
+        
+<div class="notes-section">
+  <h3>۱. رابطه فیثاغورس و عکس آن (ص ۸۴–۸۷)</h3>
+  <p>در هر مثلث قائم‌الزاویه با وتر <span class="math" dir="ltr">a</span> و اضلاع قائم <span class="math" dir="ltr">b, c</span> داریم: <span class="math" dir="ltr">a² = b² + c²</span>. برای پیدا کردن یک ضلع قائم از <span class="math" dir="ltr">b² = a² − c²</span> استفاده می‌کنیم. برعکس، اگر مربع بزرگ‌ترین ضلع مثلثی برابر مجموع مربعات دو ضلع دیگر باشد، آن مثلث قائم‌الزاویه است.</p>
+</div>
+<div class="notes-section">
+  <h3>۲. شکل‌های هم‌نهشت و تبدیل‌های هندسی (ص ۸۸–۹۱)</h3>
+  <p>دو شکل هم‌نهشت با یک یا چند تبدیل (انتقال، تقارن، دوران) کاملاً روی هم منطبق می‌شوند و اجزای متناظرشان برابرند. برای یافتن اضلاع یا زوایای مجهول، اجزای متناظر را برابر قرار داده و معادله حل می‌کنیم.</p>
+</div>
+<div class="notes-section">
+  <h3>۳. پنج حالت هم‌نهشتی مثلث‌ها (ص ۹۲–۹۷)</h3>
+  <ul>
+    <li><strong>سه حالت کلی:</strong> سه ضلع <span class="math rtl" dir="rtl">(ض ض ض)</span>، دو ضلع و زاویه بین <span class="math rtl" dir="rtl">(ض ز ض)</span>، دو زاویه و ضلع بین <span class="math rtl" dir="rtl">(ز ض ز)</span>.</li>
+    <li><strong>دو حالت ویژه قائم‌الزاویه:</strong> وتر و یک ضلع <span class="math rtl" dir="rtl">(و ض)</span>، وتر و یک زاویه تند <span class="math rtl" dir="rtl">(و ز)</span>.</li>
+    <li><em>تذکر:</em> برابری سه زاویه یا برابری چهار ضلع در چهارضلعی‌ها (مثل مربع و لوزی) هم‌نهشتی را تضمین نمی‌کند.</li>
+  </ul>
+</div>
+<div class="notes-section">
+  <h3>۴. عمودمنصف و نیمساز (ص ۹۸)</h3>
+  <p>هر نقطه روی عمودمنصف پاره‌خط <span class="math" dir="ltr">AB</span> از <span class="math" dir="ltr">A</span> و <span class="math" dir="ltr">B</span> هم‌فاصله است. هر نقطه روی نیمساز یک زاویه از دو ضلع زاویه هم‌فاصله است.</p>
+</div>
+
+      </article>
+    </section>
+
+    <section id="view-lab" class="view-section">
+      <div class="lab-pills">
+        
+<button class="lab-pill active" data-lab="lab6-pyth">📐 آزمایشگاه مربع‌های فیثاغورس</button>
+<button class="lab-pill" data-lab="lab6-check">✅ تشخیص قائم‌الزاویه (عکس فیثاغورس)</button>
+<button class="lab-pill" data-lab="lab6-cong">🔺 ۵ حالت هم‌نهشتی + تله (ز ز ز)</button>
+<button class="lab-pill" data-lab="lab6-bisect">📍 عمودمنصف و نیمساز زنده (ص ۹۸)</button>
+
+      </div>
+      
+<!-- آزمایشگاه ۱: فیثاغورس -->
+<div id="lab6-pyth" class="lab-panel active">
+  <div class="lab-grid">
+    <div class="lab-controls">
+      <h3 style="margin-bottom:10px">تنظیم اضلاع قائم مثلث</h3>
+      <div class="control-row">
+        <label>ضلع قائم اول (b): <span id="py_b_v">3</span></label>
+        <input type="range" id="py_b" min="1" max="12" value="3">
+      </div>
+      <div class="control-row">
+        <label>ضلع قائم دوم (c): <span id="py_c_v">4</span></label>
+        <input type="range" id="py_c" min="1" max="12" value="4">
+      </div>
+      <div class="preset-row">
+        <button class="chip" onclick="setPyth(3,4)">نردبان ص ۸۶ (۳-۴-۵)</button>
+        <button class="chip" onclick="setPyth(5,12)">۵-۱۲-۱۳</button>
+        <button class="chip" onclick="setPyth(6,8)">مخروط علی (۶-۸-۱۰)</button>
+        <button class="chip" onclick="setPyth(1,3)">پاره خط √10 (ص ۸۷)</button>
+      </div>
+      <div id="py_eq" class="callout why" style="margin-top:12px"></div>
+    </div>
+    <div class="lab-stage">
+      <canvas id="pythCanvas" width="420" height="320" style="max-width:100%;border:1px solid var(--border);border-radius:10px;background:#fff"></canvas>
+      <div class="result-banner ok" id="pythResult"></div>
+    </div>
+  </div>
+</div>
+
+<!-- آزمایشگاه ۲: عکس فیثاغورس -->
+<div id="lab6-check" class="lab-panel">
+  <div class="lab-grid">
+    <div class="lab-controls">
+      <h3 style="margin-bottom:10px">آیا این مثلث قائم‌الزاویه است؟</h3>
+      <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;margin-bottom:10px">
+        <div><label>ضلع ۱:</label><input type="number" id="ck_1" min="1" max="50" value="6" style="width:100%"></div>
+        <div><label>ضلع ۲:</label><input type="number" id="ck_2" min="1" max="50" value="8" style="width:100%"></div>
+        <div><label>ضلع ۳:</label><input type="number" id="ck_3" min="1" max="50" value="10" style="width:100%"></div>
+      </div>
+      <button class="btn btn-primary btn-sm" onclick="checkRightTri()">بررسی با عکس فیثاغورس</button>
+      <div class="preset-row">
+        <button class="chip" onclick="setCheckTri(6,7,9)">۶، ۷، ۹ (تمرین ص ۸۷)</button>
+        <button class="chip" onclick="setCheckTri(5,12,13)">۵، ۱۲، ۱۳</button>
+        <button class="chip" onclick="setCheckTri(9,12,15)">۹، ۱۲، ۱۵</button>
+        <button class="chip" onclick="setCheckTri(4,5,6)">۴، ۵، ۶</button>
+      </div>
+    </div>
+    <div class="lab-stage" style="align-items:stretch">
+      <div id="ck_out" style="width:100%"></div>
+    </div>
+  </div>
+</div>
+
+<!-- آزمایشگاه ۳: ۵ حالت هم‌نهشتی + تله ز ز ز -->
+<div id="lab6-cong" class="lab-panel">
+  <div class="lab-grid">
+    <div class="lab-controls">
+      <h3 style="margin-bottom:10px">بررسی حالت‌های هم‌نهشتی</h3>
+      <div class="control-row">
+        <label>انتخاب حالت:</label>
+        <select id="cg_case" style="width:100%" onchange="drawCong()">
+          <option value="sss">۱. سه ضلع (ض ض ض) — هم‌نهشت ✅</option>
+          <option value="sas">۲. دو ضلع و زاویه بین (ض ز ض) — هم‌نهشت ✅</option>
+          <option value="asa">۳. دو زاویه و ضلع بین (ز ض ز) — هم‌نهشت ✅</option>
+          <option value="hl">۴. وتر و یک ضلع (و ض) — قائم‌الزاویه ✅</option>
+          <option value="ha">۵. وتر و یک زاویه تند (و ز) — قائم‌الزاویه ✅</option>
+          <option value="aaa">⚠️ تله: سه زاویه برابر (ز ز ز) — هم‌نهشت نیست! ❌</option>
+        </select>
+      </div>
+      <div id="cg_scale_wrap" class="control-row" style="display:none">
+        <label>بزرگ‌نمایی مثلث دوم (زاویه‌ها ثابت‌اند!): <span id="cg_sc_v">1.4×</span></label>
+        <input type="range" id="cg_sc" min="60" max="150" value="135">
+      </div>
+      <div id="cg_info" class="callout" style="font-size:0.9rem"></div>
+    </div>
+    <div class="lab-stage">
+      <svg id="congSvg" viewBox="0 0 460 250" style="width:100%;max-width:460px"></svg>
+      <div class="result-banner" id="congResult"></div>
+    </div>
+  </div>
+</div>
+
+<!-- آزمایشگاه ۴: عمودمنصف و نیمساز زنده -->
+<div id="lab6-bisect" class="lab-panel">
+  <div class="lab-grid">
+    <div class="lab-controls">
+      <h3 style="margin-bottom:10px">آزمایشگر قضایای صفحه ۹۸</h3>
+      <div class="control-row">
+        <label>انتخاب قضیه:</label>
+        <select id="bs_mode" style="width:100%" onchange="drawBisect()">
+          <option value="perp">عمودمنصف پاره‌خط (OA = OB)</option>
+          <option value="angle">نیمساز زاویه (فاصله مساوی از دو ضلع)</option>
+        </select>
+      </div>
+      <div class="control-row">
+        <label>جابه‌جایی نقطه روی خط: <span id="bs_p_v">60%</span></label>
+        <input type="range" id="bs_p" min="20" max="90" value="60">
+      </div>
+      <div class="callout why" style="font-size:0.88rem">
+        نقطه قرمز را هر کجا جابه‌جا کنی، دو فاصله آبی و سبز دقیقاً با هم برابر می‌مانند!
+      </div>
+    </div>
+    <div class="lab-stage">
+      <canvas id="bisectCanvas" width="420" height="290" style="max-width:100%;border:1px solid var(--border);border-radius:10px;background:#fff"></canvas>
+      <div class="result-banner ok" id="bisectResult"></div>
+    </div>
+  </div>
+</div>
+
+    </section>
+  </main>
+
+  <script>
+    window.CHAPTER_SLIDES = [
+  {
+    title: "۱. رابطه فیثاغورس (مربع روی وتر = جمع دو مربع دیگر)",
+    html: `
+      <p>در هر مثلث قائم‌الزاویه، به ضلع روبه‌روی زاویه ۹۰ درجه (بزرگ‌ترین ضلع) <span class="term">وتر</span> می‌گوییم. <span class="term">رابطه فیثاغورس</span> می‌گوید:</p>
+      <div class="math-block" dir="rtl">a² = b² + c² &nbsp;&nbsp;(وتر² = ضلع قائم اول² + ضلع قائم دوم²)</div>
+      <div class="callout why">
+        <div class="callout-title">💡 عکس رابطه فیثاغورس (تشخیص قائم‌الزاویه بودن)</div>
+        اگر سه ضلع یک مثلث را داشتیم و مربع بزرگ‌ترین ضلع برابر جمع مربع‌های دو ضلع دیگر شد، آن مثلث <strong>حتماً قائم‌الزاویه است!</strong> (مثلاً ۳، ۴، ۵ یا ۵، ۱۲، ۱۳).
+      </div>
+      <div class="reveal-box">
+        <strong>مثال مخروط علی (کار در کلاس ص ۸۷):</strong> مخروطی با یال <span class="math" dir="ltr">10 cm</span> و قطر قاعده <span class="math" dir="ltr">12 cm</span> ساخته‌ایم. ارتفاع آن چقدر است؟
+        <div style="margin-top:8px"><button class="btn btn-secondary btn-sm" data-reveal>نمایش گام‌به‌گام پاسخ</button></div>
+        <div class="reveal-content">
+          قطر ۱۲ است ← پس شعاع (یک ضلع قائم) می‌شود <span class="math" dir="ltr">6 cm</span> و یال همان وتر (<span class="math" dir="ltr">10 cm</span>) است.<br>
+          <span class="math" dir="ltr">10² = 6² + h²</span> ← <span class="math" dir="ltr">100 = 36 + h²</span> ← <span class="math" dir="ltr">h² = 64</span> ← <span class="math" dir="ltr">h = 8 cm</span>.
+        </div>
+      </div>`
+  },
+  {
+    title: "۲. شکل‌های هم‌نهشت و ترتیب نام‌گذاری",
+    html: `
+      <p>اگر بتوانیم شکلی را با <strong>انتقال، دوران یا تقارن</strong> دقیقاً روی شکل دیگر بیندازیم، آن دو شکل <span class="term">هم‌نهشت</span> هستند (<span class="math" dir="ltr">≅</span>).</p>
+      <div class="callout trap">
+        <div class="callout-title">⚠️ تله امتحانی: ترتیب حروف مهم است!</div>
+        وقتی می‌نویسیم <span class="math" dir="ltr">△ABC ≅ △DEF</span>، یعنی رأس اول روی اول (<span class="math" dir="ltr">A = D</span>)، دومی روی دومی (<span class="math" dir="ltr">B = E</span>) و سومی روی سومی (<span class="math" dir="ltr">C = F</span>) می‌افتد؛ پس <span class="math" dir="ltr">AB = DE</span> و <span class="math" dir="ltr">BC = EF</span>.
+      </div>`
+  },
+  {
+    title: "۳. سه حالت کلی هم‌نهشتی دو مثلث",
+    html: `
+      <p>برای اثبات هم‌نهشتی دو مثلث لازم نیست همه ۶ جزء (۳ ضلع و ۳ زاویه) را چک کنیم؛ فقط یکی از این ۳ حالت کافی است:</p>
+      <table class="clean-table">
+        <tr><th>نام حالت</th><th>علامت اختصاری</th><th>توضیح کلیدی</th></tr>
+        <tr><td>برابری سه ضلع</td><td><strong>(ض ض ض)</strong></td><td>هر سه ضلع مثلث اول با سه ضلع دوم برابر باشد.</td></tr>
+        <tr><td>دو ضلع و زاویه بین</td><td><strong>(ض ز ض)</strong></td><td>زاویه باید دقیقاً <strong>بین</strong> همان دو ضلع باشد!</td></tr>
+        <tr><td>دو زاویه و ضلع بین</td><td><strong>(ز ض ز)</strong></td><td>ضلع باید دقیقاً <strong>بین</strong> همان دو زاویه باشد!</td></tr>
+      </table>
+      <div class="callout trap">
+        <div class="callout-title">⚠️ تله ۳ زاویه برابر (ز ز ز)</div>
+        آیا اگر سه زاویه دو مثلث برابر باشد، حتماً هم‌نهشت‌اند؟ <strong>خیر!</strong> ممکن است یکی کوچک و یکی بزرگ‌تر باشد (متشابه‌اند نه هم‌نهشت). در آزمایشگاه ۳ زنده‌اش را ببین!
+      </div>`
+  },
+  {
+    title: "۴. دو حالت ویژه برای مثلث‌های قائم‌الزاویه",
+    html: `
+      <p>چون در مثلث قائم‌الزاویه یک زاویه ۹۰° از قبل معلوم است و رابطه فیثاغورس برقرار است، دو میان‌بُر فوق‌العاده داریم:</p>
+      <div class="math-block" dir="rtl">۱. وتر و یک ضلع قائم (و ض) &nbsp;&nbsp;|&nbsp;&nbsp; ۲. وتر و یک زاویه تند (و ز)</div>
+      <div class="callout why">
+        <div class="callout-title">💡 چرا «وتر و یک ضلع» کافی است؟</div>
+        چون با داشتن وتر و یک ضلع، ضلع سوم از رابطه فیثاغورس دقیقاً یکتا به دست می‌آید و عملاً به حالت (ض ض ض) تبدیل می‌شود!
+      </div>`
+  },
+  {
+    title: "۵. کاربرد طلایی: عمودمنصف و نیمساز (ص ۹۸)",
+    html: `
+      <p>دو قضیه بسیار مهم امتحانی که هر دو با هم‌نهشتی مثلث‌های قائم‌الزاویه ثابت می‌شوند:</p>
+      <ul style="padding-right:22px;margin:10px 0">
+        <li><strong>قضیه <span class="term">عمودمنصف</span>:</strong> هر نقطه روی عمودمنصف یک پاره‌خط، از دو سر آن پاره‌خط به یک فاصله است (<span class="math" dir="ltr">OA = OB</span>). <em>(اثبات با حالت ض ز ض)</em></li>
+        <li><strong>قضیه <span class="term">نیمساز</span>:</strong> هر نقطه روی نیمساز یک زاویه، از دو ضلع آن زاویه به یک فاصله است (<span class="math" dir="ltr">DH = DH'</span>). <em>(اثبات با حالت و ز)</em></li>
+      </ul>
+      <div class="callout tip">
+        <div class="callout-title">📏 یادآوری مهم</div>
+        فاصله یک نقطه از یک خط، طول پاره‌خطی است که از آن نقطه بر آن خط <strong>عمود</strong> می‌شود.
+      </div>`
+  }
+];
+  </script>
+  <script src="assets/common.js"></script>
+  <script>
+    
+// ۱. مربع‌های فیثاغورس
+function drawPyth() {
+  const b = +document.getElementById('py_b').value;
+  const c = +document.getElementById('py_c').value;
+  document.getElementById('py_b_v').textContent = b;
+  document.getElementById('py_c_v').textContent = c;
+  const a2 = b*b + c*c;
+  const a = Math.sqrt(a2);
+  const isExact = Number.isInteger(a);
+
+  const canvas = document.getElementById('pythCanvas');
+  const ctx = canvas.getContext('2d');
+  ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+  const maxSide = Math.max(b, c);
+  const scale = Math.min(115 / maxSide, 18);
+  const sb = b * scale, sc = c * scale;
+  const ox = 165, oy = 185; // رأس زاویه قائمه
+
+  // مربع روی ضلع پایین (c)
+  ctx.fillStyle = '#DBEAFE'; ctx.strokeStyle = '#2563EB'; ctx.lineWidth = 2;
+  ctx.fillRect(ox, oy, sc, sc); ctx.strokeRect(ox, oy, sc, sc);
+  ctx.fillStyle = '#1E40AF'; ctx.font = 'bold 13px sans-serif'; ctx.textAlign = 'center';
+  ctx.fillText(`c²=${c*c}`, ox + sc/2, oy + sc/2 + 5);
+
+  // مربع روی ضلع چپ (b)
+  ctx.fillStyle = '#DCFCE7'; ctx.strokeStyle = '#059669';
+  ctx.fillRect(ox - sb, oy - sb, sb, sb); ctx.strokeRect(ox - sb, oy - sb, sb, sb);
+  ctx.fillStyle = '#065F46';
+  ctx.fillText(`b²=${b*b}`, ox - sb/2, oy - sb/2 + 5);
+
+  // مربع روی وتر (a)
+  const p1 = { x: ox, y: oy - sb };
+  const p2 = { x: ox + sc, y: oy };
+  const dx = p2.x - p1.x, dy = p2.y - p1.y;
+  const p3 = { x: p2.x + dy, y: p2.y - dx };
+  const p4 = { x: p1.x + dy, y: p1.y - dx };
+
+  ctx.beginPath();
+  ctx.moveTo(p1.x, p1.y); ctx.lineTo(p2.x, p2.y); ctx.lineTo(p3.x, p3.y); ctx.lineTo(p4.x, p4.y); ctx.closePath();
+  ctx.fillStyle = '#F3E8FF'; ctx.fill();
+  ctx.strokeStyle = '#6D28D9'; ctx.stroke();
+  ctx.fillStyle = '#5B21B6';
+  ctx.fillText(`a²=${a2}`, (p1.x+p2.x+p3.x+p4.x)/4, (p1.y+p2.y+p3.y+p4.y)/4 + 5);
+
+  // مثلث قائم‌الزاویه وسط
+  ctx.beginPath();
+  ctx.moveTo(ox, oy); ctx.lineTo(ox + sc, oy); ctx.lineTo(ox, oy - sb); ctx.closePath();
+  ctx.fillStyle = '#FEF3C7'; ctx.fill();
+  ctx.strokeStyle = '#1E293B'; ctx.lineWidth = 2.5; ctx.stroke();
+
+  // علامت زاویه قائمه
+  ctx.strokeStyle = '#DC2626'; ctx.lineWidth = 2;
+  ctx.strokeRect(ox, oy - 12, 12, 12);
+
+  document.getElementById('py_eq').innerHTML = `
+    <span class="math" dir="ltr">${b}² + ${c}² = ${b*b} + ${c*c} = ${a2}</span><br>
+    طول وتر: <span class="math" dir="ltr">a = √${a2} ${isExact ? '= ' + a : '≈ ' + a.toFixed(2)}</span>`;
+  document.getElementById('pythResult').innerHTML = `مساحت مربع بنفش (<span class="math" dir="ltr">${a2}</span>) = مربع سبز (<span class="math" dir="ltr">${b*b}</span>) + مربع آبی (<span class="math" dir="ltr">${c*c}</span>)`;
+}
+window.setPyth = function (b, c) {
+  playTone('click');
+  document.getElementById('py_b').value = b;
+  document.getElementById('py_c').value = c;
+  drawPyth();
+};
+['py_b','py_c'].forEach(id => document.getElementById(id).addEventListener('input', drawPyth));
+
+// ۲. عکس فیثاغورس
+window.checkRightTri = function () {
+  const s = [
+    Number(document.getElementById('ck_1').value) || 1,
+    Number(document.getElementById('ck_2').value) || 1,
+    Number(document.getElementById('ck_3').value) || 1
+  ].sort((x, y) => x - y);
+  const [x, y, z] = s;
+  if (x + y <= z) {
+    playTone('bad');
+    document.getElementById('ck_out').innerHTML = `<div class="result-banner bad">❌ با این سه عدد اصلاً مثلثی ساخته نمی‌شود (جمع دو ضلع کوچک از ضلع بزرگ بیشتر نیست)!</div>`;
+    return;
+  }
+  const lhs = x*x + y*y, rhs = z*z;
+  const ok = lhs === rhs;
+  playTone(ok ? 'ok' : 'bad');
+  document.getElementById('ck_out').innerHTML = `
+    <div class="callout">بزرگ‌ترین ضلع (کاندیدای وتر): <span class="math" dir="ltr">${z}</span> ← مربع آن: <span class="math" dir="ltr">${z}² = ${rhs}</span></div>
+    <div class="callout">مجموع مربع‌های دو ضلع دیگر: <span class="math" dir="ltr">${x}² + ${y}² = ${x*x} + ${y*y} = ${lhs}</span></div>
+    <div class="result-banner ${ok ? 'ok' : 'bad'}">${ok ? `✅ بله! چون ${lhs} = ${rhs} است، این مثلث قائم‌الزاویه است.` : `❌ خیر! چون ${lhs} ≠ ${rhs} است، این مثلث قائم‌الزاویه نیست.`}</div>`;
+};
+window.setCheckTri = function (a, b, c) {
+  document.getElementById('ck_1').value = a;
+  document.getElementById('ck_2').value = b;
+  document.getElementById('ck_3').value = c;
+  checkRightTri();
+};
+checkRightTri();
+
+// ۳. ۵ حالت هم‌نهشتی + تله AAA
+const cgTexts = {
+  sss: ['سه ضلع متناظر دو مثلث با هم برابرند → هم‌نهشت به حالت (ض ض ض).', true],
+  sas: ['دو ضلع و زاویه دقیقاً بین آن‌ها برابرند → هم‌نهشت به حالت (ض ز ض).', true],
+  asa: ['دو زاویه و ضلع بین آن‌ها برابرند → هم‌نهشت به حالت (ز ض ز).', true],
+  hl:  ['در دو مثلث قائم‌الزاویه، وتر و یک ضلع قائم برابرند → هم‌نهشت به حالت (و ض).', true],
+  ha:  ['در دو مثلث قائم‌الزاویه، وتر و یک زاویه تند برابرند → هم‌نهشت به حالت (و ز).', true],
+  aaa: ['تله معروف ص ۹۲! اسلایدر بزرگ‌نمایی را حرکت بده: هر سه زاویه همچنان برابرند ولی اندازه مثلث‌ها فرق کرد!', false]
+};
+window.drawCong = function () {
+  const mode = document.getElementById('cg_case').value;
+  const isAAA = mode === 'aaa';
+  document.getElementById('cg_scale_wrap').style.display = isAAA ? 'block' : 'none';
+  const sc = isAAA ? (+document.getElementById('cg_sc').value / 100) : 1;
+  document.getElementById('cg_sc_v').textContent = sc.toFixed(2) + '×';
+
+  const [desc, ok] = cgTexts[mode];
+  document.getElementById('cg_info').textContent = desc;
+  const res = document.getElementById('congResult');
+  res.className = ok ? 'result-banner ok' : 'result-banner bad';
+  res.textContent = ok ? '✅ دو مثلث قطعاً هم‌نهشت هستند (△ABC ≅ △DEF)' : '❌ سه زاویه برابر برای هم‌نهشتی کافی نیست! (این دو مثلث فقط متشابه‌اند)';
+
+  const isRight = mode === 'hl' || mode === 'ha';
+  const t1 = isRight ? [[40,200],[170,200],[40,80]] : [[40,200],[185,200],[100,80]];
+  const bx = 250, by = 200;
+  const t2 = t1.map(p => [bx + (p[0] - 40) * sc, by + (p[1] - 200) * sc]);
+
+  const poly1 = t1.map(p => p.join(',')).join(' ');
+  const poly2 = t2.map(p => p.join(',')).join(' ');
+
+  let marks = '';
+  if (isRight) {
+    marks += `<rect x="40" y="185" width="15" height="15" fill="none" stroke="#DC2626" stroke-width="2"/>`;
+    marks += `<rect x="${bx}" y="${by - 15}" width="15" height="15" fill="none" stroke="#DC2626" stroke-width="2"/>`;
+  }
+  const hi1 = (mode === 'sss' || mode === 'sas' || mode === 'hl') ? '#059669' : '#6D28D9';
+  document.getElementById('congSvg').innerHTML = `
+    <polygon points="${poly1}" fill="#F5F3FF" stroke="${hi1}" stroke-width="3"/>
+    <polygon points="${poly2}" fill="${ok ? '#ECFDF5' : '#FEF2F2'}" stroke="${ok ? '#059669' : '#DC2626'}" stroke-width="3"/>
+    ${marks}
+    <text x="${t1[0][0]}" y="222" font-size="13" font-weight="800">A</text>
+    <text x="${t1[1][0]}" y="222" font-size="13" font-weight="800">B</text>
+    <text x="${t1[2][0]}" y="70" font-size="13" font-weight="800">C</text>
+    <text x="${t2[0][0]}" y="222" font-size="13" font-weight="800">D</text>
+    <text x="${t2[1][0]}" y="222" font-size="13" font-weight="800">E</text>
+    <text x="${t2[2][0]}" y="${t2[2][1]-10}" font-size="13" font-weight="800">F</text>`;
+};
+document.getElementById('cg_sc').addEventListener('input', drawCong);
+drawCong();
+
+// ۴. عمودمنصف و نیمساز زنده
+window.drawBisect = function () {
+  const mode = document.getElementById('bs_mode').value;
+  const pct = +document.getElementById('bs_p').value;
+  document.getElementById('bs_p_v').textContent = pct + '%';
+
+  const c = document.getElementById('bisectCanvas');
+  const ctx = c.getContext('2d');
+  ctx.clearRect(0, 0, c.width, c.height);
+
+  if (mode === 'perp') {
+    const ax = 80, ay = 230, bx = 340, by = 230, mx = 210;
+    const oy = 220 - pct * 1.9;
+    // عمودمنصف
+    ctx.setLineDash([6, 4]); ctx.strokeStyle = '#6D28D9'; ctx.lineWidth = 2;
+    ctx.beginPath(); ctx.moveTo(mx, 20); ctx.lineTo(mx, 265); ctx.stroke();
+    ctx.setLineDash([]);
+    // پاره‌خط AB
+    ctx.strokeStyle = '#1E293B'; ctx.lineWidth = 3;
+    ctx.beginPath(); ctx.moveTo(ax, ay); ctx.lineTo(bx, by); ctx.stroke();
+    ctx.strokeStyle = '#DC2626'; ctx.strokeRect(mx, ay - 12, 12, 12);
+    // OA و OB
+    ctx.strokeStyle = '#2563EB'; ctx.lineWidth = 2.5;
+    ctx.beginPath(); ctx.moveTo(mx, oy); ctx.lineTo(ax, ay); ctx.stroke();
+    ctx.strokeStyle = '#059669'; ctx.lineWidth = 2.5;
+    ctx.beginPath(); ctx.moveTo(mx, oy); ctx.lineTo(bx, by); ctx.stroke();
+    // نقطه O
+    ctx.beginPath(); ctx.arc(mx, oy, 6, 0, Math.PI*2); ctx.fillStyle = '#DC2626'; ctx.fill();
+    ctx.fillStyle = '#1E293B'; ctx.font = 'bold 14px sans-serif';
+    ctx.fillText('A', ax - 14, ay + 5); ctx.fillText('B', bx + 8, by + 5); ctx.fillText('O', mx + 10, oy);
+
+    const dist = (Math.hypot(mx - ax, ay - oy) / 25).toFixed(2);
+    document.getElementById('bisectResult').innerHTML = `فاصله تا دو سر پاره‌خط: <span class="math" dir="ltr">OA = ${dist} cm</span> &nbsp;|&nbsp; <span class="math" dir="ltr">OB = ${dist} cm</span> (همیشه برابر!)`;
+  } else {
+    // نیمساز زاویه ۶۰ درجه
+    const vx = 55, vy = 150;
+    const ang = 28 * Math.PI / 180;
+    const L = 320;
+    const u1 = [vx + L*Math.cos(-ang), vy + L*Math.sin(-ang)];
+    const u2 = [vx + L*Math.cos(ang), vy + L*Math.sin(ang)];
+    // اضلاع زاویه
+    ctx.strokeStyle = '#1E293B'; ctx.lineWidth = 3;
+    ctx.beginPath(); ctx.moveTo(vx, vy); ctx.lineTo(u1[0], u1[1]); ctx.stroke();
+    ctx.beginPath(); ctx.moveTo(vx, vy); ctx.lineTo(u2[0], u2[1]); ctx.stroke();
+    // نیمساز
+    ctx.setLineDash([6, 4]); ctx.strokeStyle = '#6D28D9'; ctx.lineWidth = 2;
+    ctx.beginPath(); ctx.moveTo(vx, vy); ctx.lineTo(vx + L, vy); ctx.stroke();
+    ctx.setLineDash([]);
+    // نقطه D روی نیمساز
+    const r = 60 + pct * 2.3;
+    const dx = vx + r, dy = vy;
+    // تصویر عمود روی دو ضلع
+    const proj = r * Math.cos(ang);
+    const h1 = [vx + proj*Math.cos(-ang), vy + proj*Math.sin(-ang)];
+    const h2 = [vx + proj*Math.cos(ang), vy + proj*Math.sin(ang)];
+    ctx.strokeStyle = '#2563EB'; ctx.lineWidth = 2.5;
+    ctx.beginPath(); ctx.moveTo(dx, dy); ctx.lineTo(h1[0], h1[1]); ctx.stroke();
+    ctx.strokeStyle = '#059669'; ctx.lineWidth = 2.5;
+    ctx.beginPath(); ctx.moveTo(dx, dy); ctx.lineTo(h2[0], h2[1]); ctx.stroke();
+    ctx.beginPath(); ctx.arc(dx, dy, 6, 0, Math.PI*2); ctx.fillStyle = '#DC2626'; ctx.fill();
+    ctx.fillStyle = '#1E293B'; ctx.font = 'bold 14px sans-serif';
+    ctx.fillText('D', dx + 8, dy + 4); ctx.fillText('H', h1[0] - 5, h1[1] - 8); ctx.fillText("H'", h2[0] - 5, h2[1] + 16);
+
+    const dist = ((r * Math.sin(ang)) / 25).toFixed(2);
+    document.getElementById('bisectResult').innerHTML = `فاصله عمودی تا دو ضلع زاویه: <span class="math" dir="ltr">DH = ${dist} cm</span> &nbsp;|&nbsp; <span class="math" dir="ltr">DH' = ${dist} cm</span> (همیشه برابر!)`;
+  }
+};
+document.getElementById('bs_p').addEventListener('input', drawBisect);
+window.addEventListener('lab-shown', () => { drawPyth(); drawBisect(); });
+drawPyth(); drawBisect();
+
+  </script>
+<script src="../assets/ui.js?v=3"></script>
+</body>
+</html>

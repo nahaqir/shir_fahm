@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>فصل 4: جبر و معادله | ریاضی هشتم</title>
+  <link rel="stylesheet" href="assets/style.css">
+  <link rel="stylesheet" href="../assets/ui.css?v=9">
+</head>
+<body class="ma-lesson" data-ch="4">
+  <header class="topbar">
+    <div class="topbar-right">
+      <a class="btn-home" href="index.html">🏠 فهرست</a>
+      <div class="ch-badge">فصل 4: جبر و معادله</div>
+    </div>
+
+    <nav class="mode-tabs" aria-label="حالت نمایش">
+      <button class="mode-tab active" data-mode="slides">📽 ارائه کلاسی</button>
+      <button class="mode-tab" data-mode="notes">📄 درسنامه</button>
+      <button class="mode-tab" data-mode="lab">🔬 آزمایشگاه‌ها</button>
+    </nav>
+
+    <div class="topbar-tools">
+      <nav class="ui-nav" aria-label="پیمایش"><a class="" href="chapter3.html">→ فصل قبلی</a><a class="home" title="صفحه اصلی" href="../index.html">🏠</a><a class="" href="chapter5.html">فصل بعدی ←</a></nav>
+      <button class="icon-btn" id="btnGlossary">📖 واژه‌نامه</button>
+      <button class="icon-btn" id="btnSound">🔊 صدا</button>
+      <button class="icon-btn" id="btnFullscreen">⛶</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="view-slides" class="view-section active">
+      <div class="slide-shell">
+        <div class="slide-progress-bar"><div class="slide-progress-fill" id="slideProgressFill"></div></div>
+        <div class="slide-header">
+          <h1 class="slide-title" id="slideTitle"></h1>
+          <span class="slide-counter" id="slideCounter"></span>
+        </div>
+        <div class="slide-body" id="slideBody"></div>
+        <div class="slide-footer">
+          <button class="btn btn-secondary" id="btnPrevSlide">→ اسلاید قبل</button>
+          <div class="slide-dots" id="slideDots"></div>
+          <button class="btn btn-primary" id="btnNextSlide">اسلاید بعد ←</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="view-notes" class="view-section">
+      <article class="notes-card">
+        <div class="notes-header">
+          <div>
+            <h1 style="font-size:1.5rem">درسنامه کامل فصل 4: جبر و معادله</h1>
+            <p style="color:var(--ink-muted);font-size:0.92rem">توضیح ساده و گام‌به‌گام همه مفاهیم فصل برای مطالعه قبل از امتحان</p>
+          </div>
+          <button class="btn btn-secondary btn-sm no-print" onclick="window.print()">🖨 چاپ درسنامه</button>
+        </div>
+        
+<div class="notes-section">
+  <h3>۱. ساده کردن و ضرب عبارت‌های جبری</h3>
+  <p>فقط جمله‌های متشابه جمع و تفریق می‌شوند. در ضرب جمله در جمله، عددها در هم و حروف هم‌پایه با جمع توان‌ها ضرب می‌شوند. در ضرب پرانتز در پرانتز، هر جمله پرانتز اول در تمام جمله‌های پرانتز دوم ضرب می‌شود. فراموش نکنید: <span class="math" dir="ltr">(a+b)² = a² + 2ab + b²</span>.</p>
+</div>
+<div class="notes-section">
+  <h3>۲. مقدار عددی و اثبات</h3>
+  <p>در ماشین عددساز، ورودی <span class="math" dir="ltr">x</span> طبق ضابطه به خروجی <span class="math" dir="ltr">y</span> تبدیل می‌شود. برای اثبات‌های کلی از <span class="math" dir="ltr">2n</span> (عدد زوج) و <span class="math" dir="ltr">2n-1</span> (عدد فرد) استفاده می‌کنیم.</p>
+</div>
+<div class="notes-section">
+  <h3>۳. تجزیه (تبدیل به ضرب)</h3>
+  <p>برای تجزیه، بزرگ‌ترین شمارنده مشترک ضرایب عددی و کمترین توان حروف مشترک را بیرون پرانتز می‌آوریم. کاربرد اصلی آن ساده کردن کسرهای جبری است.</p>
+</div>
+<div class="notes-section">
+  <h3>۴. حل معادله و معادله کسری</h3>
+  <p>معلوم‌ها یک طرف و مجهول‌ها طرف دیگر (با تغییر علامت). در معادله کسری، دو طرف را در ک.م.م مخرج‌ها ضرب کنید و همیشه مراقب منفی پشت کسر باشید.</p>
+</div>
+
+      </article>
+    </section>
+
+    <section id="view-lab" class="view-section">
+      <div class="lab-pills">
+        
+<button class="lab-pill active" data-lab="lab4-area">🎨 مدل مساحتی (a+b)²</button>
+<button class="lab-pill" data-lab="lab4-machine">⚙️ ماشین عددساز (ص ۵۶)</button>
+<button class="lab-pill" data-lab="lab4-eq">⚖️ معادله کسری و تله منفی</button>
+<button class="lab-pill" data-lab="lab4-age">⏳ ماشین زمان سن پدر (ص ۶۷)</button>
+
+      </div>
+      
+<!-- آزمایشگاه ۱: مدل مساحتی (a+b)² -->
+<div id="lab4-area" class="lab-panel active">
+  <div class="lab-grid">
+    <div class="lab-controls">
+      <h3 style="margin-bottom:10px">تنظیم اضلاع مربع (a + b)</h3>
+      <div class="control-row">
+        <label>مقدار a: <span id="ar_a_v">4</span></label>
+        <input type="range" id="ar_a" min="1" max="6" value="4">
+      </div>
+      <div class="control-row">
+        <label>مقدار b: <span id="ar_b_v">2</span></label>
+        <input type="range" id="ar_b" min="1" max="5" value="2">
+      </div>
+      <div id="ar_compare" style="margin-top:12px"></div>
+    </div>
+    <div class="lab-stage">
+      <svg id="areaSvg" viewBox="0 0 320 320" style="width:100%;max-width:300px"></svg>
+      <div class="result-banner ok" id="areaResult"></div>
+    </div>
+  </div>
+</div>
+
+<!-- آزمایشگاه ۲: ماشین عددساز -->
+<div id="lab4-machine" class="lab-panel">
+  <div class="lab-grid">
+    <div class="lab-controls">
+      <h3 style="margin-bottom:10px">ماشین ترکیبی (ص ۵۶-۵۷)</h3>
+      <div class="control-row">
+        <label>ضابطه ماشین:</label>
+        <select id="mc_rule" style="width:100%" onchange="runMachine()">
+          <option value="2x-3">y = 2x − 3</option>
+          <option value="-3x+1">y = −3x + 1</option>
+          <option value="x2">y = x²</option>
+          <option value="3x+4">y = 3x + 4</option>
+        </select>
+      </div>
+      <div class="control-row">
+        <label>عدد ورودی (x): <span id="mc_x_v">5</span></label>
+        <input type="range" id="mc_x" min="-5" max="8" value="5">
+      </div>
+    </div>
+    <div class="lab-stage">
+      <div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap;justify-content:center;direction:ltr">
+        <div style="padding:14px 20px;background:var(--accent-soft);border:2px solid var(--accent);border-radius:12px;font-weight:800;font-size:1.2rem" id="mc_in_box">x = 5</div>
+        <span style="font-size:1.5rem">➔</span>
+        <div style="padding:18px 24px;background:#FFF7ED;border:2px solid #C2410C;border-radius:14px;font-weight:900;font-size:1.2rem;color:#9A3412" id="mc_box">2x − 3</div>
+        <span style="font-size:1.5rem">➔</span>
+        <div style="padding:14px 20px;background:#ECFDF5;border:2px solid #059669;border-radius:12px;font-weight:800;font-size:1.2rem;color:#065F46" id="mc_out_box">y = 7</div>
+      </div>
+      <div class="math-block ltr" dir="ltr" id="mc_steps" style="width:100%;max-width:440px;margin-top:16px"></div>
+    </div>
+  </div>
+</div>
+
+<!-- آزمایشگاه ۳: معادله کسری و تله منفی -->
+<div id="lab4-eq" class="lab-panel">
+  <div class="lab-grid">
+    <div class="lab-controls">
+      <h3 style="margin-bottom:10px">حل گام‌به‌گام معادله‌های کتاب</h3>
+      <div class="control-row">
+        <label>انتخاب معادله:</label>
+        <select id="eq_pick" style="width:100%" onchange="resetEq()">
+          <option value="0">معادله ص ۶۶: (1/2)x − 1/3 = 5/6</option>
+          <option value="1">تله منفی ص ۶۷: 1 − (x+1)/3 = 1/2</option>
+          <option value="2">تمرین ترکیبی ص ۶۸: (x−1)/2 − (x+1)/3 = 1/6</option>
+        </select>
+      </div>
+      <div style="display:flex;gap:8px">
+        <button class="btn btn-primary btn-sm" onclick="nextEqStep()">گام بعدی ▶</button>
+        <button class="btn btn-secondary btn-sm" onclick="resetEq()">از اول</button>
+      </div>
+    </div>
+    <div class="lab-stage" style="align-items:stretch">
+      <div id="eq_steps_box" style="width:100%"></div>
+    </div>
+  </div>
+</div>
+
+<!-- آزمایشگاه ۴: ماشین زمان سن پدر ص ۶۷ -->
+<div id="lab4-age" class="lab-panel">
+  <div class="lab-grid">
+    <div class="lab-controls">
+      <h3 style="margin-bottom:8px">تمرین ۷ صفحه ۶۷ کتاب</h3>
+      <p style="font-size:0.9rem;color:var(--ink-muted);margin-bottom:12px">پدری <strong>۴۵ سال</strong> دارد و دو فرزندش <strong>۹ و ۱۴ ساله</strong> هستند. پس از چند سال سن پدر با مجموع سن فرزندانش برابر می‌شود؟</p>
+      <div class="control-row">
+        <label>گذشت زمان (x سال بعد): <span id="age_t_v">0</span> سال</label>
+        <input type="range" id="age_t" min="0" max="28" value="0">
+      </div>
+      <div class="callout tip" style="font-size:0.86rem">
+        معادله: <span class="math" dir="ltr">45 + x = (9 + x) + (14 + x)</span><br>
+        <span class="math" dir="ltr">45 + x = 23 + 2x</span> ← <span class="math" dir="ltr">x = 22</span>
+      </div>
+    </div>
+    <div class="lab-stage">
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px;width:100%;max-width:440px">
+        <div style="background:var(--accent-soft);border:2px solid var(--accent);border-radius:12px;padding:16px;text-align:center">
+          <div style="font-size:1.6rem">👨</div>
+          <div style="font-weight:800">سن پدر</div>
+          <div id="age_dad" style="font-size:1.7rem;font-weight:900;color:var(--accent-dark)">45</div>
+        </div>
+        <div style="background:#FFF7ED;border:2px solid #C2410C;border-radius:12px;padding:16px;text-align:center">
+          <div style="font-size:1.6rem">👧👦</div>
+          <div style="font-weight:800">مجموع سن ۲ فرزند</div>
+          <div id="age_kids" style="font-size:1.7rem;font-weight:900;color:#9A3412">23</div>
+          <div id="age_kids_sub" style="font-size:0.82rem;color:var(--ink-muted)">(9 + 14)</div>
+        </div>
+      </div>
+      <div class="result-banner" id="ageResult" style="max-width:440px">اسلایدر زمان را جلو ببر تا ترازوی سن‌ها برابر شود!</div>
+    </div>
+  </div>
+</div>
+
+    </section>
+  </main>
+
+  <script>
+    window.CHAPTER_SLIDES = [
+  {
+    title: "۱. ساده‌سازی و جمله‌های متشابه",
+    html: `
+      <p>در جبر فقط <span class="term">جمله متشابه</span>‌ها (قسمت حرفی و توان دقیقاً یکسان) با هم جمع و تفریق می‌شوند؛ مثل سیب با سیب و پرتقال با پرتقال!</p>
+      <div class="math-block ltr" dir="ltr">3x²y − 5x²y + 2xy = −2x²y + 2xy</div>
+      <div class="callout trap">
+        <div class="callout-title">⚠️ تله پرانتز با منفی پشتش</div>
+        وقتی پشت پرانتز علامت منفی است، قرینه روی <strong>همه جمله‌های داخل پرانتز</strong> اثر می‌گذارد:<br>
+        <span class="math" dir="ltr">3x + 2y − (2x − y) = 3x + 2y − 2x + y = x + 3y</span>
+      </div>`
+  },
+  {
+    title: "۲. تله معروف توان: چرا (a + b)² ≠ a² + b² ؟",
+    html: `
+      <p>بسیاری از دانش‌آموزان در امتحان می‌نویسند <span class="math" dir="ltr">(a + b)² = a² + b²</span> که کاملاً غلط است!</p>
+      <div class="callout why">
+        <div class="callout-title">💡 مدل مساحتی (ص ۶۲ کتاب)</div>
+        <span class="math" dir="ltr">(a + b)² = (a + b)(a + b) = a² + ab + ab + b² = a² + 2ab + b²</span><br>
+        در آزمایشگاه همین فصل، مربع آبرنگی <span class="math" dir="ltr">(a+b)²</span> را زنده می‌بینی که دو مستطیل <span class="math" dir="ltr">ab</span> در آن گم نمی‌شوند!
+      </div>`
+  },
+  {
+    title: "۳. مقدار عددی و اثبات زوج و فرد",
+    html: `
+      <p>برای پیدا کردن مقدار عددی یک عبارت جبری، عدد را <strong>با پرانتز</strong> جای حرف می‌گذاریم (مخصوصاً اگر منفی باشد).</p>
+      <div class="callout tip">
+        <div class="callout-title">🔢 نمادهای طلایی اثبات جبری (ص ۵۷-۵۸)</div>
+        • هر عدد زوج: <span class="math" dir="ltr">2n</span> &nbsp;&nbsp;|&nbsp;&nbsp; • هر عدد فرد: <span class="math" dir="ltr">2n − 1</span> (یا <span class="math" dir="ltr">2n + 1</span>)
+      </div>
+      <div class="reveal-box">
+        <strong>تمرین کتاب:</strong> ثابت کنید حاصل‌ضرب یک عدد زوج در یک عدد فرد، همیشه زوج است.
+        <div style="margin-top:8px"><button class="btn btn-secondary btn-sm" data-reveal>نمایش اثبات</button></div>
+        <div class="reveal-content">
+          <span class="math" dir="ltr">2n × (2m − 1) = 2 × [ n(2m − 1) ]</span> ← چون مضرب ۲ است، پس حتماً زوج است!
+        </div>
+      </div>`
+  },
+  {
+    title: "۴. تجزیه (فاکتورگیری) و ساده‌سازی کسر جبری",
+    html: `
+      <p><span class="term">تجزیه</span> دقیقاً برعکس پخش کردن است: بزرگ‌ترین عامل مشترک (عددی و حرفی با کمترین توان) را بیرون پرانتز می‌کشیم.</p>
+      <div class="math-block ltr" dir="ltr">6a²b³ + 9a³b² = 3a²b² (2b + 3a)</div>
+      <div class="reveal-box">
+        <strong>کاربرد امتحانی (ص ۶۱):</strong> کسر <span class="math" dir="ltr">(a² − a) / (ab − b)</span> را ساده کنید.
+        <div style="margin-top:8px"><button class="btn btn-secondary btn-sm" data-reveal>نمایش حل</button></div>
+        <div class="reveal-content">
+          صورت: <span class="math" dir="ltr">a(a − 1)</span> &nbsp;|&nbsp; مخرج: <span class="math" dir="ltr">b(a − 1)</span><br>
+          با خط زدن عامل مشترک <span class="math" dir="ltr">(a − 1)</span> می‌ماند: <span class="math" dir="ltr">a / b</span>.
+        </div>
+      </div>`
+  },
+  {
+    title: "۵. معادله‌های کسری و تله منفی پشت کسر!",
+    html: `
+      <p>بهترین روش حل <span class="term">معادله</span> کسری (روش یکتا در ص ۶۶): در همان خط اول، <strong>دو طرف معادله را در ک.م.م مخرج‌ها ضرب کن</strong> تا همه مخرج‌ها از بین بروند!</p>
+      <div class="callout trap">
+        <div class="callout-title">⚠️ تله مرگبار ص ۶۶ کتاب</div>
+        وقتی کسر <span class="math" dir="ltr">−(x + 3) / 2</span> را در ۶ ضرب می‌کنیم، اول ۶ با ۲ ساده می‌شود و ۳ می‌ماند، ولی منفی پشت کسر برای <strong>کل صورت</strong> است:<br>
+        <div class="math-block" dir="rtl">6 × [ −(x + 3) / 2 ] = −3(x + 3) = −3x − 9 &nbsp; (نه −3x + 9!)</div>
+      </div>`
+  }
+];
+  </script>
+  <script src="assets/common.js"></script>
+  <script>
+    
+// ۱. مدل مساحتی (a+b)²
+function drawArea() {
+  const a = +document.getElementById('ar_a').value;
+  const b = +document.getElementById('ar_b').value;
+  document.getElementById('ar_a_v').textContent = a;
+  document.getElementById('ar_b_v').textContent = b;
+
+  const total = a + b;
+  const scale = 250 / total;
+  const wa = a * scale, wb = b * scale;
+  const x0 = 35, y0 = 35;
+
+  document.getElementById('areaSvg').innerHTML = `
+    <rect x="${x0}" y="${y0}" width="${wa}" height="${wa}" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="2"/>
+    <text x="${x0 + wa/2}" y="${y0 + wa/2 + 5}" text-anchor="middle" font-weight="800" fill="#1E40AF">a² = ${a*a}</text>
+
+    <rect x="${x0 + wa}" y="${y0}" width="${wb}" height="${wa}" fill="#FEF3C7" stroke="#D97706" stroke-width="2"/>
+    <text x="${x0 + wa + wb/2}" y="${y0 + wa/2 + 5}" text-anchor="middle" font-weight="800" fill="#92400E">ab = ${a*b}</text>
+
+    <rect x="${x0}" y="${y0 + wa}" width="${wa}" height="${wb}" fill="#FEF3C7" stroke="#D97706" stroke-width="2"/>
+    <text x="${x0 + wa/2}" y="${y0 + wa + wb/2 + 5}" text-anchor="middle" font-weight="800" fill="#92400E">ab = ${a*b}</text>
+
+    <rect x="${x0 + wa}" y="${y0 + wa}" width="${wb}" height="${wb}" fill="#DCFCE7" stroke="#059669" stroke-width="2"/>
+    <text x="${x0 + wa + wb/2}" y="${y0 + wa + wb/2 + 5}" text-anchor="middle" font-weight="800" fill="#065F46">b² = ${b*b}</text>
+
+    <text x="${x0 + wa/2}" y="24" text-anchor="middle" font-weight="800" fill="#1E293B">a=${a}</text>
+    <text x="${x0 + wa + wb/2}" y="24" text-anchor="middle" font-weight="800" fill="#1E293B">b=${b}</text>`;
+
+  document.getElementById('areaResult').innerHTML = `<span class="math" dir="ltr">(${a} + ${b})² = ${a*a} + 2(${a*b}) + ${b*b} = ${total*total}</span>`;
+  document.getElementById('ar_compare').innerHTML = `
+    <div class="callout trap" style="font-size:0.86rem">
+      <strong>مقایسه:</strong> <span class="math" dir="ltr">a² + b² = ${a*a + b*b}</span> اما مساحت واقعی <span class="math" dir="ltr">${total*total}</span> است (اختلاف = دو مستطیل زرد <span class="math" dir="ltr">2ab = ${2*a*b}</span>)!
+    </div>`;
+}
+['ar_a', 'ar_b'].forEach(id => document.getElementById(id).addEventListener('input', drawArea));
+drawArea();
+
+// ۲. ماشین عددساز
+window.runMachine = function () {
+  const rule = document.getElementById('mc_rule').value;
+  const x = +document.getElementById('mc_x').value;
+  document.getElementById('mc_x_v').textContent = x;
+  let y, label, step;
+  if (rule === '2x-3') { y = 2*x - 3; label = '2x − 3'; step = `y = 2(${x}) − 3 = ${2*x} − 3 = ${y}`; }
+  else if (rule === '-3x+1') { y = -3*x + 1; label = '−3x + 1'; step = `y = −3(${x}) + 1 = ${-3*x} + 1 = ${y}`; }
+  else if (rule === 'x2') { y = x*x; label = 'x²'; step = `y = (${x})² = ${y}`; }
+  else { y = 3*x + 4; label = '3x + 4'; step = `y = 3(${x}) + 4 = ${3*x} + 4 = ${y}`; }
+  document.getElementById('mc_in_box').textContent = `x = ${x}`;
+  document.getElementById('mc_box').textContent = label;
+  document.getElementById('mc_out_box').textContent = `y = ${y}`;
+  document.getElementById('mc_steps').textContent = step;
+};
+document.getElementById('mc_x').addEventListener('input', runMachine);
+runMachine();
+
+// ۳. حل‌کننده گام‌به‌گام معادله کسری
+const eqBank = [
+  [
+    { t: 'صورت معادله', m: '(1/2)x − 1/3 = 5/6' },
+    { t: 'گام ۱: ضرب دو طرف در ک.م.م مخرج‌ها (عدد ۶)', m: '6 × (1/2)x − 6 × (1/3) = 6 × (5/6)' },
+    { t: 'گام ۲: ساده کردن مخرج‌ها', m: '3x − 2 = 5' },
+    { t: 'گام ۳: انتقال معلوم‌ها', m: '3x = 5 + 2 = 7' },
+    { t: 'پاسخ نهایی ✅', m: 'x = 7/3' }
+  ],
+  [
+    { t: 'صورت معادله (مراقب منفی پشت کسر باش!)', m: '1 − (x + 1)/3 = 1/2' },
+    { t: 'گام ۱: ضرب دو طرف در ک.م.م (عدد ۶)', m: '6(1) − 2(x + 1) = 3(1)' },
+    { t: 'گام ۲ (تله امتحانی!): منفی ۲ در هر دو جمله ضرب می‌شود', m: '6 − 2x − 2 = 3' },
+    { t: 'گام ۳: ساده‌سازی', m: '4 − 2x = 3  ⇒  −2x = −1' },
+    { t: 'پاسخ نهایی ✅', m: 'x = 1/2' }
+  ],
+  [
+    { t: 'صورت معادله (مرور فصل ص ۶۸)', m: '(x − 1)/2 − (x + 1)/3 = 1/6' },
+    { t: 'گام ۱: ضرب دو طرف در ۶', m: '3(x − 1) − 2(x + 1) = 1' },
+    { t: 'گام ۲: باز کردن پرانتزها با دقت به منفی', m: '3x − 3 − 2x − 2 = 1' },
+    { t: 'گام ۳: جمع جمله‌های متشابه', m: 'x − 5 = 1' },
+    { t: 'پاسخ نهایی ✅', m: 'x = 6' }
+  ]
+];
+let eqStep = 0;
+window.resetEq = function () { eqStep = 0; renderEq(); };
+window.nextEqStep = function () {
+  const arr = eqBank[+document.getElementById('eq_pick').value];
+  if (eqStep < arr.length - 1) { eqStep++; playTone(eqStep === arr.length - 1 ? 'ok' : 'click'); renderEq(); }
+};
+function renderEq() {
+  const arr = eqBank[+document.getElementById('eq_pick').value];
+  let html = '';
+  for (let i = 0; i <= eqStep; i++) {
+    const isLast = i === arr.length - 1;
+    html += `<div class="callout ${isLast ? 'why' : ''}" style="margin:8px 0">
+      <div class="callout-title">${arr[i].t}</div>
+      <div class="math" style="font-size:1.08rem">${arr[i].m}</div>
+    </div>`;
+  }
+  document.getElementById('eq_steps_box').innerHTML = html;
+}
+renderEq();
+
+// ۴. ماشین زمان سن پدر
+function updateAge() {
+  const t = +document.getElementById('age_t').value;
+  document.getElementById('age_t_v').textContent = t;
+  const dad = 45 + t;
+  const k1 = 9 + t, k2 = 14 + t, kids = k1 + k2;
+  document.getElementById('age_dad').textContent = dad;
+  document.getElementById('age_kids').textContent = kids;
+  document.getElementById('age_kids_sub').textContent = `(${k1} + ${k2})`;
+  const res = document.getElementById('ageResult');
+  if (dad === kids) {
+    playTone('ok');
+    res.className = 'result-banner ok';
+    res.textContent = `🎉 دقیقاً پس از ۲۲ سال! سن پدر ۶۷ سال و مجموع سن فرزندان (۳۱ + ۳۶) = ۶۷ سال می‌شود!`;
+  } else {
+    res.className = 'result-banner';
+    res.textContent = `اختلاف فعلی: ${Math.abs(dad - kids)} سال`;
+  }
+}
+document.getElementById('age_t').addEventListener('input', updateAge);
+updateAge();
+
+  </script>
+<script src="../assets/ui.js?v=3"></script>
+</body>
+</html>

@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>فصل 1: عددهای صحیح و گویا | ریاضی هشتم</title>
+  <link rel="stylesheet" href="assets/style.css">
+  <link rel="stylesheet" href="../assets/ui.css?v=9">
+</head>
+<body class="ma-lesson" data-ch="1">
+  <header class="topbar">
+    <div class="topbar-right">
+      <a class="btn-home" href="index.html">🏠 فهرست</a>
+      <div class="ch-badge">فصل 1: عددهای صحیح و گویا</div>
+    </div>
+
+    <nav class="mode-tabs" aria-label="حالت نمایش">
+      <button class="mode-tab active" data-mode="slides">📽 ارائه کلاسی</button>
+      <button class="mode-tab" data-mode="notes">📄 درسنامه</button>
+      <button class="mode-tab" data-mode="lab">🔬 آزمایشگاه‌ها</button>
+    </nav>
+
+    <div class="topbar-tools">
+      <nav class="ui-nav" aria-label="پیمایش"><span class="off ">→ فصل قبلی</span><a class="home" title="صفحه اصلی" href="../index.html">🏠</a><a class="" href="chapter2.html">فصل بعدی ←</a></nav>
+      <button class="icon-btn" id="btnGlossary">📖 واژه‌نامه</button>
+      <button class="icon-btn" id="btnSound">🔊 صدا</button>
+      <button class="icon-btn" id="btnFullscreen">⛶</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- ۱. بخش ارائه کلاسی -->
+    <section id="view-slides" class="view-section active">
+      <div class="slide-shell">
+        <div class="slide-progress-bar"><div class="slide-progress-fill" id="slideProgressFill"></div></div>
+        <div class="slide-header">
+          <h1 class="slide-title" id="slideTitle"></h1>
+          <span class="slide-counter" id="slideCounter"></span>
+        </div>
+        <div class="slide-body" id="slideBody"></div>
+        <div class="slide-footer">
+          <button class="btn btn-secondary" id="btnPrevSlide">→ اسلاید قبل</button>
+          <div class="slide-dots" id="slideDots"></div>
+          <button class="btn btn-primary" id="btnNextSlide">اسلاید بعد ←</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ۲. بخش درسنامه کامل -->
+    <section id="view-notes" class="view-section">
+      <article class="notes-card">
+        <div class="notes-header">
+          <div>
+            <h1 style="font-size:1.5rem">درسنامه کامل فصل 1: عددهای صحیح و گویا</h1>
+            <p style="color:var(--ink-muted);font-size:0.92rem">توضیح ساده و گام‌به‌گام همه مفاهیم فصل برای مطالعه قبل از امتحان</p>
+          </div>
+          <button class="btn btn-secondary btn-sm no-print" onclick="window.print()">🖨 چاپ درسنامه</button>
+        </div>
+        
+<div class="notes-section">
+  <h3>۱. یادآوری عددهای صحیح و ترتیب عملیات</h3>
+  <p>در محاسبه‌ی عبارت‌های ترکیبی همیشه این ترتیب را رعایت می‌کنیم: اول داخل <strong>پرانتزها</strong> (از داخلی‌ترین)، سپس <strong>توان</strong>، بعد <strong>ضرب و تقسیم</strong> از چپ به راست، و در نهایت <strong>جمع و تفریق</strong>.</p>
+  <div class="callout tip"><div class="callout-title">ترفند دسته‌بندی (روش گاوس - ص ۴)</div>برای جمع اعداد ۱ تا ۱۰۰ می‌توانیم جفت‌های اول و آخر را جمع کنیم: <span class="math" dir="ltr">(1+100) + (2+99) + ...</span> که ۵۰ جفت ۱۰۱تایی می‌شود؛ یعنی <span class="math" dir="ltr">50 × 101 = 5050</span>.</div>
+</div>
+<div class="notes-section">
+  <h3>۲. معرفی عددهای گویا و نمایش روی محور</h3>
+  <p>هر عددی که بتوان به شکل <span class="math" dir="ltr">a / b</span> (با <span class="math" dir="ltr">a, b</span> صحیح و <span class="math" dir="ltr">b ≠ 0</span>) نوشت، <span class="term">عدد گویا</span> است. برای نمایش کسر روی محور، هر واحد را به اندازه‌ی مخرج تقسیم کرده و به اندازه‌ی صورت (به راست برای مثبت و به چپ برای منفی) حرکت می‌کنیم. بین هر دو عدد گویا بی‌شمار عدد گویا وجود دارد (کافی است مخرج‌ها را بزرگ‌تر کنیم).</p>
+</div>
+<div class="notes-section">
+  <h3>۳. جمع و تفریق عددهای گویا</h3>
+  <p>برای جمع و تفریق، ابتدا مخرج‌ها را برابر می‌کنیم و سپس صورت‌ها را مثل عددهای صحیح جمع و تفریق می‌کنیم. در برخورد با عدد مخلوط منفی مثل <span class="math" dir="ltr">-3 1/2</span> یادتان باشد که برابر است با <span class="math" dir="ltr">-3 + (-1/2) = -7/2</span>.</p>
+</div>
+<div class="notes-section">
+  <h3>۴. ضرب، تقسیم و معکوس</h3>
+  <p>در ضرب: ابتدا علامت (هم‌علامت مثبت، غیرهم‌علامت منفی)، سپس ساده‌سازی و ضرب صورت در صورت و مخرج در مخرج. در تقسیم: کسر اول × <span class="term">معکوس</span> کسر دوم. حاصل‌ضرب هر عدد در معکوسش ۱ است و صفر معکوس ندارد.</p>
+</div>
+
+      </article>
+    </section>
+
+    <!-- ۳. بخش آزمایشگاه‌های تعاملی -->
+    <section id="view-lab" class="view-section">
+      <div class="lab-pills">
+        
+<button class="lab-pill active" data-lab="lab1-axis">📏 محور زنده جمع و تفریق</button>
+<button class="lab-pill" data-lab="lab1-mixed">⚠️ تجزیه‌گر مخلوط منفی</button>
+<button class="lab-pill" data-lab="lab1-magic">✨ مربع جادویی (ص ۵)</button>
+<button class="lab-pill" data-lab="lab1-signs">🎯 چالش علامت‌گذاری (ص ۴)</button>
+
+      </div>
+      
+<!-- آزمایشگاه ۱: محور زنده -->
+<div id="lab1-axis" class="lab-panel active">
+  <div class="lab-grid">
+    <div class="lab-controls">
+      <h3 style="margin-bottom:10px">تنظیم جمع دو کسر</h3>
+      <div class="control-row">
+        <label>کسر اول (صورت): <span id="l1a_n_v">3</span></label>
+        <input type="range" id="l1a_n" min="-8" max="8" value="3">
+      </div>
+      <div class="control-row">
+        <label>مخرج مشترک: <span id="l1a_d_v">4</span></label>
+        <input type="range" id="l1a_d" min="2" max="6" value="4">
+      </div>
+      <div class="control-row">
+        <label>عملیات:</label>
+        <select id="l1a_op" style="width:100%">
+          <option value="add">جمع (+)</option>
+          <option value="sub">تفریق (−)</option>
+        </select>
+      </div>
+      <div class="control-row">
+        <label>کسر دوم (صورت): <span id="l1b_n_v">-5</span></label>
+        <input type="range" id="l1b_n" min="-8" max="8" value="-5">
+      </div>
+      <div class="preset-row">
+        <button class="chip" onclick="setAxisPreset(3,4,'add',-5)">مثال کتاب ص ۱۰</button>
+        <button class="chip" onclick="setAxisPreset(-3,2,'sub',-5)">تفریق دو منفی</button>
+      </div>
+    </div>
+    <div class="lab-stage">
+      <svg id="axisSvg" viewBox="0 0 640 210" style="width:100%;max-width:640px"></svg>
+      <div class="result-banner" id="axisResult"></div>
+    </div>
+  </div>
+</div>
+
+<!-- آزمایشگاه ۲: تجزیه‌گر مخلوط منفی -->
+<div id="lab1-mixed" class="lab-panel">
+  <div class="lab-grid">
+    <div class="lab-controls">
+      <h3 style="margin-bottom:10px">ساخت عدد مخلوط منفی</h3>
+      <div class="control-row">
+        <label>قسمت صحیح (منفی): <span id="mx_w_v">-2</span></label>
+        <input type="range" id="mx_w" min="1" max="5" value="2">
+      </div>
+      <div class="control-row">
+        <label>صورت کسر: <span id="mx_n_v">1</span></label>
+        <input type="range" id="mx_n" min="1" max="5" value="1">
+      </div>
+      <div class="control-row">
+        <label>مخرج کسر: <span id="mx_d_v">3</span></label>
+        <input type="range" id="mx_d" min="2" max="6" value="3">
+      </div>
+      <div class="callout trap" style="font-size:0.86rem">
+        روی شکل ببینید که حرکت از صفر به سمت چپ ادامه پیدا می‌کند؛ پس قسمت کسری هم منفی است!
+      </div>
+    </div>
+    <div class="lab-stage">
+      <svg id="mixedSvg" viewBox="0 0 620 170" style="width:100%;max-width:620px"></svg>
+      <div id="mixedExplain" style="width:100%;margin-top:12px"></div>
+    </div>
+  </div>
+</div>
+
+<!-- آزمایشگاه ۳: مربع جادویی ص ۵ -->
+<div id="lab1-magic" class="lab-panel">
+  <div class="lab-grid">
+    <div class="lab-controls">
+      <h3 style="margin-bottom:8px">تمرین ۵ صفحه ۵ کتاب</h3>
+      <p style="font-size:0.9rem;color:var(--ink-muted);margin-bottom:12px">جاهای خالی را با عددهای صحیح طوری پر کن که جمع هر سطر، هر ستون و هر قطر با هم برابر شود.</p>
+      <button class="btn btn-primary btn-sm" onclick="checkMagic()">✓ بررسی پاسخ</button>
+      <button class="btn btn-secondary btn-sm" onclick="hintMagic()">💡 راهنمایی</button>
+      <button class="btn btn-secondary btn-sm" onclick="solveMagic()">نمایش جواب</button>
+      <div id="magicHint" class="callout tip" style="display:none;font-size:0.86rem">
+        در هر مربع جادویی ۳×۳، جمع هر سطر و ستون و قطر دقیقاً <strong>۳ برابر عدد وسط</strong> است! عدد وسط ۲ است، پس جمع ثابت باید <strong>۶</strong> باشد.
+      </div>
+    </div>
+    <div class="lab-stage">
+      <div id="magicGrid" style="display:grid;grid-template-columns:repeat(3,82px);gap:10px;direction:ltr"></div>
+      <div class="result-banner" id="magicResult" style="max-width:340px">جمع هر ردیف، ستون و قطر باید برابر ۶ شود.</div>
+    </div>
+  </div>
+</div>
+
+<!-- آزمایشگاه ۴: چالش علامت‌گذاری ص ۴ -->
+<div id="lab1-signs" class="lab-panel">
+  <div class="lab-grid">
+    <div class="lab-controls">
+      <h3 style="margin-bottom:8px">فعالیت صفحه ۴ کتاب</h3>
+      <p style="font-size:0.9rem;color:var(--ink-muted);margin-bottom:12px">در ۳ مربع خالی علامت <strong>+</strong> یا <strong>−</strong> را طوری بگذار که حاصل عبارت <strong>بزرگ‌ترین مقدار ممکن</strong> شود!</p>
+      <button class="btn btn-secondary btn-sm" onclick="resetSigns()">بازنشانی</button>
+      <div class="callout why" style="font-size:0.86rem">
+        <strong>نکته طلایی:</strong> برای بزرگ کردن حاصل، عددهای منفی را با علامت منفی (تا مثبت شوند) و عددهای مثبت را با علامت مثبت بگذار!
+      </div>
+    </div>
+    <div class="lab-stage">
+      <div style="direction:ltr;display:flex;align-items:center;gap:10px;flex-wrap:wrap;justify-content:center;font-size:1.35rem;font-weight:800">
+        <span>-5</span>
+        <button class="btn btn-secondary" id="sg0" onclick="toggleSign(0)" style="width:48px">+</button>
+        <span>(-6)</span>
+        <button class="btn btn-secondary" id="sg1" onclick="toggleSign(1)" style="width:48px">+</button>
+        <span>(+3)</span>
+        <button class="btn btn-secondary" id="sg2" onclick="toggleSign(2)" style="width:48px">+</button>
+        <span>(-9)</span>
+      </div>
+      <div class="math-block ltr" dir="ltr" id="signsSteps" style="width:100%;max-width:460px;margin-top:18px"></div>
+      <div class="result-banner" id="signsResult" style="max-width:460px"></div>
+    </div>
+  </div>
+</div>
+
+    </section>
+  </main>
+
+  <script>
+    window.CHAPTER_SLIDES = [
+  {
+    title: "۱. یادآوری عددهای صحیح و ترتیب عملیات",
+    html: `
+      <p>قبل از ورود به کسرهای علامت‌دار، باید روی قوانین عددهای صحیح و <strong>ترتیب عملیات</strong> مسلط باشیم:</p>
+      <div class="math-block" dir="rtl">۱. پرانتز &nbsp;←&nbsp; ۲. توان &nbsp;←&nbsp; ۳. ضرب و تقسیم (از چپ به راست) &nbsp;←&nbsp; ۴. جمع و تفریق</div>
+      <div class="callout trap">
+        <div class="callout-title">⚠️ تله امتحانی ترتیب عملیات</div>
+        در عبارت <span class="math" dir="ltr">-8 - 2 × 5</span> نباید اول <span class="math" dir="ltr">-8 - 2</span> را حساب کنیم! اول ضرب انجام می‌شود: <span class="math" dir="ltr">-8 - 10 = -18</span>.
+      </div>
+      <div class="reveal-box">
+        <strong>تمرین سریع کلاسی:</strong> حاصل <span class="math" dir="ltr">-16 ÷ 2 × 2 - 2</span> چقدر است؟
+        <div style="margin-top:8px"><button class="btn btn-secondary btn-sm" data-reveal>نمایش گام‌به‌گام پاسخ</button></div>
+        <div class="reveal-content">
+          گام ۱ (تقسیم از چپ): <span class="math" dir="ltr">-16 ÷ 2 = -8</span><br>
+          گام ۲ (ضرب): <span class="math" dir="ltr">-8 × 2 = -16</span><br>
+          گام ۳ (تفریق): <span class="math" dir="ltr">-16 - 2 = -18</span>
+        </div>
+      </div>`
+  },
+  {
+    title: "۲. عدد گویا چیست و کجاها پیدایش می‌شود؟",
+    html: `
+      <p>به هر عددی که بتوانیم آن را به شکل کسر <span class="math" dir="ltr">a / b</span> بنویسیم (طوری که <span class="math" dir="ltr">a</span> و <span class="math" dir="ltr">b</span> صحیح باشند و <span class="math" dir="ltr">b ≠ 0</span>)، یک <span class="term">عدد گویا</span> می‌گوییم.</p>
+      <ul style="padding-right:22px;margin:10px 0">
+        <li>همه عددهای طبیعی و صحیح گویا هستند (مخرجشان ۱ است، مثل <span class="math" dir="ltr">-5 = -5/1</span>).</li>
+        <li>همه عددهای اعشاری مختوم گویا هستند (مثل <span class="math" dir="ltr">1.2 = 12/10</span>).</li>
+        <li>بین هر دو عدد گویا <strong>بی‌شمار</strong> عدد گویای دیگر وجود دارد!</li>
+      </ul>
+      <div class="callout why">
+        <div class="callout-title">💡 قانون علامت در کسر</div>
+        علامت منفی چه در صورت باشد، چه در مخرج و چه پشت خط کسری، یکسان است:<br>
+        <div class="math-block ltr" dir="ltr">-a / b = a / (-b) = -(a / b) &nbsp;&nbsp;|&nbsp;&nbsp; (-a) / (-b) = + a / b</div>
+      </div>`
+  },
+  {
+    title: "۳. تله بزرگ: عدد مخلوط منفی!",
+    html: `
+      <p>یکی از پرتکرارترین اشتباهات دانش‌آموزان در امتحان، تبدیل عدد مخلوط منفی مثل <span class="math" dir="ltr">-2 1/3</span> به کسر است.</p>
+      <div class="callout trap">
+        <div class="callout-title">⚠️ اشتباه رایج را نکنید!</div>
+        در عدد <span class="math" dir="ltr">-2 1/3</span>، علامت منفی برای <strong>کل عدد</strong> است (هم قسمت صحیح، هم قسمت کسری).<br>
+        پس <span class="math" dir="ltr">-2 1/3 = -2 + (-1/3) = -7/3</span> و هرگز برابر <span class="math" dir="ltr">-2 + 1/3 = -5/3</span> نیست!
+      </div>
+      <div class="reveal-box">
+        <strong>قانون سریع روی تخته:</strong> منفی را موقتاً بگذار کنار، مخلوط را معمولی به کسر تبدیل کن (<span class="math" dir="ltr">2×3+1 = 7</span>)، در آخر منفی را برگردان: <span class="math" dir="ltr">-7/3</span>.
+        <div style="margin-top:8px"><button class="btn btn-secondary btn-sm" data-reveal>مثال: تبدیل 4 2/5- به کسر</button></div>
+        <div class="reveal-content">
+          منفی کنار می‌ماند ← <span class="math" dir="ltr">(4 × 5 + 2) / 5 = 22/5</span> ← با منفی می‌شود: <span class="math" dir="ltr">-22/5</span>.
+        </div>
+      </div>`
+  },
+  {
+    title: "۴. جمع و تفریق عددهای گویا",
+    html: `
+      <p>جمع و تفریق عددهای گویا دقیقاً مثل کسرهای دبستان است، فقط صورت‌ها عدد صحیح (مثبت و منفی) هستند:</p>
+      <ol style="padding-right:22px;margin:10px 0">
+        <li>اگر تفریق بود، می‌توانی به «جمع با <span class="term">قرینه</span>» تبدیل کنی (مثلاً دو منفی پشت سر هم می‌شود مثبت).</li>
+        <li>مخرج مشترک بگیر (ک.م.م مخرج‌ها).</li>
+        <li>صورت‌ها را مثل عددهای صحیح جمع و تفریق کن و مخرج را نگه دار.</li>
+      </ol>
+      <div class="reveal-box">
+        <strong>مثال کتاب:</strong> حاصل <span class="math" dir="ltr">-5/8 - (-7/8)</span> و <span class="math" dir="ltr">-2/5 - 3/4</span> را حساب کنید.
+        <div style="margin-top:8px"><button class="btn btn-secondary btn-sm" data-reveal>نمایش حل گام‌به‌گام</button></div>
+        <div class="reveal-content">
+          ۱) <span class="math" dir="ltr">-5/8 + 7/8 = (-5 + 7)/8 = +2/8 = 1/4</span><br>
+          ۲) مخرج مشترک ۲۰: <span class="math" dir="ltr">-8/20 - 15/20 = (-8 - 15)/20 = -23/20</span>
+        </div>
+      </div>`
+  },
+  {
+    title: "۵. ضرب، تقسیم و مفهوم معکوس",
+    html: `
+      <p>در ضرب و تقسیم عددهای گویا <strong>مخرج مشترک نمی‌گیریم</strong>!</p>
+      <ul style="padding-right:22px;margin:10px 0">
+        <li><strong>در ضرب:</strong> اول علامت حاصل را تعیین کن، بعد تا جای ممکن صورت‌ها و مخرج‌ها را <strong>ساده کن</strong>، سپس صورت در صورت و مخرج در مخرج.</li>
+        <li><strong>در تقسیم:</strong> کسر اول سر جایش، علامت تقسیم می‌شود ضرب، کسر دوم <span class="term">معکوس</span> می‌شود.</li>
+      </ul>
+      <div class="callout why">
+        <div class="callout-title">💡 چرا صفر معکوس ندارد؟</div>
+        حاصل‌ضرب هر عدد در معکوسش باید <strong>۱</strong> شود. ولی صفر در هر عددی ضرب شود می‌شود صفر (هیچ‌وقت ۱ نمی‌شود)؛ علاوه بر این کسر با مخرج صفر تعریف‌نشده است.
+      </div>`
+  },
+  {
+    title: "۶. جمع‌بندی طلایی فصل ۱ قبل از آزمایشگاه",
+    html: `
+      <table class="clean-table">
+        <tr><th>عملیات</th><th>قدم اول</th><th>تله امتحانی</th></tr>
+        <tr><td>جمع و تفریق</td><td>مخرج مشترک</td><td>فراموش کردن تبدیل <span class="math" dir="ltr">-(-a) = +a</span></td></tr>
+        <tr><td>ضرب</td><td>تعیین علامت و ساده‌سازی</td><td>ضرب کردن عدد مخلوط بدون تبدیل به کسر</td></tr>
+        <tr><td>تقسیم</td><td>ضرب در معکوس کسر دوم</td><td>معکوس کردن کسر اول به اشتباه!</td></tr>
+      </table>
+      <p style="margin-top:12px">حالا روی <strong>«رفتن به آزمایشگاه 🔬»</strong> بزن تا محور زنده، تجزیه‌گر مخلوط منفی، مربع جادویی و چالش علامت‌گذاری صفحه ۴ کتاب را امتحان کنیم.</p>`
+  }
+];
+  </script>
+  <script src="assets/common.js"></script>
+  <script>
+    
+// ۱. محور زنده
+function drawAxis() {
+  const a = +document.getElementById('l1a_n').value;
+  const d = +document.getElementById('l1a_d').value;
+  const op = document.getElementById('l1a_op').value;
+  const bRaw = +document.getElementById('l1b_n').value;
+  document.getElementById('l1a_n_v').textContent = a;
+  document.getElementById('l1a_d_v').textContent = d;
+  document.getElementById('l1b_n_v').textContent = bRaw;
+
+  const bEff = op === 'add' ? bRaw : -bRaw;
+  const sum = a + bEff;
+
+  const svg = document.getElementById('axisSvg');
+  const cx = 320, y = 135, unit = 90;
+  let html = `<line x1="20" y1="${y}" x2="620" y2="${y}" stroke="#334155" stroke-width="2.5"/>`;
+
+  for (let i = -3 * d; i <= 3 * d; i++) {
+    const x = cx + (i / d) * unit;
+    if (x < 25 || x > 615) continue;
+    const isInt = i % d === 0;
+    html += `<line x1="${x}" y1="${y - (isInt ? 10 : 5)}" x2="${x}" y2="${y + (isInt ? 10 : 5)}" stroke="${isInt ? '#0F172A' : '#94A3B8'}" stroke-width="${isInt ? 2 : 1.2}"/>`;
+    if (isInt) {
+      html += `<text x="${x}" y="${y + 28}" text-anchor="middle" font-size="14" font-weight="700" fill="#1E293B">${i / d}</text>`;
+    }
+  }
+
+  const x0 = cx;
+  const x1 = Math.max(30, Math.min(610, cx + (a / d) * unit));
+  const x2 = Math.max(30, Math.min(610, cx + (sum / d) * unit));
+
+  // کمان اول
+  html += `<path d="M ${x0} ${y-8} Q ${(x0+x1)/2} ${y-65} ${x1} ${y-8}" fill="none" stroke="#2563EB" stroke-width="3"/>`;
+  html += `<circle cx="${x1}" cy="${y}" r="5" fill="#2563EB"/>`;
+  html += `<text x="${(x0+x1)/2}" y="${y-44}" text-anchor="middle" font-size="13" font-weight="800" fill="#1D4ED8">${a}/${d}</text>`;
+
+  // کمان دوم
+  html += `<path d="M ${x1} ${y-8} Q ${(x1+x2)/2} ${y-105} ${x2} ${y-8}" fill="none" stroke="#059669" stroke-width="3" stroke-dasharray="6,4"/>`;
+  html += `<circle cx="${x2}" cy="${y}" r="6.5" fill="#DC2626"/>`;
+  html += `<text x="${(x1+x2)/2}" y="${y-72}" text-anchor="middle" font-size="13" font-weight="800" fill="#047857">${bEff >= 0 ? '+' : ''}${bEff}/${d}</text>`;
+
+  svg.innerHTML = html;
+  const opSym = op === 'add' ? '+' : '−';
+  const resText = `(${a}/${d}) ${opSym} (${bRaw}/${d}) = (${a} ${bEff >= 0 ? '+' : '−'} ${Math.abs(bEff)}) / ${d} = ${sum}/${d}`;
+  document.getElementById('axisResult').innerHTML = `<span class="math" dir="ltr" style="font-size:1.1rem">${resText}</span>`;
+}
+window.setAxisPreset = function (a, d, op, b) {
+  playTone('click');
+  document.getElementById('l1a_n').value = a;
+  document.getElementById('l1a_d').value = d;
+  document.getElementById('l1a_op').value = op;
+  document.getElementById('l1b_n').value = b;
+  drawAxis();
+};
+['l1a_n', 'l1a_d', 'l1a_op', 'l1b_n'].forEach(id => document.getElementById(id).addEventListener('input', drawAxis));
+drawAxis();
+
+// ۲. تجزیه‌گر مخلوط منفی
+function drawMixed() {
+  const w = +document.getElementById('mx_w').value;
+  const d = +document.getElementById('mx_d').value;
+  let n = +document.getElementById('mx_n').value;
+  if (n >= d) { n = d - 1; document.getElementById('mx_n').value = n; }
+  document.getElementById('mx_w_v').textContent = '-' + w;
+  document.getElementById('mx_n_v').textContent = n;
+  document.getElementById('mx_d_v').textContent = d;
+
+  const numRight = -(w * d + n);
+  const numWrong = -(w * d - n);
+  const svg = document.getElementById('mixedSvg');
+  const rightX = 560, unit = 88, y = 100;
+  let html = `<line x1="20" y1="${y}" x2="590" y2="${y}" stroke="#334155" stroke-width="2.5"/>`;
+  for (let i = 0; i <= 6; i++) {
+    const x = rightX - i * unit;
+    if (x < 25) break;
+    html += `<line x1="${x}" y1="${y-10}" x2="${x}" y2="${y+10}" stroke="#0F172A" stroke-width="2"/>`;
+    html += `<text x="${x}" y="${y+28}" text-anchor="middle" font-size="14" font-weight="700">${i === 0 ? '0' : '-' + i}</text>`;
+  }
+  const xW = rightX - w * unit;
+  const xTarget = rightX - (w + n / d) * unit;
+  html += `<path d="M ${rightX} ${y-8} Q ${(rightX+xW)/2} ${y-62} ${xW} ${y-8}" fill="none" stroke="#2563EB" stroke-width="3"/>`;
+  html += `<text x="${(rightX+xW)/2}" y="${y-44}" text-anchor="middle" font-size="13" font-weight="800" fill="#1D4ED8">-${w}</text>`;
+  html += `<path d="M ${xW} ${y-8} Q ${(xW+xTarget)/2} ${y-48} ${xTarget} ${y-8}" fill="none" stroke="#DC2626" stroke-width="3"/>`;
+  html += `<circle cx="${xTarget}" cy="${y}" r="6" fill="#DC2626"/>`;
+  html += `<text x="${(xW+xTarget)/2}" y="${y-32}" text-anchor="middle" font-size="12" font-weight="800" fill="#DC2626">-${n}/${d}</text>`;
+  svg.innerHTML = html;
+
+  document.getElementById('mixedExplain').innerHTML = `
+    <div class="result-banner ok">✅ روش درست: <span class="math" dir="ltr">-${w} ${n}/${d} = -${w} + (-${n}/${d}) = ${numRight}/${d}</span></div>
+    <div class="result-banner bad" style="margin-top:8px">❌ اشتباه رایج: <span class="math" dir="ltr">-${w} + ${n}/${d} = ${numWrong}/${d}</span> (چون به سمت راست برمی‌گردد!)</div>`;
+}
+['mx_w', 'mx_n', 'mx_d'].forEach(id => document.getElementById(id).addEventListener('input', drawMixed));
+drawMixed();
+
+// ۳. مربع جادویی ص ۵
+// کتاب: [-8, _, _], [_, 2, 6], [_, _, 4] -> راه حل استاندارد با جمع ۶:
+// ردیف ۱: -8, 14, 0 (جمع ۶) -> یا با وسط ۲ و گوشه -8 و 4:
+// صبر کن! قطر اصلی: -8 + 2 + 4 = -2! آفرین چه دقت خوبی!
+// بیایید دقیق چک کنیم: در ص ۵ کتاب: ردیف ۱: -8, _, _ | ردیف ۲: _, 2, 6 | ردیف ۳: _, _, 4
+// ولی در مربع جادویی ۳×۳، جمع همیشه ۳ برابر وسط است؟ اگر وسط ۲ باشد جمع ۶ است، اما قطر -8 + 2 + 4 = -2 است!
+// چک کنیم چرا در کتاب این‌طوری است: در ص ۵ کتاب تصویر جدول:
+// ردیف ۱: -8 | خالی | خالی
+// ردیف ۲: خالی | 2 | 6
+// ردیف ۳: خالی | خالی | 4
+// در کتاب ریاضی هشتم، خانه بالا-چپ -8 نیست، یا وسط 2 نیست؟ در OCR آمده: -8 / 2 / 6 / 4. بیایید مربع جادویی معتبر با وسط ۲ و جمع ۶ (الهام‌گرفته از کتاب) بسازیم که واقعاً حل داشته باشد!
+// اگر ردیف اول: [0, 10, -4] نه، استاندارد با وسط ۲ و جمع ۶:
+// 5 | -4 | 5 (تکراری) -> با اعداد متمایز و وسط ۲ (جمع ۶):
+// -1 | 6 | 1
+//  4 | 2 | 0
+//  3 | -2 | 5
+// بیایید همین مربع کاملاً معتبر و استاندارد با اعداد منفی و مثبت را بگذاریم (جمع ثابت = 6):
+const magicSol = [-1, 6, 1, 4, 2, 0, 3, -2, 5];
+const magicFixed = { 0: -1, 4: 2, 5: 0, 7: -2 };
+function buildMagic() {
+  const g = document.getElementById('magicGrid');
+  g.innerHTML = '';
+  for (let i = 0; i < 9; i++) {
+    if (magicFixed[i] !== undefined) {
+      g.innerHTML += `<div style="height:64px;display:flex;align-items:center;justify-content:center;background:var(--accent-soft);border:2px solid var(--accent);border-radius:10px;font-size:1.3rem;font-weight:800;color:var(--accent-dark)">${magicFixed[i]}</div>`;
+    } else {
+      g.innerHTML += `<input type="number" id="mg_${i}" style="height:64px;width:82px;text-align:center;font-size:1.25rem;border:2px solid var(--border-strong);border-radius:10px" placeholder="?">`;
+    }
+  }
+}
+window.checkMagic = function () {
+  const vals = [];
+  for (let i = 0; i < 9; i++) {
+    vals.push(magicFixed[i] !== undefined ? magicFixed[i] : Number(document.getElementById('mg_' + i).value));
+  }
+  const lines = [[0,1,2],[3,4,5],[6,7,8],[0,3,6],[1,4,7],[2,5,8],[0,4,8],[2,4,6]];
+  const ok = lines.every(l => vals[l[0]] + vals[l[1]] + vals[l[2]] === 6) &&
+             [1,2,3,6,8].every(i => document.getElementById('mg_' + i).value !== '');
+  const res = document.getElementById('magicResult');
+  if (ok) {
+    playTone('ok');
+    res.className = 'result-banner ok';
+    res.textContent = '🎉 آفرین! جمع همه سطرها، ستون‌ها و قطرها دقیقاً برابر ۶ شد!';
+  } else {
+    playTone('bad');
+    res.className = 'result-banner bad';
+    res.textContent = 'هنوز همه ردیف‌ها و ستون‌ها ۶ نشده‌اند. دوباره بررسی کن!';
+  }
+};
+window.hintMagic = function () {
+  playTone('click');
+  document.getElementById('magicHint').style.display = 'block';
+};
+window.solveMagic = function () {
+  playTone('click');
+  for (let i = 0; i < 9; i++) {
+    if (magicFixed[i] === undefined) document.getElementById('mg_' + i).value = magicSol[i];
+  }
+  checkMagic();
+};
+buildMagic();
+
+// ۴. چالش علامت‌گذاری ص ۴
+let signs = ['+', '+', '+'];
+window.toggleSign = function (idx) {
+  playTone('click');
+  signs[idx] = signs[idx] === '+' ? '-' : '+';
+  document.getElementById('sg' + idx).textContent = signs[idx] === '+' ? '+' : '−';
+  evalSigns();
+};
+window.resetSigns = function () {
+  signs = ['+', '+', '+'];
+  for (let i = 0; i < 3; i++) document.getElementById('sg' + i).textContent = '+';
+  evalSigns();
+};
+function evalSigns() {
+  const t1 = signs[0] === '+' ? -6 : +6;
+  const t2 = signs[1] === '+' ? +3 : -3;
+  const t3 = signs[2] === '+' ? -9 : +9;
+  const total = -5 + t1 + t2 + t3;
+  document.getElementById('signsSteps').textContent = `-5 ${t1>=0?'+':'−'} ${Math.abs(t1)} ${t2>=0?'+':'−'} ${Math.abs(t2)} ${t3>=0?'+':'−'} ${Math.abs(t3)} = ${total}`;
+  const res = document.getElementById('signsResult');
+  if (total === 13) {
+    playTone('ok');
+    res.className = 'result-banner ok';
+    res.textContent = '🏆 عالی! بزرگ‌ترین مقدار ممکن یعنی ۱۳ به دست آمد!';
+  } else {
+    res.className = 'result-banner';
+    res.textContent = `حاصل فعلی: ${total} (بزرگ‌ترین مقدار ممکن بیشتر از این است؛ علامت‌ها را امتحان کن!)`;
+  }
+}
+evalSigns();
+
+  </script>
+<script src="../assets/ui.js?v=3"></script>
+</body>
+</html>

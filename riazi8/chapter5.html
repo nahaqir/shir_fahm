@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>فصل 5: بردار و مختصات | ریاضی هشتم</title>
+  <link rel="stylesheet" href="assets/style.css">
+  <link rel="stylesheet" href="../assets/ui.css?v=9">
+</head>
+<body class="ma-lesson" data-ch="5">
+  <header class="topbar">
+    <div class="topbar-right">
+      <a class="btn-home" href="index.html">🏠 فهرست</a>
+      <div class="ch-badge">فصل 5: بردار و مختصات</div>
+    </div>
+
+    <nav class="mode-tabs" aria-label="حالت نمایش">
+      <button class="mode-tab active" data-mode="slides">📽 ارائه کلاسی</button>
+      <button class="mode-tab" data-mode="notes">📄 درسنامه</button>
+      <button class="mode-tab" data-mode="lab">🔬 آزمایشگاه‌ها</button>
+    </nav>
+
+    <div class="topbar-tools">
+      <nav class="ui-nav" aria-label="پیمایش"><a class="" href="chapter4.html">→ فصل قبلی</a><a class="home" title="صفحه اصلی" href="../index.html">🏠</a><a class="" href="chapter6.html">فصل بعدی ←</a></nav>
+      <button class="icon-btn" id="btnGlossary">📖 واژه‌نامه</button>
+      <button class="icon-btn" id="btnSound">🔊 صدا</button>
+      <button class="icon-btn" id="btnFullscreen">⛶</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="view-slides" class="view-section active">
+      <div class="slide-shell">
+        <div class="slide-progress-bar"><div class="slide-progress-fill" id="slideProgressFill"></div></div>
+        <div class="slide-header">
+          <h1 class="slide-title" id="slideTitle"></h1>
+          <span class="slide-counter" id="slideCounter"></span>
+        </div>
+        <div class="slide-body" id="slideBody"></div>
+        <div class="slide-footer">
+          <button class="btn btn-secondary" id="btnPrevSlide">→ اسلاید قبل</button>
+          <div class="slide-dots" id="slideDots"></div>
+          <button class="btn btn-primary" id="btnNextSlide">اسلاید بعد ←</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="view-notes" class="view-section">
+      <article class="notes-card">
+        <div class="notes-header">
+          <div>
+            <h1 style="font-size:1.5rem">درسنامه کامل فصل 5: بردار و مختصات</h1>
+            <p style="color:var(--ink-muted);font-size:0.92rem">توضیح ساده و گام‌به‌گام همه مفاهیم فصل برای مطالعه قبل از امتحان</p>
+          </div>
+          <button class="btn btn-secondary btn-sm no-print" onclick="window.print()">🖨 چاپ درسنامه</button>
+        </div>
+        
+<div class="notes-section">
+  <h3>۱. جمع و تفریق بردارها</h3>
+  <p>اگر ابتدای <span class="math" dir="ltr">b</span> روی انتهای <span class="math" dir="ltr">a</span> باشد، بردار حاصل‌جمع از ابتدای <span class="math" dir="ltr">a</span> به انتهای <span class="math" dir="ltr">b</span> رسم می‌شود. جمع دو بردار قرینه برابر بردار صفر <span class="math" dir="ltr">[0 , 0]</span> است. تفریق یعنی جمع با قرینه: <span class="math" dir="ltr">a − b = a + (−b)</span>.</p>
+</div>
+<div class="notes-section">
+  <h3>۲. ضرب عدد در بردار</h3>
+  <p>ضرب عدد <span class="math" dir="ltr">k</span> در بردار <span class="math" dir="ltr">[x , y]</span> می‌شود <span class="math" dir="ltr">[kx , ky]</span>. راستا تغییر نمی‌کند؛ فقط اگر <span class="math" dir="ltr">k</span> منفی باشد جهت برعکس می‌شود.</p>
+</div>
+<div class="notes-section">
+  <h3>۳. بردارهای واحد i و j و معادله برداری</h3>
+  <p><span class="math" dir="ltr">i = [1 , 0]</span> و <span class="math" dir="ltr">j = [0 , 1]</span>. هر بردار <span class="math" dir="ltr">[x , y]</span> برابر است با <span class="math" dir="ltr">xi + yj</span>. در معادله‌های برداری می‌توانید همه بردارها را به شکل مختصاتی یا همه را برحسب <span class="math" dir="ltr">i, j</span> بنویسید و مجهول را تنها کنید.</p>
+</div>
+
+      </article>
+    </section>
+
+    <section id="view-lab" class="view-section">
+      <div class="lab-pills">
+        
+<button class="lab-pill active" data-lab="lab5-vec">🧭 آزمایشگاه زنده بردارها</button>
+<button class="lab-pill" data-lab="lab5-ij">📍 بردارهای واحد i و j</button>
+<button class="lab-pill" data-lab="lab5-eq">⚖️ معادله برداری (سعید و حمید)</button>
+<button class="lab-pill" data-lab="lab5-robot">🤖 ربات و خودرو (ص ۸۱)</button>
+
+      </div>
+      
+<!-- آزمایشگاه ۱: جمع و ضرب بردارها -->
+<div id="lab5-vec" class="lab-panel active">
+  <div class="lab-grid">
+    <div class="lab-controls">
+      <h3 style="margin-bottom:8px">تنظیم بردارها (<span class="math" dir="ltr">c = k₁a + k₂b</span>)</h3>
+      <div class="control-row"><label>بردار a — طول: <span id="va_x_v">3</span> | عرض: <span id="va_y_v">2</span></label>
+        <div style="display:flex;gap:6px"><input type="range" id="va_x" min="-4" max="4" value="3"><input type="range" id="va_y" min="-4" max="4" value="2"></div>
+      </div>
+      <div class="control-row"><label>بردار b — طول: <span id="vb_x_v">1</span> | عرض: <span id="vb_y_v">-3</span></label>
+        <div style="display:flex;gap:6px"><input type="range" id="vb_x" min="-4" max="4" value="1"><input type="range" id="vb_y" min="-4" max="4" value="-3"></div>
+      </div>
+      <div class="control-row"><label>ضرایب: k₁=<span id="vk1_v">1</span> | k₂=<span id="vk2_v">1</span></label>
+        <div style="display:flex;gap:6px"><input type="range" id="vk1" min="-2" max="2" value="1"><input type="range" id="vk2" min="-2" max="2" value="1"></div>
+      </div>
+      <div class="control-row">
+        <label>روش رسم:</label>
+        <select id="v_mode" style="width:100%" onchange="drawVecCanvas()">
+          <option value="tri">روش مثلثی (سر به ته)</option>
+          <option value="para">روش متوازی‌الاضلاع (هم‌مبدأ)</option>
+        </select>
+      </div>
+      <div class="preset-row">
+        <button class="chip" onclick="setVecPreset(4,2,3,-3,1,1)">ربات ص ۷۰</button>
+        <button class="chip" onclick="setVecPreset(3,2,-3,-2,1,1)">بردارهای قرینه</button>
+        <button class="chip" onclick="setVecPreset(3,1,-2,-1,1,1)">چالش حمیده ص ۸۱</button>
+      </div>
+    </div>
+    <div class="lab-stage">
+      <canvas id="vecCanvas" width="420" height="320" style="max-width:100%;border:1px solid var(--border);border-radius:10px;background:#fff"></canvas>
+      <div class="result-banner" id="vecResult"></div>
+    </div>
+  </div>
+</div>
+
+<!-- آزمایشگاه ۲: بردارهای واحد i و j -->
+<div id="lab5-ij" class="lab-panel">
+  <div class="lab-grid">
+    <div class="lab-controls">
+      <h3 style="margin-bottom:10px">تجزیه روی بردارهای واحد</h3>
+      <div class="control-row"><label>تعداد بردار i (افقی): <span id="ij_x_v">3</span></label><input type="range" id="ij_x" min="-5" max="5" value="3"></div>
+      <div class="control-row"><label>تعداد بردار j (عمودی): <span id="ij_y_v">-2</span></label><input type="range" id="ij_y" min="-4" max="4" value="-2"></div>
+      <div class="callout why" style="font-size:0.88rem">
+        بردار سبز <strong style="color:#059669">i</strong> یک واحد به راست و بردار نارنجی <strong style="color:#D97706">j</strong> یک واحد به بالاست.
+      </div>
+    </div>
+    <div class="lab-stage">
+      <canvas id="ijCanvas" width="400" height="300" style="max-width:100%;border:1px solid var(--border);border-radius:10px;background:#fff"></canvas>
+      <div class="result-banner ok" id="ijResult"></div>
+    </div>
+  </div>
+</div>
+
+<!-- آزمایشگاه ۳: معادله برداری ص ۷۹ -->
+<div id="lab5-eq" class="lab-panel">
+  <h3 style="margin-bottom:8px">مقایسه روش سعید و حمید (فعالیت ۲ صفحه ۷۹)</h3>
+  <div class="math-block ltr" dir="ltr">3i + j + 2x = [-5 , 1]</div>
+  <div style="margin-bottom:12px;text-align:center">
+    <button class="btn btn-primary btn-sm" onclick="nextVecEq()">گام بعدی مقایسه ▶</button>
+    <button class="btn btn-secondary btn-sm" onclick="resetVecEq()">از اول</button>
+  </div>
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px">
+    <div class="callout" style="margin:0"><div class="callout-title">روش سعید (با i و j)</div><div id="veq_saeed"></div></div>
+    <div class="callout why" style="margin:0"><div class="callout-title">روش حمید (مختصاتی)</div><div id="veq_hamid"></div></div>
+  </div>
+</div>
+
+<!-- آزمایشگاه ۴: ربات برنامه‌ریزی‌شده و خودرو ص ۸۱ -->
+<div id="lab5-robot" class="lab-panel">
+  <div class="lab-grid">
+    <div class="lab-controls">
+      <h3 style="margin-bottom:8px">تمرین ۶ صفحه ۸۱: ربات پلکانی</h3>
+      <p style="font-size:0.9rem;color:var(--ink-muted);margin-bottom:10px">ربات در حرکت اول <span class="math" dir="ltr">[1,1]</span>، در حرکت دوم <span class="math" dir="ltr">[2,2]</span>، در حرکت سوم <span class="math" dir="ltr">[3,3]</span> می‌رود. پس از حرکت پنجم کجاست؟</p>
+      <div style="display:flex;gap:8px;margin-bottom:12px">
+        <button class="btn btn-primary btn-sm" onclick="stepRobot()">حرکت بعدی ربات 🤖</button>
+        <button class="btn btn-secondary btn-sm" onclick="resetRobot()">مبدأ (0,0)</button>
+      </div>
+      <div class="callout tip" style="font-size:0.86rem">
+        <strong>نکته تمرین ۸ ص ۸۱ (خودرو):</strong> کل مسیر طی‌شده (مسافت) با فاصله مستقیم شروع تا پایان (جابه‌جایی) فرق دارد!
+      </div>
+    </div>
+    <div class="lab-stage">
+      <canvas id="robotCanvas" width="380" height="300" style="max-width:100%;border:1px solid var(--border);border-radius:10px;background:#fff"></canvas>
+      <div class="result-banner" id="robotResult">مکان فعلی ربات: (0 , 0)</div>
+    </div>
+  </div>
+</div>
+
+    </section>
+  </main>
+
+  <script>
+    window.CHAPTER_SLIDES = [
+  {
+    title: "۱. جمع بردارها (روش مثلثی و متوازی‌الاضلاع)",
+    html: `
+      <p><span class="term">بردار</span> حرکت مستقیم از یک نقطه به نقطه دیگر است و با مختصات <span class="math rtl" dir="rtl">[طول، عرض]</span> نشان داده می‌شود.</p>
+      <ul style="padding-right:22px;margin:10px 0">
+        <li><strong>روش مثلثی (سر به ته):</strong> ابتدای بردار دوم را به انتهای بردار اول وصل کن؛ <span class="term">بردار برآیند</span> از ابتدای اولی به انتهای دومی است.</li>
+        <li><strong>جمع مختصاتی:</strong> طول‌ها با هم، عرض‌ها با هم جمع می‌شوند!</li>
+      </ul>
+      <div class="math-block ltr" dir="ltr">[x₁ , y₁] + [x₂ , y₂] = [x₁ + x₂ , y₁ + y₂]</div>
+      <div class="callout trap">
+        <div class="callout-title">⚠️ باور غلط حمیده (تمرین ۷ ص ۸۱)</div>
+        آیا حاصل‌جمع دو بردار همیشه از هر دوی آن‌ها بزرگ‌تر است؟ <strong>خیر!</strong> اگر دو بردار در خلاف جهت هم باشند (یا قرینه هم باشند)، برآیندشان کوچک‌تر یا حتی بردار صفر <span class="math" dir="ltr">[0 , 0]</span> می‌شود!
+      </div>`
+  },
+  {
+    title: "۲. ضرب یک عدد در بردار",
+    html: `
+      <p>وقتی عدد <span class="math" dir="ltr">k</span> در یک بردار ضرب می‌شود، هم در طول و هم در عرض آن ضرب می‌شود:</p>
+      <div class="math-block ltr" dir="ltr">k × [x , y] = [k·x , k·y]</div>
+      <ul style="padding-right:22px;margin:10px 0">
+        <li>اگر <span class="math" dir="ltr">k > 0</span> باشد: جهت بردار حفظ می‌شود و اندازه‌اش <span class="math" dir="ltr">k</span> برابر می‌شود.</li>
+        <li>اگر <span class="math" dir="ltr">k < 0</span> باشد: <strong>جهت بردار برعکس</strong> می‌شود! (مثلاً ضرب در <span class="math" dir="ltr">-1</span> یعنی قرینه بردار).</li>
+      </ul>`
+  },
+  {
+    title: "۳. بردارهای واحد مختصات (i و j)",
+    html: `
+      <p>هر برداری را می‌توانیم مثل آدرس‌دهی روی نقشه، برحسب دو <span class="term">بردار واحد</span> بنویسیم:</p>
+      <div class="math-block" dir="rtl">i = [1 , 0] (یک واحد به راست) &nbsp;&nbsp;|&nbsp;&nbsp; j = [0 , 1] (یک واحد به بالا)</div>
+      <div class="callout why">
+        <div class="callout-title">💡 تبدیل سریع بین دو نمایش</div>
+        بردار <span class="math" dir="ltr">a = [3 , -2]</span> دقیقاً همان <span class="math" dir="ltr">3i − 2j</span> است! اگر یکی از مؤلفه‌ها صفر باشد (مثل <span class="math" dir="ltr">[0 , -4]</span>)، فقط می‌نویسیم <span class="math" dir="ltr">-4j</span>.
+      </div>`
+  },
+  {
+    title: "۴. حل معادله برداری (مقایسه روش سعید و حمید ص ۷۹)",
+    html: `
+      <p>برای حل معادله برداری مثل <span class="math" dir="ltr">3i + j + 2x = [-5 , 1]</span> دو روش عالی داریم که هر دو به یک جواب می‌رسند:</p>
+      <ul style="padding-right:22px;margin:10px 0">
+        <li><strong>روش سعید (جبری با i و j):</strong> سمت راست را <span class="math" dir="ltr">-5i + j</span> می‌نویسیم و مثل معادله فصل ۴ حل می‌کنیم.</li>
+        <li><strong>روش حمید (مختصاتی):</strong> سمت چپ را <span class="math" dir="ltr">[3 , 1]</span> می‌نویسیم و طول‌ها و عرض‌ها را جدا کم و تقسیم می‌کنیم.</li>
+      </ul>
+      <p>در آزمایشگاه شماره ۳ همین فصل، هر دو روش را گام‌به‌گام کنار هم مقایسه کن!</p>`
+  }
+];
+  </script>
+  <script src="assets/common.js"></script>
+  <script>
+    
+function drawArrow(ctx, x1, y1, x2, y2, color, width = 3, dash = []) {
+  ctx.save();
+  ctx.strokeStyle = color;
+  ctx.fillStyle = color;
+  ctx.lineWidth = width;
+  ctx.setLineDash(dash);
+  ctx.beginPath();
+  ctx.moveTo(x1, y1);
+  ctx.lineTo(x2, y2);
+  ctx.stroke();
+  ctx.setLineDash([]);
+  const ang = Math.atan2(y2 - y1, x2 - x1);
+  const len = 10;
+  ctx.beginPath();
+  ctx.moveTo(x2, y2);
+  ctx.lineTo(x2 - len * Math.cos(ang - 0.4), y2 - len * Math.sin(ang - 0.4));
+  ctx.lineTo(x2 - len * Math.cos(ang + 0.4), y2 - len * Math.sin(ang + 0.4));
+  ctx.closePath();
+  ctx.fill();
+  ctx.restore();
+}
+
+function drawGrid(ctx, w, h, step) {
+  ctx.clearRect(0, 0, w, h);
+  const cx = w / 2, cy = h / 2;
+  ctx.strokeStyle = '#E2E8F0'; ctx.lineWidth = 1;
+  for (let x = cx % step; x < w; x += step) { ctx.beginPath(); ctx.moveTo(x, 0); ctx.lineTo(x, h); ctx.stroke(); }
+  for (let y = cy % step; y < h; y += step) { ctx.beginPath(); ctx.moveTo(0, y); ctx.lineTo(w, y); ctx.stroke(); }
+  ctx.strokeStyle = '#475569'; ctx.lineWidth = 2;
+  ctx.beginPath(); ctx.moveTo(0, cy); ctx.lineTo(w, cy); ctx.stroke();
+  ctx.beginPath(); ctx.moveTo(cx, 0); ctx.lineTo(cx, h); ctx.stroke();
+  return { cx, cy };
+}
+
+// ۱. آزمایشگاه زنده بردارها
+window.drawVecCanvas = function () {
+  const ax = +document.getElementById('va_x').value, ay = +document.getElementById('va_y').value;
+  const bx = +document.getElementById('vb_x').value, by = +document.getElementById('vb_y').value;
+  const k1 = +document.getElementById('vk1').value, k2 = +document.getElementById('vk2').value;
+  const mode = document.getElementById('v_mode').value;
+  document.getElementById('va_x_v').textContent = ax; document.getElementById('va_y_v').textContent = ay;
+  document.getElementById('vb_x_v').textContent = bx; document.getElementById('vb_y_v').textContent = by;
+  document.getElementById('vk1_v').textContent = k1; document.getElementById('vk2_v').textContent = k2;
+
+  const uax = k1 * ax, uay = k1 * ay;
+  const ubx = k2 * bx, uby = k2 * by;
+  const cxv = uax + ubx, cyv = uay + uby;
+
+  const c = document.getElementById('vecCanvas');
+  const ctx = c.getContext('2d');
+  const step = 26;
+  const { cx, cy } = drawGrid(ctx, c.width, c.height, step);
+  const toX = v => cx + v * step, toY = v => cy - v * step;
+
+  drawArrow(ctx, toX(0), toY(0), toX(uax), toY(uay), '#2563EB', 3);
+  if (mode === 'tri') {
+    drawArrow(ctx, toX(uax), toY(uay), toX(cxv), toY(cyv), '#059669', 3);
+  } else {
+    drawArrow(ctx, toX(0), toY(0), toX(ubx), toY(uby), '#059669', 3);
+    drawArrow(ctx, toX(uax), toY(uay), toX(cxv), toY(cyv), '#94A3B8', 1.8, [5, 4]);
+    drawArrow(ctx, toX(ubx), toY(uby), toX(cxv), toY(cyv), '#94A3B8', 1.8, [5, 4]);
+  }
+  if (cxv !== 0 || cyv !== 0) {
+    drawArrow(ctx, toX(0), toY(0), toX(cxv), toY(cyv), '#DC2626', 3.5);
+  } else {
+    ctx.beginPath(); ctx.arc(toX(0), toY(0), 7, 0, Math.PI * 2); ctx.fillStyle = '#DC2626'; ctx.fill();
+  }
+
+  document.getElementById('vecResult').innerHTML = `برآیند (قرمز): <span class="math" dir="ltr">${k1}[${ax},${ay}] + ${k2}[${bx},${by}] = [${cxv} , ${cyv}]</span>`;
+};
+window.setVecPreset = function (ax, ay, bx, by, k1, k2) {
+  playTone('click');
+  document.getElementById('va_x').value = ax; document.getElementById('va_y').value = ay;
+  document.getElementById('vb_x').value = bx; document.getElementById('vb_y').value = by;
+  document.getElementById('vk1').value = k1; document.getElementById('vk2').value = k2;
+  drawVecCanvas();
+};
+['va_x','va_y','vb_x','vb_y','vk1','vk2'].forEach(id => document.getElementById(id).addEventListener('input', drawVecCanvas));
+
+// ۲. بردارهای واحد i و j
+function drawIJ() {
+  const x = +document.getElementById('ij_x').value;
+  const y = +document.getElementById('ij_y').value;
+  document.getElementById('ij_x_v').textContent = x;
+  document.getElementById('ij_y_v').textContent = y;
+  const c = document.getElementById('ijCanvas');
+  const ctx = c.getContext('2d');
+  const step = 30;
+  const { cx, cy } = drawGrid(ctx, c.width, c.height, step);
+  const toX = v => cx + v * step, toY = v => cy - v * step;
+
+  if (x !== 0) drawArrow(ctx, toX(0), toY(0), toX(x), toY(0), '#059669', 3);
+  if (y !== 0) drawArrow(ctx, toX(x), toY(0), toX(x), toY(y), '#D97706', 3);
+  if (x !== 0 || y !== 0) drawArrow(ctx, toX(0), toY(0), toX(x), toY(y), '#0F766E', 3.5);
+
+  const partI = x === 0 ? '' : `${x}i`;
+  const partJ = y === 0 ? '' : (y > 0 && partI ? ` + ${y}j` : (y < 0 ? ` − ${Math.abs(y)}j` : `${y}j`));
+  const expr = (partI + partJ) || '0';
+  document.getElementById('ijResult').innerHTML = `<span class="math" dir="ltr">v = [${x} , ${y}] = ${expr}</span>`;
+}
+['ij_x','ij_y'].forEach(id => document.getElementById(id).addEventListener('input', drawIJ));
+
+// ۳. معادله برداری ص ۷۹
+const saeedSteps = ['3i + j + 2x = -5i + j', '2x = -5i + j - 3i - j', '2x = -8i', 'x = -4i ✅'];
+const hamidSteps = ['[3, 1] + 2x = [-5, 1]', '2x = [-5, 1] - [3, 1]', '2x = [-8, 0]', 'x = [-4, 0] ✅'];
+let veqIdx = 0;
+function renderVecEq() {
+  document.getElementById('veq_saeed').innerHTML = saeedSteps.slice(0, veqIdx + 1).map(s => `<div class="math" style="display:block;margin:6px 0;padding:6px">${s}</div>`).join('');
+  document.getElementById('veq_hamid').innerHTML = hamidSteps.slice(0, veqIdx + 1).map(s => `<div class="math" style="display:block;margin:6px 0;padding:6px">${s}</div>`).join('');
+}
+window.nextVecEq = function () { if (veqIdx < saeedSteps.length - 1) { veqIdx++; playTone(veqIdx === saeedSteps.length - 1 ? 'ok' : 'click'); renderVecEq(); } };
+window.resetVecEq = function () { veqIdx = 0; renderVecEq(); };
+renderVecEq();
+
+// ۴. ربات برنامه‌ریزی‌شده ص ۸۱
+let robStep = 0;
+function drawRobot() {
+  const c = document.getElementById('robotCanvas');
+  const ctx = c.getContext('2d');
+  ctx.clearRect(0, 0, c.width, c.height);
+  const ox = 36, oy = 266, s = 15;
+  ctx.strokeStyle = '#E2E8F0'; ctx.lineWidth = 1;
+  for (let i = 0; i <= 16; i++) {
+    ctx.beginPath(); ctx.moveTo(ox + i*s, oy); ctx.lineTo(ox + i*s, oy - 16*s); ctx.stroke();
+    ctx.beginPath(); ctx.moveTo(ox, oy - i*s); ctx.lineTo(ox + 16*s, oy - i*s); ctx.stroke();
+  }
+  ctx.strokeStyle = '#334155'; ctx.lineWidth = 2;
+  ctx.beginPath(); ctx.moveTo(ox, oy); ctx.lineTo(ox + 16*s, oy); ctx.stroke();
+  ctx.beginPath(); ctx.moveTo(ox, oy); ctx.lineTo(ox, oy - 16*s); ctx.stroke();
+
+  let x = 0, y = 0;
+  for (let k = 1; k <= robStep; k++) {
+    const nx = x + k, ny = y + k;
+    drawArrow(ctx, ox + x*s, oy - y*s, ox + nx*s, oy - y*s, '#2563EB', 2.5);
+    drawArrow(ctx, ox + nx*s, oy - y*s, ox + nx*s, oy - ny*s, '#059669', 2.5);
+    x = nx; y = ny;
+    ctx.beginPath(); ctx.arc(ox + x*s, oy - y*s, 4, 0, Math.PI * 2); ctx.fillStyle = '#DC2626'; ctx.fill();
+  }
+  ctx.font = '18px sans-serif'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+  ctx.fillText('🤖', ox + x*s, oy - y*s);
+
+  const res = document.getElementById('robotResult');
+  res.className = robStep === 5 ? 'result-banner ok' : 'result-banner';
+  res.innerHTML = robStep === 5
+    ? `🎉 پس از ۵ حرکت (1+2+3+4+5 = 15)، ربات به نقطه <span class="math" dir="ltr">(15 , 15)</span> رسید!`
+    : `حرکت ${robStep} از ۵ — مکان فعلی: <span class="math" dir="ltr">(${x} , ${y})</span>`;
+}
+window.stepRobot = function () { if (robStep < 5) { robStep++; playTone(robStep === 5 ? 'ok' : 'click'); drawRobot(); } };
+window.resetRobot = function () { robStep = 0; drawRobot(); };
+
+window.addEventListener('lab-shown', () => { drawVecCanvas(); drawIJ(); drawRobot(); });
+drawVecCanvas(); drawIJ(); drawRobot();
+
+  </script>
+<script src="../assets/ui.js?v=3"></script>
+</body>
+</html>

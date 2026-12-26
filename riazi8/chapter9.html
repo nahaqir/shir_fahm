@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>فصل 9: دایره | ریاضی هشتم</title>
+  <link rel="stylesheet" href="assets/style.css">
+  <link rel="stylesheet" href="../assets/ui.css?v=9">
+</head>
+<body class="ma-lesson" data-ch="9">
+  <header class="topbar">
+    <div class="topbar-right">
+      <a class="btn-home" href="index.html">🏠 فهرست</a>
+      <div class="ch-badge">فصل 9: دایره</div>
+    </div>
+
+    <nav class="mode-tabs" aria-label="حالت نمایش">
+      <button class="mode-tab active" data-mode="slides">📽 ارائه کلاسی</button>
+      <button class="mode-tab" data-mode="notes">📄 درسنامه</button>
+      <button class="mode-tab" data-mode="lab">🔬 آزمایشگاه‌ها</button>
+    </nav>
+
+    <div class="topbar-tools">
+      <nav class="ui-nav" aria-label="پیمایش"><a class="" href="chapter8.html">→ فصل قبلی</a><a class="home" title="صفحه اصلی" href="../index.html">🏠</a><span class="off ">فصل بعدی ←</span></nav>
+      <button class="icon-btn" id="btnGlossary">📖 واژه‌نامه</button>
+      <button class="icon-btn" id="btnSound">🔊 صدا</button>
+      <button class="icon-btn" id="btnFullscreen">⛶</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="view-slides" class="view-section active">
+      <div class="slide-shell">
+        <div class="slide-progress-bar"><div class="slide-progress-fill" id="slideProgressFill"></div></div>
+        <div class="slide-header">
+          <h1 class="slide-title" id="slideTitle"></h1>
+          <span class="slide-counter" id="slideCounter"></span>
+        </div>
+        <div class="slide-body" id="slideBody"></div>
+        <div class="slide-footer">
+          <button class="btn btn-secondary" id="btnPrevSlide">→ اسلاید قبل</button>
+          <div class="slide-dots" id="slideDots"></div>
+          <button class="btn btn-primary" id="btnNextSlide">اسلاید بعد ←</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="view-notes" class="view-section">
+      <article class="notes-card">
+        <div class="notes-header">
+          <div>
+            <h1 style="font-size:1.5rem">درسنامه کامل فصل 9: دایره</h1>
+            <p style="color:var(--ink-muted);font-size:0.92rem">توضیح ساده و گام‌به‌گام همه مفاهیم فصل برای مطالعه قبل از امتحان</p>
+          </div>
+          <button class="btn btn-secondary btn-sm no-print" onclick="window.print()">🖨 چاپ درسنامه</button>
+        </div>
+        
+<div class="notes-section">
+  <h3>۱. خط و دایره، مماس و وتر (ص ۱۳۸–۱۴۱)</h3>
+  <ul>
+    <li>اگر <span class="math" dir="ltr">OH = r</span> خط بر دایره مماس است و شعاع در نقطه تماس بر خط مماس عمود است.</li>
+    <li>دو مماس رسم‌شده از یک نقطه خارج دایره با هم برابرند (<span class="math" dir="ltr">O'A = O'B</span>).</li>
+    <li>عمود از مرکز بر وتر، وتر را نصف می‌کند. از این خاصیت همراه با فیثاغورس برای یافتن عمق آب در کاسه کروی (ص ۱۴۱) استفاده می‌شود.</li>
+  </ul>
+</div>
+<div class="notes-section">
+  <h3>۲. زاویه مرکزی و کمان (ص ۱۴۲–۱۴۵)</h3>
+  <p>اندازه کمان روبه‌رو برابر زاویه مرکزی است. برای محاسبه طول کمان از تناسب <span class="math rtl" dir="rtl">طول کمان / محیط = اندازه کمان / 360°</span> استفاده می‌کنیم. در یک دایره، وترهای مساوی کمان‌های مساوی جدا می‌کنند (اگر دهانه پرگار را به اندازه شعاع باز کنیم، دایره به ۶ کمان ۶۰ درجه تقسیم شده و شش‌ضلعی منتظم ساخته می‌شود).</p>
+</div>
+<div class="notes-section">
+  <h3>۳. زاویه محاطی (ص ۱۴۶–۱۵۰)</h3>
+  <p>اندازه هر زاویه محاطی برابر نصف کمان روبه‌رو است. همه زاویه‌های محاطی مقابل به یک کمان برابرند. هر زاویه محاطی مقابل به قطر دایره، قائمه (۹۰°) است. در هر چهارضلعی محاطی، زوایای روبه‌رو مکمل (جمعشان ۱۸۰°) هستند.</p>
+</div>
+
+      </article>
+    </section>
+
+    <section id="view-lab" class="view-section">
+      <div class="lab-pills">
+        
+<button class="lab-pill active" data-lab="lab9-tan">📏 وضعیت خط و دایره + فیثاغورس مماس</button>
+<button class="lab-pill" data-lab="lab9-chord">🥣 عمود بر وتر و کاسه کروی (ص ۱۴۱)</button>
+<button class="lab-pill" data-lab="lab9-angles">⭕ زاویه مرکزی و محاطی زنده</button>
+<button class="lab-pill" data-lab="lab9-cyclic">🔷 چهارضلعی محاطی و شش‌ضلعی پرگار</button>
+
+      </div>
+      
+<!-- آزمایشگاه ۱: خط و دایره + مماس -->
+<div id="lab9-tan" class="lab-panel active">
+  <div class="lab-grid">
+    <div class="lab-controls">
+      <h3 style="margin-bottom:10px">فاصله خط از مرکز دایره (ص ۱۳۸)</h3>
+      <div class="control-row">
+        <label>شعاع دایره (r): <span id="tn_r_v">60</span></label>
+        <input type="range" id="tn_r" min="40" max="85" value="60">
+      </div>
+      <div class="control-row">
+        <label>فاصله مرکز تا خط (OH): <span id="tn_d_v">60</span></label>
+        <input type="range" id="tn_d" min="15" max="105" value="60">
+      </div>
+      <button class="chip" onclick="setTanExact()">تنظیم دقیق روی مماس (OH = r)</button>
+      <div class="callout why" style="margin-top:12px;font-size:0.86rem">
+        <strong>تمرین ۱ ص ۱۴۱:</strong> نقطه B در فاصله ۱۳ سانتی‌متری مرکز دایره به شعاع ۵ است ← طول مماس از فیثاغورس می‌شود: <span class="math" dir="ltr">√(13² − 5²) = 12 cm</span>!
+      </div>
+    </div>
+    <div class="lab-stage">
+      <canvas id="tanCanvas" width="380" height="260" style="max-width:100%;border:1px solid var(--border);border-radius:10px;background:#fff"></canvas>
+      <div class="result-banner" id="tanResult"></div>
+    </div>
+  </div>
+</div>
+
+<!-- آزمایشگاه ۲: عمود بر وتر و کاسه کروی ص ۱۴۱ -->
+<div id="lab9-chord" class="lab-panel">
+  <div class="lab-grid">
+    <div class="lab-controls">
+      <h3 style="margin-bottom:8px">عمود از مرکز بر وتر + کاسه کروی (ص ۱۴۱)</h3>
+      <p style="font-size:0.86rem;color:var(--ink-muted);margin-bottom:10px">شعاع کاسه کروی را تنظیم کن و ببین با دانستن طول سطح آب (وتر AB)، عمق آب چطور با فیثاغورس به دست می‌آید:</p>
+      <div class="control-row">
+        <label>شعاع کره (r): <span id="ch_r_v">20</span> cm</label>
+        <input type="range" id="ch_r" min="10" max="25" value="20">
+      </div>
+      <div class="control-row">
+        <label>طول وتر آب (AB): <span id="ch_w_v">24</span> cm</label>
+        <input type="range" id="ch_w" min="6" max="38" step="2" value="24">
+      </div>
+      <button class="chip" onclick="setBowlPreset()">تمرین ۳ ص ۱۴۱ (r=20، وتر=24)</button>
+    </div>
+    <div class="lab-stage">
+      <canvas id="chordCanvas" width="380" height="270" style="max-width:100%;border:1px solid var(--border);border-radius:10px;background:#fff"></canvas>
+      <div class="result-banner ok" id="chordResult"></div>
+    </div>
+  </div>
+</div>
+
+<!-- آزمایشگاه ۳: زاویه مرکزی و محاطی زنده -->
+<div id="lab9-angles" class="lab-panel">
+  <div class="lab-grid">
+    <div class="lab-controls">
+      <h3 style="margin-bottom:10px">مقایسه زاویه مرکزی و محاطی</h3>
+      <div class="control-row">
+        <label>اندازه کمان AB (زاویه مرکزی): <span id="ag_arc_v">120°</span></label>
+        <input type="range" id="ag_arc" min="40" max="240" value="120">
+      </div>
+      <div class="control-row">
+        <label>جابه‌جایی رأس محاطی (C) روی دایره:</label>
+        <input type="range" id="ag_pos" min="15" max="85" value="50">
+      </div>
+      <div class="preset-row">
+        <button class="chip" onclick="setArcPreset(180)">⭐ قطر دایره (۱۸۰° → محاطی ۹۰°!)</button>
+        <button class="chip" onclick="setArcPreset(80)">مثال ص ۱۴۷ (۸۰° → ۴۰°)</button>
+        <button class="chip" onclick="setArcPreset(60)">تمرین ص ۱۵۰ (۶۰° → ۳۰°)</button>
+      </div>
+    </div>
+    <div class="lab-stage">
+      <canvas id="angCanvas" width="380" height="270" style="max-width:100%;border:1px solid var(--border);border-radius:10px;background:#fff"></canvas>
+      <div class="result-banner ok" id="angResult"></div>
+    </div>
+  </div>
+</div>
+
+<!-- آزمایشگاه ۴: چهارضلعی محاطی و چندضلعی منتظم در دایره -->
+<div id="lab9-cyclic" class="lab-panel">
+  <div class="lab-grid">
+    <div class="lab-controls">
+      <h3 style="margin-bottom:10px">چهارضلعی محاطی (تمرین ۴ ص ۱۴۹)</h3>
+      <div class="control-row">
+        <label>تغییر زاویه A: <span id="cy_a_v">75°</span></label>
+        <input type="range" id="cy_a" min="40" max="140" value="75">
+      </div>
+      <div class="control-row">
+        <label>تغییر زاویه B: <span id="cy_b_v">100°</span></label>
+        <input type="range" id="cy_b" min="40" max="140" value="100">
+      </div>
+      <div class="callout why" style="font-size:0.88rem">
+        هر تغییری بدهی، همیشه <span class="math" dir="ltr">A + C = 180°</span> و <span class="math" dir="ltr">B + D = 180°</span> برقرار است!
+      </div>
+    </div>
+    <div class="lab-stage">
+      <svg id="cyclicSvg" viewBox="0 0 320 260" style="width:100%;max-width:320px"></svg>
+      <div class="result-banner ok" id="cyclicResult"></div>
+    </div>
+  </div>
+</div>
+
+    </section>
+  </main>
+
+  <script>
+    window.CHAPTER_SLIDES = [
+  {
+    title: "۱. خط و دایره + خاصیت طلایی مماس (ص ۱۳۸–۱۳۹)",
+    html: `
+      <p>یک خط نسبت به دایره‌ای به شعاع <span class="math" dir="ltr">r</span> (با فاصله مرکز تا خط <span class="math" dir="ltr">OH</span>) فقط ۳ حالت دارد:</p>
+      <table class="clean-table">
+        <tr><th>وضعیت</th><th>تعداد نقطه مشترک</th><th>رابطه فاصله با شعاع</th></tr>
+        <tr><td>خط متقاطع</td><td>۲ نقطه</td><td><span class="math" dir="ltr">OH < r</span></td></tr>
+        <tr><td><strong><span class="term">خط مماس</span></strong></td><td><strong>۱ نقطه</strong></td><td><strong><span class="math" dir="ltr">OH = r</span></strong></td></tr>
+        <tr><td>خط خارج دایره</td><td>۰ نقطه</td><td><span class="math" dir="ltr">OH > r</span></td></tr>
+      </table>
+      <div class="callout why">
+        <div class="callout-title">📐 قضیه طلایی مماس (کاربرد مستقیم فیثاغورس!)</div>
+        <strong>شعاع دایره در نقطه تماس، همیشه بر خط مماس عمود است (زاویه ۹۰°).</strong><br>
+        پس هر وقت در مسئله‌ای کلمه «مماس» دیدی، فوراً علامت ۹۰° را در نقطه تماس بگذار تا مثلث قائم‌الزاویه پیدا شود!
+      </div>`
+  },
+  {
+    title: "۲. عمود از مرکز بر وتر (ص ۱۴۰–۱۴۱)",
+    html: `
+      <p>دو قضیه بسیار کاربردی برای <span class="term">وتر دایره</span>:</p>
+      <ul style="padding-right:22px;margin:10px 0">
+        <li>خطی که از مرکز دایره بر وتر عمود شود، آن وتر را <strong>نصف می‌کند</strong>.</li>
+        <li>برعکس: پاره‌خطی که مرکز دایره را به وسط وتر وصل کند، بر وتر <strong>عمود است</strong>.</li>
+      </ul>
+      <div class="callout tip">
+        <div class="callout-title">🍽 چطور مرکز یک بشقاب شکسته را پیدا کنیم؟ (فعالیت ص ۱۴۰)</div>
+        دو وتر دلخواه روی لبه بشقاب بکش و عمودمنصف هر دو را رسم کن؛ محل برخورد دو عمودمنصف دقیقاً <strong>مرکز دایره</strong> است!
+      </div>`
+  },
+  {
+    title: "۳. زاویه مرکزی و کمان روبه‌رو (ص ۱۴۲–۱۴۴)",
+    html: `
+      <p><span class="term">زاویه مرکزی</span> زاویه‌ای است که رأس آن در مرکز دایره قرار دارد. اندازه کمان روبه‌رو (برحسب درجه) <strong>دقیقاً برابر</strong> اندازه زاویه مرکزی است.</p>
+      <div class="math-block" dir="rtl">اندازه کمان AB = اندازه زاویه مرکزی AOB</div>
+      <div class="callout why">
+        <div class="callout-title">💡 دو نکته مهم فصل ۹</div>
+        ۱) <strong>اندازه کمان</strong> (درجه) با <strong>طول کمان</strong> (سانتی‌متر) فرق دارد! دو دایره هم‌مرکز می‌توانند کمان‌های ۶۰ درجه داشته باشند ولی دایره بزرگ‌تر کمان بلندتری دارد.<br>
+        ۲) در یک دایره: <strong>کمان‌های مساوی ⇔ وترهای مساوی</strong>.
+      </div>`
+  },
+  {
+    title: "۴. زاویه محاطی = نصف کمان روبه‌رو! (ص ۱۴۶–۱۴۷)",
+    html: `
+      <p><span class="term">زاویه محاطی</span> زاویه‌ای است که رأس آن <strong>روی محیط دایره</strong> و دو ضلعش وتر باشند.</p>
+      <div class="math-block" dir="rtl">زاویه محاطی = (کمان روبه‌رو) ÷ 2 = (زاویه مرکزی هم‌کمان) ÷ 2</div>
+      <div class="callout trap">
+        <div class="callout-title">⭐ نتیجه طلایی امتحانی (زاویه روبه‌رو به قطر)</div>
+        چون قطر دایره را به دو کمان <strong>۱۸۰ درجه</strong> تقسیم می‌کند، هر زاویه محاطی که روبه‌رو به قطر باشد، همیشه برابر <span class="math" dir="ltr">180° ÷ 2 = 90°</span> (قائمه) است!
+      </div>`
+  },
+  {
+    title: "۵. چهارضلعی محاطی و تمرین‌های ترکیبی (ص ۱۴۹–۱۵۰)",
+    html: `
+      <p>اگر هر ۴ رأس یک چهارضلعی روی محیط دایره باشد، مجموع هر دو زاویه روبه‌رو همیشه <strong>۱۸۰ درجه</strong> است (چون کمان‌های روبه‌روی آن‌ها با هم کل دایره یعنی ۳۶۰° را می‌سازند و نصف ۳۶۰ می‌شود ۱۸۰°).</p>
+      <div class="reveal-box">
+        <strong>تمرین ۱ مرور فصل (ص ۱۵۰):</strong> اگر زاویه محاطی <span class="math" dir="ltr">A = 30°</span> باشد، کمان <span class="math" dir="ltr">BC</span> و زاویه مرکزی <span class="math" dir="ltr">BOC</span> چند درجه‌اند؟
+        <div style="margin-top:8px"><button class="btn btn-secondary btn-sm" data-reveal>نمایش پاسخ</button></div>
+        <div class="reveal-content">
+          کمان <span class="math" dir="ltr">BC = 2 × 30° = 60°</span><br>
+          زاویه مرکزی <span class="math" dir="ltr">BOC = 60°</span> (برابر کمان روبه‌رو).
+        </div>
+      </div>`
+  }
+];
+  </script>
+  <script src="assets/common.js"></script>
+  <script>
+    
+// ۱. خط و دایره
+window.drawTan = function () {
+  const r = +document.getElementById('tn_r').value;
+  const d = +document.getElementById('tn_d').value;
+  document.getElementById('tn_r_v').textContent = r;
+  document.getElementById('tn_d_v').textContent = d;
+
+  const c = document.getElementById('tanCanvas');
+  const ctx = c.getContext('2d');
+  ctx.clearRect(0, 0, c.width, c.height);
+  const cx = 190, cy = 115;
+
+  // دایره
+  ctx.beginPath(); ctx.arc(cx, cy, r, 0, Math.PI*2);
+  ctx.fillStyle = '#F0F9FF'; ctx.fill();
+  ctx.strokeStyle = '#0284C7'; ctx.lineWidth = 3; ctx.stroke();
+
+  // خط افقی در فاصله d پایین مرکز
+  const ly = cy + d;
+  ctx.strokeStyle = d === r ? '#059669' : (d < r ? '#2563EB' : '#DC2626');
+  ctx.lineWidth = 3;
+  ctx.beginPath(); ctx.moveTo(25, ly); ctx.lineTo(355, ly); ctx.stroke();
+
+  // پاره خط OH
+  ctx.strokeStyle = '#334155'; ctx.setLineDash([5, 4]); ctx.lineWidth = 2;
+  ctx.beginPath(); ctx.moveTo(cx, cy); ctx.lineTo(cx, ly); ctx.stroke();
+  ctx.setLineDash([]);
+  ctx.beginPath(); ctx.arc(cx, cy, 4, 0, Math.PI*2); ctx.fillStyle = '#0F172A'; ctx.fill();
+
+  const res = document.getElementById('tanResult');
+  if (Math.abs(d - r) <= 1) {
+    ctx.strokeStyle = '#DC2626'; ctx.strokeRect(cx, ly - 12, 12, 12);
+    ctx.beginPath(); ctx.arc(cx, ly, 5.5, 0, Math.PI*2); ctx.fillStyle = '#059669'; ctx.fill();
+    res.className = 'result-banner ok';
+    res.innerHTML = '✅ خط بر دایره <strong>مماس</strong> است (۱ نقطه مشترک، <span class="math" dir="ltr">OH = r</span> و زاویه ۹۰°)!';
+  } else if (d < r) {
+    const dx = Math.sqrt(r*r - d*d);
+    ctx.fillStyle = '#2563EB';
+    ctx.beginPath(); ctx.arc(cx - dx, ly, 5, 0, Math.PI*2); ctx.fill();
+    ctx.beginPath(); ctx.arc(cx + dx, ly, 5, 0, Math.PI*2); ctx.fill();
+    res.className = 'result-banner';
+    res.innerHTML = 'خط با دایره <strong>متقاطع</strong> است (۲ نقطه مشترک، <span class="math" dir="ltr">OH < r</span>).';
+  } else {
+    res.className = 'result-banner bad';
+    res.innerHTML = 'خط <strong>خارج دایره</strong> است (۰ نقطه مشترک، <span class="math" dir="ltr">OH > r</span>).';
+  }
+};
+window.setTanExact = function () {
+  playTone('ok');
+  document.getElementById('tn_d').value = document.getElementById('tn_r').value;
+  drawTan();
+};
+['tn_r','tn_d'].forEach(id => document.getElementById(id).addEventListener('input', drawTan));
+
+// ۲. عمود بر وتر و کاسه کروی
+window.drawChord = function () {
+  const r = +document.getElementById('ch_r').value;
+  let w = +document.getElementById('ch_w').value;
+  if (w >= 2 * r) { w = 2 * r - 2; document.getElementById('ch_w').value = w; }
+  document.getElementById('ch_r_v').textContent = r;
+  document.getElementById('ch_w_v').textContent = w;
+
+  const half = w / 2;
+  const oh = Math.sqrt(r*r - half*half);
+  const depth = r - oh;
+
+  const c = document.getElementById('chordCanvas');
+  const ctx = c.getContext('2d');
+  ctx.clearRect(0, 0, c.width, c.height);
+  const cx = 190, cy = 135, R = 100;
+  const sc = R / r;
+  const wy = cy + oh * sc;
+  const wx = half * sc;
+
+  // دایره
+  ctx.beginPath(); ctx.arc(cx, cy, R, 0, Math.PI*2);
+  ctx.strokeStyle = '#334155'; ctx.lineWidth = 2.5; ctx.stroke();
+
+  // بخش آب (زیر وتر)
+  const ang = Math.asin(oh / r);
+  ctx.beginPath();
+  ctx.arc(cx, cy, R, ang, Math.PI - ang, false);
+  ctx.closePath();
+  ctx.fillStyle = 'rgba(2,132,199,0.22)'; ctx.fill();
+
+  // وتر AB
+  ctx.strokeStyle = '#0284C7'; ctx.lineWidth = 3;
+  ctx.beginPath(); ctx.moveTo(cx - wx, wy); ctx.lineTo(cx + wx, wy); ctx.stroke();
+
+  // مثلث قائم‌الزاویه OHA
+  ctx.strokeStyle = '#DC2626'; ctx.lineWidth = 2.5;
+  ctx.beginPath(); ctx.moveTo(cx, cy); ctx.lineTo(cx, wy); ctx.lineTo(cx + wx, wy); ctx.closePath(); ctx.stroke();
+  ctx.strokeRect(cx, wy - 10, 10, 10);
+
+  // خط عمق آب
+  ctx.strokeStyle = '#059669'; ctx.lineWidth = 3;
+  ctx.beginPath(); ctx.moveTo(cx, wy); ctx.lineTo(cx, cy + R); ctx.stroke();
+
+  ctx.fillStyle = '#0F172A'; ctx.font = 'bold 12px sans-serif';
+  ctx.fillText('O', cx - 12, cy - 6);
+  ctx.fillText(`r=${r}`, cx + wx/2 + 8, (cy+wy)/2);
+  ctx.fillText(`نصف وتر=${half}`, cx + wx/2 - 15, wy + 15);
+
+  document.getElementById('chordResult').innerHTML = `فاصله مرکز تا وتر: <span class="math" dir="ltr">OH = √(${r}² − ${half}²) = ${oh.toFixed(1)}</span> &nbsp;|&nbsp; عمق آب: <span class="math" dir="ltr">${r} − ${oh.toFixed(1)} = ${depth.toFixed(1)} cm</span>`;
+};
+window.setBowlPreset = function () {
+  playTone('ok');
+  document.getElementById('ch_r').value = 20;
+  document.getElementById('ch_w').value = 24;
+  drawChord();
+};
+['ch_r','ch_w'].forEach(id => document.getElementById(id).addEventListener('input', drawChord));
+
+// ۳. زاویه مرکزی و محاطی زنده
+window.drawAngles = function () {
+  const arcDeg = +document.getElementById('ag_arc').value;
+  const posPct = +document.getElementById('ag_pos').value;
+  document.getElementById('ag_arc_v').textContent = arcDeg + '°';
+
+  const c = document.getElementById('angCanvas');
+  const ctx = c.getContext('2d');
+  ctx.clearRect(0, 0, c.width, c.height);
+  const cx = 190, cy = 135, R = 102;
+
+  const halfRad = (arcDeg * Math.PI / 180) / 2;
+  const a1 = Math.PI/2 - halfRad;
+  const a2 = Math.PI/2 + halfRad;
+  const A = [cx + R*Math.cos(a1), cy + R*Math.sin(a1)];
+  const B = [cx + R*Math.cos(a2), cy + R*Math.sin(a2)];
+
+  // نقطه C روی کمان بزرگ بالایی
+  const cStart = a2 + 0.25, cEnd = a1 + 2*Math.PI - 0.25;
+  const cAng = cStart + ((posPct - 15) / 70) * (cEnd - cStart);
+  const C = [cx + R*Math.cos(cAng), cy + R*Math.sin(cAng)];
+
+  // دایره
+  ctx.beginPath(); ctx.arc(cx, cy, R, 0, Math.PI*2);
+  ctx.strokeStyle = '#94A3B8'; ctx.lineWidth = 2; ctx.stroke();
+
+  // کمان روبه‌رو AB (قرمز پررنگ)
+  ctx.beginPath(); ctx.arc(cx, cy, R, a1, a2);
+  ctx.strokeStyle = '#DC2626'; ctx.lineWidth = 5; ctx.stroke();
+
+  // زاویه مرکزی AOB
+  ctx.strokeStyle = '#0284C7'; ctx.lineWidth = 2.5;
+  ctx.beginPath(); ctx.moveTo(A[0], A[1]); ctx.lineTo(cx, cy); ctx.lineTo(B[0], B[1]); ctx.stroke();
+
+  // زاویه محاطی ACB
+  ctx.strokeStyle = '#059669'; ctx.lineWidth = 2.5;
+  ctx.beginPath(); ctx.moveTo(A[0], A[1]); ctx.lineTo(C[0], C[1]); ctx.lineTo(B[0], B[1]); ctx.stroke();
+
+  // نقاط
+  [[cx,cy,'O','#0284C7'], [A[0],A[1],'A','#DC2626'], [B[0],B[1],'B','#DC2626'], [C[0],C[1],'C','#059669']].forEach(([x,y,lbl,col]) => {
+    ctx.beginPath(); ctx.arc(x, y, 5, 0, Math.PI*2); ctx.fillStyle = col; ctx.fill();
+    ctx.fillStyle = '#0F172A'; ctx.font = 'bold 13px sans-serif'; ctx.fillText(lbl, x + 8, y - 6);
+  });
+
+  const ins = (arcDeg / 2).toFixed(1).replace('.0', '');
+  const extra = arcDeg === 180 ? ' ⭐ (روبه‌رو به قطر = همیشه قائمه ۹۰°!)' : '';
+  document.getElementById('angResult').innerHTML = `کمان AB = مرکزی O = <span class="math" dir="ltr">${arcDeg}°</span> &nbsp;|&nbsp; محاطی C = <span class="math" dir="ltr">${ins}°</span>${extra}`;
+};
+window.setArcPreset = function (deg) {
+  playTone('ok');
+  document.getElementById('ag_arc').value = deg;
+  drawAngles();
+};
+['ag_arc','ag_pos'].forEach(id => document.getElementById(id).addEventListener('input', drawAngles));
+
+// ۴. چهارضلعی محاطی
+window.drawCyclic = function () {
+  const A = +document.getElementById('cy_a').value;
+  const B = +document.getElementById('cy_b').value;
+  const C = 180 - A;
+  const D = 180 - B;
+  document.getElementById('cy_a_v').textContent = A + '°';
+  document.getElementById('cy_b_v').textContent = B + '°';
+
+  const cx = 160, cy = 130, R = 95;
+  const pts = [
+    [cx + R*Math.cos(-2.4), cy + R*Math.sin(-2.4)],
+    [cx + R*Math.cos(-0.6), cy + R*Math.sin(-0.6)],
+    [cx + R*Math.cos(0.9), cy + R*Math.sin(0.9)],
+    [cx + R*Math.cos(2.3), cy + R*Math.sin(2.3)]
+  ];
+  const poly = pts.map(p => p.join(',')).join(' ');
+  document.getElementById('cyclicSvg').innerHTML = `
+    <circle cx="${cx}" cy="${cy}" r="${R}" fill="#F0F9FF" stroke="#0284C7" stroke-width="2.5"/>
+    <polygon points="${poly}" fill="rgba(5,150,105,0.14)" stroke="#059669" stroke-width="2.5"/>
+    <text x="${pts[0][0]-26}" y="${pts[0][1]-6}" font-weight="800" font-size="13" fill="#2563EB">A=${A}°</text>
+    <text x="${pts[1][0]+8}" y="${pts[1][1]-6}" font-weight="800" font-size="13" fill="#D97706">B=${B}°</text>
+    <text x="${pts[2][0]+8}" y="${pts[2][1]+16}" font-weight="800" font-size="13" fill="#2563EB">C=${C}°</text>
+    <text x="${pts[3][0]-36}" y="${pts[3][1]+16}" font-weight="800" font-size="13" fill="#D97706">D=${D}°</text>`;
+  document.getElementById('cyclicResult').innerHTML = `<span class="math" dir="ltr">A + C = ${A}° + ${C}° = 180°</span> &nbsp;|&nbsp; <span class="math" dir="ltr">B + D = ${B}° + ${D}° = 180°</span>`;
+};
+['cy_a','cy_b'].forEach(id => document.getElementById(id).addEventListener('input', drawCyclic));
+drawCyclic();
+
+window.addEventListener('lab-shown', () => { drawTan(); drawChord(); drawAngles(); });
+drawTan(); drawChord(); drawAngles();
+
+  </script>
+<script src="../assets/ui.js?v=3"></script>
+</body>
+</html>
