@@ -918,3 +918,90 @@ table.clean-table th {
     grid-template-columns: 1fr;
   }
 }
+
+
+/* =========================================================
+   رفع قطعی مشکل نوار ابزار موبایل (v8) - تصویر image_69cf11.png
+   ========================================================= */
+.topbar-tools {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.topbar-tools .ui-nav {
+  display: inline-flex;
+  align-items: center;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  white-space: nowrap;
+  gap: 4px;
+  padding: 4px 8px;
+  border-radius: 999px;
+}
+.topbar-tools .ui-nav > * {
+  white-space: nowrap;
+  flex-shrink: 0;
+  line-height: 1.4;
+}
+.topbar-tools .icon-btn,
+.topbar-tools .btn-home {
+  display: inline-flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  white-space: nowrap;
+  flex-shrink: 0;
+  width: auto !important;
+  height: auto !important;
+  aspect-ratio: auto !important;
+  border-radius: 999px !important;
+  padding: 7px 12px !important;
+  min-height: 36px;
+}
+
+@media (max-width: 720px) {
+  .topbar {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 8px;
+    padding: 10px 12px;
+    border-radius: 18px;
+    position: static;
+  }
+  .topbar-right {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+  }
+  .topbar-tools {
+    width: 100%;
+    display: flex;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    gap: 6px;
+    padding-bottom: 2px;
+  }
+  .topbar-tools::-webkit-scrollbar { display: none; }
+  .topbar-tools .ui-nav {
+    flex: 0 0 auto;
+    padding: 3px 6px;
+    font-size: 0.76rem;
+  }
+  .topbar-tools .ui-nav > * {
+    padding: 4px 8px;
+    font-size: 0.76rem;
+  }
+  .topbar-tools .icon-btn,
+  .topbar-tools .btn-home {
+    flex: 0 0 auto;
+    font-size: 0.78rem;
+    padding: 6px 10px !important;
+    min-height: 34px;
+  }
+}
