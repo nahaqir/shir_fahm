@@ -5,6 +5,7 @@
   const SUBJECTS = [
     {
       id: 'riazi8',
+      grade: 8,
       title: 'ریاضی هشتم',
       shortTitle: 'ریاضی',
       listLabel: 'فصل‌های ریاضی هشتم',
@@ -27,6 +28,7 @@
     },
     {
       id: 'arabi8',
+      grade: 8,
       title: 'عربی هشتم',
       shortTitle: 'عربی',
       listLabel: 'درس‌های عربی هشتم',
@@ -48,6 +50,32 @@
       ],
       extraLinks: [
         { title: 'جدول افعال عربی', shortTitle: 'افعال', href: 'index.html#verbs-table', icon: 'table' }
+      ]
+    },
+    {
+      id: 'arabi9',
+      grade: 9,
+      title: 'عربی نهم',
+      shortTitle: 'عربی ۹',
+      listLabel: 'درس‌های عربی نهم',
+      dir: 'arabi9',
+      storagePrefix: 'arabi9_done_ch',
+      icon: 'arabi',
+      barClass: 'arabi',
+      items: [
+        { n: 1, title: 'أَهْلاً وَ سَهْلاً بِالْخَريفِ', file: 'lesson1.html' },
+        { n: 2, title: 'اَلْعُبورُ الْآمِنُ', file: 'lesson2.html' },
+        { n: 3, title: 'جِسْرُ الصَّداقَةِ', file: 'lesson3.html' },
+        { n: 4, title: 'سَفینَةُ الطُّلّابِ', file: 'lesson4.html' },
+        { n: 5, title: 'حَیَواناتُ الْغابَةِ', file: 'lesson5.html' },
+        { n: 6, title: 'مَدْرَسَةُ الْقَرْیَةِ', file: 'lesson6.html' },
+        { n: 7, title: 'مُخْتَبَرُ إدیسون', file: 'lesson7.html' },
+        { n: 8, title: 'مَکَّةُ الْمُکَرَّمَةُ', file: 'lesson8.html' },
+        { n: 9, title: 'تَأثیرُ الْأَلوانِ', file: 'lesson9.html' },
+        { n: 10, title: 'رِسالَةُ الشَّهیدِ سُلَیماني', file: 'lesson10.html' }
+      ],
+      extraLinks: [
+        { title: 'مرجع قواعد و افعال نهم', shortTitle: 'قواعد ۹', href: 'index.html#verbs-table', icon: 'table' }
       ]
     }
   ];
@@ -113,7 +141,7 @@
     return {
       currentSubject,
       inRiazi: currentSubject?.id === 'riazi8',
-      inArabi: currentSubject?.id === 'arabi8',
+      inArabi: currentSubject?.id === 'arabi8' || currentSubject?.id === 'arabi9',
       isLesson,
       isMathLesson,
       isArabiLesson,
@@ -144,17 +172,28 @@
     const { map, totalDone, totalItems } = getProgressMap();
     const mathDone = map.riazi8 || new Set();
     const arabiDone = map.arabi8 || new Set();
+    const arabi9Done = map.arabi9 || new Set();
 
-    const mathCountEl = document.querySelector('[data-sf-math-count]');
-    const arabiCountEl = document.querySelector('[data-sf-arabi-count]');
-    const mathBarEl = document.querySelector('[data-sf-math-bar]');
-    const arabiBarEl = document.querySelector('[data-sf-arabi-bar]');
-    const totalEl = document.querySelector('[data-sf-total-count]');
-    if (mathCountEl) mathCountEl.textContent = `${toFa(mathDone.size)} از ${toFa(9)}`;
-    if (arabiCountEl) arabiCountEl.textContent = `${toFa(arabiDone.size)} از ${toFa(10)}`;
-    if (mathBarEl) mathBarEl.style.width = `${Math.round((mathDone.size / 9) * 100)}%`;
-    if (arabiBarEl) arabiBarEl.style.width = `${Math.round((arabiDone.size / 10) * 100)}%`;
-    if (totalEl) totalEl.textContent = `${toFa(SUBJECTS.length)} کتاب · ${toFa(totalDone)} از ${toFa(totalItems)}`;
+    const grade8Done = mathDone.size + arabiDone.size;
+    const grade8Total = 19;
+    const grade9Done = arabi9Done.size;
+    const grade9Total = 10;
+
+    document.querySelectorAll('[data-sf-math-count]').forEach(el => { el.textContent = `${toFa(mathDone.size)} از ${toFa(9)}`; });
+    document.querySelectorAll('[data-sf-arabi-count]').forEach(el => { el.textContent = `${toFa(arabiDone.size)} از ${toFa(10)}`; });
+    document.querySelectorAll('[data-sf-arabi9-count]').forEach(el => { el.textContent = `${toFa(arabi9Done.size)} از ${toFa(10)}`; });
+    document.querySelectorAll('[data-sf-math-bar]').forEach(el => { el.style.width = `${Math.round((mathDone.size / 9) * 100)}%`; });
+    document.querySelectorAll('[data-sf-arabi-bar]').forEach(el => { el.style.width = `${Math.round((arabiDone.size / 10) * 100)}%`; });
+    document.querySelectorAll('[data-sf-arabi9-bar]').forEach(el => { el.style.width = `${Math.round((arabi9Done.size / 10) * 100)}%`; });
+
+    document.querySelectorAll('[data-sf-grade8-count]').forEach(el => { el.textContent = `${toFa(grade8Done)} از ${toFa(grade8Total)}`; });
+    document.querySelectorAll('[data-sf-grade8-bar]').forEach(el => { el.style.width = `${Math.round((grade8Done / grade8Total) * 100)}%`; });
+    document.querySelectorAll('[data-sf-grade9-count]').forEach(el => { el.textContent = `${toFa(grade9Done)} از ${toFa(grade9Total)}`; });
+    document.querySelectorAll('[data-sf-grade9-bar]').forEach(el => { el.style.width = `${Math.round((grade9Done / grade9Total) * 100)}%`; });
+
+    document.querySelectorAll('[data-sf-total-count]').forEach(el => {
+      el.textContent = `${toFa(SUBJECTS.length)} کتاب · ${toFa(totalDone)} از ${toFa(totalItems)}`;
+    });
 
     document.querySelectorAll('[data-sf-done-math]').forEach(el => {
       el.classList.toggle('done', mathDone.has(Number(el.dataset.sfDoneMath)));
@@ -162,11 +201,15 @@
     document.querySelectorAll('[data-sf-done-arabi]').forEach(el => {
       el.classList.toggle('done', arabiDone.has(Number(el.dataset.sfDoneArabi)));
     });
+    document.querySelectorAll('[data-sf-done-arabi9]').forEach(el => {
+      el.classList.toggle('done', arabi9Done.has(Number(el.dataset.sfDoneArabi9)));
+    });
 
     if (document.body.classList.contains('ui-arabi')) {
+      const activeArDone = /\/arabi9(\/|$)/.test(location.pathname) ? arabi9Done : arabiDone;
       document.querySelectorAll('.chapters-grid .chapter-card').forEach((card, idx) => {
         const n = idx + 1;
-        if (n <= 10 && arabiDone.has(n) && !card.querySelector('.done-badge')) {
+        if (n <= 10 && activeArDone.has(n) && !card.querySelector('.done-badge')) {
           const numEl = card.querySelector('.ch-num');
           if (numEl) {
             const b = document.createElement('span');
@@ -183,7 +226,7 @@
     if (document.querySelector('.sf-sidebar')) return;
     const { map } = getProgressMap();
 
-    const subjectsHtml = SUBJECTS.map(s => {
+    const renderSubjectLink = (s) => {
       const done = map[s.id];
       const active = ctx.currentSubject?.id === s.id && !ctx.isLesson;
       return `
@@ -192,7 +235,15 @@
           <span class="sf-side-count">${toFa(done.size)}/${toFa(s.items.length)}</span>
         </a>
       `;
-    }).join('');
+    };
+    const grade8Subjects = SUBJECTS.filter(s => s.grade === 8);
+    const grade9Subjects = SUBJECTS.filter(s => s.grade === 9);
+    const otherSubjects = SUBJECTS.filter(s => s.grade !== 8 && s.grade !== 9);
+    const subjectsHtml = `
+      ${grade8Subjects.length ? `<p class="sf-side-label" style="margin-top:10px">پایه هشتم</p>${grade8Subjects.map(renderSubjectLink).join('')}` : ''}
+      ${grade9Subjects.length ? `<p class="sf-side-label" style="margin-top:10px">پایه نهم</p>${grade9Subjects.map(renderSubjectLink).join('')}` : ''}
+      ${otherSubjects.map(renderSubjectLink).join('')}
+    `;
 
     const currentExtras = ctx.currentSubject?.extraLinks || [];
     const globalExtras = SUBJECTS.flatMap(s =>
@@ -477,7 +528,7 @@
 
   function trackArabicProgress(ctx) {
     if (!ctx.isArabiLesson || !ctx.ch) return;
-    const key = 'arabi8_done_ch' + ctx.ch;
+    const key = (ctx.currentSubject?.storagePrefix || 'arabi8_done_ch') + ctx.ch;
     const checkDone = () => {
       const counter = document.getElementById('slideCounter')?.textContent || '';
       const m = counter.match(/(\d+)\s*از\s*(\d+)/);

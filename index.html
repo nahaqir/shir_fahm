@@ -4,10 +4,352 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>شیرفهم | کتابخانه تعاملی دروس</title>
-  <meta name="description" content="مجموعه کتاب‌های تعاملی شیرفهم شامل ارائه اسلایدی، درسنامه قابل چاپ و آزمایشگاه‌های تعاملی.">
+  <meta name="description" content="مجموعه کتاب‌های تعاملی شیرفهم به تفکیک پایه تحصیلی شامل ارائه اسلایدی، درسنامه قابل چاپ و آزمایشگاه‌های عملی.">
   <meta property="og:title" content="شیرفهم | کتابخانه تعاملی دروس">
-  <meta property="og:description" content="مجموعه کتاب‌های تعاملی شیرفهم شامل ارائه اسلایدی، درسنامه قابل چاپ و آزمایشگاه‌های تعاملی.">
+  <meta property="og:description" content="مجموعه کتاب‌های تعاملی شیرفهم به تفکیک پایه تحصیلی شامل ارائه اسلایدی، درسنامه قابل چاپ و آزمایشگاه‌های عملی.">
   <link rel="stylesheet" href="assets/ui.css?v=9">
+  <style>
+    /* ================================================================
+       بازطراحی ایندکس اصلی شیرفهم — تفکیک اولیه بر اساس پایه‌های تحصیلی
+       ================================================================ */
+    .sf-view-hidden {
+      display: none !important;
+    }
+
+    /* مرحله ۱: انتخاب پایه تحصیلی */
+    .sf-gate-hero {
+      position: relative;
+      overflow: hidden;
+      background: linear-gradient(135deg, var(--sf-emerald-950) 0%, var(--sf-emerald-900) 58%, var(--sf-emerald-800) 100%);
+      color: #FFFFFF;
+      border-radius: var(--r-xl);
+      padding: 34px 30px;
+      margin-bottom: 24px;
+      box-shadow: var(--sf-shadow-md);
+    }
+    .sf-gate-hero::after {
+      content: "";
+      position: absolute;
+      inset: auto auto -70px -70px;
+      width: 240px;
+      height: 240px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(16, 163, 103, 0.28) 0%, transparent 70%);
+      pointer-events: none;
+    }
+    .sf-gate-kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 4px 12px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.13);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      color: #DCF4E8;
+      font-size: 0.8rem;
+      font-weight: 700;
+      margin-bottom: 14px;
+    }
+    .sf-gate-hero h1 {
+      margin: 0 0 10px;
+      font-size: clamp(1.45rem, 2.8vw, 2rem);
+      font-weight: 800;
+      line-height: 1.35;
+      color: #FFFFFF;
+    }
+    .sf-gate-hero p {
+      margin: 0;
+      max-width: 640px;
+      font-size: 0.96rem;
+      color: rgba(236, 245, 240, 0.88);
+      line-height: 1.8;
+    }
+
+    .sf-grade-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+      margin-bottom: 28px;
+    }
+    @media (max-width: 900px) {
+      .sf-grade-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .sf-grade-card {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      text-align: right;
+      background: var(--sf-surface);
+      border: 1.5px solid var(--sf-border);
+      border-radius: var(--r-xl);
+      padding: 24px 22px 20px;
+      cursor: pointer;
+      box-shadow: var(--sf-shadow-xs);
+      transition: transform 0.18s var(--sf-ease), border-color 0.18s var(--sf-ease), box-shadow 0.18s var(--sf-ease);
+      color: inherit;
+      width: 100%;
+    }
+    .sf-grade-card:not(:disabled):hover {
+      transform: translateY(-4px);
+      border-color: var(--sf-emerald-600);
+      box-shadow: var(--sf-shadow-md);
+    }
+    .sf-grade-card.grade-9:not(:disabled):hover {
+      border-color: var(--sf-emerald-700);
+    }
+    .sf-grade-card.grade-8:not(:disabled):hover {
+      border-color: var(--sf-math);
+    }
+    .sf-grade-card:disabled {
+      cursor: not-allowed;
+      background: var(--sf-surface-2);
+      border-style: dashed;
+      opacity: 0.78;
+    }
+
+    .sf-grade-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+    .sf-grade-num {
+      width: 54px;
+      height: 54px;
+      border-radius: 16px;
+      display: grid;
+      place-items: center;
+      font-size: 1.55rem;
+      font-weight: 800;
+      flex-shrink: 0;
+    }
+    .sf-grade-card.grade-7 .sf-grade-num {
+      background: var(--sf-surface-3);
+      color: var(--sf-muted);
+    }
+    .sf-grade-card.grade-8 .sf-grade-num {
+      background: var(--sf-math-soft);
+      color: var(--sf-math-dark);
+    }
+    .sf-grade-card.grade-9 .sf-grade-num {
+      background: var(--sf-emerald-100);
+      color: var(--sf-emerald-900);
+    }
+
+    .sf-grade-pill {
+      display: inline-flex;
+      align-items: center;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 0.75rem;
+      font-weight: 700;
+    }
+    .sf-grade-pill.active {
+      background: var(--sf-emerald-50);
+      color: var(--sf-emerald-800);
+      border: 1px solid var(--sf-emerald-100);
+    }
+    .sf-grade-pill.math {
+      background: var(--sf-math-soft);
+      color: var(--sf-math-dark);
+      border: 1px solid #DBEAFE;
+    }
+    .sf-grade-pill.soon {
+      background: var(--sf-surface-3);
+      color: var(--sf-muted);
+    }
+
+    .sf-grade-card h2 {
+      margin: 0 0 6px;
+      font-size: 1.25rem;
+      font-weight: 800;
+      color: var(--sf-ink);
+    }
+    .sf-grade-desc {
+      margin: 0 0 14px;
+      font-size: 0.88rem;
+      color: var(--sf-muted);
+      line-height: 1.7;
+    }
+
+    .sf-grade-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+      margin-bottom: 18px;
+    }
+    .sf-grade-chip {
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 8px;
+      background: var(--sf-surface-2);
+      border: 1px solid var(--sf-border);
+      color: var(--sf-ink-2);
+    }
+
+    .sf-grade-prog {
+      margin-top: auto;
+      padding-top: 14px;
+      border-top: 1px solid var(--sf-border);
+    }
+    .sf-grade-prog-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.8rem;
+      color: var(--sf-muted);
+      margin-bottom: 7px;
+    }
+    .sf-grade-prog-row strong {
+      color: var(--sf-ink);
+      font-variant-numeric: tabular-nums;
+    }
+    .sf-grade-bar {
+      height: 7px;
+      border-radius: 999px;
+      background: var(--sf-surface-3);
+      overflow: hidden;
+      margin-bottom: 14px;
+    }
+    .sf-grade-bar span {
+      display: block;
+      height: 100%;
+      width: 0%;
+      border-radius: 999px;
+      background: var(--sf-emerald-600);
+      transition: width 0.35s var(--sf-ease);
+    }
+    .sf-grade-card.grade-8 .sf-grade-bar span {
+      background: var(--sf-math);
+    }
+
+    .sf-grade-cta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 10px 14px;
+      border-radius: var(--r-md);
+      background: var(--sf-emerald-900);
+      color: #FFFFFF;
+      font-size: 0.88rem;
+      font-weight: 700;
+    }
+    .sf-grade-card.grade-8 .sf-grade-cta {
+      background: var(--sf-math-dark);
+    }
+    .sf-grade-card:disabled .sf-grade-cta {
+      background: var(--sf-surface-3);
+      color: var(--sf-muted);
+    }
+
+    /* مرحله ۲: نوار پایه فعال و داشبورد اختصاصی پایه */
+    .sf-grade-bar-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      background: var(--sf-surface);
+      border: 1px solid var(--sf-border);
+      border-radius: var(--r-lg);
+      padding: 12px 16px;
+      margin-bottom: 20px;
+      box-shadow: var(--sf-shadow-xs);
+    }
+    .sf-grade-current {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .sf-grade-badge-lg {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 5px 12px;
+      border-radius: 999px;
+      background: var(--sf-emerald-900);
+      color: #FFFFFF;
+      font-size: 0.85rem;
+      font-weight: 800;
+    }
+    .sf-grade-badge-lg.grade-8 {
+      background: var(--sf-math-dark);
+    }
+    .sf-grade-current-note {
+      font-size: 0.85rem;
+      color: var(--sf-muted);
+    }
+    .sf-grade-switcher {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+    .sf-grade-tab {
+      padding: 6px 13px;
+      border-radius: 999px;
+      border: 1px solid var(--sf-border-strong);
+      background: var(--sf-surface-2);
+      color: var(--sf-ink-2);
+      font-size: 0.82rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+    }
+    .sf-grade-tab:hover {
+      border-color: var(--sf-emerald-600);
+      color: var(--sf-emerald-800);
+    }
+    .sf-grade-tab.active {
+      background: var(--sf-emerald-900);
+      border-color: var(--sf-emerald-900);
+      color: #FFFFFF;
+    }
+    .sf-grade-change-btn {
+      padding: 6px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--sf-border);
+      background: transparent;
+      color: var(--sf-muted);
+      font-size: 0.82rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .sf-grade-change-btn:hover {
+      background: var(--sf-surface-3);
+      color: var(--sf-ink);
+    }
+
+    .sf-coming-book {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: flex-start;
+      background: var(--sf-surface-2);
+      border: 1.5px dashed var(--sf-border-strong);
+      border-radius: var(--r-xl);
+      padding: 26px 24px;
+      min-height: 220px;
+      color: var(--sf-muted);
+    }
+    .sf-coming-book h3 {
+      margin: 10px 0 8px;
+      font-size: 1.1rem;
+      color: var(--sf-ink-2);
+    }
+    .sf-coming-book p {
+      margin: 0;
+      font-size: 0.88rem;
+      line-height: 1.75;
+    }
+  </style>
 </head>
 <body class="ui-home">
   <header class="topbar">
@@ -15,142 +357,461 @@
       <div class="ch-badge">شیرفهم</div>
     </div>
     <div class="topbar-tools">
-      <a class="btn-home" href="#books-grid">کتاب‌ها</a>
+      <button type="button" class="btn-home sf-view-hidden" id="btnTopChangeGrade">تغییر پایه</button>
     </div>
   </header>
 
   <main class="wrap">
-    <section class="sf-progress-banner" aria-label="خلاصه پیشرفت">
-      <div class="sf-banner-copy">
-        <h2>کتابخانه تعاملی شیرفهم</h2>
-        <p>مجموعه‌ای رو به گسترش از کتاب‌های تعاملی با ارائه اسلایدی، درسنامه قابل چاپ و آزمایشگاه‌های عملی — همه در یک جا.</p>
-        <div class="sf-banner-actions">
-          <a class="sf-btn-yellow" href="#books-grid">مشاهده کتاب‌ها</a>
-          <a class="sf-btn-ghost-light" href="#quick-access">دسترسی سریع</a>
-        </div>
+    <!-- ================================================================
+         مرحله ۱: انتخاب پایه تحصیلی
+         ================================================================ -->
+    <section id="grade-picker-view" aria-label="انتخاب پایه تحصیلی">
+      <div class="sf-gate-hero">
+        <span class="sf-gate-kicker">کتابخانه تعاملی متوسطه اول</span>
+        <h1>اول پایه تحصیلی خودت را انتخاب کن</h1>
+        <p>بعد از انتخاب پایه، مستقیماً وارد کتاب‌ها، درسنامه‌ها، ارائه‌های اسلایدی و آزمایشگاه‌های اختصاصی همان پایه می‌شوی. هر زمان بخواهی می‌توانی پایه را عوض کنی.</p>
       </div>
 
-      <div class="sf-banner-stats" data-sf-banner-stats>
-        <div class="sf-stat-tile">
-          <span class="sf-stat-label">ریاضی هشتم</span>
-          <span class="sf-stat-num" data-sf-math-count>۰ از ۹</span>
-          <span class="sf-stat-sub">فصل مرور شده</span>
-          <div class="sf-mini-bar"><span data-sf-math-bar style="width:0%"></span></div>
-        </div>
-        <div class="sf-stat-tile amber">
-          <span class="sf-stat-label">عربی هشتم</span>
-          <span class="sf-stat-num" data-sf-arabi-count>۰ از ۱۰</span>
-          <span class="sf-stat-sub">درس مرور شده</span>
-          <div class="sf-mini-bar"><span data-sf-arabi-bar style="width:0%"></span></div>
-        </div>
+      <div class="sf-grade-grid">
+        <button type="button" class="sf-grade-card grade-7" disabled aria-disabled="true">
+          <div>
+            <div class="sf-grade-top">
+              <div class="sf-grade-num">۷</div>
+              <span class="sf-grade-pill soon">به‌زودی</span>
+            </div>
+            <h2>پایه هفتم</h2>
+            <p class="sf-grade-desc">کتاب‌های تعاملی پایه هفتم در حال آماده‌سازی هستند و به‌زودی به شیرفهم اضافه می‌شوند.</p>
+            <div class="sf-grade-chips">
+              <span class="sf-grade-chip">ریاضی هفتم</span>
+              <span class="sf-grade-chip">عربی هفتم</span>
+            </div>
+          </div>
+          <div class="sf-grade-prog">
+            <div class="sf-grade-cta">
+              <span>در حال آماده‌سازی</span>
+              <span>🔒</span>
+            </div>
+          </div>
+        </button>
+
+        <button type="button" class="sf-grade-card grade-8" data-select-grade="8">
+          <div>
+            <div class="sf-grade-top">
+              <div class="sf-grade-num">۸</div>
+              <span class="sf-grade-pill math">۲ کتاب فعال</span>
+            </div>
+            <h2>پایه هشتم</h2>
+            <p class="sf-grade-desc">مجموعه کامل ریاضی و عربی پایه هشتم با ارائه اسلایدی، درسنامه قابل چاپ و آزمایشگاه تعاملی.</p>
+            <div class="sf-grade-chips">
+              <span class="sf-grade-chip">ریاضی هشتم · ۹ فصل</span>
+              <span class="sf-grade-chip">عربی هشتم · ۱۰ درس</span>
+            </div>
+          </div>
+          <div class="sf-grade-prog">
+            <div class="sf-grade-prog-row">
+              <span>پیشرفت پایه هشتم</span>
+              <strong data-sf-grade8-count>۰ از ۱۹</strong>
+            </div>
+            <div class="sf-grade-bar"><span data-sf-grade8-bar style="width:0%"></span></div>
+            <div class="sf-grade-cta">
+              <span>ورود به دروس پایه هشتم</span>
+              <span>←</span>
+            </div>
+          </div>
+        </button>
+
+        <button type="button" class="sf-grade-card grade-9" data-select-grade="9">
+          <div>
+            <div class="sf-grade-top">
+              <div class="sf-grade-num">۹</div>
+              <span class="sf-grade-pill active">۱ کتاب فعال · جدید</span>
+            </div>
+            <h2>پایه نهم</h2>
+            <p class="sf-grade-desc">کتاب کامل عربی نهم با ارائه کلیک‌محور، حل کامل تمارین، ۶۰+ آزمایشگاه تعاملی و مرجع جامع قواعد نهم.</p>
+            <div class="sf-grade-chips">
+              <span class="sf-grade-chip">عربی نهم · ۱۰ درس</span>
+              <span class="sf-grade-chip">مرجع قواعد و افعال</span>
+            </div>
+          </div>
+          <div class="sf-grade-prog">
+            <div class="sf-grade-prog-row">
+              <span>پیشرفت پایه نهم</span>
+              <strong data-sf-grade9-count>۰ از ۱۰</strong>
+            </div>
+            <div class="sf-grade-bar"><span data-sf-grade9-bar style="width:0%"></span></div>
+            <div class="sf-grade-cta">
+              <span>ورود به دروس پایه نهم</span>
+              <span>←</span>
+            </div>
+          </div>
+        </button>
       </div>
     </section>
 
-    <div class="sf-section-head" id="books-grid">
-      <h2>کتاب‌ها و دروس</h2>
-      <span class="sf-book-count" data-sf-total-count>۲ کتاب · ۰ از ۱۹</span>
-    </div>
-
-    <section class="grid">
-      <a class="book-card riazi" href="riazi8/index.html" data-sf-subject="riazi8">
-        <div class="book-card-media">
-          <img src="assets/art/riazi.jpg" alt="کتاب ریاضی پایه هشتم">
+    <!-- ================================================================
+         مرحله ۲: داشبورد دروس پایه انتخاب‌شده
+         ================================================================ -->
+    <section id="grade-dashboard-view" class="sf-view-hidden" aria-label="دروس پایه انتخاب‌شده">
+      <div class="sf-grade-bar-header">
+        <div class="sf-grade-current">
+          <span class="sf-grade-badge-lg" id="activeGradeBadge">پایه نهم</span>
+          <span class="sf-grade-current-note" id="activeGradeNote">دروس و پیشرفت اختصاصی پایه شما</span>
         </div>
-        <div class="book-card-body">
-          <div class="book-card-top">
-            <span class="book-card-meta">۹ فصل · ارائه، درسنامه و آزمایشگاه</span>
-            <h2>ریاضی پایه هشتم</h2>
-            <p>عددهای گویا، عددهای اول، چندضلعی‌ها، جبر، بردار، مثلث، توان و جذر، آمار و دایره.</p>
-          </div>
-          <div class="book-card-foot">
-            <span class="cta">مشاهده فصل‌ها</span>
-          </div>
-        </div>
-      </a>
-
-      <a class="book-card arabi" href="arabi8/index.html" data-sf-subject="arabi8">
-        <div class="book-card-media">
-          <img src="assets/art/arabi.jpg" alt="کتاب عربی پایه هشتم">
-        </div>
-        <div class="book-card-body">
-          <div class="book-card-top">
-            <span class="book-card-meta">۱۰ درس · ترجمه، صرف فعل و جدول مرجع</span>
-            <h2>عربی پایه هشتم</h2>
-            <p>متن درس‌ها، واژه‌نامه، فلش‌کارت، آزمایشگاه صرف ماضی و مضارع و جدول کامل ۱۴ صیغه.</p>
-          </div>
-          <div class="book-card-foot">
-            <span class="cta">مشاهده درس‌ها</span>
-          </div>
-        </div>
-      </a>
-    </section>
-
-    <div class="sf-section-head" id="quick-access">
-      <h2>دسترسی سریع</h2>
-    </div>
-
-    <section class="sf-quick-grid">
-      <div class="sf-quick-panel">
-        <div class="sf-quick-panel-head">
-          <h3>ریاضی هشتم</h3>
-          <a href="riazi8/index.html">همه ۹ فصل</a>
-        </div>
-        <div class="sf-quick-list">
-          <a class="sf-quick-row" data-sf-done-math="1" href="riazi8/chapter1.html">
-            <span class="sf-quick-row-right"><span class="sf-quick-num">۱</span><span class="sf-quick-title">عددهای صحیح و گویا</span></span>
-            <span class="sf-quick-arrow">باز کردن</span>
-          </a>
-          <a class="sf-quick-row" data-sf-done-math="2" href="riazi8/chapter2.html">
-            <span class="sf-quick-row-right"><span class="sf-quick-num">۲</span><span class="sf-quick-title">عددهای اول</span></span>
-            <span class="sf-quick-arrow">باز کردن</span>
-          </a>
-          <a class="sf-quick-row" data-sf-done-math="3" href="riazi8/chapter3.html">
-            <span class="sf-quick-row-right"><span class="sf-quick-num">۳</span><span class="sf-quick-title">چندضلعی‌ها</span></span>
-            <span class="sf-quick-arrow">باز کردن</span>
-          </a>
-          <a class="sf-quick-row" data-sf-done-math="4" href="riazi8/chapter4.html">
-            <span class="sf-quick-row-right"><span class="sf-quick-num">۴</span><span class="sf-quick-title">جبر و معادله</span></span>
-            <span class="sf-quick-arrow">باز کردن</span>
-          </a>
-          <a class="sf-quick-row" data-sf-done-math="5" href="riazi8/chapter5.html">
-            <span class="sf-quick-row-right"><span class="sf-quick-num">۵</span><span class="sf-quick-title">بردار و مختصات</span></span>
-            <span class="sf-quick-arrow">باز کردن</span>
-          </a>
+        <div class="sf-grade-switcher">
+          <button type="button" class="sf-grade-tab" data-switch-grade="8">پایه هشتم</button>
+          <button type="button" class="sf-grade-tab" data-switch-grade="9">پایه نهم</button>
+          <button type="button" class="sf-grade-change-btn" id="btnShowGradePicker">انتخاب پایه</button>
         </div>
       </div>
 
-      <div class="sf-quick-panel">
-        <div class="sf-quick-panel-head">
-          <h3>عربی هشتم</h3>
-          <a href="arabi8/index.html">همه ۱۰ درس</a>
+      <!-- ==================== پنل اختصاصی پایه هشتم ==================== -->
+      <div id="grade-panel-8" class="sf-view-hidden" data-grade-panel="8">
+        <section class="sf-progress-banner" aria-label="خلاصه پیشرفت پایه هشتم">
+          <div class="sf-banner-copy">
+            <h2>دروس پایه هشتم</h2>
+            <p>ارائه اسلایدی، درسنامه قابل چاپ و آزمایشگاه‌های عملی ریاضی و عربی هشتم — پیشرفتت به‌صورت خودکار ذخیره می‌شود.</p>
+            <div class="sf-banner-actions">
+              <a class="sf-btn-yellow" href="#books-grade-8">کتاب‌های هشتم</a>
+              <a class="sf-btn-ghost-light" href="#quick-grade-8">دسترسی سریع</a>
+            </div>
+          </div>
+
+          <div class="sf-banner-stats" data-sf-banner-stats>
+            <div class="sf-stat-tile">
+              <span class="sf-stat-label">ریاضی هشتم</span>
+              <span class="sf-stat-num" data-sf-math-count>۰ از ۹</span>
+              <span class="sf-stat-sub">فصل مرور شده</span>
+              <div class="sf-mini-bar"><span data-sf-math-bar style="width:0%"></span></div>
+            </div>
+            <div class="sf-stat-tile amber">
+              <span class="sf-stat-label">عربی هشتم</span>
+              <span class="sf-stat-num" data-sf-arabi-count>۰ از ۱۰</span>
+              <span class="sf-stat-sub">درس مرور شده</span>
+              <div class="sf-mini-bar"><span data-sf-arabi-bar style="width:0%"></span></div>
+            </div>
+          </div>
+        </section>
+
+        <div class="sf-section-head" id="books-grade-8">
+          <h2>کتاب‌های پایه هشتم</h2>
+          <span class="sf-book-count" data-sf-grade8-count>۰ از ۱۹</span>
         </div>
-        <div class="sf-quick-list">
-          <a class="sf-quick-row" data-sf-done-arabi="1" href="arabi8/lesson1.html">
-            <span class="sf-quick-row-right"><span class="sf-quick-num">۱</span><span class="sf-quick-title">مُراجَعَةُ دُروسِ الصَّفِّ السّابِعِ</span></span>
-            <span class="sf-quick-arrow">باز کردن</span>
+
+        <section class="grid">
+          <a class="book-card riazi" href="riazi8/index.html" data-sf-subject="riazi8">
+            <div class="book-card-media">
+              <img src="assets/art/riazi.jpg" alt="کتاب ریاضی پایه هشتم">
+            </div>
+            <div class="book-card-body">
+              <div class="book-card-top">
+                <span class="book-card-meta">۹ فصل · ارائه، درسنامه و آزمایشگاه</span>
+                <h2>ریاضی پایه هشتم</h2>
+                <p>عددهای گویا، عددهای اول، چندضلعی‌ها، جبر و معادله، بردار، مثلث، توان و جذر، آمار و دایره.</p>
+              </div>
+              <div class="book-card-foot">
+                <span class="cta">مشاهده فصل‌ها</span>
+              </div>
+            </div>
           </a>
-          <a class="sf-quick-row" data-sf-done-arabi="2" href="arabi8/lesson2.html">
-            <span class="sf-quick-row-right"><span class="sf-quick-num">۲</span><span class="sf-quick-title">أَهَمِّيَّةُ اللُّغَةِ العَرَبِيَّةِ</span></span>
-            <span class="sf-quick-arrow">باز کردن</span>
+
+          <a class="book-card arabi" href="arabi8/index.html" data-sf-subject="arabi8">
+            <div class="book-card-media">
+              <img src="assets/art/arabi.jpg" alt="کتاب عربی پایه هشتم">
+            </div>
+            <div class="book-card-body">
+              <div class="book-card-top">
+                <span class="book-card-meta">۱۰ درس · ترجمه، صرف فعل و جدول مرجع</span>
+                <h2>عربی پایه هشتم</h2>
+                <p>متن درس‌ها، واژه‌نامه، فلش‌کارت، آزمایشگاه صرف ماضی و مضارع و جدول کامل ۱۴ صیغه.</p>
+              </div>
+              <div class="book-card-foot">
+                <span class="cta">مشاهده درس‌ها</span>
+              </div>
+            </div>
           </a>
-          <a class="sf-quick-row" data-sf-done-arabi="3" href="arabi8/lesson3.html">
-            <span class="sf-quick-row-right"><span class="sf-quick-num">۳</span><span class="sf-quick-title">مِهْنَتُكَ فِي المُسْتَقْبَلِ</span></span>
-            <span class="sf-quick-arrow">باز کردن</span>
-          </a>
-          <a class="sf-quick-row" data-sf-done-arabi="4" href="arabi8/lesson4.html">
-            <span class="sf-quick-row-right"><span class="sf-quick-num">۴</span><span class="sf-quick-title">التَّجْرِبَةُ الجَديدَةُ</span></span>
-            <span class="sf-quick-arrow">باز کردن</span>
-          </a>
-          <a class="sf-quick-row" data-sf-done-arabi="5" href="arabi8/lesson5.html">
-            <span class="sf-quick-row-right"><span class="sf-quick-num">۵</span><span class="sf-quick-title">الصَّداقَةُ</span></span>
-            <span class="sf-quick-arrow">باز کردن</span>
-          </a>
+        </section>
+
+        <div class="sf-section-head" id="quick-grade-8">
+          <h2>دسترسی سریع پایه هشتم</h2>
         </div>
+
+        <section class="sf-quick-grid">
+          <div class="sf-quick-panel">
+            <div class="sf-quick-panel-head">
+              <h3>ریاضی هشتم</h3>
+              <a href="riazi8/index.html">همه ۹ فصل</a>
+            </div>
+            <div class="sf-quick-list">
+              <a class="sf-quick-row" data-sf-done-math="1" href="riazi8/chapter1.html">
+                <span class="sf-quick-row-right"><span class="sf-quick-num">۱</span><span class="sf-quick-title">عددهای صحیح و گویا</span></span>
+                <span class="sf-quick-arrow">باز کردن</span>
+              </a>
+              <a class="sf-quick-row" data-sf-done-math="2" href="riazi8/chapter2.html">
+                <span class="sf-quick-row-right"><span class="sf-quick-num">۲</span><span class="sf-quick-title">عددهای اول</span></span>
+                <span class="sf-quick-arrow">باز کردن</span>
+              </a>
+              <a class="sf-quick-row" data-sf-done-math="3" href="riazi8/chapter3.html">
+                <span class="sf-quick-row-right"><span class="sf-quick-num">۳</span><span class="sf-quick-title">چندضلعی‌ها</span></span>
+                <span class="sf-quick-arrow">باز کردن</span>
+              </a>
+              <a class="sf-quick-row" data-sf-done-math="4" href="riazi8/chapter4.html">
+                <span class="sf-quick-row-right"><span class="sf-quick-num">۴</span><span class="sf-quick-title">جبر و معادله</span></span>
+                <span class="sf-quick-arrow">باز کردن</span>
+              </a>
+              <a class="sf-quick-row" data-sf-done-math="5" href="riazi8/chapter5.html">
+                <span class="sf-quick-row-right"><span class="sf-quick-num">۵</span><span class="sf-quick-title">بردار و مختصات</span></span>
+                <span class="sf-quick-arrow">باز کردن</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="sf-quick-panel">
+            <div class="sf-quick-panel-head">
+              <h3>عربی هشتم</h3>
+              <a href="arabi8/index.html">همه ۱۰ درس</a>
+            </div>
+            <div class="sf-quick-list">
+              <a class="sf-quick-row" data-sf-done-arabi="1" href="arabi8/lesson1.html">
+                <span class="sf-quick-row-right"><span class="sf-quick-num">۱</span><span class="sf-quick-title">مُراجَعَةُ دُروسِ الصَّفِّ السّابِعِ</span></span>
+                <span class="sf-quick-arrow">باز کردن</span>
+              </a>
+              <a class="sf-quick-row" data-sf-done-arabi="2" href="arabi8/lesson2.html">
+                <span class="sf-quick-row-right"><span class="sf-quick-num">۲</span><span class="sf-quick-title">أَهَمِّيَّةُ اللُّغَةِ العَرَبِيَّةِ</span></span>
+                <span class="sf-quick-arrow">باز کردن</span>
+              </a>
+              <a class="sf-quick-row" data-sf-done-arabi="3" href="arabi8/lesson3.html">
+                <span class="sf-quick-row-right"><span class="sf-quick-num">۳</span><span class="sf-quick-title">مِهْنَتُكَ فِي المُسْتَقْبَلِ</span></span>
+                <span class="sf-quick-arrow">باز کردن</span>
+              </a>
+              <a class="sf-quick-row" data-sf-done-arabi="4" href="arabi8/lesson4.html">
+                <span class="sf-quick-row-right"><span class="sf-quick-num">۴</span><span class="sf-quick-title">التَّجْرِبَةُ الجَديدَةُ</span></span>
+                <span class="sf-quick-arrow">باز کردن</span>
+              </a>
+              <a class="sf-quick-row" data-sf-done-arabi="5" href="arabi8/lesson5.html">
+                <span class="sf-quick-row-right"><span class="sf-quick-num">۵</span><span class="sf-quick-title">الصَّداقَةُ</span></span>
+                <span class="sf-quick-arrow">باز کردن</span>
+              </a>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <!-- ==================== پنل اختصاصی پایه نهم ==================== -->
+      <div id="grade-panel-9" class="sf-view-hidden" data-grade-panel="9">
+        <section class="sf-progress-banner" aria-label="خلاصه پیشرفت پایه نهم">
+          <div class="sf-banner-copy">
+            <h2>دروس پایه نهم</h2>
+            <p>کتاب کامل عربی نهم با ارائه تعاملی کلیک‌محور، درسنامه، حل کامل تمارین، آزمایشگاه نوشتاری و مرجع جامع قواعد نهم.</p>
+            <div class="sf-banner-actions">
+              <a class="sf-btn-yellow" href="arabi9/index.html">ورود به عربی نهم</a>
+              <a class="sf-btn-ghost-light" href="arabi9/index.html#verbs-table">مرجع قواعد و افعال</a>
+            </div>
+          </div>
+
+          <div class="sf-banner-stats" data-sf-banner-stats>
+            <div class="sf-stat-tile">
+              <span class="sf-stat-label">عربی نهم</span>
+              <span class="sf-stat-num" data-sf-arabi9-count>۰ از ۱۰</span>
+              <span class="sf-stat-sub">درس مرور شده</span>
+              <div class="sf-mini-bar"><span data-sf-arabi9-bar style="width:0%"></span></div>
+            </div>
+            <div class="sf-stat-tile amber">
+              <span class="sf-stat-label">مجموع تمرین‌های عملی</span>
+              <span class="sf-stat-num">۶۱</span>
+              <span class="sf-stat-sub">آزمایشگاه تعاملی فعال</span>
+              <div class="sf-mini-bar"><span style="width:100%"></span></div>
+            </div>
+          </div>
+        </section>
+
+        <div class="sf-section-head" id="books-grade-9">
+          <h2>کتاب‌های پایه نهم</h2>
+          <span class="sf-book-count" data-sf-grade9-count>۰ از ۱۰</span>
+        </div>
+
+        <section class="grid">
+          <a class="book-card arabi" href="arabi9/index.html" data-sf-subject="arabi9">
+            <div class="book-card-media">
+              <img src="assets/art/arabi.jpg" alt="کتاب عربی پایه نهم">
+            </div>
+            <div class="book-card-body">
+              <div class="book-card-top">
+                <span class="book-card-meta">۱۰ درس کامل · ارائه تعاملی، درسنامه و ۶۱ آزمایشگاه</span>
+                <h2>عربی پایه نهم</h2>
+                <p>وزن فاعِل و مَفْعول، فعل امر و نهی (مفرد، مثنی و جمع)، ترکیب وصفی و اضافی، ماضی استمراری، ساعت‌خوانی و تمارین عامّه.</p>
+              </div>
+              <div class="book-card-foot">
+                <span class="cta">مشاهده درس‌ها</span>
+              </div>
+            </div>
+          </a>
+
+          <div class="sf-coming-book" aria-label="کتاب‌های بعدی پایه نهم">
+            <span class="sf-grade-pill soon">به‌زودی در پایه نهم</span>
+            <h3>کتاب‌های بعدی پایه نهم در راه‌اند</h3>
+            <p>به‌محض افزودن کتاب‌های جدید پایه نهم (مانند ریاضی نهم و علوم نهم)، همین‌جا در دسترس تو قرار می‌گیرند.</p>
+          </div>
+        </section>
+
+        <div class="sf-section-head" id="quick-grade-9">
+          <h2>دسترسی سریع دروس عربی نهم</h2>
+        </div>
+
+        <section class="sf-quick-grid">
+          <div class="sf-quick-panel">
+            <div class="sf-quick-panel-head">
+              <h3>نیم‌سال اول (دروس ۱ تا ۵)</h3>
+              <a href="arabi9/index.html">فهرست کامل</a>
+            </div>
+            <div class="sf-quick-list">
+              <a class="sf-quick-row" data-sf-done-arabi9="1" href="arabi9/lesson1.html">
+                <span class="sf-quick-row-right"><span class="sf-quick-num">۱</span><span class="sf-quick-title">أَهْلاً وَ سَهْلاً بِالْخَريفِ</span></span>
+                <span class="sf-quick-arrow">باز کردن</span>
+              </a>
+              <a class="sf-quick-row" data-sf-done-arabi9="2" href="arabi9/lesson2.html">
+                <span class="sf-quick-row-right"><span class="sf-quick-num">۲</span><span class="sf-quick-title">اَلْعُبورُ الْآمِنُ</span></span>
+                <span class="sf-quick-arrow">باز کردن</span>
+              </a>
+              <a class="sf-quick-row" data-sf-done-arabi9="3" href="arabi9/lesson3.html">
+                <span class="sf-quick-row-right"><span class="sf-quick-num">۳</span><span class="sf-quick-title">جِسْرُ الصَّداقَةِ</span></span>
+                <span class="sf-quick-arrow">باز کردن</span>
+              </a>
+              <a class="sf-quick-row" data-sf-done-arabi9="4" href="arabi9/lesson4.html">
+                <span class="sf-quick-row-right"><span class="sf-quick-num">۴</span><span class="sf-quick-title">سَفينَةُ الطُّلّابِ</span></span>
+                <span class="sf-quick-arrow">باز کردن</span>
+              </a>
+              <a class="sf-quick-row" data-sf-done-arabi9="5" href="arabi9/lesson5.html">
+                <span class="sf-quick-row-right"><span class="sf-quick-num">۵</span><span class="sf-quick-title">حَيَواناتُ الْغابَةِ</span></span>
+                <span class="sf-quick-arrow">باز کردن</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="sf-quick-panel">
+            <div class="sf-quick-panel-head">
+              <h3>نیم‌سال دوم (دروس ۶ تا ۱۰)</h3>
+              <a href="arabi9/index.html#verbs-table">مرجع قواعد</a>
+            </div>
+            <div class="sf-quick-list">
+              <a class="sf-quick-row" data-sf-done-arabi9="6" href="arabi9/lesson6.html">
+                <span class="sf-quick-row-right"><span class="sf-quick-num">۶</span><span class="sf-quick-title">مَدْرَسَةُ الْقَرْيَةِ</span></span>
+                <span class="sf-quick-arrow">باز کردن</span>
+              </a>
+              <a class="sf-quick-row" data-sf-done-arabi9="7" href="arabi9/lesson7.html">
+                <span class="sf-quick-row-right"><span class="sf-quick-num">۷</span><span class="sf-quick-title">مُخْتَبَرُ إدیسون</span></span>
+                <span class="sf-quick-arrow">باز کردن</span>
+              </a>
+              <a class="sf-quick-row" data-sf-done-arabi9="8" href="arabi9/lesson8.html">
+                <span class="sf-quick-row-right"><span class="sf-quick-num">۸</span><span class="sf-quick-title">مَكَّةُ الْمُكَرَّمَةُ</span></span>
+                <span class="sf-quick-arrow">باز کردن</span>
+              </a>
+              <a class="sf-quick-row" data-sf-done-arabi9="9" href="arabi9/lesson9.html">
+                <span class="sf-quick-row-right"><span class="sf-quick-num">۹</span><span class="sf-quick-title">تَأْثيرُ الْأَلْوانِ</span></span>
+                <span class="sf-quick-arrow">باز کردن</span>
+              </a>
+              <a class="sf-quick-row" data-sf-done-arabi9="10" href="arabi9/lesson10.html">
+                <span class="sf-quick-row-right"><span class="sf-quick-num">۱۰</span><span class="sf-quick-title">رِسالَةُ الشَّهيدِ سُلَيْماني</span></span>
+                <span class="sf-quick-arrow">باز کردن</span>
+              </a>
+            </div>
+          </div>
+        </section>
       </div>
     </section>
   </main>
 
+  <script>
+    (function () {
+      const GRADE_KEY = 'shir_fahm_selected_grade';
+      const VALID_GRADES = ['8', '9'];
+      const pickerView = document.getElementById('grade-picker-view');
+      const dashView = document.getElementById('grade-dashboard-view');
+      const topChangeBtn = document.getElementById('btnTopChangeGrade');
+      const badgeEl = document.getElementById('activeGradeBadge');
+      const noteEl = document.getElementById('activeGradeNote');
+
+      const GRADE_META = {
+        '8': { label: 'پایه هشتم', note: '۲ کتاب فعال · ریاضی هشتم و عربی هشتم' },
+        '9': { label: 'پایه نهم', note: '۱ کتاب فعال · عربی پایه نهم (۱۰ درس کامل)' }
+      };
+
+      function showPicker(clearSaved) {
+        if (clearSaved) {
+          try { localStorage.removeItem(GRADE_KEY); } catch (e) {}
+        }
+        pickerView.classList.remove('sf-view-hidden');
+        dashView.classList.add('sf-view-hidden');
+        if (topChangeBtn) topChangeBtn.classList.add('sf-view-hidden');
+        try {
+          const url = new URL(window.location.href);
+          url.searchParams.delete('grade');
+          history.replaceState(null, '', url.pathname + url.search);
+        } catch (e) {}
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+
+      function showGrade(grade, persist) {
+        const g = String(grade);
+        if (!VALID_GRADES.includes(g)) return showPicker(false);
+        if (persist) {
+          try { localStorage.setItem(GRADE_KEY, g); } catch (e) {}
+        }
+        pickerView.classList.add('sf-view-hidden');
+        dashView.classList.remove('sf-view-hidden');
+        if (topChangeBtn) topChangeBtn.classList.remove('sf-view-hidden');
+
+        document.querySelectorAll('[data-grade-panel]').forEach(panel => {
+          panel.classList.toggle('sf-view-hidden', panel.dataset.gradePanel !== g);
+        });
+        document.querySelectorAll('[data-switch-grade]').forEach(btn => {
+          const active = btn.dataset.switchGrade === g;
+          btn.classList.toggle('active', active);
+          btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+        });
+
+        const meta = GRADE_META[g];
+        if (badgeEl && meta) {
+          badgeEl.textContent = meta.label;
+          badgeEl.classList.toggle('grade-8', g === '8');
+        }
+        if (noteEl && meta) {
+          noteEl.textContent = meta.note;
+        }
+
+        try {
+          const url = new URL(window.location.href);
+          url.searchParams.set('grade', g);
+          history.replaceState(null, '', url.pathname + url.search);
+        } catch (e) {}
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+
+      document.querySelectorAll('[data-select-grade]').forEach(btn => {
+        btn.addEventListener('click', () => showGrade(btn.dataset.selectGrade, true));
+      });
+      document.querySelectorAll('[data-switch-grade]').forEach(btn => {
+        btn.addEventListener('click', () => showGrade(btn.dataset.switchGrade, true));
+      });
+      const showPickerBtn = document.getElementById('btnShowGradePicker');
+      if (showPickerBtn) showPickerBtn.addEventListener('click', () => showPicker(false));
+      if (topChangeBtn) topChangeBtn.addEventListener('click', () => showPicker(false));
+
+      // تشخیص اولیه پایه از URL یا حافظه مرورگر (اگر انتخاب نشده بود، صفحه انتخاب پایه باز می‌شود)
+      const params = new URLSearchParams(window.location.search);
+      const urlGrade = params.get('grade');
+      let savedGrade = null;
+      try { savedGrade = localStorage.getItem(GRADE_KEY); } catch (e) {}
+
+      if (VALID_GRADES.includes(urlGrade)) {
+        showGrade(urlGrade, true);
+      } else if (VALID_GRADES.includes(savedGrade)) {
+        showGrade(savedGrade, false);
+      } else {
+        showPicker(false);
+      }
+    })();
+  </script>
   <script src="assets/ui.js?v=3"></script>
-  <script src="assets/sf-persist.js?v=9"></script>
+  <script src="assets/sf-persist.js?v=10"></script>
 </body>
 </html>

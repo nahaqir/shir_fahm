@@ -1,0 +1,701 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>درس 1: أَهْلاً وَ سَهْلاً بِالْخَريفِ | عربی نهم شیرفهم</title>
+  <link rel="stylesheet" href="assets/style.css?v=7">
+  <link rel="stylesheet" href="../assets/ui.css?v=9">
+  <style>
+    .poem-grid { display:grid; grid-template-columns:1fr 1fr; gap:8px 18px; background:var(--bg-soft); border:1px solid var(--border); border-radius:12px; padding:14px 16px; margin:10px 0; }
+    .poem-bayt { display:contents; }
+    .poem-ar { font-weight:800; color:var(--ink); font-size:1.05rem; border-bottom:1px dashed var(--border); padding:6px 0; }
+    .poem-fa { color:var(--ink-muted); font-size:0.93rem; border-bottom:1px dashed var(--border); padding:6px 0; }
+    .write-box { width:100%; max-width:560px; text-align:center; }
+    .write-q { font-size:1.12rem; font-weight:800; margin-bottom:10px; color:var(--ink); }
+    .write-prompt { background:var(--bg-soft); border:1.5px solid var(--border); border-radius:12px; padding:14px; margin-bottom:12px; }
+    .write-actions { display:flex; gap:8px; justify-content:center; flex-wrap:wrap; margin-top:10px; }
+    .score-pill { display:inline-block; padding:4px 12px; border-radius:99px; background:var(--accent-soft); color:var(--accent-dark); font-weight:800; font-size:0.86rem; margin-bottom:10px; }
+    .quiz-opts { display:flex; gap:8px; flex-wrap:wrap; justify-content:center; margin-top:12px; }
+    .step-badge { display:inline-block; background:var(--accent); color:#fff; font-size:0.78rem; font-weight:800; padding:2px 9px; border-radius:99px; margin-left:6px; }
+    .step-card { width:100%; background:#fff; border:1.5px solid var(--border); border-radius:10px; padding:10px 14px; margin:6px 0; text-align:right; }
+    .sign-grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(175px, 1fr)); gap:10px; margin:12px 0; }
+    .sign-card { background:#fff; border:1.5px solid var(--border); border-radius:12px; padding:12px; text-align:center; }
+    .sign-icon { font-size:2rem; line-height:1.2; margin-bottom:6px; }
+    @media (max-width:680px) { .poem-grid { grid-template-columns:1fr; } }
+  </style>
+</head>
+<body class="ar-lesson" data-ch="1">
+  <header class="topbar">
+    <div class="topbar-right">
+      <a class="btn-home" href="index.html">🏠 فهرست عربی ۹</a>
+      <div class="ch-badge">درس 1: أَهْلاً وَ سَهْلاً بِالْخَريفِ</div>
+    </div>
+    <nav class="mode-tabs">
+      <button class="mode-tab active" data-mode="slides">📽 ارائه کلاسی</button>
+      <button class="mode-tab" data-mode="notes">📄 درسنامه</button>
+      <button class="mode-tab" data-mode="lab">🔬 آزمایشگاه تصویری</button>
+    </nav>
+    <div class="topbar-tools">
+      <nav class="ui-nav" aria-label="پیمایش">
+        <span class="off">→ درس قبلی</span>
+        <a class="home" title="صفحه اصلی" href="../index.html">🏠</a>
+        <a href="lesson2.html">درس بعدی ←</a>
+      </nav>
+      <button class="icon-btn" id="btnSound">🔊 صدا</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="view-slides" class="view-section active">
+      <div class="slide-shell">
+        <div class="slide-progress-bar"><div class="slide-progress-fill" id="slideProgressFill"></div></div>
+        <div class="slide-header">
+          <h1 class="slide-title" id="slideTitle"></h1>
+          <span class="slide-counter" id="slideCounter"></span>
+        </div>
+        <div class="slide-body" id="slideBody"></div>
+        <div class="slide-footer">
+          <button class="btn btn-secondary" id="btnPrevSlide">→ اسلاید قبل</button>
+          <div class="slide-dots" id="slideDots"></div>
+          <button class="btn btn-primary" id="btnNextSlide">اسلاید بعد ←</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="view-notes" class="view-section">
+      <article class="notes-card">
+        <div class="notes-header">
+          <div>
+            <h1 style="font-size:1.45rem">درسنامه جامع درس 1: أَهْلاً وَ سَهْلاً بِالْخَريفِ</h1>
+            <p style="color:var(--ink-muted);font-size:0.9rem">مرور جامع پایه هفتم و هشتم: ۱۸ واژه، متن کامل نثر و ۸ بیت شعر، ۱۴ صیغه، نفی و مستقبل و حل کامل هر ۹ تمرین کتاب (ص ۱۱ تا ۲۰)</p>
+          </div>
+          <button class="btn btn-secondary btn-sm no-print" onclick="window.print()">🖨 چاپ درسنامه</button>
+        </div>
+        
+        <div class="notes-section">
+          <h3>۱. واژه‌نامه کامل درس ۱ (المُعْجَم — ص ۱۲)</h3>
+          <div style="overflow-x:auto">
+            <table class="clean-table">
+              <tr><th>کلمه عربی</th><th>معنا</th><th>کلمه عربی</th><th>معنا</th><th>کلمه عربی</th><th>معنا</th></tr>
+              <tr><td class="ar">آمِن</td><td>ایمن (اَلْعُبورُ الْآمِنُ: عبور ایمن)</td><td class="ar">اِبْتَدَأَ / يَبْتَدِئُ</td><td>شروع شد / می‌شود</td><td class="ar">بَنينَ</td><td>پسران</td></tr>
+              <tr><td class="ar">تَخَرَّجَ / يَتَخَرَّجُ</td><td>دانش‌آموخته شد / می‌شود</td><td class="ar">تَلاميذ (م: تِلْميذ)</td><td>دانش‌آموزان</td><td class="ar">دِراسَة</td><td>تحصیل، درس خواندن</td></tr>
+              <tr><td class="ar">دَرَّسَ / يُدَرِّسُ</td><td>درس داد / می‌دهد</td><td class="ar">رَصيف</td><td>پیاده‌رو</td><td class="ar">زادَ / يَزيدُ</td><td>زیاد کرد / شد</td></tr>
+              <tr><td class="ar">سَأَلَ / يَسْأَلُ</td><td>درخواست کرد، پرسید</td><td class="ar">صِعاب (م: صَعْب)</td><td>سختی‌ها</td><td class="ar">عام</td><td>سال (عامٌ دِراسيٌّ: سال تحصیلی)</td></tr>
+              <tr><td class="ar">قيام</td><td>برخاستن</td><td class="ar">مَمَرُّ الْمُشاةِ</td><td>گذرگاه پیاده</td><td class="ar">مِنْطَقَةُ تَعْليمِ الْمُرورِ</td><td>پارک آموزش ترافیک</td></tr>
+              <tr><td class="ar">ها</td><td>هان</td><td class="ar">يُحَذِّرُ (حَذَّرَ)</td><td>هشدار می‌دهد</td><td class="ar">يَمْشونَ (مَشَی/يَمْشي)</td><td>راه می‌روند</td></tr>
+            </table>
+          </div>
+        </div>
+
+        <div class="notes-section">
+          <h3>۲. متن کامل درس و شعر «أَهْلاً وَ سَهْلاً» با ترجمه خط‌به‌خط (ص ۱۳)</h3>
+          <div class="qa-row"><span class="ar">يَبْتَدِئُ الْعامُ الدِّراسيُّ الْجَديدُ.</span> ← سال تحصیلی جدید آغاز می‌شود.</div>
+          <div class="qa-row"><span class="ar">يَذْهَبُ الطُّلّابُ وَ الطّالِباتُ إِلَی الْمَدْرَسَةِ بِفَرَحٍ؛ هُمْ يَحْمِلونَ حَقائِبَهُم وَ يَمْشونَ عَلَی الرَّصيفِ وَ يَعْبُرونَ مَمَرَّ الْمُشاةِ لِلْعُبورِ الْآمِنِ؛</span> ← دانش‌آموزان پسر و دختر با شادی به مدرسه می‌روند؛ آن‌ها کیف‌هایشان را حمل می‌کنند و در پیاده‌رو راه می‌روند و برای عبور ایمن از گذرگاه پیاده عبور می‌کنند.</div>
+          <div class="qa-row"><span class="ar">اَلشَّوارِعُ مَمْلوءَةٌ بِالْبَنينَ وَ الْبَناتِ. يَبْتَدِئُ فَصْلُ الدِّراسَةِ وَ الْقِراءَةِ وَ الْكِتابَةِ وَ فَصْلُ الصَّداقَةِ بَيْنَ التَّلاميذِ.</span> ← خیابان‌ها پر از پسران و دختران است. فصل تحصیل، خواندن و نوشتن و فصل دوستی میان دانش‌آموزان آغاز می‌شود.</div>
+          <h4 style="margin:14px 0 6px">شعر کامل «أَهْلاً وَ سَهْلاً» (۸ بیت):</h4>
+          <div class="poem-grid">
+            <div class="poem-ar">۱) أَبْدَأُ بِاسْمِ اللّٰهِ كَلامي / أَذْكُرُ رَبّي عِنْدَ قِيامي</div><div class="poem-fa">سخنم را به نام خدا آغاز می‌کنم / هنگام برخاستن پروردگارم را یاد می‌کنم.</div>
+            <div class="poem-ar">۲) أَبْدَأُ بِاسْمِ اللّٰهِ دُروسي / أَذْكُرُ رَبّي عِنْدَ جُلوسي</div><div class="poem-fa">درس‌هایم را به نام خدا آغاز می‌کنم / هنگام نشستن پروردگارم را یاد می‌کنم.</div>
+            <div class="poem-ar">۳) أَقْرَأُ بِاسْمِ اللّٰهِ كِتابي / أَسْأَلُ رَبّي حَلَّ صِعابي</div><div class="poem-fa">کتابم را به نام خدا می‌خوانم / از پروردگارم حل سختی‌هایم را درخواست می‌کنم.</div>
+            <div class="poem-ar">۴) مَكْتَبُنا نورٌ وَ حَياةُ / فيهِ دُعاءٌ، فيهِ صَلاةُ</div><div class="poem-fa">مدرسه ما نور و زندگی است / در آن دعا و نماز است.</div>
+            <div class="poem-ar">۵) فيهِ عُلومٌ، فيهِ كَمالُ / فيهِ كُنوزٌ، فيهِ جَمالُ</div><div class="poem-fa">در آن دانش‌ها و کمال است / در آن گنج‌ها و زیبایی است.</div>
+            <div class="poem-ar">۶) يُدَرِّسُ فيهِ الْحُكَماءُ / وَ يَتَخَرَّجُ مِنْهُ الْعُلَماءُ</div><div class="poem-fa">حکیمان در آن درس می‌دهند / و دانشمندان از آن فارغ‌التحصیل می‌شوند.</div>
+            <div class="poem-ar">۷) ها كُتُبي أَنْوارُ سَمائي / مَرْحَمَةٌ، كَنْزٌ، كَدَوائي</div><div class="poem-fa">هان! کتاب‌هایم نورهای آسمان من‌اند / رحمت‌اند، گنج‌اند، مانند داروی من‌اند.</div>
+            <div class="poem-ar">۸) أَبْدَأُ بِاسْمِ اللّٰهِ أُموري / فَاسْمُ إِلٰهي، زادَ سُروري</div><div class="poem-fa">کارهایم را به نام خدا آغاز می‌کنم / پس نام معبودم شادی‌ام را زیاد کرد.</div>
+          </div>
+        </div>
+
+        <div class="notes-section">
+          <h3>۳. قواعد کامل مرور هفتم و هشتم (ص ۲۰)</h3>
+          <div style="overflow-x:auto">
+            <table class="clean-table">
+              <tr><th>ضمیر منفصل</th><th>متصل</th><th>ماضی</th><th>مضارع</th><th>ترجمه</th></tr>
+              <tr><td>هُوَ</td><td>ـهُ</td><td class="ar">ذَهَبَ</td><td class="ar">يَذْهَبُ</td><td>او (آقا) رفت / می‌رود</td></tr>
+              <tr><td>هُما (مذکر)</td><td>ـهُما</td><td class="ar">ذَهَبا</td><td class="ar">يَذْهَبانِ</td><td>آن دو (آقا) رفتند / می‌روند</td></tr>
+              <tr><td>هُم</td><td>ـهُم</td><td class="ar">ذَهَبوا</td><td class="ar">يَذْهَبونَ</td><td>آن‌ها (آقایان) رفتند / می‌روند</td></tr>
+              <tr><td>هِيَ</td><td>ـها</td><td class="ar">ذَهَبَتْ</td><td class="ar">تَذْهَبُ</td><td>او (خانم) رفت / می‌رود</td></tr>
+              <tr><td>هُما (مؤنث)</td><td>ـهُما</td><td class="ar">ذَهَبَتا</td><td class="ar">تَذْهَبانِ</td><td>آن دو (خانم) رفتند / می‌روند</td></tr>
+              <tr><td>هُنَّ</td><td>ـهُنَّ</td><td class="ar">ذَهَبْنَ</td><td class="ar">يَذْهَبْنَ</td><td>آن‌ها (خانم‌ها) رفتند / می‌روند</td></tr>
+              <tr><td>أَنْتَ</td><td>ـكَ</td><td class="ar">ذَهَبْتَ</td><td class="ar">تَذْهَبُ</td><td>تو (آقا) رفتی / می‌روی</td></tr>
+              <tr><td>أَنْتُما</td><td>ـكُما</td><td class="ar">ذَهَبْتُما</td><td class="ar">تَذْهَبانِ</td><td>شما دو نفر رفتید / می‌روید</td></tr>
+              <tr><td>أَنْتُم</td><td>ـكُم</td><td class="ar">ذَهَبْتُم</td><td class="ar">تَذْهَبونَ</td><td>شما (آقایان) رفتید / می‌روید</td></tr>
+              <tr><td>أَنْتِ</td><td>ـكِ</td><td class="ar">ذَهَبْتِ</td><td class="ar">تَذْهَبينَ</td><td>تو (خانم) رفتی / می‌روی</td></tr>
+              <tr><td>أَنْتُنَّ</td><td>ـكُنَّ</td><td class="ar">ذَهَبْتُنَّ</td><td class="ar">تَذْهَبْنَ</td><td>شما (خانم‌ها) رفتید / می‌روید</td></tr>
+              <tr><td>أَنا</td><td>ـي</td><td class="ar">ذَهَبْتُ</td><td class="ar">أَذْهَبُ</td><td>من رفتم / می‌روم</td></tr>
+              <tr><td>نَحْنُ</td><td>ـنا</td><td class="ar">ذَهَبْنا</td><td class="ar">نَذْهَبُ</td><td>ما رفتیم / می‌رویم</td></tr>
+            </table>
+          </div>
+          <div class="callout why">
+            • <strong>ماضی منفی:</strong> <span class="ar">ما + ماضی</span> (مثال: ما ذَهَبَ = نرفت) |
+            <strong>مضارع منفی:</strong> <span class="ar">لا + مضارع</span> (مثال: لا يَذْهَبُ = نمی‌رود) |
+            <strong>مستقبل (آینده):</strong> <span class="ar">سَـ / سَوْفَ + مضارع</span> (مثال: سَيَذْهَبُ = خواهد رفت).
+          </div>
+        </div>
+
+        <div class="notes-section">
+          <h3>۴. حل کامل تمام تمرین‌های کتاب (تمرین ۱ تا ۹ — ص ۱۴ تا ۱۹)</h3>
+          <p><strong>تمرین اول (پرسش و پاسخ تصویری — ص ۱۴ و ۱۵):</strong></p>
+          <ol>
+            <li><span class="ar">ماذا عَلَی الشَّجَرَةِ؟</span> (روی درخت چیست؟) ← <span class="ar">عَلَی الشَّجَرَةِ عُصْفورٌ / طائِرٌ.</span> (روی درخت گنجشک/پرنده‌ای است.)</li>
+            <li><span class="ar">هَلْ هٰذا زَميلُكَ؟</span> (آیا این هم‌کلاسی توست؟) ← <span class="ar">نَعَم، هٰذا زَميلي.</span> (بله، این هم‌کلاسی من است.)</li>
+            <li><span class="ar">أَيْنَ مُسْتَشْفَی بَغْداد؟</span> (بیمارستان بغداد کجاست؟) ← <span class="ar">في الْعِراقِ / بَغْدادَ.</span> (در عراق / بغداد.)</li>
+            <li><span class="ar">لِمَنْ هٰذَا الْكِتابُ؟</span> (این کتاب مال کیست؟) ← <span class="ar">هٰذَا الْكِتابُ لِلتِّلْميذِ / لي.</span> (این کتاب مال دانش‌آموز / من است.)</li>
+            <li><span class="ar">هَلْ هُنا مِنْطَقَةُ تَعْليمِ الْمُرورِ؟</span> (آیا اینجا پارک آموزش ترافیک است؟) ← <span class="ar">نَعَم، هُنا مِنْطَقَةُ تَعْليمِ الْمُرورِ.</span></li>
+            <li><span class="ar">مَتَی تَلْعَبْنَ كُرَةَ الْمِنْضَدَةِ؟</span> (کی تنیس روی میز بازی می‌کنید؟) ← <span class="ar">نَلْعَبُ كُرَةَ الْمِنْضَدَةِ بَعْدَ الظُّهْرِ / في يَوْمِ الْجُمُعَةِ.</span></li>
+            <li><span class="ar">يا تِلْميذاتُ، كَيْفَ حالُكُنَّ؟</span> (ای دانش‌آموزان دختر، حالتان چطور است؟) ← <span class="ar">بِخَيْرٍ، شُكْراً لَكِ.</span></li>
+            <li><span class="ar">في أَيِّ عِلْمٍ هٰذَا الْعالِمُ مَعْروفٌ؟</span> (این دانشمند در چه علمی مشهور است؟) ← <span class="ar">جابِرُ بْنُ حَيّان عالِمُ الْكيمياءِ.</span> (جابر بن حیان دانشمند شیمی است.)</li>
+            <li><span class="ar">بِمَ يُسافِرُ الْحُجّاجُ إِلَیٰ مَكَّةَ الْمُكَرَّمَةِ؟</span> (حجاج با چه وسیله‌ای به مکه مکرمه سفر می‌کنند؟) ← <span class="ar">بِالطّائِرَةِ.</span> (با هواپیما.)</li>
+            <li><span class="ar">كَمْ حافِلَةً هُنا؟</span> (چند اتوبوس اینجاست؟) ← <span class="ar">هُنا ثَلاثُ حافِلاتٍ.</span> (اینجا سه اتوبوس است.)</li>
+          </ol>
+
+          <p><strong>تمرین دوم (اعداد، روزها، فصول و وعده‌ها — ص ۱۶):</strong></p>
+          <ul>
+            <li><strong>۱) اعداد اصلی (۱ تا ۱۲):</strong> <span class="ar">واحِد، اِثْنانِ، ثَلاثَة، أَرْبَعَة، خَمْسَة، سِتَّة، سَبْعَة، ثَمانِيَة، تِسْعَة، عَشَرَة، أَحَدَعَشَرَ، اِثْناعَشَرَ.</span></li>
+            <li><strong>۲) اعداد ترتیبی (۱ تا ۱۲):</strong> <span class="ar">اَلْأَوَّل، الثّاني، الثّالِث، الرّابِع، الْخامِس، السّادِس، السّابِع، الثّامِن، التّاسِع، الْعاشِر، الْحاديَ عَشَرَ، الثّانِيَ عَشَرَ.</span></li>
+            <li><strong>۳) روزهای هفته:</strong> <span class="ar">السَّبْت، الْأَحَد، الْإِثْنَيْن، الثُّلاثاء، الْأَرْبِعاء، الْخَميس، الْجُمُعَة.</span></li>
+            <li><strong>۴) فصل‌های سال:</strong> <span class="ar">الرَّبيع (بهار)، الصَّيْف (تابستان)، الْخَريف (پاییز)، الشِّتاء (زمستان).</span></li>
+            <li><strong>۵) وعده‌های غذایی:</strong> <span class="ar">الْفَطورُ فِي الصَّباحِ</span> (صبحانه در صبح)، <span class="ar">الْغَداءُ فِي الظُّهْرِ</span> (ناهار در ظهر)، <span class="ar">الْعَشاءُ فِي اللَّيْلِ</span> (شام در شب).</li>
+          </ul>
+
+          <p><strong>تمرین سوم (گفت‌وگوی فردی — ص ۱۶):</strong></p>
+          <ul>
+            <li><span class="ar">مَنْ أَنْتَ/أَنْتِ؟</span> ← <span class="ar">أَنا تِلْميذٌ / تِلْميذَةٌ.</span> | <span class="ar">كَيْفَ حالُكَ/كِ؟</span> ← <span class="ar">بِخَيْرٍ، شُكْراً.</span> | <span class="ar">مِنْ أَيْنَ أَنْتَ/أَنْتِ؟</span> ← <span class="ar">أَنا مِنْ إيران.</span></li>
+            <li><span class="ar">في أَيِّ صَفٍّ أَنْتَ/أَنْتِ؟</span> ← <span class="ar">أَنا فِي الصَّفِّ التّاسِعِ.</span> (در کلاس نهم هستم.)</li>
+            <li><span class="ar">مَتَی يَبْدَأُ الْعامُ الدِّراسيُّ في إيران؟</span> ← <span class="ar">في أَوَّلِ شَهْرِ مِهْر / في فَصْلِ الْخَريفِ.</span></li>
+          </ul>
+
+          <p><strong>تمرین چهارم (ترجمه افعال — ص ۱۷):</strong> ۱) <span class="ar">نَحْنُ نَجَحْنا</span> (ما موفق شدیم) | ۲) <span class="ar">هُمْ يَنْصُرونَ</span> (آن‌ها یاری می‌کنند) | ۳) <span class="ar">أَنْتَ لا تَكْذِبُ</span> (تو دروغ نمی‌گویی) | ۴) <span class="ar">أَنْتُم وَصَلْتُم</span> (شما رسیدید) | ۵) <span class="ar">هُنَّ يَقْدِرْنَ</span> (آن‌ها [خانم‌ها] می‌توانند) | ۶) <span class="ar">هِيَ ما قَرُبَتْ</span> (او [خانم] نزدیک نشد).</p>
+
+          <p><strong>تمرین پنجم (کلمه ناهماهنگ — ص ۱۷):</strong> ۱) <span class="ar">حَقيبَة</span> (بقیه شغل‌اند) | ۲) <span class="ar">عامِل</span> (بقیه مکان‌اند) | ۳) <span class="ar">لَوْن</span> (بقیه اعضای خانواده‌اند) | ۴) <span class="ar">قَوْل</span> (بقیه اعضای بدن‌اند) | ۵) <span class="ar">جَنَّة</span> (بقیه حیوانات‌اند) | ۶) <span class="ar">أُسْرَة</span> (بقیه اجرام آسمانی‌اند) | ۷) <span class="ar">ذَهَب</span> (بقیه واحدهای زمان‌اند) | ۸) <span class="ar">سَحاب</span> (بقیه میوه‌اند).</p>
+
+          <p><strong>تمرین ششم (وصل کردن تعریف‌ها — ص ۱۸، واژه اضافه: <span class="ar">الْمُحافَظَةُ</span>):</strong></p>
+          <ul>
+            <li><span class="ar">اَلْمَطْعَمُ</span> ← مَكانٌ يَأْكُلُ فيهِ النّاسُ الطَّعامَ (رستوران)</li>
+            <li><span class="ar">اَلْغُرابُ</span> ← طائِرٌ أَسْوَدُ اللَّوْنِ (کلاغ)</li>
+            <li><span class="ar">اَلضَّيْفُ</span> ← هُوَ الَّذي يَدْخُلُ الْبَيْتَ لِلزِّيارَةِ (مهمان)</li>
+            <li><span class="ar">كُرَةُ الْقَدَمِ</span> ← رِياضَةٌ يَلْعَبُ فيها أَحَدَعَشَرَ لاعِباً (فوتبال)</li>
+            <li><span class="ar">اَلْغابَةُ</span> ← أَرْضٌ واسِعَةٌ فيها أَشْجارٌ كَثيرَةٌ (جنگل)</li>
+            <li><span class="ar">اَلْمَساءُ</span> ← وَقْتُ نِهايَةِ النَّهارِ وَ بِدايَةِ اللَّيْلِ (عصر/سر شب)</li>
+          </ul>
+
+          <p><strong>تمرین هفتم (تکمیل احادیث — ص ۱۸):</strong> ۱) <span class="ar">ذَهَبِهِ</span> | ۲) <span class="ar">الْحَجَرِ</span> | ۳) <span class="ar">الْأَمانُ</span> | ۴) <span class="ar">عَلَيْكَ</span> | ۵) <span class="ar">الْجاهِلِ</span>.</p>
+
+          <p><strong>تمرین هشتم (۱۲ جفت متضاد — ص ۱۹):</strong> <span class="ar">رَخيصَة ≠ غالِيَة</span> | <span class="ar">بَعيد ≠ قَريب</span> | <span class="ar">يَسار ≠ يَمين</span> | <span class="ar">بَيْع ≠ شِراء</span> | <span class="ar">بِدايَة ≠ نِهايَة</span> | <span class="ar">بارِد ≠ حارّ</span> | <span class="ar">حَزِنَ ≠ فَرِحَ</span> | <span class="ar">قَبيح ≠ جَميل</span> | <span class="ar">صَدَقَ ≠ كَذَبَ</span> | <span class="ar">قَليل ≠ كَثير</span> | <span class="ar">عَداوَة ≠ صَداقَة</span> | <span class="ar">نَهار ≠ لَيْل</span>.</p>
+
+          <p><strong>تمرین نهم (جدول مفرد، مثنی و جمع — ص ۱۹):</strong> مفرد مؤنث: <span class="ar">شَجَرَة</span> | مثنی مذکر: <span class="ar">فَلّاحانِ</span> | مثنی مؤنث: <span class="ar">مُدَرِّسَتانِ</span> | جمع مذکر سالم: <span class="ar">رِياضِيّونَ</span> | جمع مؤنث سالم: <span class="ar">سَيِّدات</span> | جمع مکسر: <span class="ar">أَوْراق</span>.</p>
+        </div>
+
+      </article>
+    </section>
+
+    <section id="view-lab" class="view-section">
+      <div class="lab-pills">
+        
+        <button class="lab-pill active" data-lab="l1-verb">⚙️ صرف ۱۴ صیغه</button>
+        <button class="lab-pill" data-lab="l1-write">✍️ تمرین عملی نوشتاری</button>
+        <button class="lab-pill" data-lab="l1-ant">⚡ بازی متضادها (تمرین ۸)</button>
+        <button class="lab-pill" data-lab="l1-odd">🎯 کلمه ناهماهنگ (تمرین ۵)</button>
+        <button class="lab-pill" data-lab="l1-match">🔗 وصل تعریف‌ها (تمرین ۶)</button>
+        <button class="lab-pill" data-lab="l1-num">📦 مفرد، مثنی و جمع (تمرین ۹)</button>
+        <button class="lab-pill" data-lab="l1-fc">🗂 فلش‌کارت ۱۸ واژه</button>
+
+      </div>
+      
+      <div class="lab-panel active" id="l1-verb">
+        <div class="lab-grid">
+          <div class="lab-controls">
+            <div class="control-row">
+              <label>ریشه فعل:</label>
+              <select id="l1Root">
+                <option value="0">ذَهَبَ / يَذْهَبُ (رفتن)</option>
+                <option value="1">كَتَبَ / يَكْتُبُ (نوشتن)</option>
+                <option value="2">نَصَرَ / يَنْصُرُ (یاری کردن)</option>
+                <option value="3">جَلَسَ / يَجْلِسُ (نشستن)</option>
+              </select>
+            </div>
+            <div class="control-row">
+              <label>ضمیر (۱۴ صیغه):</label>
+              <select id="l1Pron">
+                <option value="0">هُوَ (او آقا)</option>
+                <option value="1">هُما (آن دو آقا)</option>
+                <option value="2">هُم (آن‌ها آقایان)</option>
+                <option value="3">هِيَ (او خانم)</option>
+                <option value="4">هُما (آن دو خانم)</option>
+                <option value="5">هُنَّ (آن‌ها خانم‌ها)</option>
+                <option value="6">أَنْتَ (تو آقا)</option>
+                <option value="7">أَنْتُما (شما دو نفر)</option>
+                <option value="8">أَنْتُم (شما آقایان)</option>
+                <option value="9">أَنْتِ (تو خانم)</option>
+                <option value="10">أَنْتُنَّ (شما خانم‌ها)</option>
+                <option value="11">أَنا (من)</option>
+                <option value="12">نَحْنُ (ما)</option>
+              </select>
+            </div>
+            <div class="control-row">
+              <label>حالت فعل:</label>
+              <select id="l1Mode">
+                <option value="pos">مثبت (ماضی و مضارع)</option>
+                <option value="neg">منفی (ما + ماضی / لا + مضارع)</option>
+                <option value="fut">آینده / مستقبل (سَـ / سَوْفَ)</option>
+              </select>
+            </div>
+          </div>
+          <div class="lab-stage" id="l1VerbStage"></div>
+        </div>
+      </div>
+
+      <div class="lab-panel" id="l1-write">
+        <div class="lab-stage">
+          <div class="write-box">
+            <div class="score-pill" id="l1WScore">امتیاز: ۰ از ۸</div>
+            <div class="write-prompt">
+              <div class="write-q" id="l1WQ"></div>
+              <div id="l1WSub" style="color:var(--ink-muted);font-size:0.92rem"></div>
+            </div>
+            <input type="text" id="l1WInput" dir="rtl" placeholder="پاسخ عربی را اینجا بنویس (بدون اعراب هم قبول است)..." style="width:100%;max-width:420px">
+            <div class="write-actions">
+              <button class="btn btn-primary" id="l1WCheck">بررسی پاسخ ✓</button>
+              <button class="btn btn-secondary" id="l1WHint">💡 راهنمایی</button>
+              <button class="btn btn-secondary" id="l1WNext">سؤال بعدی ←</button>
+            </div>
+            <div class="result-banner" id="l1WRes" style="display:none"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="lab-panel" id="l1-ant">
+        <div class="lab-stage">
+          <div class="score-pill" id="l1AntScore">سؤال ۱ از ۱۲ | امتیاز: ۰</div>
+          <div id="l1AntQ" style="font-size:1.25rem;font-weight:900;margin-bottom:8px"></div>
+          <div class="quiz-opts" id="l1AntOpts"></div>
+          <div class="result-banner" id="l1AntRes" style="display:none"></div>
+          <button class="btn btn-secondary btn-sm" id="l1AntNext" style="margin-top:10px;display:none">متضاد بعدی ←</button>
+        </div>
+      </div>
+
+      <div class="lab-panel" id="l1-odd">
+        <div class="lab-stage">
+          <div class="score-pill" id="l1OddScore">سؤال ۱ از ۸ | امتیاز: ۰</div>
+          <div style="font-weight:800;margin-bottom:8px">کدام کلمه از نظر معنایی با بقیه ناهماهنگ است؟</div>
+          <div class="quiz-opts" id="l1OddOpts"></div>
+          <div class="result-banner" id="l1OddRes" style="display:none"></div>
+          <button class="btn btn-secondary btn-sm" id="l1OddNext" style="margin-top:10px;display:none">ردیف بعدی ←</button>
+        </div>
+      </div>
+
+      <div class="lab-panel" id="l1-match">
+        <div class="lab-stage">
+          <div class="score-pill" id="l1MScore">سؤال ۱ از ۶ | امتیاز: ۰</div>
+          <div class="ar-block" id="l1MQ" style="width:100%;max-width:560px"></div>
+          <div class="quiz-opts" id="l1MOpts"></div>
+          <div class="result-banner" id="l1MRes" style="display:none"></div>
+          <button class="btn btn-secondary btn-sm" id="l1MNext" style="margin-top:10px;display:none">تعریف بعدی ←</button>
+        </div>
+      </div>
+
+      <div class="lab-panel" id="l1-num">
+        <div class="lab-stage">
+          <div class="score-pill" id="l1NScore">سؤال ۱ از ۸ | امتیاز: ۰</div>
+          <div style="color:var(--ink-muted);font-size:0.9rem">این اسم در کدام دسته دستوری قرار می‌گیرد؟</div>
+          <div id="l1NQ" class="ar" style="font-size:1.7rem;font-weight:900;margin:10px 0;color:var(--accent-dark)"></div>
+          <div class="quiz-opts" id="l1NOpts"></div>
+          <div class="result-banner" id="l1NRes" style="display:none"></div>
+          <button class="btn btn-secondary btn-sm" id="l1NNext" style="margin-top:10px;display:none">واژه بعدی ←</button>
+        </div>
+      </div>
+
+      <div class="lab-panel" id="l1-fc">
+        <p style="margin-bottom:10px;color:var(--ink-muted)">روی هر کارت کلیک کن تا معنای فارسی آن نمایش داده شود (۱۸ واژه کامل درس ۱):</p>
+        <div class="fc-grid" id="fc1"></div>
+      </div>
+
+    </section>
+  </main>
+
+  <script>
+window.CHAPTER_SLIDES = [
+  {
+    title: "درس ۱: أَهْلاً وَ سَهْلاً بِالْخَريفِ (متن نثر ص ۱۳)",
+    html: `
+      <div class="story-intro">این متن حال‌وهوای آغاز سال تحصیلی جدید و فصل پاییز را توصیف می‌کند؛ جایی که دانش‌آموزان با شادی و با رعایت نکات عبور ایمن به مدرسه می‌روند.</div>
+      <div class="sent-toolbar"><span>💡 روی هر جمله کلیک کن تا ترجمه و واژگان مهم آن زیرش باز شود</span><button type="button" class="btn btn-secondary btn-sm" data-toggle-all-sents>نمایش همه ترجمه‌ها ▾</button></div>
+      <div class="sent-list">
+        <div class="sent-item" role="button" tabindex="0"><div class="sent-ar"><span>يَبْتَدِئُ الْعامُ الدِّراسيُّ الْجَديدُ.</span><span class="sent-chevron">▾</span></div><div class="sent-detail"><div class="sent-fa">ترجمه: سال تحصیلی جدید آغاز می‌شود.</div><div class="sent-vocab"><span class="sv-chip"><b>يَبْتَدِئُ</b>: آغاز می‌شود</span><span class="sv-chip"><b>اَلْعامُ الدِّراسيُّ</b>: سال تحصیلی</span></div></div></div>
+        <div class="sent-item" role="button" tabindex="0"><div class="sent-ar"><span>يَذْهَبُ الطُّلّابُ وَ الطّالِباتُ إِلَی الْمَدْرَسَةِ بِفَرَحٍ؛</span><span class="sent-chevron">▾</span></div><div class="sent-detail"><div class="sent-fa">ترجمه: دانش‌آموزان پسر و دختر با شادی به مدرسه می‌روند؛</div><div class="sent-vocab"><span class="sv-chip"><b>بِفَرَحٍ</b>: با شادی</span><span class="sv-chip"><b>الطُّلّابُ</b>: دانش‌آموزان پسر</span></div></div></div>
+        <div class="sent-item" role="button" tabindex="0"><div class="sent-ar"><span>هُمْ يَحْمِلونَ حَقائِبَهُم وَ يَمْشونَ عَلَی الرَّصيفِ وَ يَعْبُرونَ مَمَرَّ الْمُشاةِ لِلْعُبورِ الْآمِنِ؛</span><span class="sent-chevron">▾</span></div><div class="sent-detail"><div class="sent-fa">ترجمه: آن‌ها کیف‌هایشان را حمل می‌کنند و در پیاده‌رو راه می‌روند و برای عبور ایمن از گذرگاه پیاده عبور می‌کنند؛</div><div class="sent-vocab"><span class="sv-chip"><b>يَمْشونَ</b>: راه می‌روند</span><span class="sv-chip"><b>الرَّصيف</b>: پیاده‌رو</span><span class="sv-chip"><b>مَمَرُّ الْمُشاةِ</b>: گذرگاه پیاده</span><span class="sv-chip"><b>الْآمِن</b>: ایمن</span></div></div></div>
+        <div class="sent-item" role="button" tabindex="0"><div class="sent-ar"><span>اَلشَّوارِعُ مَمْلوءَةٌ بِالْبَنينَ وَ الْبَناتِ.</span><span class="sent-chevron">▾</span></div><div class="sent-detail"><div class="sent-fa">ترجمه: خیابان‌ها پر از پسران و دختران است.</div><div class="sent-vocab"><span class="sv-chip"><b>مَمْلوءَةٌ</b>: پُر</span><span class="sv-chip"><b>الْبَنينَ</b>: پسران</span></div></div></div>
+        <div class="sent-item" role="button" tabindex="0"><div class="sent-ar"><span>يَبْتَدِئُ فَصْلُ الدِّراسَةِ وَ الْقِراءَةِ وَ الْكِتابَةِ وَ فَصْلُ الصَّداقَةِ بَيْنَ التَّلاميذِ.</span><span class="sent-chevron">▾</span></div><div class="sent-detail"><div class="sent-fa">ترجمه: فصل تحصیل، خواندن و نوشتن و فصل دوستی میان دانش‌آموزان آغاز می‌شود.</div><div class="sent-vocab"><span class="sv-chip"><b>الدِّراسَة</b>: تحصیل</span><span class="sv-chip"><b>الصَّداقَة</b>: دوستی</span><span class="sv-chip"><b>التَّلاميذ</b>: دانش‌آموزان</span></div></div></div>
+      </div>`
+  },
+  {
+    title: "شعر «أَهْلاً وَ سَهْلاً» — ابیات ۱ تا ۴ (ص ۱۳)",
+    html: `
+      <div class="story-intro">در این چهار بیت اول شعر، دانش‌آموز همه کارهای روزانه و درس خواندنش را با نام خدا آغاز می‌کند و مدرسه را خانه نور، دعا و نماز می‌داند.</div>
+      <div class="sent-toolbar"><span>💡 روی هر جمله کلیک کن تا ترجمه و واژگان مهم آن زیرش باز شود</span><button type="button" class="btn btn-secondary btn-sm" data-toggle-all-sents>نمایش همه ترجمه‌ها ▾</button></div>
+      <div class="sent-list">
+        <div class="sent-item" role="button" tabindex="0"><div class="sent-ar"><span>۱) أَبْدَأُ بِاسْمِ اللّٰهِ كَلامي / أَذْكُرُ رَبّي عِنْدَ قِيامي</span><span class="sent-chevron">▾</span></div><div class="sent-detail"><div class="sent-fa">ترجمه: سخنم را به نام خدا آغاز می‌کنم / هنگام برخاستن پروردگارم را یاد می‌کنم.</div><div class="sent-vocab"><span class="sv-chip"><b>أَبْدَأُ</b>: آغاز می‌کنم</span><span class="sv-chip"><b>عِنْدَ</b>: هنگامِ</span><span class="sv-chip"><b>قِيام</b>: برخاستن</span></div></div></div>
+        <div class="sent-item" role="button" tabindex="0"><div class="sent-ar"><span>۲) أَبْدَأُ بِاسْمِ اللّٰهِ دُروسي / أَذْكُرُ رَبّي عِنْدَ جُلوسي</span><span class="sent-chevron">▾</span></div><div class="sent-detail"><div class="sent-fa">ترجمه: درس‌هایم را به نام خدا آغاز می‌کنم / هنگام نشستن پروردگارم را یاد می‌کنم.</div><div class="sent-vocab"><span class="sv-chip"><b>دُروس</b>: درس‌ها</span><span class="sv-chip"><b>جُلوس</b>: نشستن</span></div></div></div>
+        <div class="sent-item" role="button" tabindex="0"><div class="sent-ar"><span>۳) أَقْرَأُ بِاسْمِ اللّٰهِ كِتابي / أَسْأَلُ رَبّي حَلَّ صِعابي</span><span class="sent-chevron">▾</span></div><div class="sent-detail"><div class="sent-fa">ترجمه: کتابم را به نام خدا می‌خوانم / از پروردگارم حل سختی‌هایم را درخواست می‌کنم.</div><div class="sent-vocab"><span class="sv-chip"><b>أَسْأَلُ</b>: درخواست می‌کنم</span><span class="sv-chip"><b>صِعاب</b>: سختی‌ها (م: صَعْب)</span></div></div></div>
+        <div class="sent-item" role="button" tabindex="0"><div class="sent-ar"><span>۴) مَكْتَبُنا نورٌ وَ حَياةُ / فيهِ دُعاءٌ، فيهِ صَلاةُ</span><span class="sent-chevron">▾</span></div><div class="sent-detail"><div class="sent-fa">ترجمه: مدرسه (مکتب) ما نور و زندگی است / در آن دعا و نماز است.</div><div class="sent-vocab"><span class="sv-chip"><b>مَكْتَبُنا</b>: مدرسه ما</span><span class="sv-chip"><b>حَياة</b>: زندگی</span><span class="sv-chip"><b>صَلاة</b>: نماز</span></div></div></div>
+      </div>`
+  },
+  {
+    title: "شعر «أَهْلاً وَ سَهْلاً» — ابیات ۵ تا ۸ (ص ۱۳)",
+    html: `
+      <div class="story-intro">در چهار بیت پایانی، شاعر مدرسه را گنجینه دانش و محل پرورش دانشمندان می‌ستاید و کتاب‌هایش را همچون نور آسمان و دارو می‌خواند.</div>
+      <div class="sent-toolbar"><span>💡 روی هر جمله کلیک کن تا ترجمه و واژگان مهم آن زیرش باز شود</span><button type="button" class="btn btn-secondary btn-sm" data-toggle-all-sents>نمایش همه ترجمه‌ها ▾</button></div>
+      <div class="sent-list">
+        <div class="sent-item" role="button" tabindex="0"><div class="sent-ar"><span>۵) فيهِ عُلومٌ، فيهِ كَمالُ / فيهِ كُنوزٌ، فيهِ جَمالُ</span><span class="sent-chevron">▾</span></div><div class="sent-detail"><div class="sent-fa">ترجمه: در آن دانش‌ها و کمال است / در آن گنج‌ها و زیبایی است.</div><div class="sent-vocab"><span class="sv-chip"><b>عُلوم</b>: دانش‌ها</span><span class="sv-chip"><b>كُنوز</b>: گنج‌ها (م: كَنْز)</span></div></div></div>
+        <div class="sent-item" role="button" tabindex="0"><div class="sent-ar"><span>۶) يُدَرِّسُ فيهِ الْحُكَماءُ / وَ يَتَخَرَّجُ مِنْهُ الْعُلَماءُ</span><span class="sent-chevron">▾</span></div><div class="sent-detail"><div class="sent-fa">ترجمه: حکیمان در آن تدریس می‌کنند / و دانشمندان از آن دانش‌آموخته می‌شوند.</div><div class="sent-vocab"><span class="sv-chip"><b>يُدَرِّسُ</b>: تدریس می‌کند</span><span class="sv-chip"><b>يَتَخَرَّجُ</b>: دانش‌آموخته می‌شود</span></div></div></div>
+        <div class="sent-item" role="button" tabindex="0"><div class="sent-ar"><span>۷) ها كُتُبي أَنْوارُ سَمائي / مَرْحَمَةٌ، كَنْزٌ، كَدَوائي</span><span class="sent-chevron">▾</span></div><div class="sent-detail"><div class="sent-fa">ترجمه: هان! کتاب‌هایم نورهای آسمان من‌اند / رحمت‌اند، گنج‌اند، مانند داروی من‌اند.</div><div class="sent-vocab"><span class="sv-chip"><b>ها</b>: هان</span><span class="sv-chip"><b>أَنْوار</b>: نورها</span><span class="sv-chip"><b>كَدَوائي</b>: مانند داروی من</span></div></div></div>
+        <div class="sent-item" role="button" tabindex="0"><div class="sent-ar"><span>۸) أَبْدَأُ بِاسْمِ اللّٰهِ أُموري / فَاسْمُ إِلٰهي، زادَ سُروري</span><span class="sent-chevron">▾</span></div><div class="sent-detail"><div class="sent-fa">ترجمه: کارهایم را به نام خدا آغاز می‌کنم / پس نام معبودم شادی‌ام را زیاد کرد.</div><div class="sent-vocab"><span class="sv-chip"><b>أُمور</b>: کارها (م: أَمْر)</span><span class="sv-chip"><b>زادَ</b>: زیاد کرد</span><span class="sv-chip"><b>سُرور</b>: شادی</span></div></div></div>
+      </div>
+      <div class="reveal-box" style="margin-top:10px"><strong>خودآزمایی شعر:</strong> مفرد کلمات <span class="ar">صِعاب</span>، <span class="ar">كُنوز</span> و <span class="ar">أُمور</span> چیست؟ <button class="btn btn-secondary btn-sm" data-reveal style="margin-right:8px">نمایش پاسخ</button><div class="reveal-content">صِعاب (م: صَعْب) | كُنوز (م: كَنْز) | أُمور (م: أَمْر).</div></div>`
+  },
+  {
+    title: "واژگان کلیدی درس ۱ (المُعْجَم ص ۱۲)",
+    html: `
+      <p>۱۸ واژه جدید درس اول که پایه متن درس ۲ (عبور ایمن) نیز هستند:</p>
+      <table class="clean-table">
+        <tr><th>واژه</th><th>معنا</th><th>واژه</th><th>معنا</th></tr>
+        <tr><td class="ar">آمِن</td><td>ایمن</td><td class="ar">رَصيف</td><td>پیاده‌رو</td></tr>
+        <tr><td class="ar">مَمَرُّ الْمُشاةِ</td><td>گذرگاه پیاده</td><td class="ar">مِنْطَقَةُ تَعْليمِ الْمُرورِ</td><td>پارک آموزش ترافیک</td></tr>
+        <tr><td class="ar">يُحَذِّرُ (حَذَّرَ)</td><td>هشدار می‌دهد</td><td class="ar">يَمْشونَ (مَشَی)</td><td>راه می‌روند</td></tr>
+        <tr><td class="ar">تَخَرَّجَ / يَتَخَرَّجُ</td><td>دانش‌آموخته شد/می‌شود</td><td class="ar">دَرَّسَ / يُدَرِّسُ</td><td>درس داد/می‌دهد</td></tr>
+        <tr><td class="ar">اِبْتَدَأَ / يَبْتَدِئُ</td><td>شروع شد/می‌شود</td><td class="ar">زادَ / يَزيدُ</td><td>زیاد کرد/می‌کند</td></tr>
+      </table>`
+  },
+  {
+    title: "مرور صرف ۱۴ صیغه ماضی و مضارع (ص ۲۰)",
+    html: `
+      <p>در عربی ۱۴ صیغه داریم: ۶ غایب، ۶ مخاطب و ۲ متکلم. در مضارع به <strong>حروف «اَ تَ يَ نَ»</strong> و شناسه‌های آخر فعل دقت کنید:</p>
+      <table class="clean-table">
+        <tr><th>دسته</th><th>ماضی نمونه</th><th>مضارع نمونه</th><th>نکته تشخیص</th></tr>
+        <tr><td>غایب مذکر (هُوَ/هُما/هُم)</td><td class="ar">ذَهَبَ / ذَهَبا / ذَهَبوا</td><td class="ar">يَذْهَبُ / يَذْهَبانِ / يَذْهَبونَ</td><td>شروع با «يـ»</td></tr>
+        <tr><td>غایب مؤنث (هِيَ/هُما/هُنَّ)</td><td class="ar">ذَهَبَتْ / ذَهَبَتا / ذَهَبْنَ</td><td class="ar">تَذْهَبُ / تَذْهَبانِ / يَذْهَبْنَ</td><td>جمع مؤنث با «يـ...نَ»</td></tr>
+        <tr><td>مخاطب (أَنْتَ/أَنْتِ/أَنْتُم/أَنْتُنَّ)</td><td class="ar">ذَهَبْتَ / ذَهَبْتِ / ذَهَبْتُم / ذَهَبْتُنَّ</td><td class="ar">تَذْهَبُ / تَذْهَبينَ / تَذْهَبونَ / تَذْهَبْنَ</td><td>همه با «تـ»</td></tr>
+        <tr><td>متکلم (أَنا / نَحْنُ)</td><td class="ar">ذَهَبْتُ / ذَهَبْنا</td><td class="ar">أَذْهَبُ / نَذْهَبُ</td><td>أَ / نَ</td></tr>
+      </table>
+      <div class="callout why"><strong>دام امتحانی:</strong> <span class="ar">تَذْهَبُ</span> هم برای «هِيَ» و هم برای «أَنْتَ» می‌آید و از بافت جمله تشخیص داده می‌شود!</div>`
+  },
+  {
+    title: "منفی کردن افعال و ساخت فعل آینده (مستقبل)",
+    html: `
+      <table class="clean-table">
+        <tr><th>ساختار</th><th>فرمول</th><th>مثال</th><th>ترجمه فارسی</th></tr>
+        <tr><td>ماضی منفی</td><td class="ar">ما + ماضی</td><td class="ar">ما قَرُبَتْ</td><td>نزدیک نشد</td></tr>
+        <tr><td>مضارع منفی</td><td class="ar">لا + مضارع</td><td class="ar">لا تَكْذِبُ</td><td>دروغ نمی‌گویی</td></tr>
+        <tr><td>مستقبل (آینده)</td><td class="ar">سَـ / سَوْفَ + مضارع</td><td class="ar">سَيَذْهَبُ / سَوْفَ يَذْهَبُ</td><td>خواهد رفت</td></tr>
+      </table>
+      <div class="reveal-box">
+        <strong>خودآزمایی:</strong> ترجمه دقیق <span class="ar">هُنَّ يَقْدِرْنَ</span> و <span class="ar">هِيَ ما قَرُبَتْ</span> چیست؟
+        <button class="btn btn-secondary btn-sm" data-reveal style="margin-right:8px">نمایش پاسخ</button>
+        <div class="reveal-content"><strong>هُنَّ يَقْدِرْنَ:</strong> آن‌ها (خانم‌ها) می‌توانند.<br><strong>هِيَ ما قَرُبَتْ:</strong> او (خانم) نزدیک نشد.</div>
+      </div>`
+  },
+  {
+    title: "مرور اعداد (۱ تا ۱۲)، روزهای هفته و فصل‌ها (ص ۱۶)",
+    html: `
+      <div class="callout tip">
+        <strong>روزهای هفته:</strong> السَّبْت (شنبه)، الْأَحَد (یکشنبه)، الْإِثْنَيْن (دوشنبه)، الثُّلاثاء (سه‌شنبه)، الْأَرْبِعاء (چهارشنبه)، الْخَميس (پنجشنبه)، الْجُمُعَة (جمعه).
+      </div>
+      <div class="callout why">
+        <strong>چهار فصل:</strong> الرَّبيع (بهار)، الصَّيْف (تابستان)، الْخَريف (پاییز)، الشِّتاء (زمستان).<br>
+        <strong>وعده‌های غذایی:</strong> الْفَطور (صبحانه) فِي الصَّباحِ | الْغَداء (ناهار) فِي الظُّهْرِ | الْعَشاء (شام) فِي اللَّيْلِ.
+      </div>
+      <p><strong>اعداد ترتیبی پرکاربرد:</strong> اَلْأَوَّل (۱)، الثّاني (۲)، الثّالِث (۳)، الرّابِع (۴)، الْخامِس (۵)، السّادِس (۶)، السّابِع (۷)، الثّامِن (۸)، التّاسِع (۹)، الْعاشِر (۱۰)، الْحاديَ عَشَرَ (۱۱)، الثّانِيَ عَشَرَ (۱۲).</p>`
+  },
+  {
+    title: "گنجینه احادیث و متضادهای درس ۱ (ص ۱۸–۱۹)",
+    html: `
+      <div class="qa-row"><strong>۱)</strong> <span class="ar">أَدَبُ الْمَرْءِ خَيْرٌ مِنْ ذَهَبِهِ.</span> ← ادب انسان بهتر از طلای اوست.</div>
+      <div class="qa-row"><strong>۲)</strong> <span class="ar">اَلْعِلْمُ فِي الصِّغَرِ كَالنَّقْشِ فِي الْحَجَرِ.</span> ← دانش در کودکی مانند نقش در سنگ است.</div>
+      <div class="qa-row"><strong>۳)</strong> <span class="ar">نِعْمَتانِ مَجْهولَتانِ؛ الصِّحَّةُ وَ الْأَمانُ.</span> ← دو نعمت ناشناخته‌اند: تندرستی و امنیت.</div>
+      <div class="qa-row"><strong>۴)</strong> <span class="ar">اَلدَّهْرُ يَوْمانِ؛ يَوْمٌ لَكَ وَ يَوْمٌ عَلَيْكَ.</span> ← روزگار دو روز است: روزی به سود تو و روزی به زیان تو.</div>
+      <div class="qa-row"><strong>۵)</strong> <span class="ar">عَداوَةُ الْعاقِلِ خَيْرٌ مِنْ صَداقَةِ الْجاهِلِ.</span> ← دشمنی خردمند بهتر از دوستی نادان است.</div>
+      <div class="reveal-box">
+        <strong>چالش متضاد:</strong> متضاد <span class="ar">رَخيصَة</span>، <span class="ar">بَيْع</span> و <span class="ar">حَزِنَ</span> چیست؟
+        <button class="btn btn-secondary btn-sm" data-reveal style="margin-right:8px">نمایش پاسخ</button>
+        <div class="reveal-content">رَخيصَة ≠ غالِيَة (ارزان/گران) | بَيْع ≠ شِراء (فروش/خرید) | حَزِنَ ≠ فَرِحَ (غمگین شد/شاد شد).</div>
+      </div>`
+  },
+  {
+    title: "آماده برای ۷ آزمایشگاه تعاملی درس ۱! 🔬",
+    html: `
+      <p>حالا وقت تمرین عملی است! در تب <strong>آزمایشگاه تصویری</strong> این ۷ بخش منتظر توست:</p>
+      <ul>
+        <li>⚙️ <strong>کارگاه صرف ۱۴ صیغه</strong> (مثبت، منفی و آینده)</li>
+        <li>✍️ <strong>تمرین عملی نوشتاری</strong> (پاسخ عربی را خودت تایپ کن!)</li>
+        <li>⚡ <strong>بازی ۱۲ جفت متضاد</strong> (تمرین ۸ ص ۱۹)</li>
+        <li>🎯 <strong>شکار کلمه ناهماهنگ</strong> (تمرین ۵ ص ۱۷)</li>
+        <li>🔗 <strong>وصل کردن تعریف‌ها</strong> (تمرین ۶ ص ۱۸)</li>
+        <li>📦 <strong>دسته‌بندی مفرد، مثنی و جمع</strong> (تمرین ۹ ص ۱۹)</li>
+        <li>🗂 <strong>فلش‌کارت ۱۸ واژه درس ۱</strong></li>
+      </ul>
+      <div class="callout tip">روی دکمه <strong>«رفتن به آزمایشگاه 🔬»</strong> کلیک کن تا تمرین‌ها شروع شود.</div>`
+  }
+];
+  </script>
+  <script src="assets/visuals.js?v=7"></script>
+  <script src="assets/common.js?v=7"></script>
+  <script>
+
+// ۱. فلش‌کارت ۱۸ واژه
+renderFlashcards('fc1', [
+  ['آمِن', 'ایمن (اَلْعُبورُ الْآمِنُ: عبور ایمن)'],
+  ['اِبْتَدَأَ / يَبْتَدِئُ', 'شروع شد / شروع می‌شود'],
+  ['بَنينَ', 'پسران'],
+  ['تَخَرَّجَ / يَتَخَرَّجُ', 'دانش‌آموخته شد / می‌شود'],
+  ['تَلاميذ (م: تِلْميذ)', 'دانش‌آموزان'],
+  ['دِراسَة', 'تحصیل، درس خواندن'],
+  ['دَرَّسَ / يُدَرِّسُ', 'درس داد / درس می‌دهد'],
+  ['رَصيف', 'پیاده‌رو'],
+  ['زادَ / يَزيدُ', 'زیاد کرد / زیاد می‌شود'],
+  ['سَأَلَ / يَسْأَلُ', 'درخواست کرد، پرسید'],
+  ['صِعاب (م: صَعْب)', 'سختی‌ها'],
+  ['عام (عامٌ دِراسيٌّ)', 'سال (سال تحصیلی)'],
+  ['قيام', 'برخاستن'],
+  ['مَمَرُّ الْمُشاةِ', 'گذرگاه پیاده'],
+  ['مِنْطَقَةُ تَعْليمِ الْمُرورِ', 'پارک آموزش ترافیک'],
+  ['ها', 'هان'],
+  ['يُحَذِّرُ (حَذَّرَ)', 'هشدار می‌دهد'],
+  ['يَمْشونَ (مَشَی)', 'راه می‌روند']
+]);
+
+// ۲. کارگاه صرف ۱۴ صیغه
+(function () {
+  const roots = [
+    { faP: 'رفت', faM: 'می‌رو', past: ['ذَهَبَ','ذَهَبا','ذَهَبوا','ذَهَبَتْ','ذَهَبَتا','ذَهَبْنَ','ذَهَبْتَ','ذَهَبْتُما','ذَهَبْتُم','ذَهَبْتِ','ذَهَبْتُنَّ','ذَهَبْتُ','ذَهَبْنا'], pres: ['يَذْهَبُ','يَذْهَبانِ','يَذْهَبونَ','تَذْهَبُ','تَذْهَبانِ','يَذْهَبْنَ','تَذْهَبُ','تَذْهَبانِ','تَذْهَبونَ','تَذْهَبينَ','تَذْهَبْنَ','أَذْهَبُ','نَذْهَبُ'] },
+    { faP: 'نوشت', faM: 'می‌نویس', past: ['كَتَبَ','كَتَبا','كَتَبوا','كَتَبَتْ','كَتَبَتا','كَتَبْنَ','كَتَبْتَ','كَتَبْتُما','كَتَبْتُم','كَتَبْتِ','كَتَبْتُنَّ','كَتَبْتُ','كَتَبْنا'], pres: ['يَكْتُبُ','يَكْتُبانِ','يَكْتُبونَ','تَكْتُبُ','تَكْتُبانِ','يَكْتُبْنَ','تَكْتُبُ','تَكْتُبانِ','تَكْتُبونَ','تَكْتُبينَ','تَكْتُبْنَ','أَكْتُبُ','نَكْتُبُ'] },
+    { faP: 'یاری کرد', faM: 'یاری می‌کن', past: ['نَصَرَ','نَصَرا','نَصَروا','نَصَرَتْ','نَصَرَتا','نَصَرْنَ','نَصَرْتَ','نَصَرْتُما','نَصَرْتُم','نَصَرْتِ','نَصَرْتُنَّ','نَصَرْتُ','نَصَرْنا'], pres: ['يَنْصُرُ','يَنْصُرانِ','يَنْصُرونَ','تَنْصُرُ','تَنْصُرانِ','يَنْصُرْنَ','تَنْصُرُ','تَنْصُرانِ','تَنْصُرونَ','تَنْصُرينَ','تَنْصُرْنَ','أَنْصُرُ','نَنْصُرُ'] },
+    { faP: 'نشست', faM: 'می‌نشین', past: ['جَلَسَ','جَلَسا','جَلَسوا','جَلَسَتْ','جَلَسَتا','جَلَسْنَ','جَلَسْتَ','جَلَسْتُما','جَلَسْتُم','جَلَسْتِ','جَلَسْتُنَّ','جَلَسْتُ','جَلَسْنا'], pres: ['يَجْلِسُ','يَجْلِسانِ','يَجْلِسونَ','تَجْلِسُ','تَجْلِسانِ','يَجْلِسْنَ','تَجْلِسُ','تَجْلِسانِ','تَجْلِسونَ','تَجْلِسينَ','تَجْلِسْنَ','أَجْلِسُ','نَجْلِسُ'] }
+  ];
+  const prons = [
+    ['هُوَ','او (آقا)','','د','خواهد '],
+    ['هُما (مذکر)','آن دو (آقا)','ند','ند','خواهند '],
+    ['هُم','آن‌ها (آقایان)','ند','ند','خواهند '],
+    ['هِيَ','او (خانم)','','د','خواهد '],
+    ['هُما (مؤنث)','آن دو (خانم)','ند','ند','خواهند '],
+    ['هُنَّ','آن‌ها (خانم‌ها)','ند','ند','خواهند '],
+    ['أَنْتَ','تو (آقا)','ی','ی','خواهی '],
+    ['أَنْتُما','شما دو نفر','ید','ید','خواهید '],
+    ['أَنْتُم','شما (آقایان)','ید','ید','خواهید '],
+    ['أَنْتِ','تو (خانم)','ی','ی','خواهی '],
+    ['أَنْتُنَّ','شما (خانم‌ها)','ید','ید','خواهید '],
+    ['أَنا','من','م','م','خواهم '],
+    ['نَحْنُ','ما','یم','یم','خواهیم ']
+  ];
+  function upd() {
+    const r = roots[+document.getElementById('l1Root').value];
+    const pIdx = +document.getElementById('l1Pron').value;
+    const mode = document.getElementById('l1Mode').value;
+    const pr = prons[pIdx];
+    const pa = r.past[pIdx], pm = r.pres[pIdx];
+    let html = `<div class="score-pill">${pr[0]} — ${pr[1]}</div>`;
+    if (mode === 'pos') {
+      html += `<div class="ar-block" style="width:100%">ماضی: ${pa} &nbsp;|&nbsp; مضارع: ${pm}</div>
+        <div class="result-banner ok">ترجمه ماضی: ${pr[1]} ${r.faP}${pr[2]} &nbsp;—&nbsp; ترجمه مضارع: ${pr[1]} ${r.faM}${pr[3]}</div>`;
+    } else if (mode === 'neg') {
+      html += `<div class="ar-block" style="width:100%">ماضی منفی: ما ${pa} &nbsp;|&nbsp; مضارع منفی: لا ${pm}</div>
+        <div class="result-banner ok">ماضی منفی با «ما» و مضارع منفی با «لا» ساخته می‌شود.</div>`;
+    } else {
+      html += `<div class="ar-block" style="width:100%">سَ${pm} &nbsp;/&nbsp; سَوْفَ ${pm}</div>
+        <div class="result-banner ok">ترجمه آینده: ${pr[1]} ${pr[4]}${r.faP}</div>`;
+    }
+    if (pIdx === 3 || pIdx === 6) html += `<div class="callout why" style="width:100%;margin-top:10px">⚠️ دقت کن: صیغه مضارع <strong>${pm}</strong> بین «هِيَ» و «أَنْتَ» مشترک است!</div>`;
+    document.getElementById('l1VerbStage').innerHTML = html;
+  }
+  ['l1Root','l1Pron','l1Mode'].forEach(id => document.getElementById(id).addEventListener('change', () => { playTone('click'); upd(); }));
+  upd();
+})();
+
+// ۳. تمرین عملی نوشتاری (تایپ عربی)
+(function () {
+  const qs = [
+    { q: 'فعل «ذَهَبَ» را به ماضی منفی تبدیل کن:', sub: 'فرمول: ما + ماضی', ans: ['ما ذهب'], hint: 'قبل از فعل ماضی، کلمه «ما» بگذار.' },
+    { q: 'فعل «تَكْذِبُ» را به مضارع منفی تبدیل کن:', sub: 'فرمول: لا + مضارع (تمرین ۴ ص ۱۷)', ans: ['لا تکذب', 'لا تكذب'], hint: 'قبل از فعل مضارع، «لا» بگذار.' },
+    { q: 'فعل «يَذْهَبُ» را با حرف «سَـ» به آینده (مستقبل) تبدیل کن:', sub: 'فرمول: سَـ + مضارع', ans: ['سیذهب', 'سيذهب'], hint: '«س» را به اول يذهب بچسبان.' },
+    { q: 'متضاد عربی کلمه «قَريب» (نزدیک) را بنویس:', sub: 'از تمرین ۸ ص ۱۹', ans: ['بعید', 'بعيد'], hint: 'با حرف «ب» شروع می‌شود (به معنای دور).' },
+    { q: 'متضاد عربی کلمه «صَداقَة» (دوستی) را بنویس:', sub: 'از تمرین ۸ ص ۱۹', ans: ['عداوه', 'عداوة'], hint: 'با حرف «ع» شروع می‌شود (دشمنی).' },
+    { q: 'جای خالی حدیث را به عربی کامل کن: «اَلْعِلْمُ فِي الصِّغَرِ كَالنَّقْشِ فِي ...»', sub: 'تمرین ۷ ص ۱۸ (به معنای سنگ)', ans: ['الحجر', 'حجر'], hint: 'الـ + حَجَر' },
+    { q: 'عربی فصل «پاییز» را بنویس:', sub: 'عنوان درس ۱: أهلاً و سهلاً بالـ...', ans: ['الخریف', 'خریف', 'الخريف', 'خريف'], hint: 'الـ + خَریف' },
+    { q: 'صیغه «نَحْنُ» از ماضی فعل «نَجَحَ» را بنویس:', sub: 'تمرین ۴ ص ۱۷ (ما موفق شدیم)', ans: ['نجحنا'], hint: 'به آخر نَجَحَ شناسه «نا» اضافه کن.' }
+  ];
+  let idx = 0, score = 0, solved = new Set();
+  const qEl = document.getElementById('l1WQ'), subEl = document.getElementById('l1WSub'), inp = document.getElementById('l1WInput'), res = document.getElementById('l1WRes'), sc = document.getElementById('l1WScore');
+  function show() {
+    const c = qs[idx];
+    qEl.textContent = `${idx + 1}) ${c.q}`;
+    subEl.textContent = c.sub;
+    inp.value = ''; res.style.display = 'none';
+    sc.textContent = `سؤال ${idx + 1} از ${qs.length} | امتیاز: ${score}`;
+    inp.focus();
+  }
+  function check() {
+    const val = normAr(inp.value);
+    if (!val) return;
+    const ok = qs[idx].ans.some(a => normAr(a) === val);
+    res.style.display = 'block';
+    if (ok) {
+      playTone('ok');
+      if (!solved.has(idx)) { solved.add(idx); score++; }
+      res.className = 'result-banner ok';
+      res.textContent = `آفرین! پاسخ کاملاً درست است: ${qs[idx].ans[0]}`;
+    } else {
+      playTone('bad');
+      res.className = 'result-banner bad';
+      res.textContent = `دوباره تلاش کن یا روی «راهنمایی» کلیک کن.`;
+    }
+    sc.textContent = `سؤال ${idx + 1} از ${qs.length} | امتیاز: ${score}`;
+  }
+  document.getElementById('l1WCheck').addEventListener('click', check);
+  inp.addEventListener('keydown', e => { if (e.key === 'Enter') check(); });
+  document.getElementById('l1WHint').addEventListener('click', () => { playTone('click'); res.style.display = 'block'; res.className = 'result-banner'; res.textContent = '💡 راهنمایی: ' + qs[idx].hint; });
+  document.getElementById('l1WNext').addEventListener('click', () => { playTone('click'); idx = (idx + 1) % qs.length; show(); });
+  show();
+})();
+
+// ۴. بازی متضادها (۱۲ جفت کامل تمرین ۸)
+(function () {
+  const pairs = [
+    ['رَخيصَة (ارزان)', 'غالِيَة', ['غالِيَة','قَبيح','بارِد','قَليل']],
+    ['بَعيد (دور)', 'قَريب', ['قَريب','يَمين','لَيْل','كَثير']],
+    ['يَسار (چپ)', 'يَمين', ['يَمين','شِراء','حارّ','نِهايَة']],
+    ['بَيْع (فروش)', 'شِراء', ['شِراء','فَرِحَ','جَميل','صَداقَة']],
+    ['بِدايَة (آغاز)', 'نِهايَة', ['نِهايَة','غالِيَة','قَريب','كَذَبَ']],
+    ['بارِد (سرد)', 'حارّ', ['حارّ','يَمين','لَيْل','كَثير']],
+    ['حَزِنَ (غمگین شد)', 'فَرِحَ', ['فَرِحَ','شِراء','كَذَبَ','جَميل']],
+    ['قَبيح (زشت)', 'جَميل', ['جَميل','نِهايَة','صَداقَة','قَريب']],
+    ['صَدَقَ (راست گفت)', 'كَذَبَ', ['كَذَبَ','فَرِحَ','حارّ','شِراء']],
+    ['قَليل (کم)', 'كَثير', ['كَثير','غالِيَة','يَمين','لَيْل']],
+    ['عَداوَة (دشمنی)', 'صَداقَة', ['صَداقَة','نِهايَة','جَميل','حارّ']],
+    ['نَهار (روز)', 'لَيْل', ['لَيْل','كَثير','قَريب','شِراء']]
+  ];
+  let idx = 0, score = 0, answered = false;
+  function render() {
+    answered = false;
+    const [q, ans, opts] = pairs[idx];
+    document.getElementById('l1AntScore').textContent = `سؤال ${idx + 1} از ${pairs.length} | امتیاز: ${score}`;
+    document.getElementById('l1AntQ').innerHTML = `متضاد <span class="ar" style="color:var(--accent-dark)">${q}</span> کدام است؟`;
+    document.getElementById('l1AntRes').style.display = 'none';
+    document.getElementById('l1AntNext').style.display = 'none';
+    const box = document.getElementById('l1AntOpts');
+    box.innerHTML = opts.map(o => `<button class="chip ar" data-o="${o}">${o}</button>`).join('');
+    box.querySelectorAll('button').forEach(b => b.addEventListener('click', () => {
+      if (answered) return; answered = true;
+      const res = document.getElementById('l1AntRes'); res.style.display = 'block';
+      if (b.dataset.o === ans) { score++; playTone('ok'); res.className = 'result-banner ok'; res.textContent = `درست! ${q} ≠ ${ans}`; }
+      else { playTone('bad'); res.className = 'result-banner bad'; res.textContent = `نادرست! پاسخ صحیح: ${ans}`; }
+      document.getElementById('l1AntScore').textContent = `سؤال ${idx + 1} از ${pairs.length} | امتیاز: ${score}`;
+      document.getElementById('l1AntNext').style.display = 'inline-block';
+    }));
+  }
+  document.getElementById('l1AntNext').addEventListener('click', () => { playTone('click'); idx = (idx + 1) % pairs.length; render(); });
+  render();
+})();
+
+// ۵. کلمه ناهماهنگ (تمرین ۵)
+(function () {
+  const rows = [
+    { opts: ['حَقيبَة','طَبيب','مُدَرِّس','فَلّاح'], ans: 'حَقيبَة', why: 'حَقيبَة (کیف) وسیله است؛ بقیه شغل هستند.' },
+    { opts: ['مَدْرَسَة','مُسْتَشْفَی','عامِل','مَطْعَم'], ans: 'عامِل', why: 'عامِل (کارگر) شغل است؛ بقیه مکان هستند.' },
+    { opts: ['أُمّ','أَب','أَخ','لَوْن'], ans: 'لَوْن', why: 'لَوْن (رنگ) است؛ بقیه اعضای خانواده‌اند.' },
+    { opts: ['يَد','عَيْن','قَوْل','أُذُن'], ans: 'قَوْل', why: 'قَوْل (سخن) است؛ بقیه اعضای بدن‌اند.' },
+    { opts: ['جَنَّة','غَزال','أَسَد','سَمَك'], ans: 'جَنَّة', why: 'جَنَّة (بهشت/باغ) است؛ بقیه حیوانات‌اند.' },
+    { opts: ['شَمْس','قَمَر','نَجْم','أُسْرَة'], ans: 'أُسْرَة', why: 'أُسْرَة (خانواده) است؛ بقیه اجرام آسمانی‌اند.' },
+    { opts: ['يَوْم','شَهْر','سَنَة','ذَهَب'], ans: 'ذَهَب', why: 'ذَهَب (طلا) است؛ بقیه واحدهای زمان‌اند.' },
+    { opts: ['تُفّاح','عِنَب','سَحاب','رُمّان'], ans: 'سَحاب', why: 'سَحاب (ابر) است؛ بقیه میوه هستند.' }
+  ];
+  let idx = 0, score = 0, answered = false;
+  function render() {
+    answered = false;
+    const r = rows[idx];
+    document.getElementById('l1OddScore').textContent = `سؤال ${idx + 1} از ${rows.length} | امتیاز: ${score}`;
+    document.getElementById('l1OddRes').style.display = 'none';
+    document.getElementById('l1OddNext').style.display = 'none';
+    const box = document.getElementById('l1OddOpts');
+    box.innerHTML = r.opts.map(o => `<button class="chip ar" data-o="${o}">${o}</button>`).join('');
+    box.querySelectorAll('button').forEach(b => b.addEventListener('click', () => {
+      if (answered) return; answered = true;
+      const res = document.getElementById('l1OddRes'); res.style.display = 'block';
+      if (b.dataset.o === r.ans) { score++; playTone('ok'); res.className = 'result-banner ok'; res.textContent = 'آفرین! ' + r.why; }
+      else { playTone('bad'); res.className = 'result-banner bad'; res.textContent = `پاسخ درست «${r.ans}» بود. ${r.why}`; }
+      document.getElementById('l1OddScore').textContent = `سؤال ${idx + 1} از ${rows.length} | امتیاز: ${score}`;
+      document.getElementById('l1OddNext').style.display = 'inline-block';
+    }));
+  }
+  document.getElementById('l1OddNext').addEventListener('click', () => { playTone('click'); idx = (idx + 1) % rows.length; render(); });
+  render();
+})();
+
+// ۶. وصل کردن تعریف‌ها (تمرین ۶)
+(function () {
+  const items = [
+    ['مَكانٌ يَأْكُلُ فيهِ النّاسُ الطَّعامَ', 'اَلْمَطْعَمُ'],
+    ['طائِرٌ أَسْوَدُ اللَّوْنِ', 'اَلْغُرابُ'],
+    ['هُوَ الَّذي يَدْخُلُ الْبَيْتَ لِلزِّيارَةِ', 'اَلضَّيْفُ'],
+    ['رِياضَةٌ يَلْعَبُ فيها أَحَدَعَشَرَ لاعِباً', 'كُرَةُ الْقَدَمِ'],
+    ['أَرْضٌ واسِعَةٌ فيها أَشْجارٌ كَثيرَةٌ', 'اَلْغابَةُ'],
+    ['وَقْتُ نِهايَةِ النَّهارِ وَ بِدايَةِ اللَّيْلِ', 'اَلْمَساءُ']
+  ];
+  const pool = ['اَلْمَطْعَمُ','اَلْغُرابُ','اَلضَّيْفُ','كُرَةُ الْقَدَمِ','اَلْغابَةُ','اَلْمَساءُ','الْمُحافَظَةُ'];
+  let idx = 0, score = 0, answered = false;
+  function render() {
+    answered = false;
+    const [def, ans] = items[idx];
+    document.getElementById('l1MScore').textContent = `سؤال ${idx + 1} از ${items.length} | امتیاز: ${score}`;
+    document.getElementById('l1MQ').textContent = def;
+    document.getElementById('l1MRes').style.display = 'none';
+    document.getElementById('l1MNext').style.display = 'none';
+    const box = document.getElementById('l1MOpts');
+    box.innerHTML = pool.map(o => `<button class="chip ar" data-o="${o}">${o}</button>`).join('');
+    box.querySelectorAll('button').forEach(b => b.addEventListener('click', () => {
+      if (answered) return; answered = true;
+      const res = document.getElementById('l1MRes'); res.style.display = 'block';
+      if (b.dataset.o === ans) { score++; playTone('ok'); res.className = 'result-banner ok'; res.textContent = `کاملاً درست: ${ans}`; }
+      else { playTone('bad'); res.className = 'result-banner bad'; res.textContent = `پاسخ صحیح: ${ans} (توجه: «الْمُحافَظَةُ» کلمه اضافه تمرین است)`; }
+      document.getElementById('l1MScore').textContent = `سؤال ${idx + 1} از ${items.length} | امتیاز: ${score}`;
+      document.getElementById('l1MNext').style.display = 'inline-block';
+    }));
+  }
+  document.getElementById('l1MNext').addEventListener('click', () => { playTone('click'); idx = (idx + 1) % items.length; render(); });
+  render();
+})();
+
+// ۷. دسته‌بندی مفرد، مثنی و جمع (تمرین ۹)
+(function () {
+  const cats = ['مفرد مؤنث','مثنی مذکر','مثنی مؤنث','جمع مذکر سالم','جمع مؤنث سالم','جمع مکسر'];
+  const words = [
+    ['شَجَرَة','مفرد مؤنث'], ['فَلّاحانِ','مثنی مذکر'], ['مُدَرِّسَتانِ','مثنی مؤنث'],
+    ['رِياضِيّونَ','جمع مذکر سالم'], ['سَيِّدات','جمع مؤنث سالم'], ['أَوْراق','جمع مکسر'],
+    ['تَلاميذ','جمع مکسر'], ['طالِبات','جمع مؤنث سالم']
+  ];
+  let idx = 0, score = 0, answered = false;
+  function render() {
+    answered = false;
+    const [w, ans] = words[idx];
+    document.getElementById('l1NScore').textContent = `سؤال ${idx + 1} از ${words.length} | امتیاز: ${score}`;
+    document.getElementById('l1NQ').textContent = w;
+    document.getElementById('l1NRes').style.display = 'none';
+    document.getElementById('l1NNext').style.display = 'none';
+    const box = document.getElementById('l1NOpts');
+    box.innerHTML = cats.map(c => `<button class="chip" data-c="${c}">${c}</button>`).join('');
+    box.querySelectorAll('button').forEach(b => b.addEventListener('click', () => {
+      if (answered) return; answered = true;
+      const res = document.getElementById('l1NRes'); res.style.display = 'block';
+      if (b.dataset.c === ans) { score++; playTone('ok'); res.className = 'result-banner ok'; res.textContent = `آفرین! «${w}» یک ${ans} است.`; }
+      else { playTone('bad'); res.className = 'result-banner bad'; res.textContent = `پاسخ صحیح: «${w}» ← ${ans}`; }
+      document.getElementById('l1NScore').textContent = `سؤال ${idx + 1} از ${words.length} | امتیاز: ${score}`;
+      document.getElementById('l1NNext').style.display = 'inline-block';
+    }));
+  }
+  document.getElementById('l1NNext').addEventListener('click', () => { playTone('click'); idx = (idx + 1) % words.length; render(); });
+  render();
+})();
+
+  </script>
+  <script src="../assets/ui.js?v=3"></script>
+  <script src="../assets/sf-persist.js?v=9"></script>
+</body>
+</html>

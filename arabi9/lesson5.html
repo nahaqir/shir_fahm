@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>درس 5: حَيَواناتُ الْغابَةِ | عربی نهم شیرفهم</title>
+  <link rel="stylesheet" href="assets/style.css?v=7">
+  <link rel="stylesheet" href="../assets/ui.css?v=9">
+  <style>
+    .write-box { width:100%; max-width:560px; text-align:center; }
+    .write-q { font-size:1.12rem; font-weight:800; margin-bottom:10px; color:var(--ink); }
+    .write-prompt { background:var(--bg-soft); border:1.5px solid var(--border); border-radius:12px; padding:14px; margin-bottom:12px; }
+    .write-actions { display:flex; gap:8px; justify-content:center; flex-wrap:wrap; margin-top:10px; }
+    .score-pill { display:inline-block; padding:4px 12px; border-radius:99px; background:var(--accent-soft); color:var(--accent-dark); font-weight:800; font-size:0.86rem; margin-bottom:10px; }
+    .quiz-opts { display:flex; gap:8px; flex-wrap:wrap; justify-content:center; margin-top:12px; }
+    .step-badge { display:inline-block; background:var(--accent); color:#fff; font-size:0.78rem; font-weight:800; padding:2px 9px; border-radius:99px; margin-left:6px; }
+    .step-card { width:100%; background:#fff; border:1.5px solid var(--border); border-radius:10px; padding:10px 14px; margin:6px 0; text-align:right; }
+    .cmp-grid { display:grid; grid-template-columns:1fr 1fr; gap:12px; width:100%; margin-top:8px; }
+    @media (max-width:680px) { .cmp-grid { grid-template-columns:1fr; } }
+  </style>
+</head>
+<body class="ar-lesson" data-ch="5">
+  <header class="topbar">
+    <div class="topbar-right">
+      <a class="btn-home" href="index.html">🏠 فهرست عربی ۹</a>
+      <div class="ch-badge">درس 5: حَيَواناتُ الْغابَةِ</div>
+    </div>
+    <nav class="mode-tabs">
+      <button class="mode-tab active" data-mode="slides">📽 ارائه کلاسی</button>
+      <button class="mode-tab" data-mode="notes">📄 درسنامه</button>
+      <button class="mode-tab" data-mode="lab">🔬 آزمایشگاه تصویری</button>
+    </nav>
+    <div class="topbar-tools">
+      <nav class="ui-nav" aria-label="پیمایش">
+        <a href="lesson4.html">→ درس قبلی</a>
+        <a class="home" title="صفحه اصلی" href="../index.html">🏠</a>
+        <a href="lesson6.html">درس بعدی ←</a>
+      </nav>
+      <button class="icon-btn" id="btnSound">🔊 صدا</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="view-slides" class="view-section active">
+      <div class="slide-shell">
+        <div class="slide-progress-bar"><div class="slide-progress-fill" id="slideProgressFill"></div></div>
+        <div class="slide-header">
+          <h1 class="slide-title" id="slideTitle"></h1>
+          <span class="slide-counter" id="slideCounter"></span>
+        </div>
+        <div class="slide-body" id="slideBody"></div>
+        <div class="slide-footer">
+          <button class="btn btn-secondary" id="btnPrevSlide">→ اسلاید قبل</button>
+          <div class="slide-dots" id="slideDots"></div>
+          <button class="btn btn-primary" id="btnNextSlide">اسلاید بعد ←</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="view-notes" class="view-section">
+      <article class="notes-card">
+        <div class="notes-header">
+          <div>
+            <h1 style="font-size:1.45rem">درسنامه جامع درس 5: حَيَواناتُ الْغابَةِ</h1>
+            <p style="color:var(--ink-muted);font-size:0.9rem">داستان کامل الرجاء، ۲۰ واژه، فعل نهی مفرد مذکر و مؤنث، فرق نهی و مضارع منفی، نکته أَبَداً و حل کامل همه تمرین‌ها (ص ۶۱ تا ۷۴)</p>
+          </div>
+          <button class="btn btn-secondary btn-sm no-print" onclick="window.print()">🖨 چاپ درسنامه</button>
+        </div>
+        
+        <div class="notes-section">
+          <h3>۱. واژه‌نامه کامل درس ۵ (المُعْجَم — ۲۰ واژه ص ۶۲)</h3>
+          <div style="overflow-x:auto">
+            <table class="clean-table">
+              <tr><th>واژه</th><th>معنا</th><th>واژه</th><th>معنا</th><th>واژه</th><th>معنا</th></tr>
+              <tr><td class="ar">أَسَد</td><td>شیر</td><td class="ar">ثَعْلَب</td><td>روباه</td><td class="ar">ثَقيلُ السَّمْعِ</td><td>کم‌شنوا</td></tr>
+              <tr><td class="ar">جَدَّ / يَجِدُّ</td><td>کوشید</td><td class="ar">جَرَّحَ / يُجَرِّحُ</td><td>زخمی کرد</td><td class="ar">حاوَلَ / يُحاوِلُ</td><td>تلاش کرد</td></tr>
+              <tr><td class="ar">حَديقَةُ الْحَيَواناتِ</td><td>باغ‌وحش</td><td class="ar">رائِد</td><td>جلودار</td><td class="ar">سَكَتَ / يَسْكُتُ</td><td>ساکت شد</td></tr>
+              <tr><td class="ar">شَجَّعَ عَلَیٰ</td><td>تشویق کرد به</td><td class="ar">ظَنَّ / يَظُنُّ</td><td>گمان کرد</td><td class="ar">قَرَعَ = طَرَقَ</td><td>کوبید</td></tr>
+              <tr><td class="ar">كِبَر</td><td>بزرگسالی</td><td class="ar">كَلْب</td><td>سگ</td><td class="ar">لَجَّ / يَلِجُّ</td><td>پافشاری کرد</td></tr>
+              <tr><td class="ar">ماتَ / يَموتُ</td><td>مُرد</td><td class="ar">مَصير</td><td>سرنوشت</td><td class="ar">نَجاح</td><td>موفقیت</td></tr>
+              <tr><td class="ar">نَقَصَ / يَنْقُصُ</td><td>کم شد</td><td class="ar">وَلَجَ = دَخَلَ</td><td>داخل شد</td><td>—</td><td>—</td></tr>
+            </table>
+          </div>
+        </div>
+
+        <div class="notes-section">
+          <h3>۲. متن کامل داستان «اَلرَّجاءُ» با ترجمه خط‌به‌خط (ص ۶۳–۶۵)</h3>
+          <div class="qa-row"><span class="ar">كانَتْ مَجْموعَةٌ مِنَ الْحَيَواناتِ في غابَةٍ: أَسَدٌ وَ ثَعْلَبٌ وَ ذِئْبٌ وَ غَزالَةٌ وَ كَلْبٌ وَ... في يَوْمٍ مِنَ الْأَيّامِ جاءَ سِتَّةُ صَيّادينَ وَ حَفَروا حُفْرَةً عَميقَةً؛ ثُمَّ سَتَروها لِصَيْدِ الْحَيَواناتِ وَ بَيْعِها لِحَديقَةِ الْحَيَواناتِ.</span> ← گروهی از حیوانات در جنگلی بودند: شیر، روباه، گرگ، آهو، سگ و... روزی شش شکارچی آمدند و چاله‌ای عمیق کندند؛ سپس آن را برای شکار حیوانات و فروششان به باغ‌وحش پوشاندند.</div>
+          <div class="qa-row"><span class="ar">وَقَعَ الثَّعْلَبُ وَ الْغَزالَةُ فِي الْحُفْرَةِ بَغْتَةً؛ فَطَلَبا مُساعَدَةً؛ لٰكِنَّ الْحَيَواناتِ هَرَبْنَ؛ لِأَنَّهُنَّ سَمِعْنَ مِنْ بَعيدٍ أَصْواتَ الصَّيّادينَ. حاوَلَ الثَّعْلَبُ وَ الْغَزالَةُ لِلنَّجاةِ.</span> ← روباه و آهو ناگهان در چاله افتادند؛ کمک خواستند اما حیوانات فرار کردند، زیرا از دور صدای شکارچیان را شنیدند. روباه و آهو برای نجات تلاش کردند.</div>
+          <div class="qa-row"><span class="ar">بَعْدَ دَقائِقَ رَجَعَتْ حَمامَةٌ وَ قالَتْ لِلثَّعْلَبِ: «لا فائِدَةَ لِلْمُحاوَلَةِ. لا تَصْعَدْ. أَنْتَ لا تَقْدِرُ. لَقَدْ جَرَّحْتَ بَدَنَكَ.» وَ رَجَعَ الْكَلْبُ وَ قالَ لِلْغَزالَةِ: «لا رَجاءَ لِنَجاتِكِ. لا تَصْعَدي. أَنْتِ لا تَقْدِرينَ. لَقَدْ جَرَّحْتِ بَدَنَكِ.»</span> ← پس از دقایقی کبوتری برگشت و به روباه گفت: «تلاش فایده‌ای ندارد. بالا نیا. تو نمی‌توانی. بدنت را زخمی کردی.» و سگ برگشت و به آهو گفت: «امیدی به نجاتت نیست. بالا نیا. تو نمی‌توانی. بدنت را زخمی کردی.»</div>
+          <div class="qa-row"><span class="ar">حاوَلَ الثَّعْلَبُ وَ الْغَزالَةُ الْخُروجَ مَرَّةً أُخْرَیٰ وَلٰكِنْ بِدونِ فائِدَةٍ. يَئِسَتِ الْغَزالَةُ وَ بَقِيَتْ في مَكانِها وَلٰكِنَّ الثَّعْلَبَ حاوَلَ كَثيراً. قالَتْ لَهُ الْحَمامَةُ: «أَنْتَ لا تَقْدِرُ، لِمَ تُحاوِلُ؟! اِقْبَلْ مَصيرَكَ.» لٰكِنَّ الثَّعْلَبَ خَرَجَ مِنَ الْحُفْرَةِ.</span> ← بار دیگر تلاش کردند اما بی‌فایده بود. آهو ناامید شد و سر جایش ماند اما روباه بسیار تلاش کرد. کبوتر گفت: «تو نمی‌توانی، چرا تلاش می‌کنی؟ سرنوشتت را بپذیر!» اما روباه از چاله بیرون آمد.</div>
+          <div class="qa-row"><span class="ar">في ذٰلِكَ الْوَقْتِ وَصَلَ هُدْهُدٌ وَ قالَ: «أَنَا أَعْرِفُ هٰذَا الثَّعْلَبَ؛ هُوَ ثَقيلُ السَّمْعِ؛ هُوَ ظَنَّ أَنَّ الْحَمامَةَ تُشَجِّعُهُ عَلَی الْخُروجِ.» قالَتِ الْحَيَواناتُ: «نَحْنُ ظَلَمْنَا الْغَزالَةَ. عَلَيْنا بِمُساعَدَتِها.» قالَتِ الْحَمامَةُ لِلْغَزالَةِ: «اُخْرُجي. أَنْتِ تَقْدِرينَ عَلَی الْخُروجِ بِسُهولَةٍ. لا تَيْأَسي.» حاوَلَتِ الْغَزالَةُ الْخُروجَ مَرَّةً أُخْرَیٰ فَخَرَجَتْ وَ فَرِحَتِ الْحَيَواناتُ.</span> ← در آن هنگام هدهدی رسید و گفت: «من این روباه را می‌شناسم؛ او کم‌شنواست؛ گمان کرد کبوتر او را به بیرون آمدن تشویق می‌کند.» حیوانات گفتند: «ما به آهو ستم کردیم؛ باید به او کمک کنیم.» کبوتر به آهو گفت: «بیرون بیا. تو به‌آسانی می‌توانی بیرون بیایی. ناامید نشو.» آهو بار دیگر تلاش کرد، پس بیرون آمد و حیوانات شاد شدند.</div>
+          <p style="margin-top:8px"><strong>درست و نادرست متن (ص ۶۵):</strong> ۱) درست | ۲) نادرست (تشویقش نکردند، ناامیدش می‌کردند) | ۳) نادرست (شکارچیان چاله را پوشاندند: <span class="ar">سَتَروها</span>) | ۴) نادرست (چاله عمیق بود: <span class="ar">عَميقَةً</span>) | ۵) نادرست (۶ شکارچی بودند، نه ۴).</p>
+        </div>
+
+        <div class="notes-section">
+          <h3>۳. قواعد کامل فعل نهی (۱) و حل تمام تمرین‌های درس ۵ (ص ۶۵ تا ۷۴)</h3>
+          <ul>
+            <li><strong>قواعد (ص ۶۶):</strong> نهی مفرد مذکر: <span class="ar">لا تَفْعَلْ</span> (آخر ساکن) | نهی مفرد مؤنث: <span class="ar">لا تَفْعَلي</span> (حذف نون). ترجمه ص ۶۶: <span class="ar">لا تَيْأَسْ مِنْ رَحْمَةِ اللّٰهِ</span> (از رحمت خدا ناامید نشو) | <span class="ar">لا تَشْرَبي شاياً حارّاً</span> (چای داغ ننوش).</li>
+            <li><strong>تمرین اول (ص ۶۷):</strong> ۱) <span class="ar">حَديقَةُ الْحَيَواناتِ</span> | ۲) <span class="ar">اَلرّائِدُ</span> | ۳) <span class="ar">اَلْكَلْبُ</span> | ۴) <span class="ar">اَلْمَصيرُ</span> | ۵) <span class="ar">ثَقيلُ السَّمْعِ</span>.</li>
+            <li><strong>تمرین دوم (ص ۶۷):</strong> ای عزیزم (پسر/دختر)، کیفت را اینجا نگذار.</li>
+            <li><strong>تمرین سوم (ص ۶۸):</strong> ۱) برای دنیایت چنان کار کن گویی تا ابد زنده‌ای و برای آخرتت چنان کار کن گویی فردا می‌میری (امر: اِعْمَلْ | مضارع: تَعيشُ، تَموتُ) | ۲) پروردگارا ما را با قوم ستمکاران قرار مده (نهی: لا تَجْعَلْ) | ۳) هیچ کار خیری را از روی ریا انجام مده و از روی شرم رهایش مکن (نهی: لا تَعْمَلْ، لا تَتْرُكْ) | ۴) همانا جلودار به خانواده‌اش دروغ نمی‌گوید (مضارع منفی: لا يَكْذِبُ) | ۵) غمگین مشو که خدا با ماست (نهی: لا تَحْزَنْ) | ۶) هرگاه خشمگین شدی، ساکت شو (ماضی: غَضِبْتَ | امر: اسْكُتْ).</li>
+            <li><strong>تمرین چهارم (ص ۶۹):</strong> ۱) دوستی بکار و دشمنی مکار | ۲) ای دخترک ساکت شو و فریاد نزن | ۳) در زندگیت راست بگو و هرگز دروغ نگو | ۴) در شب برای عبور از خیابان پیراهن سفید بپوش و سیاه نپوش.</li>
+            <li><strong>تمرین پنجم (ناهماهنگ ص ۶۹):</strong> ۱) <span class="ar">مِصْباح</span> (بقیه شغل‌اند) | ۲) <span class="ar">نَجاح</span> (بقیه مربوط به آتش‌اند) | ۳) <span class="ar">غابَة</span> (بقیه زمان‌اند) | ۴) <span class="ar">أَخْذ</span> (بقیه پدیده‌های جوی‌اند) | ۵) <span class="ar">جَدّ</span> (بقیه میوه‌اند) | ۶) <span class="ar">كِبَر</span> (بقیه قید مکان‌اند) | ۷) <span class="ar">اِفْتَحْ</span> (بقیه رنگ‌اند).</li>
+            <li><strong>تمرین ششم (حیوانات ص ۷۰ — ۲ اضافه: <span class="ar">اَلْكَلْبُ، اَلذِّئْبُ</span>):</strong> فِي النَّهْرِ: <span class="ar">اَلسَّمَكَةُ</span> | حَيَوانٌ طَويلٌ: <span class="ar">اَلزَّرافَةُ</span> | حَيَوانٌ مَكّارٌ: <span class="ar">اَلثَّعْلَبُ</span> | هٰذِهِ جَميلَةٌ: <span class="ar">اَلْغَزالَةُ</span> | حَيَوانٌ كَبيرٌ: <span class="ar">اَلْفيلُ</span> | سُلْطانُ الْغابَةِ: <span class="ar">اَلْأَسَدُ</span> | طائِرٌ صَغيرٌ: <span class="ar">اَلْعُصْفورُ</span> | حَيَوانٌ حَريصٌ (یا پرنده): <span class="ar">اَلْحَمامَةُ</span> | حَيَوانٌ نَجيبٌ: <span class="ar">اَلْفَرَسُ</span>.</li>
+            <li><strong>۱۲ فعل نهی تصویری (ص ۷۳–۷۴):</strong> <span class="ar">لا تَكْتُبْ / لا تَكْتُبي</span> (ننویس) | <span class="ar">لا تَرْقُدْ / لا تَرْقُدي</span> (نخواب) | <span class="ar">لا تَقْطَعْ / لا تَقْطَعي</span> (نبر) | <span class="ar">لا تَجْلِسْ / لا تَجْلِسي</span> (ننشین) | <span class="ar">لا تَصْعَدْ / لا تَصْعَدي</span> (بالا نرو) | <span class="ar">لا تَصْرُخْ / لا تَصْرُخي</span> (فریاد نزن).</li>
+          </ul>
+        </div>
+
+      </article>
+    </section>
+
+    <section id="view-lab" class="view-section">
+      <div class="lab-pills">
+        
+        <button class="lab-pill active" data-lab="l5-maker">⚙️ مضارع منفی یا نهی؟</button>
+        <button class="lab-pill" data-lab="l5-write">✍️ تمرین عملی نوشتاری</button>
+        <button class="lab-pill" data-lab="l5-diff">⚖️ آزمون تشخیص و درک متن</button>
+        <button class="lab-pill" data-lab="l5-odd">🎯 کلمه ناهماهنگ (تمرین ۵)</button>
+        <button class="lab-pill" data-lab="l5-animals">🦊 حیوانات و واژه‌ها (تمرین ۱ و ۶)</button>
+        <button class="lab-pill" data-lab="l5-fc">🗂 فلش‌کارت ۲۰ واژه</button>
+
+      </div>
+      
+      <div class="lab-panel active" id="l5-maker">
+        <div class="lab-grid">
+          <div class="lab-controls">
+            <div class="control-row"><label>فعل را انتخاب کن:</label><select id="l5VerbSel"></select></div>
+            <div class="control-row"><label>مخاطب:</label>
+              <select id="l5GenSel">
+                <option value="m">مفرد مذکر (أَنْتَ)</option>
+                <option value="f">مفرد مؤنث (أَنْتِ)</option>
+              </select>
+            </div>
+          </div>
+          <div class="lab-stage" id="l5MakerStage"></div>
+        </div>
+      </div>
+
+      <div class="lab-panel" id="l5-write">
+        <div class="lab-stage">
+          <div class="write-box">
+            <div class="score-pill" id="l5WScore">امتیاز: ۰ از ۸</div>
+            <div class="write-prompt">
+              <div class="write-q" id="l5WQ"></div>
+              <div id="l5WSub" style="color:var(--ink-muted);font-size:0.92rem"></div>
+            </div>
+            <input type="text" id="l5WInput" dir="rtl" placeholder="فعل نهی عربی را تایپ کن (مثال: لا تكتب)..." style="width:100%;max-width:420px">
+            <div class="write-actions">
+              <button class="btn btn-primary" id="l5WCheck">بررسی پاسخ ✓</button>
+              <button class="btn btn-secondary" id="l5WHint">💡 راهنمایی</button>
+              <button class="btn btn-secondary" id="l5WNext">سؤال بعدی ←</button>
+            </div>
+            <div class="result-banner" id="l5WRes" style="display:none"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="lab-panel" id="l5-diff">
+        <div class="lab-stage">
+          <div class="score-pill" id="l5DScore">سؤال ۱ از ۱۰ | امتیاز: ۰</div>
+          <div id="l5DQ" style="font-size:1.15rem;font-weight:800;margin-bottom:10px;text-align:center"></div>
+          <div class="quiz-opts" id="l5DOpts"></div>
+          <div class="result-banner" id="l5DRes" style="display:none"></div>
+          <button class="btn btn-secondary btn-sm" id="l5DNext" style="margin-top:10px;display:none">سؤال بعدی ←</button>
+        </div>
+      </div>
+
+      <div class="lab-panel" id="l5-odd">
+        <div class="lab-stage">
+          <div class="score-pill" id="l5OScore">سؤال ۱ از ۷ | امتیاز: ۰</div>
+          <div style="font-weight:800;margin-bottom:8px">کدام گزینه با بقیه ناهماهنگ است؟ (تمرین ۵ ص ۶۹)</div>
+          <div class="quiz-opts" id="l5OOpts"></div>
+          <div class="result-banner" id="l5ORes" style="display:none"></div>
+          <button class="btn btn-secondary btn-sm" id="l5ONext" style="margin-top:10px;display:none">ردیف بعدی ←</button>
+        </div>
+      </div>
+
+      <div class="lab-panel" id="l5-animals">
+        <div class="lab-stage">
+          <div class="score-pill" id="l5AScore">سؤال ۱ از ۱۰ | امتیاز: ۰</div>
+          <div id="l5AQ" style="font-size:1.12rem;font-weight:800;margin-bottom:10px;text-align:center"></div>
+          <div class="quiz-opts" id="l5AOpts"></div>
+          <div class="result-banner" id="l5ARes" style="display:none"></div>
+          <button class="btn btn-secondary btn-sm" id="l5ANext" style="margin-top:10px;display:none">سؤال بعدی ←</button>
+        </div>
+      </div>
+
+      <div class="lab-panel" id="l5-fc">
+        <p style="margin-bottom:10px;color:var(--ink-muted)">روی هر کارت کلیک کن تا معنای فارسی باز شود (۲۰ واژه کامل درس ۵):</p>
+        <div class="fc-grid" id="fc5"></div>
+      </div>
+
+    </section>
+  </main>
+
+  <script>
+window.CHAPTER_SLIDES = [
+  {
+    title: "درس ۵: اَلرَّجاءُ (امید) — بخش اول داستان (ص ۶۳)",
+    html: `
+      <div class="story-intro">شش شکارچی در جنگل چاله‌ای عمیق می‌کنند؛ روباه و آهو در چاله می‌افتند و کبوتر و سگ به جای کمک، با حرف‌های منفی آن‌ها را از تلاش منصرف می‌کنند.</div>
+      <div class="sent-toolbar"><span>💡 روی هر جمله کلیک کن تا ترجمه و واژگان مهم آن زیرش باز شود</span><button type="button" class="btn btn-secondary btn-sm" data-toggle-all-sents>نمایش همه ترجمه‌ها ▾</button></div>
+      <div class="sent-list">
+        <div class="sent-item" role="button" tabindex="0"><div class="sent-ar"><span>وَقَعَ الثَّعْلَبُ وَ الْغَزالَةُ فِي الْحُفْرَةِ بَغْتَةً؛ فَطَلَبا مُساعَدَةً؛ لٰكِنَّ الْحَيَواناتِ هَرَبْنَ؛ لِأَنَّهُنَّ سَمِعْنَ مِنْ بَعيدٍ أَصْواتَ الصَّيّادينَ.</span><span class="sent-chevron">▾</span></div><div class="sent-detail"><div class="sent-fa">ترجمه: روباه و آهو ناگهان در چاله افتادند؛ کمک خواستند اما حیوانات فرار کردند، زیرا از دور صدای شکارچیان را شنیدند.</div><div class="sent-vocab"><span class="sv-chip"><b>الثَّعْلَب</b>: روباه</span><span class="sv-chip"><b>الْغَزالَة</b>: آهو</span><span class="sv-chip"><b>هَرَبْنَ</b>: فرار کردند</span></div></div></div>
+        <div class="sent-item" role="button" tabindex="0"><div class="sent-ar"><span>رَجَعَتْ حَمامَةٌ وَ قالَتْ لِلثَّعْلَبِ: «لا فائِدَةَ لِلْمُحاوَلَةِ. لا تَصْعَدْ. أَنْتَ لا تَقْدِرُ. لَقَدْ جَرَّحْتَ بَدَنَكَ.»</span><span class="sent-chevron">▾</span></div><div class="sent-detail"><div class="sent-fa">ترجمه: کبوتری برگشت و به روباه گفت: «تلاش فایده‌ای ندارد. بالا نیا. تو نمی‌توانی. بدنت را زخمی کردی.»</div><div class="sent-vocab"><span class="sv-chip"><b>لا تَصْعَدْ</b>: بالا نیا (نهی مذکر)</span><span class="sv-chip"><b>جَرَّحْتَ</b>: زخمی کردی</span></div></div></div>
+        <div class="sent-item" role="button" tabindex="0"><div class="sent-ar"><span>وَ رَجَعَ الْكَلْبُ وَ قالَ لِلْغَزالَةِ: «لا رَجاءَ لِنَجاتِكِ. لا تَصْعَدي. أَنْتِ لا تَقْدِرينَ. لَقَدْ جَرَّحْتِ بَدَنَكِ.»</span><span class="sent-chevron">▾</span></div><div class="sent-detail"><div class="sent-fa">ترجمه: و سگ برگشت و به آهو گفت: «امیدی به نجاتت نیست. بالا نیا. تو نمی‌توانی. بدنت را زخمی کردی.»</div><div class="sent-vocab"><span class="sv-chip"><b>الْكَلْب</b>: سگ</span><span class="sv-chip"><b>لا تَصْعَدي</b>: بالا نیا (نهی مؤنث)</span><span class="sv-chip"><b>رَجاء</b>: امید</span></div></div></div>
+      </div>`
+  },
+  {
+    title: "اَلرَّجاءُ — بخش دوم داستان و حدیث درس (ص ۶۴)",
+    html: `
+      <div class="story-intro">آهو ناامید می‌شود، اما روباه که کم‌شنواست گمان می‌کند کبوتر او را تشویق می‌کند و با تلاش فراوان نجات می‌یابد؛ سپس حیوانات آهو را هم تشویق می‌کنند تا بیرون بیاید.</div>
+      <div class="sent-toolbar"><span>💡 روی هر جمله کلیک کن تا ترجمه و واژگان مهم آن زیرش باز شود</span><button type="button" class="btn btn-secondary btn-sm" data-toggle-all-sents>نمایش همه ترجمه‌ها ▾</button></div>
+      <div class="sent-list">
+        <div class="sent-item" role="button" tabindex="0"><div class="sent-ar"><span>يَئِسَتِ الْغَزالَةُ وَ بَقِيَتْ في مَكانِها وَلٰكِنَّ الثَّعْلَبَ حاوَلَ كَثيراً وَ خَرَجَ مِنَ الْحُفْرَةِ.</span><span class="sent-chevron">▾</span></div><div class="sent-detail"><div class="sent-fa">ترجمه: آهو ناامید شد و سر جایش ماند اما روباه بسیار تلاش کرد و از چاله بیرون آمد.</div><div class="sent-vocab"><span class="sv-chip"><b>يَئِسَتْ</b>: ناامید شد</span><span class="sv-chip"><b>حاوَلَ</b>: تلاش کرد</span></div></div></div>
+        <div class="sent-item" role="button" tabindex="0"><div class="sent-ar"><span>وَصَلَ هُدْهُدٌ وَ قالَ: «أَنَا أَعْرِفُ هٰذَا الثَّعْلَبَ؛ هُوَ ثَقيلُ السَّمْعِ؛ هُوَ ظَنَّ أَنَّ الْحَمامَةَ تُشَجِّعُهُ عَلَی الْخُروجِ.»</span><span class="sent-chevron">▾</span></div><div class="sent-detail"><div class="sent-fa">ترجمه: هدهدی رسید و گفت: «من این روباه را می‌شناسم؛ او کم‌شنواست؛ گمان کرد کبوتر او را به بیرون آمدن تشویق می‌کند.»</div><div class="sent-vocab"><span class="sv-chip"><b>ثَقيلُ السَّمْعِ</b>: کم‌شنوا</span><span class="sv-chip"><b>ظَنَّ</b>: گمان کرد</span><span class="sv-chip"><b>تُشَجِّعُهُ</b>: او را تشویق می‌کند</span></div></div></div>
+        <div class="sent-item" role="button" tabindex="0"><div class="sent-ar"><span>قالَتِ الْحَمامَةُ لِلْغَزالَةِ: «اُخْرُجي. أَنْتِ تَقْدِرينَ عَلَی الْخُروجِ بِسُهولَةٍ. لا تَيْأَسي.» فَحاوَلَتِ الْغَزالَةُ مَرَّةً أُخْرَیٰ فَخَرَجَتْ.</span><span class="sent-chevron">▾</span></div><div class="sent-detail"><div class="sent-fa">ترجمه: کبوتر به آهو گفت: «بیرون بیا. تو به‌آسانی می‌توانی بیرون بیایی. ناامید نشو.» پس آهو بار دیگر تلاش کرد و بیرون آمد.</div><div class="sent-vocab"><span class="sv-chip"><b>لا تَيْأَسي</b>: ناامید نشو</span><span class="sv-chip"><b>مَرَّةً أُخْرَیٰ</b>: بار دیگر</span></div></div></div>
+        <div class="sent-item" role="button" tabindex="0"><div class="sent-ar"><span>مَنْ طَلَبَ شَيْئاً وَ جَدَّ، وَجَدَ؛ وَ مَنْ قَرَعَ باباً وَ لَجَّ، وَلَجَ.</span><span class="sent-chevron">▾</span></div><div class="sent-detail"><div class="sent-fa">ترجمه: هر کس چیزی بخواهد و بکوشد، می‌یابد؛ و هر کس دری را بکوبد و پافشاری کند، داخل می‌شود.</div><div class="sent-vocab"><span class="sv-chip"><b>جَدَّ</b>: کوشید</span><span class="sv-chip"><b>قَرَعَ</b>: کوبید</span><span class="sv-chip"><b>لَجَّ</b>: پافشاری کرد</span><span class="sv-chip"><b>وَلَجَ</b>: داخل شد</span></div></div></div>
+      </div>`
+  },
+  {
+    title: "واژگان کلیدی درس ۵ (المُعْجَم ص ۶۲ — ۲۰ واژه)",
+    html: `
+      <table class="clean-table">
+        <tr><th>واژه</th><th>معنا</th><th>واژه</th><th>معنا</th></tr>
+        <tr><td class="ar">ثَقيلُ السَّمْعِ</td><td>کم‌شنوا</td><td class="ar">جَدَّ / يَجِدُّ</td><td>کوشید</td></tr>
+        <tr><td class="ar">جَرَّحَ / يُجَرِّحُ</td><td>زخمی کرد</td><td class="ar">حاوَلَ / يُحاوِلُ</td><td>تلاش کرد</td></tr>
+        <tr><td class="ar">رائِد</td><td>جلودار</td><td class="ar">شَجَّعَ عَلَیٰ</td><td>تشویق کرد به</td></tr>
+        <tr><td class="ar">قَرَعَ = طَرَقَ</td><td>کوبید</td><td class="ar">لَجَّ / وَلَجَ</td><td>پافشاری کرد / داخل شد</td></tr>
+        <tr><td class="ar">مَصير / نَجاح</td><td>سرنوشت / موفقیت</td><td class="ar">نَقَصَ / يَنْقُصُ</td><td>کم شد</td></tr>
+      </table>`
+  },
+  {
+    title: "قواعد ۱: ساخت فعل نهی مفرد مذکر و مؤنث (ص ۶۵–۶۶)",
+    html: `
+      <p>فعل نهی یعنی «انجام نده!» و از آوردن <strong>«لا»</strong> بر سر <strong>مضارع مخاطب</strong> ساخته می‌شود:</p>
+      <table class="clean-table">
+        <tr><th>شخص</th><th>مضارع</th><th>تغییر آخر فعل</th><th>فعل نهی</th><th>معنا</th></tr>
+        <tr><td>مفرد مذکر (أَنْتَ)</td><td class="ar">تَفْعَلُ</td><td>آخر فعل <strong>ساکن (ـْ)</strong> می‌شود</td><td class="ar"><strong>لا تَفْعَلْ</strong></td><td>انجام نده</td></tr>
+        <tr><td>مفرد مؤنث (أَنْتِ)</td><td class="ar">تَفْعَلينَ</td><td><strong>«نَ» آخر حذف</strong> می‌شود</td><td class="ar"><strong>لا تَفْعَلي</strong></td><td>انجام نده</td></tr>
+      </table>
+      <div class="callout tip">مثال ص ۶۵: <span class="ar">لا تَكْتُبْ شَيْئاً عَلَی الشَّجَرِ</span> / <span class="ar">لا تَكْتُبي شَيْئاً عَلَی الشَّجَرِ</span> (روی درخت چیزی ننویس).</div>`
+  },
+  {
+    title: "قواعد ۲: تفاوت طلایی فعل نهی و مضارع منفی (ص ۶۶)",
+    html: `
+      <table class="clean-table">
+        <tr><th>فعل مضارع منفی (خبر می‌دهد)</th><th>فعل نهی (دستور منفی می‌دهد)</th></tr>
+        <tr><td class="ar">لا تَحْزَنُ (غمگین نمی‌شوی)</td><td class="ar"><strong>لا تَحْزَنْ</strong> (غمگین نشو!)</td></tr>
+        <tr><td class="ar">لا تَكْذِبينَ (دروغ نمی‌گویی)</td><td class="ar"><strong>لا تَكْذِبي</strong> (دروغ نگو!)</td></tr>
+      </table>
+      <div class="reveal-box">
+        <strong>خودآزمایی:</strong> تفاوت <span class="ar">لا تَشْرَبينَ</span> و <span class="ar">لا تَشْرَبي</span> چیست؟
+        <button class="btn btn-secondary btn-sm" data-reveal style="margin-right:8px">نمایش پاسخ</button>
+        <div class="reveal-content"><strong>لا تَشْرَبينَ:</strong> نمی‌نوشی (مضارع منفی، نون باقی است) | <strong>لا تَشْرَبي:</strong> ننوش! (فعل نهی، نون حذف شده).</div>
+      </div>`
+  },
+  {
+    title: "نکته مهم «أَبَداً» و ترجمه تمرین ۴ (ص ۶۸–۶۹)",
+    html: `
+      <div class="callout why">
+        <strong>معنای «أَبَداً» (ص ۶۸):</strong><br>
+        • در جمله <strong>مثبت</strong> = <strong>تا ابد، همیشه</strong> (<span class="ar">كَأَنَّكَ تَعيشُ أَبَداً</span>: گویی تا ابد زندگی می‌کنی).<br>
+        • در جمله <strong>منفی/نهی</strong> = <strong>هرگز</strong> (<span class="ar">لا تَيْأَسْ أَبَداً</span>: هرگز ناامید نشو).
+      </div>
+      <div class="qa-row">۱) <span class="ar">اِزْرَعْ صَداقَةً وَ لا تَزْرَعْ عَداوَةً.</span> ← دوستی بکار و دشمنی مکار.</div>
+      <div class="qa-row">۲) <span class="ar">اُسْكُتي يا طِفْلَةُ وَ لا تَصْرُخي.</span> ← ای کودک دختر، ساکت شو و فریاد نزن.</div>
+      <div class="qa-row">۳) <span class="ar">اُصْدُقْ في حَياتِكَ وَ لا تَكْذِبْ أَبَداً.</span> ← در زندگیت راست بگو و هرگز دروغ نگو.</div>`
+  },
+  {
+    title: "آیات و احادیث تمرین ۳ (ص ۶۸)",
+    html: `
+      <div class="qa-row">۱) <span class="ar">اِعْمَلْ لِدُنْياكَ كَأَنَّكَ تَعيشُ أَبَداً، وَ اعْمَلْ لِآخِرَتِكَ كَأَنَّكَ تَموتُ غَداً.</span> (امر: اِعْمَلْ | مضارع: تَعيشُ، تَموتُ)</div>
+      <div class="qa-row">۲) <span class="ar">رَبَّنا لا تَجْعَلْنا مَعَ الْقَوْمِ الظّالِمينَ.</span> (اعراف ۴۷ — نهی: لا تَجْعَلْ)</div>
+      <div class="qa-row">۳) <span class="ar">لا تَعْمَلْ شَيْئاً مِنَ الْخَيْرِ رِياءً وَ لا تَتْرُكْهُ حَياءً.</span> (امام علی ع — نهی: لا تَعْمَلْ، لا تَتْرُكْ)</div>
+      <div class="qa-row">۴) <span class="ar">إِنَّ الرّائِدَ لا يَكْذِبُ أَهْلَهُ.</span> (مضارع منفی: لا يَكْذِبُ)</div>
+      <div class="qa-row">۵) <span class="ar">لا تَحْزَنْ إِنَّ اللّٰهَ مَعَنا.</span> (توبه ۴۰ — نهی: لا تَحْزَنْ) | ۶) <span class="ar">إِذا غَضِبْتَ فَاسْكُتْ.</span> (ماضی: غَضِبْتَ | امر: اسْكُتْ)</div>`
+  },
+  {
+    title: "كَنْزُ الْحِكْمَةِ — سخنان امام علی (ع) درباره علم (ص ۷۱)",
+    html: `
+      <div class="qa-row">۱) <span class="ar">قَوْلُ «لا أَعْلَمُ» نِصْفُ الْعِلْمِ.</span> ← گفتنِ «نمی‌دانم» نیمی از دانش است.</div>
+      <div class="qa-row">۲) <span class="ar">مَنْ سَأَلَ في صِغَرِهِ، أَجابَ في كِبَرِهِ.</span> ← هر کس در کودکی بپرسد، در بزرگسالی پاسخ می‌دهد.</div>
+      <div class="qa-row">۳) <span class="ar">كُلُّ شَيءٍ يَنْقُصُ عَلَی الْإِنْفاقِ، إِلَّا الْعِلْمَ.</span> ← هر چیزی با بخشیدن کم می‌شود مگر دانش.</div>
+      <div class="qa-row">۴) <span class="ar">جَمالُ الْعِلْمِ نَشْرُهُ وَ ثَمَرَتُهُ الْعَمَلُ بِهِ.</span> ← زیبایی دانش، گسترش آن و میوه آن، عمل به آن است.</div>
+      <div class="qa-row">۵) <span class="ar">أَيُّهَا النّاسُ، اِعْلَموا أَنَّ كَمالَ الدّينِ طَلَبُ الْعِلْمِ وَ الْعَمَلُ بِهِ.</span> ← ای مردم، بدانید که کمال دین، دانش‌آموزی و عمل به آن است.</div>`
+  },
+  {
+    title: "آماده برای ۶ آزمایشگاه تعاملی درس ۵! 🔬",
+    html: `
+      <ul>
+        <li>⚙️ <strong>مقایسه‌گر مضارع منفی و فعل نهی (مفرد)</strong></li>
+        <li>✍️ <strong>تمرین عملی نوشتاری</strong> (تایپ فعل نهی مفرد مذکر و مؤنث)</li>
+        <li>⚖️ <strong>تشخیص نهی از مضارع منفی و درک داستان</strong></li>
+        <li>🎯 <strong>شکار کلمه ناهماهنگ</strong> (تمرین ۵ ص ۶۹ — ۷ ردیف)</li>
+        <li>🦊 <strong>حیوانات جنگل و واژه‌شناسی</strong> (تمرین ۱ و ۶)</li>
+        <li>🗂 <strong>فلش‌کارت ۲۰ واژه درس ۵</strong></li>
+      </ul>`
+  }
+];
+  </script>
+  <script src="assets/visuals.js?v=7"></script>
+  <script src="assets/common.js?v=7"></script>
+  <script>
+
+renderFlashcards('fc5', [
+  ['أَسَد','شیر'],['ثَعْلَب','روباه'],['ثَقيلُ السَّمْعِ','کم‌شنوا'],['جَدَّ / يَجِدُّ','کوشید'],
+  ['جَرَّحَ / يُجَرِّحُ','زخمی کرد'],['حاوَلَ / يُحاوِلُ','تلاش کرد'],['حَديقَةُ الْحَيَواناتِ','باغ‌وحش'],
+  ['رائِد','جلودار'],['سَكَتَ / يَسْكُتُ','ساکت شد'],['شَجَّعَ عَلَیٰ','تشویق کرد به'],
+  ['ظَنَّ / يَظُنُّ','گمان کرد'],['قَرَعَ = طَرَقَ','کوبید'],['كِبَر','بزرگسالی'],
+  ['كَلْب','سگ'],['لَجَّ / يَلِجُّ','پافشاری کرد'],['ماتَ / يَموتُ','مُرد'],
+  ['مَصير','سرنوشت'],['نَجاح','موفقیت'],['نَقَصَ / يَنْقُصُ','کم شد'],['وَلَجَ = دَخَلَ','داخل شد']
+]);
+
+(function(){
+  const verbs = [
+    { name:'ح ز ن (غمگین شدن)', m:['لا تَحْزَنُ','غمگین نمی‌شوی','لا تَحْزَنْ','غمگین نشو!'], f:['لا تَحْزَنينَ','غمگین نمی‌شوی','لا تَحْزَني','غمگین نشو!'] },
+    { name:'ك ذ ب (دروغ گفتن)', m:['لا تَكْذِبُ','دروغ نمی‌گویی','لا تَكْذِبْ','دروغ نگو!'], f:['لا تَكْذِبينَ','دروغ نمی‌گویی','لا تَكْذِبي','دروغ نگو!'] },
+    { name:'ص ع د (بالا رفتن)', m:['لا تَصْعَدُ','بالا نمی‌روی','لا تَصْعَدْ','بالا نرو!'], f:['لا تَصْعَدينَ','بالا نمی‌روی','لا تَصْعَدي','بالا نرو!'] },
+    { name:'ي أ س (ناامید شدن)', m:['لا تَيْأَسُ','ناامید نمی‌شوی','لا تَيْأَسْ','ناامید نشو!'], f:['لا تَيْأَسينَ','ناامید نمی‌شوی','لا تَيْأَسي','ناامید نشو!'] },
+    { name:'ك ت ب (نوشتن)', m:['لا تَكْتُبُ','نمی‌نویسی','لا تَكْتُبْ','ننویس!'], f:['لا تَكْتُبينَ','نمی‌نویسی','لا تَكْتُبي','ننویس!'] },
+    { name:'ش ر ب (نوشیدن)', m:['لا تَشْرَبُ','نمی‌نوشی','لا تَشْرَبْ','ننوش!'], f:['لا تَشْرَبينَ','نمی‌نوشی','لا تَشْرَبي','ننوش!'] }
+  ];
+  const vs=document.getElementById('l5VerbSel'), gs=document.getElementById('l5GenSel');
+  vs.innerHTML=verbs.map((v,i)=>`<option value="${i}">${v.name}</option>`).join('');
+  function upd(){
+    const v=verbs[+vs.value][gs.value];
+    document.getElementById('l5MakerStage').innerHTML = `
+      <div class="cmp-grid">
+        <div class="step-card" style="text-align:center">
+          <div style="font-size:0.85rem;color:var(--ink-muted)">مضارع منفی (خبر)</div>
+          <div class="ar" style="font-size:1.55rem;font-weight:900;margin:6px 0">${v[0]}</div>
+          <div>${v[1]}</div>
+        </div>
+        <div class="step-card" style="text-align:center;border-color:var(--accent)">
+          <div style="font-size:0.85rem;color:var(--accent-dark);font-weight:800">فعل نهی (دستور منفی)</div>
+          <div class="ar" style="font-size:1.55rem;font-weight:900;color:var(--accent-dark);margin:6px 0">${v[2]}</div>
+          <div><strong>${v[3]}</strong></div>
+        </div>
+      </div>`;
+  }
+  vs.addEventListener('change',()=>{playTone('click');upd();});
+  gs.addEventListener('change',()=>{playTone('click');upd();});
+  upd();
+})();
+
+(function(){
+  const qs = [
+    { q:'فعل نهیِ «تَصْعَدينَ» (مفرد مؤنث: بالا نرو) را بنویس:', sub:'از داستان درس ۵ ص ۶۳ (حذف نون آخر)', ans:['لا تصعدي','لا تصعدی'], hint:'لا تَصْعَدي' },
+    { q:'فعل نهیِ «تَكْذِبينَ» (مفرد مؤنث: دروغ نگو) را بنویس:', sub:'جدول ص ۶۶', ans:['لا تکذبي','لا تكذبي','لا تکذبی'], hint:'لا تَكْذِبي' },
+    { q:'فعل نهیِ «تَحْزَنُ» (مفرد مذکر: غمگین نشو) را بنویس:', sub:'آیه توبه ۴۰ ص ۶۸', ans:['لا تحزن'], hint:'لا تَحْزَنْ' },
+    { q:'فعل نهیِ «تَيْأَسينَ» (مفرد مؤنث: ناامید نشو) را بنویس:', sub:'ص ۶۴ (خطاب به آهو)', ans:['لا تیأسی','لا تيأسي','لا تیاسی'], hint:'لا تَيْأَسي' },
+    { q:'فعل نهیِ «تَكْتُبُ» (مفرد مذکر: ننویس) را بنویس:', sub:'ص ۶۵', ans:['لا تکتب','لا تكتب'], hint:'لا تَكْتُبْ' },
+    { q:'فعل نهیِ «تَشْرَبينَ» (مفرد مؤنث: ننوش) را بنویس:', sub:'ص ۶۶ (چای داغ ننوش)', ans:['لا تشربي','لا تشربی'], hint:'لا تَشْرَبي' },
+    { q:'فعل نهیِ «تَصْرُخينَ» (مفرد مؤنث: فریاد نزن) را بنویس:', sub:'تمرین ۴ ص ۶۹', ans:['لا تصرخي','لا تصرخی'], hint:'لا تَصْرُخي' },
+    { q:'فعل نهیِ «تَقْطَعُ» (مفرد مذکر: نَبُر) را بنویس:', sub:'ص ۷۳', ans:['لا تقطع'], hint:'لا تَقْطَعْ' }
+  ];
+  let idx=0, score=0, solved=new Set();
+  const qEl=document.getElementById('l5WQ'), subEl=document.getElementById('l5WSub'), inp=document.getElementById('l5WInput'), res=document.getElementById('l5WRes'), sc=document.getElementById('l5WScore');
+  function show(){ const c=qs[idx]; qEl.textContent=`${idx+1}) ${c.q}`; subEl.textContent=c.sub; inp.value=''; res.style.display='none'; sc.textContent=`سؤال ${idx+1} از ${qs.length} | امتیاز: ${score}`; inp.focus(); }
+  function check(){
+    const val=normAr(inp.value); if(!val) return;
+    const ok=qs[idx].ans.some(a=>normAr(a)===val); res.style.display='block';
+    if(ok){ playTone('ok'); if(!solved.has(idx)){solved.add(idx);score++;} res.className='result-banner ok'; res.textContent=`آفرین! کاملاً درست: ${qs[idx].ans[0]}`; }
+    else { playTone('bad'); res.className='result-banner bad'; res.textContent='دوباره تلاش کن یا روی «راهنمایی» کلیک کن.'; }
+    sc.textContent=`سؤال ${idx+1} از ${qs.length} | امتیاز: ${score}`;
+  }
+  document.getElementById('l5WCheck').addEventListener('click', check);
+  inp.addEventListener('keydown', e=>{if(e.key==='Enter') check();});
+  document.getElementById('l5WHint').addEventListener('click', ()=>{playTone('click');res.style.display='block';res.className='result-banner';res.textContent='💡 راهنمایی: '+qs[idx].hint;});
+  document.getElementById('l5WNext').addEventListener('click', ()=>{playTone('click');idx=(idx+1)%qs.length;show();});
+  show();
+})();
+
+(function(){
+  const qs = [
+    { q:'«لا تَحْزَنْ» چه نوع فعلی است؟', opts:['فعل نهی (غمگین نشو)','مضارع منفی (غمگین نمی‌شوی)'], ans:'فعل نهی (غمگین نشو)' },
+    { q:'«لا تَكْذِبينَ» چه نوع فعلی است؟', opts:['مضارع منفی (دروغ نمی‌گویی)','فعل نهی (دروغ نگو)'], ans:'مضارع منفی (دروغ نمی‌گویی)' },
+    { q:'«إِنَّ الرّائِدَ لا يَكْذِبُ أَهْلَهُ» — «لا يَكْذِبُ» چیست؟', opts:['مضارع منفی (غایب)','فعل نهی'], ans:'مضارع منفی (غایب)' },
+    { q:'معنای «أَبَداً» در «لا تَكْذِبْ أَبَداً» چیست؟', opts:['هرگز','تا ابد / همیشه'], ans:'هرگز' },
+    { q:'معنای «أَبَداً» در «كَأَنَّكَ تَعيشُ أَبَداً» چیست؟', opts:['تا ابد / همیشه','هرگز'], ans:'تا ابد / همیشه' },
+    { q:'درست یا نادرست (ص ۶۵): آهو سرانجام از چاله بیرون آمد.', opts:['درست ✓','نادرست ✗'], ans:'درست ✓' },
+    { q:'درست یا نادرست: حیوانات، روباه را تشویق به بیرون آمدن کردند.', opts:['درست ✓','نادرست ✗'], ans:'نادرست ✗' },
+    { q:'درست یا نادرست: شکارچیان چاله را نپوشاندند.', opts:['درست ✓','نادرست ✗'], ans:'نادرست ✗' },
+    { q:'درست یا نادرست: چاله کم‌عمق بود.', opts:['درست ✓','نادرست ✗'], ans:'نادرست ✗' },
+    { q:'درست یا نادرست: چهار شکارچی در جنگل بودند.', opts:['درست ✓','نادرست ✗'], ans:'نادرست ✗' }
+  ];
+  let idx=0, score=0, ansd=false;
+  function render(){
+    ansd=false; const c=qs[idx];
+    document.getElementById('l5DScore').textContent=`سؤال ${idx+1} از ${qs.length} | امتیاز: ${score}`;
+    document.getElementById('l5DQ').textContent=c.q;
+    document.getElementById('l5DRes').style.display='none'; document.getElementById('l5DNext').style.display='none';
+    const box=document.getElementById('l5DOpts');
+    box.innerHTML=c.opts.map(o=>`<button class="chip" data-o="${o}">${o}</button>`).join('');
+    box.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{
+      if(ansd) return; ansd=true; const res=document.getElementById('l5DRes'); res.style.display='block';
+      if(b.dataset.o===c.ans){score++;playTone('ok');res.className='result-banner ok';res.textContent='آفرین! کاملاً درست است.';}
+      else{playTone('bad');res.className='result-banner bad';res.textContent=`پاسخ صحیح: ${c.ans}`;}
+      document.getElementById('l5DScore').textContent=`سؤال ${idx+1} از ${qs.length} | امتیاز: ${score}`;
+      document.getElementById('l5DNext').style.display='inline-block';
+    }));
+  }
+  document.getElementById('l5DNext').addEventListener('click',()=>{playTone('click');idx=(idx+1)%qs.length;render();});
+  render();
+})();
+
+(function(){
+  const rows = [
+    { opts:['شُرْطِيّ','حَلْوانيّ','مِصْباح','حَدّاد'], ans:'مِصْباح', why:'مِصْباح (چراغ) وسیله است؛ بقیه شغل‌اند.' },
+    { opts:['نَجاح','دُخان','نار','حَطَب'], ans:'نَجاح', why:'نَجاح (موفقیت) است؛ بقیه به آتش مربوط‌اند.' },
+    { opts:['لَيالي','أَيّام','غابَة','شُهور'], ans:'غابَة', why:'غابَة (جنگل) مکان است؛ بقیه واحد زمان‌اند.' },
+    { opts:['أَخْذ','سَحاب','مَطَر','ريح'], ans:'أَخْذ', why:'أَخْذ (گرفتن) است؛ بقیه پدیده‌های جوی‌اند.' },
+    { opts:['جَدّ','تُفّاح','عِنَب','رُمّان'], ans:'جَدّ', why:'جَدّ (پدربزرگ/کوشش) است؛ بقیه میوه‌اند.' },
+    { opts:['أَمام','فَوْق','تَحْت','كِبَر'], ans:'كِبَر', why:'كِبَر (بزرگسالی) است؛ بقیه قید مکان‌اند.' },
+    { opts:['أَخْضَر','اِفْتَحْ','أَحْمَر','أَزْرَق'], ans:'اِفْتَحْ', why:'اِفْتَحْ فعل امر است؛ بقیه رنگ‌اند.' }
+  ];
+  let idx=0, score=0, ansd=false;
+  function render(){
+    ansd=false; const r=rows[idx];
+    document.getElementById('l5OScore').textContent=`سؤال ${idx+1} از ${rows.length} | امتیاز: ${score}`;
+    document.getElementById('l5ORes').style.display='none'; document.getElementById('l5ONext').style.display='none';
+    const box=document.getElementById('l5OOpts');
+    box.innerHTML=r.opts.map(o=>`<button class="chip ar" data-o="${o}">${o}</button>`).join('');
+    box.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{
+      if(ansd) return; ansd=true; const res=document.getElementById('l5ORes'); res.style.display='block';
+      if(b.dataset.o===r.ans){score++;playTone('ok');res.className='result-banner ok';res.textContent='درست! '+r.why;}
+      else{playTone('bad');res.className='result-banner bad';res.textContent=`پاسخ صحیح «${r.ans}» بود. ${r.why}`;}
+      document.getElementById('l5OScore').textContent=`سؤال ${idx+1} از ${rows.length} | امتیاز: ${score}`;
+      document.getElementById('l5ONext').style.display='inline-block';
+    }));
+  }
+  document.getElementById('l5ONext').addEventListener('click',()=>{playTone('click');idx=(idx+1)%rows.length;render();});
+  render();
+})();
+
+(function(){
+  const qs = [
+    { q:'تمرین ۱ (ص ۶۷): «مَكانٌ يُشاهِدُ فيهِ النّاسُ حَيَواناتٍ مُخْتَلِفَةً»', opts:['حَديقَةُ الْحَيَواناتِ','اَلْغابَةُ','اَلْمَخْزَنُ'], ans:'حَديقَةُ الْحَيَواناتِ' },
+    { q:'تمرین ۱: «اَلَّذي يَمْشي أَمامَ قَوْمِهِ لِهِدايَتِهِمْ»', opts:['اَلرّائِدُ','اَلْكَلْبُ','اَلْأَسَدُ'], ans:'اَلرّائِدُ' },
+    { q:'تمرین ۱: «عاقِبَةُ الْإِنْسانِ في حَياتِهِ»', opts:['اَلْمَصيرُ','اَلنَّجاحُ','اَلْكِبَرُ'], ans:'اَلْمَصيرُ' },
+    { q:'تمرین ۱: «اَلَّذي لا يَسْمَعُ جَيِّداً»', opts:['ثَقيلُ السَّمْعِ','هادِئ','غَضْبان'], ans:'ثَقيلُ السَّمْعِ' },
+    { q:'تمرین ۶ (ص ۷۰): «سُلْطانُ الْغابَةِ» کدام است؟', opts:['اَلْأَسَدُ','اَلْفيلُ','اَلذِّئْبُ'], ans:'اَلْأَسَدُ' },
+    { q:'تمرین ۶: «حَيَوانٌ مَكّارٌ» کدام است؟', opts:['اَلثَّعْلَبُ','اَلْفَرَسُ','اَلزَّرافَةُ'], ans:'اَلثَّعْلَبُ' },
+    { q:'تمرین ۶: «حَيَوانٌ طَويلٌ» کدام است؟', opts:['اَلزَّرافَةُ','اَلْغَزالَةُ','اَلْعُصْفورُ'], ans:'اَلزَّرافَةُ' },
+    { q:'تمرین ۶: «حَيَوانٌ نَجيبٌ» کدام است؟', opts:['اَلْفَرَسُ','اَلْكَلْبُ','اَلسَّمَكَةُ'], ans:'اَلْفَرَسُ' },
+    { q:'تمرین ۶: «حَيَوانٌ كَبيرٌ» کدام است؟', opts:['اَلْفيلُ','اَلثَّعْلَبُ','اَلْحَمامَةُ'], ans:'اَلْفيلُ' },
+    { q:'تمرین ۶: «طائِرٌ صَغيرٌ» کدام است؟', opts:['اَلْعُصْفورُ','اَلسَّمَكَةُ','اَلْغَزالَةُ'], ans:'اَلْعُصْفورُ' }
+  ];
+  let idx=0, score=0, ansd=false;
+  function render(){
+    ansd=false; const c=qs[idx];
+    document.getElementById('l5AScore').textContent=`سؤال ${idx+1} از ${qs.length} | امتیاز: ${score}`;
+    document.getElementById('l5AQ').textContent=c.q;
+    document.getElementById('l5ARes').style.display='none'; document.getElementById('l5ANext').style.display='none';
+    const box=document.getElementById('l5AOpts');
+    box.innerHTML=c.opts.map(o=>`<button class="chip ar" data-o="${o}">${o}</button>`).join('');
+    box.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{
+      if(ansd) return; ansd=true; const res=document.getElementById('l5ARes'); res.style.display='block';
+      if(b.dataset.o===c.ans){score++;playTone('ok');res.className='result-banner ok';res.textContent=`درست! ${c.ans}`;}
+      else{playTone('bad');res.className='result-banner bad';res.textContent=`پاسخ صحیح: ${c.ans}`;}
+      document.getElementById('l5AScore').textContent=`سؤال ${idx+1} از ${qs.length} | امتیاز: ${score}`;
+      document.getElementById('l5ANext').style.display='inline-block';
+    }));
+  }
+  document.getElementById('l5ANext').addEventListener('click',()=>{playTone('click');idx=(idx+1)%qs.length;render();});
+  render();
+})();
+
+  </script>
+  <script src="../assets/ui.js?v=3"></script>
+  <script src="../assets/sf-persist.js?v=9"></script>
+</body>
+</html>

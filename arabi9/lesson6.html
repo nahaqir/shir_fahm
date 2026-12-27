@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>درس 6: مَدْرَسَةُ الْقَرْيَةِ | عربی نهم شیرفهم</title>
+  <link rel="stylesheet" href="assets/style.css?v=7">
+  <link rel="stylesheet" href="../assets/ui.css?v=9">
+  <style>
+    .write-box { width:100%; max-width:560px; text-align:center; }
+    .write-q { font-size:1.12rem; font-weight:800; margin-bottom:10px; color:var(--ink); }
+    .write-prompt { background:var(--bg-soft); border:1.5px solid var(--border); border-radius:12px; padding:14px; margin-bottom:12px; }
+    .write-actions { display:flex; gap:8px; justify-content:center; flex-wrap:wrap; margin-top:10px; }
+    .score-pill { display:inline-block; padding:4px 12px; border-radius:99px; background:var(--accent-soft); color:var(--accent-dark); font-weight:800; font-size:0.86rem; margin-bottom:10px; }
+    .quiz-opts { display:flex; gap:8px; flex-wrap:wrap; justify-content:center; margin-top:12px; }
+    .step-badge { display:inline-block; background:var(--accent); color:#fff; font-size:0.78rem; font-weight:800; padding:2px 9px; border-radius:99px; margin-left:6px; }
+    .step-card { width:100%; background:#fff; border:1.5px solid var(--border); border-radius:10px; padding:10px 14px; margin:6px 0; text-align:right; }
+    .cmp-grid { display:grid; grid-template-columns:1fr 1fr; gap:12px; width:100%; margin-top:8px; }
+    @media (max-width:680px) { .cmp-grid { grid-template-columns:1fr; } }
+  </style>
+</head>
+<body class="ar-lesson" data-ch="6">
+  <header class="topbar">
+    <div class="topbar-right">
+      <a class="btn-home" href="index.html">🏠 فهرست عربی ۹</a>
+      <div class="ch-badge">درس 6: مَدْرَسَةُ الْقَرْيَةِ</div>
+    </div>
+    <nav class="mode-tabs">
+      <button class="mode-tab active" data-mode="slides">📽 ارائه کلاسی</button>
+      <button class="mode-tab" data-mode="notes">📄 درسنامه</button>
+      <button class="mode-tab" data-mode="lab">🔬 آزمایشگاه تصویری</button>
+    </nav>
+    <div class="topbar-tools">
+      <nav class="ui-nav" aria-label="پیمایش">
+        <a href="lesson5.html">→ درس قبلی</a>
+        <a class="home" title="صفحه اصلی" href="../index.html">🏠</a>
+        <a href="lesson7.html">درس بعدی ←</a>
+      </nav>
+      <button class="icon-btn" id="btnSound">🔊 صدا</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="view-slides" class="view-section active">
+      <div class="slide-shell">
+        <div class="slide-progress-bar"><div class="slide-progress-fill" id="slideProgressFill"></div></div>
+        <div class="slide-header">
+          <h1 class="slide-title" id="slideTitle"></h1>
+          <span class="slide-counter" id="slideCounter"></span>
+        </div>
+        <div class="slide-body" id="slideBody"></div>
+        <div class="slide-footer">
+          <button class="btn btn-secondary" id="btnPrevSlide">→ اسلاید قبل</button>
+          <div class="slide-dots" id="slideDots"></div>
+          <button class="btn btn-primary" id="btnNextSlide">اسلاید بعد ←</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="view-notes" class="view-section">
+      <article class="notes-card">
+        <div class="notes-header">
+          <div>
+            <h1 style="font-size:1.45rem">درسنامه جامع درس 6: مَدْرَسَةُ الْقَرْيَةِ</h1>
+            <p style="color:var(--ink-muted);font-size:0.9rem">داستان کامل تغییر الحياة (ساره)، ۱۹ واژه، فعل نهی جمع مذکر و مؤنث و مثنی، دام لا تَفْعَلْنَ و حل کامل همه تمرین‌ها (ص ۷۵ تا ۸۶)</p>
+          </div>
+          <button class="btn btn-secondary btn-sm no-print" onclick="window.print()">🖨 چاپ درسنامه</button>
+        </div>
+        
+        <div class="notes-section">
+          <h3>۱. واژه‌نامه کامل درس ۶ (المُعْجَم — ۱۹ واژه ص ۷۶)</h3>
+          <div style="overflow-x:auto">
+            <table class="clean-table">
+              <tr><th>واژه</th><th>معنا</th><th>واژه</th><th>معنا</th><th>واژه</th><th>معنا</th></tr>
+              <tr><td class="ar">اِسْتَلَمَ / يَسْتَلِمُ</td><td>دریافت کرد</td><td class="ar">تَعَلَّمَ / يَتَعَلَّمُ</td><td>یاد گرفت</td><td class="ar">حَفْلَةُ زَواجٍ / ميلادٍ</td><td>جشن عروسی / تولد</td></tr>
+              <tr><td class="ar">دَفَعَ / يَدْفَعُ</td><td>دور کرد، پرداخت</td><td class="ar">راسِب</td><td>مردود</td><td class="ar">راقِد</td><td>بستری</td></tr>
+              <tr><td class="ar">رائِحَة</td><td>بو</td><td class="ar">رَسَبَ / يَرْسُبُ</td><td>مردود شد</td><td class="ar">رَوْح</td><td>رحمت</td></tr>
+              <tr><td class="ar">زُجاجَةُ عِطْرٍ</td><td>شیشه عطر</td><td class="ar">صَوْم</td><td>روزه</td><td class="ar">عَطَّرَ / يُعَطِّرُ</td><td>عطر زد</td></tr>
+              <tr><td class="ar">غَيَّرَ / يُغَيِّرُ</td><td>تغییر داد</td><td class="ar">لامَ / يَلومُ</td><td>سرزنش کرد</td><td class="ar">مِثالِيّ</td><td>نمونه</td></tr>
+              <tr><td class="ar">مُزْدَحِم</td><td>شلوغ</td><td class="ar">مِلَفّ</td><td>پرونده</td><td class="ar">نامَ / يَنامُ (= رَقَدَ)</td><td>خوابید</td></tr>
+              <tr><td class="ar">نَشيط</td><td>فعال، بانشاط</td><td colspan="4" style="color:var(--ink-muted)">کل واژگان جدید درس ششم: ۱۹ کلمه</td></tr>
+            </table>
+          </div>
+        </div>
+
+        <div class="notes-section">
+          <h3>۲. متن کامل داستان «تَغْييرُ الْحَياةِ» با ترجمه خط‌به‌خط (ص ۷۷–۷۸)</h3>
+          <div class="qa-row"><span class="ar">اِبْتَدَأَ الْعامُ الدِّراسيُّ الْجَديدُ وَ ذَهَبَ تَلاميذُ الْقَرْيَةِ إِلَی الْمَدْرَسَةِ. كانَتِ الْقَرْيَةُ صَغيرَةً وَ جَميلَةً. دَخَلَتِ الْمُدَرِّسَةُ فِي الصَّفِّ الرّابِعِ. كانَ الصَّفُّ مُزْدَحِماً. قالَتِ الْمُدَرِّسَةُ لِلْبَنينَ: «اِجْلِسوا عَلَی الْيَمينِ» وَ قالَتْ لِلْبَناتِ: «اِجْلِسْنَ عَلَی الْيَسارِ».</span> ← سال تحصیلی جدید آغاز شد و دانش‌آموزان روستا به مدرسه رفتند. روستا کوچک و زیبا بود. معلم وارد کلاس چهارم شد. کلاس شلوغ بود. به پسرها گفت: «سمت راست بنشینید» و به دخترها گفت: «سمت چپ بنشینید.»</div>
+          <div class="qa-row"><span class="ar">هِيَ شاهَدَتْ تِلْميذَةً راسِبَةً بِاسْمِ «سارة». رَسَبَتْ سارة عِنْدَها فِي السَّنَةِ الْماضِيَةِ؛ فَحَزِنَتْ وَ ذَهَبَتْ لِمُشاهَدَةِ مِلَفِّها لِلْاِطِّلاعِ عَلَیٰ ماضيها.</span> ← او دانش‌آموز مردودی به نام ساره را دید که پارسال نزد خودش مردود شده بود؛ پس غمگین شد و رفت پرونده‌اش را برای آگاهی از گذشته‌اش ببیند.</div>
+          <div class="qa-row"><span class="ar">في مِلَفِّ السَّنَةِ الْأُولَیٰ: هِيَ تِلْميذَةٌ جَيِّدَةٌ جِدّاً. تَكْتُبُ واجِباتِها جَيِّداً. هِيَ نَشيطَةٌ وَ ذَكِيَّةٌ. وَ في السَّنَةِ الثّانِيَةِ: جَيِّدَةٌ جِدّاً لٰكِنَّها حَزينَةٌ. أُمُّها راقِدَةٌ فِي الْمُسْتَشْفَیٰ. وَ في الثّالِثَةِ: فَقَدَتْ والِدَتَها. وَ في الرّابِعَةِ: تَرَكَتِ الدِّراسَةَ وَ لا تُحِبُّ الْمَدْرَسَةَ وَ تَنامُ فِي الصَّفِّ.</span> ← سال اول: بسیار خوب، تکالیفش را خوب می‌نویسد، فعال و باهوش است. سال دوم: بسیار خوب اما غمگین؛ مادرش در بیمارستان بستری است. سال سوم: مادرش را از دست داد و بسیار غمگین است. سال چهارم: درس را رها کرده، مدرسه را دوست ندارد و در کلاس می‌خوابد.</div>
+          <div class="qa-row"><span class="ar">اَلْمُدَرِّسَةُ لامَتْ نَفْسَها وَ غَيَّرَتْ طَريقَةَ تَدْريسِها. بَعْدَ مُدَّةٍ في حَفْلَةِ ميلادِ الْمُدَرِّسَةِ، جَلَبَ التَّلاميذُ هَدايا لَها وَ جَلَبَتْ سارة هَدِيَّةً في وَرَقَةِ صَحيفَةٍ: زُجاجَةَ عِطْرِ أُمِّها فيها قَليلٌ مِنَ الْعِطْرِ، فَضَحِكَ التَّلاميذُ؛ فَقالَتِ الْمُدَرِّسَةُ لِلْبَنينَ: «لا تَضْحَكوا» وَ لِلْبَناتِ: «لا تَضْحَكْنَ». اَلْمُدَرِّسَةُ عَطَّرَتْ نَفْسَها بِذٰلِكَ الْعِطْرِ.</span> ← معلم خودش را سرزنش کرد و روش تدریسش را تغییر داد. مدتی بعد در جشن تولد معلم، دانش‌آموزان هدایایی آوردند و ساره شیشه عطر مادرش را در کاغذ روزنامه آورد که کمی عطر داشت. بچه‌ها خندیدند؛ معلم به پسرها گفت: «نخندید» و به دخترها گفت: «نخندید» و خودش را با آن عطر خوشبو کرد.</div>
+          <div class="qa-row"><span class="ar">جاءَتْ سارة عِنْدَ مُدَرِّسَتِها وَ قالَتْ: «رائِحَتُكِ مِثْلُ رائِحَةِ أُمّي.» شَجَّعَتِ الْمُدَرِّسَةُ سارة؛ فَصارَتْ تِلْميذَةً مِثالِيَّةً، وَ بَعْدَ سَنَواتٍ اِسْتَلَمَتِ الْمُدَرِّسَةُ رِسالَةً مِنْ سارة: «أَنْتِ أَفْضَلُ مُعَلِّمَةٍ شاهَدْتُها في حَياتي. أَنْتِ غَيَّرْتِ مَصيري. أَنَا الْآنَ طَبيبَةٌ.» ثُمَّ دَعَتْها لِحَفْلَةِ زَواجِها وَ الْجُلوسِ في مَكانِ أُمِّ الْعَروسِ. قالَتْ سارة: «أَنْتِ غَيَّرْتِ حَياتي.» قالَتِ الْمُدَرِّسَةُ: «لا يا بِنْتي، أَنْتِ غَيَّرْتِ حَياتي؛ فَعَرَفْتُ كَيْفَ أُدَرِّسُ.»</span> ← ساره نزد معلمش آمد و گفت: «بوی تو مانند بوی مادرم است.» معلم او را تشویق کرد و ساره دانش‌آموز نمونه و سال‌ها بعد پزشک شد. در جشن عروسی‌اش معلم را به جایگاه مادر عروس دعوت کرد و گفت: «تو زندگیم را تغییر دادی.» معلم گفت: «نه دخترم، تو زندگیم را تغییر دادی و فهمیدم چگونه درس بدهم.»</div>
+          <p style="margin-top:8px"><strong>پاسخ ۵ سؤال متن (ص ۷۸):</strong> ۱) <span class="ar">عَلَی الْيَسارِ</span> | ۲) <span class="ar">لِوالِدَةِ سارة</span> | ۳) <span class="ar">فِي الرّابِعِ</span> | ۴) <span class="ar">زُجاجَةَ عِطْرٍ</span> | ۵) <span class="ar">نَعَم</span>.</p>
+        </div>
+
+        <div class="notes-section">
+          <h3>۳. قواعد کامل فعل نهی (۲) و حل تمام تمرین‌های درس ۶ (ص ۷۹ تا ۸۶)</h3>
+          <ul>
+            <li><strong>جمع مذکر:</strong> <span class="ar">لا تَفْعَلوا</span> | <strong>جمع مؤنث:</strong> <span class="ar">لا تَفْعَلْنَ</span> (تشخیص از مضارع منفی فقط با بافت جمله) | <strong>مثنی:</strong> <span class="ar">لا تَفْعَلا</span>.</li>
+            <li><strong>تمرین اول (ص ۸۱):</strong> ۱) <span class="ar">اَلصَّوْمُ</span> | ۲) <span class="ar">اَلنَّشيطُ</span> | ۳) <span class="ar">اَلْمُزْدَحِمُ</span> | ۴) <span class="ar">اَلرّاسِبُ</span> | ۵) <span class="ar">اَلْحَفْلَةُ</span>.</li>
+            <li><strong>تمرین دوم (ص ۸۱–۸۲):</strong> ۱) از اینجا نرو | ۲) از این آب ننوش | ۳) عیب‌های دوستانتان را آشکار نکنید | ۴) آنجا ننشینید، اینجا بنشینید.</li>
+            <li><strong>تمرین سوم (ص ۸۲):</strong> ۱) منتظر گشایش باشید و از رحمت خدا ناامید نشوید که محبوب‌ترین کارها نزد خدا انتظار فرج است (امر: اِنْتَظِرُوا | نهی: لا تَيْأَسوا) | ۲) پروردگارا ما را با قوم ستمکاران قرار مده (نهی: لا تَجْعَلْ) | ۳) به این درخت نزدیک نشوید (نهی مثنی: لا تَقْرَبا) | ۴) شیطان را نپرستید که او برایتان دشمنی آشکار است (نهی جمع: لا تَعْبُدُوا) | ۵) بر آنچه می‌گویند شکیبا باش (امر: اصْبِرْ | مضارع: يَقولونَ) | ۶) نعمت خدا را سپاس گویید (امر جمع: اشْكُروا).</li>
+            <li><strong>۱۲ فعل نهی تصویری (ص ۸۵–۸۶):</strong> <span class="ar">لا تَلْعَبوا / لا تَلْعَبا / لا تَلْعَبْنَ</span> (بازی نکنید) | <span class="ar">لا تَكْتُبوا / لا تَكْتُبا / لا تَكْتُبْنَ</span> (ننویسید) | <span class="ar">لا تَجْلِسوا / لا تَجْلِسا / لا تَجْلِسْنَ</span> (ننشینید).</li>
+          </ul>
+        </div>
+
+      </article>
+    </section>
+
+    <section id="view-lab" class="view-section">
+      <div class="lab-pills">
+        
+        <button class="lab-pill active" data-lab="l6-maker">⚙️ کارگاه نهی جمع و مثنی</button>
+        <button class="lab-pill" data-lab="l6-write">✍️ تمرین عملی نوشتاری</button>
+        <button class="lab-pill" data-lab="l6-comp">🏫 درک داستان ساره و واژه‌ها</button>
+        <button class="lab-pill" data-lab="l6-trap">⚖️ دام مضارع منفی یا نهی؟</button>
+        <button class="lab-pill" data-lab="l6-verses">📖 امر و نهی در آیات (تمرین ۳)</button>
+        <button class="lab-pill" data-lab="l6-fc">🗂 فلش‌کارت ۱۹ واژه</button>
+
+      </div>
+      
+      <div class="lab-panel active" id="l6-maker">
+        <div class="lab-grid">
+          <div class="lab-controls">
+            <div class="control-row"><label>فعل را انتخاب کن:</label><select id="l6VerbSel"></select></div>
+            <div class="control-row"><label>مخاطب:</label>
+              <select id="l6TypeSel">
+                <option value="gm">جمع مذکر (أَنْتُمْ)</option>
+                <option value="gf">جمع مؤنث (أَنْتُنَّ)</option>
+                <option value="du">مثنی (أَنْتُما)</option>
+              </select>
+            </div>
+          </div>
+          <div class="lab-stage" id="l6MakerStage"></div>
+        </div>
+      </div>
+
+      <div class="lab-panel" id="l6-write">
+        <div class="lab-stage">
+          <div class="write-box">
+            <div class="score-pill" id="l6WScore">امتیاز: ۰ از ۸</div>
+            <div class="write-prompt">
+              <div class="write-q" id="l6WQ"></div>
+              <div id="l6WSub" style="color:var(--ink-muted);font-size:0.92rem"></div>
+            </div>
+            <input type="text" id="l6WInput" dir="rtl" placeholder="فعل نهی عربی را تایپ کن..." style="width:100%;max-width:420px">
+            <div class="write-actions">
+              <button class="btn btn-primary" id="l6WCheck">بررسی پاسخ ✓</button>
+              <button class="btn btn-secondary" id="l6WHint">💡 راهنمایی</button>
+              <button class="btn btn-secondary" id="l6WNext">سؤال بعدی ←</button>
+            </div>
+            <div class="result-banner" id="l6WRes" style="display:none"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="lab-panel" id="l6-comp">
+        <div class="lab-stage">
+          <div class="score-pill" id="l6CScore">سؤال ۱ از ۱۰ | امتیاز: ۰</div>
+          <div id="l6CQ" style="font-size:1.12rem;font-weight:800;margin-bottom:10px;text-align:center"></div>
+          <div class="quiz-opts" id="l6COpts"></div>
+          <div class="result-banner" id="l6CRes" style="display:none"></div>
+          <button class="btn btn-secondary btn-sm" id="l6CNext" style="margin-top:10px;display:none">سؤال بعدی ←</button>
+        </div>
+      </div>
+
+      <div class="lab-panel" id="l6-trap">
+        <div class="lab-stage">
+          <div class="score-pill" id="l6TScore">سؤال ۱ از ۶ | امتیاز: ۰</div>
+          <div class="ar-block" id="l6TQ" style="width:100%;max-width:560px"></div>
+          <div class="quiz-opts" id="l6TOpts"></div>
+          <div class="result-banner" id="l6TRes" style="display:none"></div>
+          <button class="btn btn-secondary btn-sm" id="l6TNext" style="margin-top:10px;display:none">جمله بعدی ←</button>
+        </div>
+      </div>
+
+      <div class="lab-panel" id="l6-verses">
+        <div class="lab-stage">
+          <div class="score-pill" id="l6VScore">سؤال ۱ از ۶ | امتیاز: ۰</div>
+          <div class="ar-block" id="l6VQ" style="width:100%;max-width:560px"></div>
+          <div class="quiz-opts" id="l6VOpts"></div>
+          <div class="result-banner" id="l6VRes" style="display:none"></div>
+          <button class="btn btn-secondary btn-sm" id="l6VNext" style="margin-top:10px;display:none">آیه/حدیث بعدی ←</button>
+        </div>
+      </div>
+
+      <div class="lab-panel" id="l6-fc">
+        <p style="margin-bottom:10px;color:var(--ink-muted)">روی هر کارت کلیک کن تا معنای فارسی باز شود (۱۹ واژه کامل درس ۶):</p>
+        <div class="fc-grid" id="fc6"></div>
+      </div>
+
+    </section>
+  </main>
+
+  <script>
+window.CHAPTER_SLIDES = [
+  {
+    title: "درس ۶: تَغْييرُ الْحَياةِ — بخش اول داستان ساره (ص ۷۷)",
+    html: `
+      <div class="story-intro">معلم روستا در کلاس چهارم شلوغ با دانش‌آموز مردودی به نام ساره روبه‌رو می‌شود؛ وقتی پرونده چهار ساله او را می‌خواند، متوجه غم بزرگ از دست دادن مادر ساره می‌شود.</div>
+      <div class="sent-toolbar"><span>💡 روی هر جمله کلیک کن تا ترجمه و واژگان مهم آن زیرش باز شود</span><button type="button" class="btn btn-secondary btn-sm" data-toggle-all-sents>نمایش همه ترجمه‌ها ▾</button></div>
+      <div class="sent-list">
+        <div class="sent-item" role="button" tabindex="0"><div class="sent-ar"><span>في مِلَفِّ السَّنَةِ الْأُولَیٰ: هِيَ تِلْميذَةٌ جَيِّدَةٌ جِدّاً. تَكْتُبُ واجِباتِها جَيِّداً. هِيَ نَشيطَةٌ وَ ذَكِيَّةٌ.</span><span class="sent-chevron">▾</span></div><div class="sent-detail"><div class="sent-fa">ترجمه: در پرونده سال اول: او دانش‌آموز بسیار خوبی است. تکالیفش را خوب می‌نویسد. فعال و باهوش است.</div><div class="sent-vocab"><span class="sv-chip"><b>مِلَفّ</b>: پرونده</span><span class="sv-chip"><b>نَشيطَة</b>: فعال، بانشاط</span></div></div></div>
+        <div class="sent-item" role="button" tabindex="0"><div class="sent-ar"><span>وَ في مِلَفِّ السَّنَةِ الثّانِيَةِ: هِيَ تِلْميذَةٌ جَيِّدَةٌ جِدّاً. لٰكِنَّها حَزينَةٌ. أُمُّها راقِدَةٌ فِي الْمُسْتَشْفَیٰ.</span><span class="sent-chevron">▾</span></div><div class="sent-detail"><div class="sent-fa">ترجمه: در پرونده سال دوم: دانش‌آموز بسیار خوبی است، اما غمگین است. مادرش در بیمارستان بستری است.</div><div class="sent-vocab"><span class="sv-chip"><b>راقِدَة</b>: بستری</span></div></div></div>
+        <div class="sent-item" role="button" tabindex="0"><div class="sent-ar"><span>وَ في مِلَفِّ السَّنَةِ الثّالِثَةِ: هِيَ فَقَدَتْ والِدَتَها في هٰذِهِ السَّنَةِ. هِيَ حَزينَةٌ جِدّاً.</span><span class="sent-chevron">▾</span></div><div class="sent-detail"><div class="sent-fa">ترجمه: در پرونده سال سوم: او مادرش را در این سال از دست داد. بسیار غمگین است.</div><div class="sent-vocab"><span class="sv-chip"><b>فَقَدَتْ</b>: از دست داد</span></div></div></div>
+        <div class="sent-item" role="button" tabindex="0"><div class="sent-ar"><span>وَ في مِلَفِّ السَّنَةِ الرّابِعَةِ: هِيَ تَرَكَتِ الدِّراسَةَ وَ لا تُحِبُّ الْمَدْرَسَةَ وَ تَنامُ فِي الصَّفِّ.</span><span class="sent-chevron">▾</span></div><div class="sent-detail"><div class="sent-fa">ترجمه: در پرونده سال چهارم: او درس خواندن را رها کرده، مدرسه را دوست ندارد و در کلاس می‌خوابد.</div><div class="sent-vocab"><span class="sv-chip"><b>تَنامُ</b>: می‌خوابد (نامَ)</span></div></div></div>
+        <div class="sent-item" role="button" tabindex="0"><div class="sent-ar"><span>اَلْمُدَرِّسَةُ لامَتْ نَفْسَها وَ غَيَّرَتْ طَريقَةَ تَدْريسِها.</span><span class="sent-chevron">▾</span></div><div class="sent-detail"><div class="sent-fa">ترجمه: معلم خودش را سرزنش کرد و روش تدریسش را تغییر داد.</div><div class="sent-vocab"><span class="sv-chip"><b>لامَتْ</b>: سرزنش کرد</span><span class="sv-chip"><b>غَيَّرَتْ</b>: تغییر داد</span></div></div></div>
+      </div>`
+  },
+  {
+    title: "تَغْييرُ الْحَياةِ — بخش دوم داستان (ص ۷۷–۷۸)",
+    html: `
+      <div class="story-intro">در جشن تولد معلم، ساره شیشه عطر نیمه‌پر مادرش را هدیه می‌آورد؛ برخورد مهربانانه معلم مسیر زندگی ساره را عوض می‌کند تا جایی که پزشک می‌شود.</div>
+      <div class="sent-toolbar"><span>💡 روی هر جمله کلیک کن تا ترجمه و واژگان مهم آن زیرش باز شود</span><button type="button" class="btn btn-secondary btn-sm" data-toggle-all-sents>نمایش همه ترجمه‌ها ▾</button></div>
+      <div class="sent-list">
+        <div class="sent-item" role="button" tabindex="0"><div class="sent-ar"><span>في حَفْلَةِ ميلادِ الْمُدَرِّسَةِ، جَلَبَتْ سارة زُجاجَةَ عِطْرِ أُمِّها في وَرَقَةِ صَحيفَةٍ، فَضَحِكَ التَّلاميذُ؛</span><span class="sent-chevron">▾</span></div><div class="sent-detail"><div class="sent-fa">ترجمه: در جشن تولد معلم، ساره شیشه عطر مادرش را در کاغذ روزنامه آورد؛ پس دانش‌آموزان خندیدند؛</div><div class="sent-vocab"><span class="sv-chip"><b>حَفْلَةُ ميلادٍ</b>: جشن تولد</span><span class="sv-chip"><b>زُجاجَةُ عِطْرٍ</b>: شیشه عطر</span></div></div></div>
+        <div class="sent-item" role="button" tabindex="0"><div class="sent-ar"><span>فَقالَتِ الْمُدَرِّسَةُ لِلْبَنينَ: «لا تَضْحَكوا» وَ لِلْبَناتِ: «لا تَضْحَكْنَ»؛ وَ عَطَّرَتْ نَفْسَها بِذٰلِكَ الْعِطْرِ.</span><span class="sent-chevron">▾</span></div><div class="sent-detail"><div class="sent-fa">ترجمه: معلم به پسرها گفت: «نخندید» و به دخترها گفت: «نخندید»؛ و خودش را با آن عطر خوشبو کرد.</div><div class="sent-vocab"><span class="sv-chip"><b>لا تَضْحَكوا</b>: نخندید (جمع مذکر)</span><span class="sv-chip"><b>لا تَضْحَكْنَ</b>: نخندید (جمع مؤنث)</span><span class="sv-chip"><b>عَطَّرَتْ</b>: عطر زد</span></div></div></div>
+        <div class="sent-item" role="button" tabindex="0"><div class="sent-ar"><span>جاءَتْ سارة وَ قالَتْ: «رائِحَتُكِ مِثْلُ رائِحَةِ أُمّي.» شَجَّعَتِ الْمُدَرِّسَةُ سارة فَصارَتْ تِلْميذَةً مِثالِيَّةً، ثُمَّ طَبيبَةً.</span><span class="sent-chevron">▾</span></div><div class="sent-detail"><div class="sent-fa">ترجمه: ساره آمد و گفت: «بوی تو مانند بوی مادرم است.» معلم او را تشویق کرد و ساره دانش‌آموز نمونه و سپس پزشک شد.</div><div class="sent-vocab"><span class="sv-chip"><b>رائِحَة</b>: بو</span><span class="sv-chip"><b>مِثالِيَّة</b>: نمونه</span></div></div></div>
+        <div class="sent-item" role="button" tabindex="0"><div class="sent-ar"><span>في حَفْلَةِ زَواجِها قالَتْ سارة: «أَنْتِ غَيَّرْتِ حَياتي.» قالَتِ الْمُدَرِّسَةُ: «لا يا بِنْتي، أَنْتِ غَيَّرْتِ حَياتي؛ فَعَرَفْتُ كَيْفَ أُدَرِّسُ.»</span><span class="sent-chevron">▾</span></div><div class="sent-detail"><div class="sent-fa">ترجمه: در جشن عروسی‌اش ساره گفت: «تو زندگیم را تغییر دادی.» معلم گفت: «نه دخترم، تو زندگیم را تغییر دادی و فهمیدم چگونه تدریس کنم.»</div><div class="sent-vocab"><span class="sv-chip"><b>حَفْلَةُ زَواجٍ</b>: جشن عروسی</span><span class="sv-chip"><b>غَيَّرْتِ</b>: تغییر دادی</span></div></div></div>
+      </div>`
+  },
+  {
+    title: "واژگان کلیدی درس ۶ (المُعْجَم ص ۷۶ — ۱۹ واژه)",
+    html: `
+      <table class="clean-table">
+        <tr><th>واژه</th><th>معنا</th><th>واژه</th><th>معنا</th></tr>
+        <tr><td class="ar">اِسْتَلَمَ / يَسْتَلِمُ</td><td>دریافت کرد</td><td class="ar">رَسَبَ / راسِب</td><td>مردود شد / مردود</td></tr>
+        <tr><td class="ar">راقِد / نامَ</td><td>بستری / خوابید</td><td class="ar">زُجاجَةُ عِطْرٍ / عَطَّرَ</td><td>شیشه عطر / عطر زد</td></tr>
+        <tr><td class="ar">رائِحَة</td><td>بو</td><td class="ar">غَيَّرَ / لامَ</td><td>تغییر داد / سرزنش کرد</td></tr>
+        <tr><td class="ar">مُزْدَحِم / مِلَفّ</td><td>شلوغ / پرونده</td><td class="ar">مِثالِيّ / نَشيط</td><td>نمونه / فعال</td></tr>
+        <tr><td class="ar">رَوْح / صَوْم</td><td>رحمت / روزه</td><td class="ar">دَفَعَ / يَدْفَعُ</td><td>دور کرد، پرداخت</td></tr>
+      </table>`
+  },
+  {
+    title: "قواعد ۱: فعل نهی جمع و مثنی (ص ۷۹–۸۰)",
+    html: `
+      <table class="clean-table">
+        <tr><th>شخص</th><th>مضارع</th><th>قانون نهی</th><th>فعل نهی</th><th>معنا</th></tr>
+        <tr><td>جمع مذکر (أَنْتُمْ)</td><td class="ar">تَفْعَلونَ</td><td>حذف «نَ» + الف پس از واو</td><td class="ar"><strong>لا تَفْعَلوا</strong></td><td>انجام ندهید</td></tr>
+        <tr><td>جمع مؤنث (أَنْتُنَّ)</td><td class="ar">تَفْعَلْنَ</td><td>بدون تغییر ظاهری (نون باقی است!)</td><td class="ar"><strong>لا تَفْعَلْنَ</strong></td><td>انجام ندهید</td></tr>
+        <tr><td>مثنی (أَنْتُما)</td><td class="ar">تَفْعَلانِ</td><td>حذف «نِ» آخر</td><td class="ar"><strong>لا تَفْعَلا</strong></td><td>انجام ندهید</td></tr>
+      </table>
+      <div class="callout tip">مثال ص ۷۹: <span class="ar">لا تَنْزِلوا؛ اِصْعَدوا</span> | <span class="ar">لا تَنْزِلْنَ؛ اِصْعَدْنَ</span> | <span class="ar">لا تَنْزِلا؛ اِصْعَدا</span>.</div>`
+  },
+  {
+    title: "قواعد ۲: دام امتحانی «لا تَفْعَلْنَ» (ص ۸۰)",
+    html: `
+      <p>در جمع مذکر و مثنی، حذف «ن» نشانه فعل نهی است (<span class="ar">لا تَذْهَبونَ ≠ لا تَذْهَبوا</span> | <span class="ar">لا تَنْزِلانِ ≠ لا تَنْزِلا</span>). اما در <strong>جمع مؤنث</strong> شکل ظاهری هر دو یکی است:</p>
+      <div class="callout why">
+        <strong>چگونه «لا تَفْعَلْنَ» را تشخیص دهیم؟ فقط از بافت جمله!</strong><br>
+        • <span class="ar">رَجاءً؛ لا تَفْعَلْنَ.</span> ← لطفاً انجام <strong>ندهید</strong> (فعل نهی).<br>
+        • <span class="ar">لِماذا لا تَفْعَلْنَ شَيْئاً؟</span> ← چرا کاری انجام <strong>نمی‌دهید</strong>؟ (مضارع منفی).
+      </div>
+      <div class="reveal-box">
+        <strong>خودآزمایی ص ۸۰:</strong> ترجمه <span class="ar">يا أَخَواتي، لا تَغْضَبْنَ عَلَیٰ أَحَدٍ</span> چیست؟
+        <button class="btn btn-secondary btn-sm" data-reveal style="margin-right:8px">نمایش پاسخ</button>
+        <div class="reveal-content">ای خواهرانم، بر کسی خشمگین نشوید (با وجود ندای «يا أَخَواتي» فعل نهی است).</div>
+      </div>`
+  },
+  {
+    title: "ترجمه جملات ص ۸۰ و تمرین ۲ (ص ۸۱–۸۲)",
+    html: `
+      <div class="qa-row"><span class="ar">لا تَرْقُدوا تَحْتَ الشَّجَرِ فِي اللَّيْلِ.</span> ← شب زیر درخت نخوابید.</div>
+      <div class="qa-row"><span class="ar">يا وَلَدانِ، لا تَضْحَكا بِصَوْتٍ مُرْتَفِعٍ.</span> ← ای دو پسر، با صدای بلند نخندید.</div>
+      <div class="qa-row"><span class="ar">لا تَكْشِفوا عُيوبَ أَصْدِقائِكُمْ.</span> ← عیب‌های دوستانتان را آشکار نکنید.</div>
+      <div class="qa-row"><span class="ar">لا تَجْلِسْنَ هُناكَ؛ اِجْلِسْنَ هُنا.</span> ← آنجا ننشینید؛ اینجا بنشینید.</div>`
+  },
+  {
+    title: "آیات و احادیث تمرین ۳ (ص ۸۲)",
+    html: `
+      <div class="qa-row">۱) <span class="ar">اِنْتَظِرُوا الْفَرَجَ وَ لا تَيْأَسوا مِنْ رَوْحِ اللّٰهِ</span> (امام علی ع) ← امر: <strong>اِنْتَظِرُوا</strong> | نهی: <strong>لا تَيْأَسوا</strong></div>
+      <div class="qa-row">۲) <span class="ar">رَبَّنا لا تَجْعَلْنا مَعَ الْقَوْمِ الظّالِمينَ</span> (اعراف ۴۷) ← نهی: <strong>لا تَجْعَلْ</strong></div>
+      <div class="qa-row">۳) <span class="ar">لا تَقْرَبا هٰذِهِ الشَّجَرَةَ</span> (اعراف ۱۹ — خطاب به آدم و حوا) ← نهی مثنی: <strong>لا تَقْرَبا</strong></div>
+      <div class="qa-row">۴) <span class="ar">لا تَعْبُدُوا الشَّيْطانَ إِنَّهُ لَكُمْ عَدُوٌّ مُبينٌ</span> (یس ۶۰) ← نهی جمع: <strong>لا تَعْبُدُوا</strong></div>
+      <div class="qa-row">۵) <span class="ar">وَ اصْبِرْ عَلَیٰ ما يَقولونَ</span> (مزمل ۱۰) ← امر: <strong>اصْبِرْ</strong> | مضارع: <strong>يَقولونَ</strong></div>
+      <div class="qa-row">۶) <span class="ar">وَ اشْكُروا نِعْمَةَ اللّٰهِ</span> (نحل ۱۱۴) ← امر جمع: <strong>اشْكُروا</strong></div>`
+  },
+  {
+    title: "كَنْزُ الْحِكْمَةِ — گنجینه حکمت (ص ۸۳)",
+    html: `
+      <div class="qa-row">۱) <span class="ar">لا تَنْظُروا إِلَیٰ كَثْرَةِ صَلاتِهِمْ وَ صَوْمِهِمْ وَ كَثْرَةِ الْحَجِّ... وَلٰكِنِ انْظُروا إِلَیٰ صِدْقِ الْحَديثِ وَ أَداءِ الْأَمانَةِ.</span><br>به فراوانی نماز و روزه و حج آنان نگاه نکنید؛ بلکه به راستگویی و امانت‌داری بنگرید.</div>
+      <div class="qa-row">۲) <span class="ar">اُنْظُرْ إِلَیٰ ما قالَ وَ لا تَنْظُرْ إِلَیٰ مَنْ قالَ.</span> ← بنگر چه گفت و منگر که گفت.</div>
+      <div class="qa-row">۳) <span class="ar">لا فَقْرَ كَالْجَهْلِ وَ لا ميراثَ كَالْأَدَبِ.</span> ← هیچ فقری مانند نادانی و هیچ میراثی مانند ادب نیست.</div>
+      <div class="qa-row">۴) <span class="ar">مَنْ دَفَعَ غَضَبَهُ، دَفَعَ اللّٰهُ عَنْهُ عَذابَهُ.</span> ← هر کس خشم خود را دفع کند، خدا عذابش را از او دور می‌کند.</div>`
+  },
+  {
+    title: "آماده برای ۶ آزمایشگاه تعاملی درس ۶! 🔬",
+    html: `
+      <ul>
+        <li>⚙️ <strong>کارگاه فعل نهی جمع و مثنی + مقایسه با مضارع منفی</strong></li>
+        <li>✍️ <strong>تمرین عملی نوشتاری</strong> (تایپ نهی جمع و مثنی)</li>
+        <li>🏫 <strong>درک مطلب داستان ساره و تعریف واژگان</strong> (ص ۷۸ و ۸۱)</li>
+        <li>⚖️ <strong>دام امتحانی: مضارع منفی یا نهی؟</strong> (شامل جمع مؤنث)</li>
+        <li>📖 <strong>تشخیص امر و نهی در آیات و احادیث</strong> (تمرین ۳ و ص ۸۳)</li>
+        <li>🗂 <strong>فلش‌کارت ۱۹ واژه درس ۶</strong></li>
+      </ul>`
+  }
+];
+  </script>
+  <script src="assets/visuals.js?v=7"></script>
+  <script src="assets/common.js?v=7"></script>
+  <script>
+
+renderFlashcards('fc6', [
+  ['اِسْتَلَمَ / يَسْتَلِمُ','دریافت کرد'],['تَعَلَّمَ / يَتَعَلَّمُ','یاد گرفت'],['حَفْلَةُ زَواجٍ','جشن عروسی'],
+  ['دَفَعَ / يَدْفَعُ','دور کرد، پرداخت'],['راسِب','مردود'],['راقِد','بستری'],
+  ['رائِحَة','بو'],['رَسَبَ / يَرْسُبُ','مردود شد'],['رَوْح','رحمت'],
+  ['زُجاجَةُ عِطْرٍ','شیشه عطر'],['صَوْم','روزه'],['عَطَّرَ / يُعَطِّرُ','عطر زد'],
+  ['غَيَّرَ / يُغَيِّرُ','تغییر داد'],['لامَ / يَلومُ','سرزنش کرد'],['مِثالِيّ','نمونه'],
+  ['مُزْدَحِم','شلوغ'],['مِلَفّ','پرونده'],['نامَ / يَنامُ','خوابید'],['نَشيط','فعال، بانشاط']
+]);
+
+(function(){
+  const verbs = [
+    { name:'ض ح ك (خندیدن)', gm:['لا تَضْحَكونَ','نمی‌خندید','لا تَضْحَكوا','نخندید!'], gf:['لا تَضْحَكْنَ','نمی‌خندید','لا تَضْحَكْنَ','نخندید!'], du:['لا تَضْحَكانِ','نمی‌خندید','لا تَضْحَكا','نخندید!'] },
+    { name:'ن ز ل (پایین آمدن)', gm:['لا تَنْزِلونَ','پایین نمی‌آیید','لا تَنْزِلوا','پایین نیایید!'], gf:['لا تَنْزِلْنَ','پایین نمی‌آیید','لا تَنْزِلْنَ','پایین نیایید!'], du:['لا تَنْزِلانِ','پایین نمی‌آیید','لا تَنْزِلا','پایین نیایید!'] },
+    { name:'ذ ه ب (رفتن)', gm:['لا تَذْهَبونَ','نمی‌روید','لا تَذْهَبوا','نروید!'], gf:['لا تَذْهَبْنَ','نمی‌روید','لا تَذْهَبْنَ','نروید!'], du:['لا تَذْهَبانِ','نمی‌روید','لا تَذْهَبا','نروید!'] },
+    { name:'ج ل س (نشستن)', gm:['لا تَجْلِسونَ','نمی‌نشینید','لا تَجْلِسوا','ننشینید!'], gf:['لا تَجْلِسْنَ','نمی‌نشینید','لا تَجْلِسْنَ','ننشینید!'], du:['لا تَجْلِسانِ','نمی‌نشینید','لا تَجْلِسا','ننشینید!'] },
+    { name:'ت ر ك (رها کردن)', gm:['لا تَتْرُكونَ','رها نمی‌کنید','لا تَتْرُكوا','رها نکنید!'], gf:['لا تَتْرُكْنَ','رها نمی‌کنید','لا تَتْرُكْنَ','رها نکنید!'], du:['لا تَتْرُكانِ','رها نمی‌کنید','لا تَتْرُكا','رها نکنید!'] }
+  ];
+  const vs=document.getElementById('l6VerbSel'), ts=document.getElementById('l6TypeSel');
+  vs.innerHTML=verbs.map((v,i)=>`<option value="${i}">${v.name}</option>`).join('');
+  function upd(){
+    const t=ts.value, v=verbs[+vs.value][t];
+    let note = t==='gf' ? `<div class="callout why" style="width:100%;margin-top:10px">⚠️ در جمع مؤنث شکل ظاهری هر دو یکی است؛ فقط از بافت جمله (مثل «رَجاءً» یا «لِماذا») تشخیص می‌دهیم!</div>` : '';
+    document.getElementById('l6MakerStage').innerHTML = `
+      <div class="cmp-grid">
+        <div class="step-card" style="text-align:center"><div style="font-size:0.85rem;color:var(--ink-muted)">مضارع منفی</div><div class="ar" style="font-size:1.5rem;font-weight:900;margin:6px 0">${v[0]}</div><div>${v[1]}</div></div>
+        <div class="step-card" style="text-align:center;border-color:var(--accent)"><div style="font-size:0.85rem;color:var(--accent-dark);font-weight:800">فعل نهی</div><div class="ar" style="font-size:1.5rem;font-weight:900;color:var(--accent-dark);margin:6px 0">${v[2]}</div><div><strong>${v[3]}</strong></div></div>
+      </div>${note}`;
+  }
+  vs.addEventListener('change',()=>{playTone('click');upd();});
+  ts.addEventListener('change',()=>{playTone('click');upd();});
+  upd();
+})();
+
+(function(){
+  const qs = [
+    { q:'فعل نهیِ «تَضْحَكونَ» (جمع مذکر: نخندید) را بنویس:', sub:'از داستان ساره ص ۷۷', ans:['لا تضحکوا','لا تضحكوا'], hint:'لا تَضْحَكوا' },
+    { q:'فعل نهیِ «تَنْزِلانِ» (مثنی: پایین نیایید) را بنویس:', sub:'ص ۷۹ (حذف نون آخر)', ans:['لا تنزلا'], hint:'لا تَنْزِلا' },
+    { q:'فعل نهیِ «تَلْعَبونَ» (جمع مذکر: بازی نکنید) را بنویس:', sub:'ص ۸۵', ans:['لا تلعبوا'], hint:'لا تَلْعَبوا' },
+    { q:'فعل نهیِ «تَغْضَبْنَ» (جمع مؤنث: خشمگین نشوید) را بنویس:', sub:'ص ۸۰ (نون باقی می‌ماند)', ans:['لا تغضبن'], hint:'لا تَغْضَبْنَ' },
+    { q:'فعل نهیِ «تَقْرَبانِ» (مثنی: نزدیک نشوید) را بنویس:', sub:'آیه اعراف ۱۹ ص ۸۲', ans:['لا تقربا'], hint:'لا تَقْرَبا' },
+    { q:'فعل نهیِ «تَكْشِفونَ» (جمع مذکر: آشکار نکنید) را بنویس:', sub:'تمرین ۲ ص ۸۲', ans:['لا تکشفوا','لا تكشفوا'], hint:'لا تَكْشِفوا' },
+    { q:'فعل نهیِ «تَعْبُدونَ» (جمع مذکر: نپرستید) را بنویس:', sub:'آیه یس ۶۰ ص ۸۲', ans:['لا تعبدوا'], hint:'لا تَعْبُدوا' },
+    { q:'فعل نهیِ «تَجْلِسانِ» (مثنی: ننشینید) را بنویس:', sub:'ص ۸۶', ans:['لا تجلسا'], hint:'لا تَجْلِسا' }
+  ];
+  let idx=0, score=0, solved=new Set();
+  const qEl=document.getElementById('l6WQ'), subEl=document.getElementById('l6WSub'), inp=document.getElementById('l6WInput'), res=document.getElementById('l6WRes'), sc=document.getElementById('l6WScore');
+  function show(){ const c=qs[idx]; qEl.textContent=`${idx+1}) ${c.q}`; subEl.textContent=c.sub; inp.value=''; res.style.display='none'; sc.textContent=`سؤال ${idx+1} از ${qs.length} | امتیاز: ${score}`; inp.focus(); }
+  function check(){
+    const val=normAr(inp.value); if(!val) return;
+    const ok=qs[idx].ans.some(a=>normAr(a)===val); res.style.display='block';
+    if(ok){ playTone('ok'); if(!solved.has(idx)){solved.add(idx);score++;} res.className='result-banner ok'; res.textContent=`آفرین! کاملاً درست: ${qs[idx].ans[0]}`; }
+    else { playTone('bad'); res.className='result-banner bad'; res.textContent='دوباره امتحان کن یا روی «راهنمایی» کلیک کن.'; }
+    sc.textContent=`سؤال ${idx+1} از ${qs.length} | امتیاز: ${score}`;
+  }
+  document.getElementById('l6WCheck').addEventListener('click', check);
+  inp.addEventListener('keydown', e=>{if(e.key==='Enter') check();});
+  document.getElementById('l6WHint').addEventListener('click', ()=>{playTone('click');res.style.display='block';res.className='result-banner';res.textContent='💡 راهنمایی: '+qs[idx].hint;});
+  document.getElementById('l6WNext').addEventListener('click', ()=>{playTone('click');idx=(idx+1)%qs.length;show();});
+  show();
+})();
+
+(function(){
+  const qs = [
+    { q:'ص ۷۸: أَيْنَ جَلَسَتِ الْبَناتُ؟ (دخترها کجا نشستند؟)', opts:['عَلَی الْيَسارِ','عَلَی الْيَمينِ'], ans:'عَلَی الْيَسارِ' },
+    { q:'ص ۷۸: لِمَنْ كانَتْ زُجاجَةُ الْعِطْرِ؟', opts:['لِوالِدَةِ سارة','لِوالِدِ سارة'], ans:'لِوالِدَةِ سارة' },
+    { q:'ص ۷۸: في أَيِّ صَفٍّ كانَتْ سارة راسِبَةً؟', opts:['فِي الرّابِعِ','فِي السّادِسِ'], ans:'فِي الرّابِعِ' },
+    { q:'ص ۷۸: ماذا كانَتْ هَدِيَّةُ سارة لِمُدَرِّسَتِها؟', opts:['زُجاجَةَ عِطْرٍ','صَحيفَةً جِدارِيَّةً'], ans:'زُجاجَةَ عِطْرٍ' },
+    { q:'ص ۷۸: أَ كانَتِ الْهَدايا بِمُناسَبَةِ حَفْلَةِ الْميلادِ؟', opts:['نَعَم','لا'], ans:'نَعَم' },
+    { q:'تمرین ۱ (ص ۸۱): «اَلْاِمْتِناعُ عَنِ الطَّعامِ وَ الشَّرابِ لِفَريضَةٍ دينِيَّةٍ»', opts:['اَلصَّوْمُ','اَلرَّوْحُ','اَلْمِلَفُّ'], ans:'اَلصَّوْمُ' },
+    { q:'تمرین ۱: «اَلشَّخْصُ الَّذي يُحِبُّ الْعَمَلَ وَ يُحاوِلُ كَثيراً»', opts:['اَلنَّشيطُ','اَلرّاسِبُ','اَلرّاقِدُ'], ans:'اَلنَّشيطُ' },
+    { q:'تمرین ۱: «صِفَةٌ لِلْمَكانِ الْمَمْلوءِ بِالْأَشْخاصِ وَ الْأَشْياءِ»', opts:['اَلْمُزْدَحِمُ','اَلْمِثالِيُّ','اَلْهادِئُ'], ans:'اَلْمُزْدَحِمُ' },
+    { q:'تمرین ۱: «اَلطّالِبُ الَّذي لا يَنْجَحُ فِي الْاِمْتِحاناتِ»', opts:['اَلرّاسِبُ','اَلنّاجِحُ','اَلنَّشيطُ'], ans:'اَلرّاسِبُ' },
+    { q:'تمرین ۱: «اِجْتِماعُ جَمْعٍ مِنَ النّاسِ لِفَرَحٍ عَظيمٍ»', opts:['اَلْحَفْلَةُ','اَلْمِلَفُّ','اَلرّائِحَةُ'], ans:'اَلْحَفْلَةُ' }
+  ];
+  let idx=0, score=0, ansd=false;
+  function render(){
+    ansd=false; const c=qs[idx];
+    document.getElementById('l6CScore').textContent=`سؤال ${idx+1} از ${qs.length} | امتیاز: ${score}`;
+    document.getElementById('l6CQ').textContent=c.q;
+    document.getElementById('l6CRes').style.display='none'; document.getElementById('l6CNext').style.display='none';
+    const box=document.getElementById('l6COpts');
+    box.innerHTML=c.opts.map(o=>`<button class="chip ar" data-o="${o}">${o}</button>`).join('');
+    box.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{
+      if(ansd) return; ansd=true; const res=document.getElementById('l6CRes'); res.style.display='block';
+      if(b.dataset.o===c.ans){score++;playTone('ok');res.className='result-banner ok';res.textContent=`درست! ${c.ans}`;}
+      else{playTone('bad');res.className='result-banner bad';res.textContent=`پاسخ صحیح: ${c.ans}`;}
+      document.getElementById('l6CScore').textContent=`سؤال ${idx+1} از ${qs.length} | امتیاز: ${score}`;
+      document.getElementById('l6CNext').style.display='inline-block';
+    }));
+  }
+  document.getElementById('l6CNext').addEventListener('click',()=>{playTone('click');idx=(idx+1)%qs.length;render();});
+  render();
+})();
+
+(function(){
+  const qs = [
+    { q:'رَجاءً؛ لا تَفْعَلْنَ هٰذَا الْعَمَلَ.', opts:['فعل نهی (انجام ندهید)','مضارع منفی (انجام نمی‌دهید)'], ans:'فعل نهی (انجام ندهید)' },
+    { q:'لِماذا لا تَفْعَلْنَ شَيْئاً؟', opts:['مضارع منفی (انجام نمی‌دهید)','فعل نهی (انجام ندهید)'], ans:'مضارع منفی (انجام نمی‌دهید)' },
+    { q:'أَنْتُمْ لا تَذْهَبونَ إِلَی السّوقِ.', opts:['مضارع منفی (نمی‌روید)','فعل نهی (نروید)'], ans:'مضارع منفی (نمی‌روید)' },
+    { q:'يا أَوْلادُ، لا تَذْهَبوا إِلَی السّوقِ.', opts:['فعل نهی (نروید)','مضارع منفی (نمی‌روید)'], ans:'فعل نهی (نروید)' },
+    { q:'يا زَميلانِ، لا تَنْزِلا مِنَ الْحافِلَةِ.', opts:['فعل نهی (پایین نیایید)','مضارع منفی (پایین نمی‌آیید)'], ans:'فعل نهی (پایین نیایید)' },
+    { q:'أَنْتُما لا تَنْزِلانِ هُنا.', opts:['مضارع منفی (پایین نمی‌آیید)','فعل نهی (پایین نیایید)'], ans:'مضارع منفی (پایین نمی‌آیید)' }
+  ];
+  let idx=0, score=0, ansd=false;
+  function render(){
+    ansd=false; const c=qs[idx];
+    document.getElementById('l6TScore').textContent=`سؤال ${idx+1} از ${qs.length} | امتیاز: ${score}`;
+    document.getElementById('l6TQ').textContent=c.q;
+    document.getElementById('l6TRes').style.display='none'; document.getElementById('l6TNext').style.display='none';
+    const box=document.getElementById('l6TOpts');
+    box.innerHTML=c.opts.map(o=>`<button class="chip" data-o="${o}">${o}</button>`).join('');
+    box.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{
+      if(ansd) return; ansd=true; const res=document.getElementById('l6TRes'); res.style.display='block';
+      if(b.dataset.o===c.ans){score++;playTone('ok');res.className='result-banner ok';res.textContent=`آفرین! ${c.ans}`;}
+      else{playTone('bad');res.className='result-banner bad';res.textContent=`پاسخ صحیح: ${c.ans}`;}
+      document.getElementById('l6TScore').textContent=`سؤال ${idx+1} از ${qs.length} | امتیاز: ${score}`;
+      document.getElementById('l6TNext').style.display='inline-block';
+    }));
+  }
+  document.getElementById('l6TNext').addEventListener('click',()=>{playTone('click');idx=(idx+1)%qs.length;render();});
+  render();
+})();
+
+(function(){
+  const qs = [
+    { q:'اِنْتَظِرُوا الْفَرَجَ وَ لا تَيْأَسوا مِنْ رَوْحِ اللّٰهِ — «لا تَيْأَسوا» چیست؟', opts:['فعل نهی جمع مذکر','فعل امر جمع مذکر','مضارع منفی'], ans:'فعل نهی جمع مذکر' },
+    { q:'لا تَقْرَبا هٰذِهِ الشَّجَرَةَ (اعراف ۱۹) — «لا تَقْرَبا» چیست؟', opts:['فعل نهی مثنی','فعل نهی مفرد','فعل امر مثنی'], ans:'فعل نهی مثنی' },
+    { q:'لا تَعْبُدُوا الشَّيْطانَ (یس ۶۰) — «لا تَعْبُدُوا» چیست؟', opts:['فعل نهی جمع مذکر','فعل امر جمع مذکر','ماضی منفی'], ans:'فعل نهی جمع مذکر' },
+    { q:'وَ اصْبِرْ عَلَیٰ ما يَقولونَ (مزمل ۱۰) — «اصْبِرْ» و «يَقولونَ» به ترتیب؟', opts:['امر / مضارع','نهی / ماضی','ماضی / امر'], ans:'امر / مضارع' },
+    { q:'وَ اشْكُروا نِعْمَةَ اللّٰهِ (نحل ۱۱۴) — «اشْكُروا» چیست؟', opts:['فعل امر جمع مذکر','فعل نهی جمع مذکر','ماضی'], ans:'فعل امر جمع مذکر' },
+    { q:'اُنْظُرْ إِلَیٰ ما قالَ وَ لا تَنْظُرْ إِلَیٰ مَنْ قالَ — دو فعل امر و نهی کدام‌اند؟', opts:['اُنْظُرْ / لا تَنْظُرْ','قالَ / قالَ','إِلَیٰ / مَنْ'], ans:'اُنْظُرْ / لا تَنْظُرْ' }
+  ];
+  let idx=0, score=0, ansd=false;
+  function render(){
+    ansd=false; const c=qs[idx];
+    document.getElementById('l6VScore').textContent=`سؤال ${idx+1} از ${qs.length} | امتیاز: ${score}`;
+    document.getElementById('l6VQ').textContent=c.q;
+    document.getElementById('l6VRes').style.display='none'; document.getElementById('l6VNext').style.display='none';
+    const box=document.getElementById('l6VOpts');
+    box.innerHTML=c.opts.map(o=>`<button class="chip" data-o="${o}">${o}</button>`).join('');
+    box.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{
+      if(ansd) return; ansd=true; const res=document.getElementById('l6VRes'); res.style.display='block';
+      if(b.dataset.o===c.ans){score++;playTone('ok');res.className='result-banner ok';res.textContent=`آفرین! ${c.ans}`;}
+      else{playTone('bad');res.className='result-banner bad';res.textContent=`پاسخ صحیح: ${c.ans}`;}
+      document.getElementById('l6VScore').textContent=`سؤال ${idx+1} از ${qs.length} | امتیاز: ${score}`;
+      document.getElementById('l6VNext').style.display='inline-block';
+    }));
+  }
+  document.getElementById('l6VNext').addEventListener('click',()=>{playTone('click');idx=(idx+1)%qs.length;render();});
+  render();
+})();
+
+  </script>
+  <script src="../assets/ui.js?v=3"></script>
+  <script src="../assets/sf-persist.js?v=9"></script>
+</body>
+</html>

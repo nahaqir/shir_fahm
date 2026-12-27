@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>درس 2: اَلْعُبورُ الْآمِنُ | عربی نهم شیرفهم</title>
+  <link rel="stylesheet" href="assets/style.css?v=7">
+  <link rel="stylesheet" href="../assets/ui.css?v=9">
+  <style>
+    .poem-grid { display:grid; grid-template-columns:1fr 1fr; gap:8px 18px; background:var(--bg-soft); border:1px solid var(--border); border-radius:12px; padding:14px 16px; margin:10px 0; }
+    .poem-bayt { display:contents; }
+    .poem-ar { font-weight:800; color:var(--ink); font-size:1.05rem; border-bottom:1px dashed var(--border); padding:6px 0; }
+    .poem-fa { color:var(--ink-muted); font-size:0.93rem; border-bottom:1px dashed var(--border); padding:6px 0; }
+    .write-box { width:100%; max-width:560px; text-align:center; }
+    .write-q { font-size:1.12rem; font-weight:800; margin-bottom:10px; color:var(--ink); }
+    .write-prompt { background:var(--bg-soft); border:1.5px solid var(--border); border-radius:12px; padding:14px; margin-bottom:12px; }
+    .write-actions { display:flex; gap:8px; justify-content:center; flex-wrap:wrap; margin-top:10px; }
+    .score-pill { display:inline-block; padding:4px 12px; border-radius:99px; background:var(--accent-soft); color:var(--accent-dark); font-weight:800; font-size:0.86rem; margin-bottom:10px; }
+    .quiz-opts { display:flex; gap:8px; flex-wrap:wrap; justify-content:center; margin-top:12px; }
+    .step-badge { display:inline-block; background:var(--accent); color:#fff; font-size:0.78rem; font-weight:800; padding:2px 9px; border-radius:99px; margin-left:6px; }
+    .step-card { width:100%; background:#fff; border:1.5px solid var(--border); border-radius:10px; padding:10px 14px; margin:6px 0; text-align:right; }
+    .sign-grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(175px, 1fr)); gap:10px; margin:12px 0; }
+    .sign-card { background:#fff; border:1.5px solid var(--border); border-radius:12px; padding:12px; text-align:center; }
+    .sign-icon { font-size:2rem; line-height:1.2; margin-bottom:6px; }
+    @media (max-width:680px) { .poem-grid { grid-template-columns:1fr; } }
+  </style>
+</head>
+<body class="ar-lesson" data-ch="2">
+  <header class="topbar">
+    <div class="topbar-right">
+      <a class="btn-home" href="index.html">🏠 فهرست عربی ۹</a>
+      <div class="ch-badge">درس 2: اَلْعُبورُ الْآمِنُ</div>
+    </div>
+    <nav class="mode-tabs">
+      <button class="mode-tab active" data-mode="slides">📽 ارائه کلاسی</button>
+      <button class="mode-tab" data-mode="notes">📄 درسنامه</button>
+      <button class="mode-tab" data-mode="lab">🔬 آزمایشگاه تصویری</button>
+    </nav>
+    <div class="topbar-tools">
+      <nav class="ui-nav" aria-label="پیمایش">
+        <a href="lesson1.html">→ درس قبلی</a>
+        <a class="home" title="صفحه اصلی" href="../index.html">🏠</a>
+        <a href="lesson3.html">درس بعدی ←</a>
+      </nav>
+      <button class="icon-btn" id="btnSound">🔊 صدا</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="view-slides" class="view-section active">
+      <div class="slide-shell">
+        <div class="slide-progress-bar"><div class="slide-progress-fill" id="slideProgressFill"></div></div>
+        <div class="slide-header">
+          <h1 class="slide-title" id="slideTitle"></h1>
+          <span class="slide-counter" id="slideCounter"></span>
+        </div>
+        <div class="slide-body" id="slideBody"></div>
+        <div class="slide-footer">
+          <button class="btn btn-secondary" id="btnPrevSlide">→ اسلاید قبل</button>
+          <div class="slide-dots" id="slideDots"></div>
+          <button class="btn btn-primary" id="btnNextSlide">اسلاید بعد ←</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="view-notes" class="view-section">
+      <article class="notes-card">
+        <div class="notes-header">
+          <div>
+            <h1 style="font-size:1.45rem">درسنامه جامع درس 2: اَلْعُبورُ الْآمِنُ</h1>
+            <p style="color:var(--ink-muted);font-size:0.9rem">داستان کامل عبور ایمن، ۲۱ واژه، ۶ تابلوی راهنمایی، ریشه و وزن (فاعِل و مَفْعول)، نور السماء و حل کامل همه تمرین‌ها (ص ۲۱ تا ۳۵)</p>
+          </div>
+          <button class="btn btn-secondary btn-sm no-print" onclick="window.print()">🖨 چاپ درسنامه</button>
+        </div>
+        
+        <div class="notes-section">
+          <h3>۱. واژه‌نامه کامل درس ۲ (المُعْجَم — ص ۲۲)</h3>
+          <div style="overflow-x:auto">
+            <table class="clean-table">
+              <tr><th>واژه</th><th>معنا</th><th>واژه</th><th>معنا</th><th>واژه</th><th>معنا</th></tr>
+              <tr><td class="ar">أَخَذَ / يَأْخُذُ</td><td>برد، گرفت</td><td class="ar">إِشارَةُ الْمُرورِ</td><td>تابلو/چراغ راهنمایی</td><td class="ar">اَلتّالي</td><td>بعدی، آینده</td></tr>
+              <tr><td class="ar">بُكاء</td><td>گریه کردن</td><td class="ar">بِدونِ / مِنْ غَيْرِ</td><td>بدونِ</td><td class="ar">جِدارِيَّة</td><td>دیواری</td></tr>
+              <tr><td class="ar">حادِثَة</td><td>رویداد، تصادف</td><td class="ar">حَدَثَ / يَحْدُثُ</td><td>رخ داد</td><td class="ar">دَمْع (ج: دُموع)</td><td>اشک</td></tr>
+              <tr><td class="ar">رَقَدَ / يَرْقُدُ</td><td>بستری شد، خوابید</td><td class="ar">سُرْعَة</td><td>سرعت</td><td class="ar">شَرَحَ / يَشْرَحُ</td><td>توضیح داد</td></tr>
+              <tr><td class="ar">شُرْطِيُّ الْمُرورِ</td><td>پلیس راهنمایی</td><td class="ar">صَحيفَة</td><td>روزنامه</td><td class="ar">صَدَمَ / يَصْدِمُ</td><td>برخورد کرد</td></tr>
+              <tr><td class="ar">قانون (ج: قَوانين)</td><td>قانون</td><td class="ar">قَصَدَ / يَقْصِدُ</td><td>قصد کرد</td><td class="ar">مَجْروح</td><td>زخمی</td></tr>
+              <tr><td class="ar">نادَی / يُنادي</td><td>صدا زد</td><td class="ar">هادِئ</td><td>آرام</td><td class="ar">وَقَعَ / يَقَعُ</td><td>اتفاق افتاد</td></tr>
+            </table>
+          </div>
+        </div>
+
+        <div class="notes-section">
+          <h3>۲. متن کامل داستان «اَلْعُبورُ الْآمِنُ» با ترجمه خط‌به‌خط (ص ۲۳ و ۲۴)</h3>
+          <div class="qa-row"><span class="ar">رَجَعَ سَجّادٌ مِنَ الْمَدْرَسَةِ حَزيناً. جَلَسَ عِنْدَ الْمَائِدَةِ مَعَ أُسْرَتِهِ فَبَكَی وَ ذَهَبَ إِلَی غُرْفَتِهِ.</span> ← سجاد با ناراحتی از مدرسه برگشت. با خانواده‌اش کنار سفره نشست؛ پس گریه کرد و به اتاقش رفت.</div>
+          <div class="qa-row"><span class="ar">جاءَ أَبوهُ وَ سَأَلَهُ: «لِماذا ما أَكَلْتَ الطَّعامَ؟»</span> ← پدرش آمد و از او پرسید: «چرا غذا نخوردی؟»</div>
+          <div class="qa-row"><span class="ar">قالَ سَجّادٌ: «هَلْ تَعْرِفُ صَديقي حُسَيْناً؟»</span> ← سجاد گفت: «آیا دوستم حسین را می‌شناسی؟»</div>
+          <div class="qa-row"><span class="ar">قالَ الْأَبُ: «نَعَم؛ أَعْرِفُهُ؛ هُوَ وَلَدٌ ذَكِيٌّ وَ هادِئٌ. ماذا حَدَثَ لَهُ؟»</span> ← پدر گفت: «بله، او را می‌شناسم؛ او پسری باهوش و آرام است. چه اتفاقی برایش افتاد؟»</div>
+          <div class="qa-row"><span class="ar">قالَ سَجّادٌ: «هُوَ رَقَدَ فِي الْمُسْتَشْفَی؛ صَدَمَتْهُ سَيّارَةٌ؛ وَقَعَتِ الْحادِثَةُ أَمامي؛ عِنْدَما شاهَدْتُهُ عَلَی الرَّصيفِ الْمُقابِلِ؛ نادَيْتُهُ؛ فَقَصَدَ الْعُبورَ بِدونِ النَّظَرِ إِلَی السَّيّاراتِ وَ مِنْ غَيْرِ مَمَرِّ الْمُشاةِ؛ فَقَرُبَتْ مِنْهُ سَيّارَةٌ وَ صَدَمَتْهُ. كانَتْ سُرْعَةُ السَّيّارَةِ كَثيرَةً.»</span> ← سجاد گفت: «او در بیمارستان بستری شد؛ ماشینی به او زد؛ حادثه جلو چشمم رخ داد؛ وقتی او را در پیاده‌روی روبه‌رو دیدم صدایش زدم؛ پس بدون نگاه کردن به ماشین‌ها و از غیر گذرگاه پیاده قصد عبور کرد؛ پس ماشینی به او نزدیک شد و به او زد. سرعت ماشین زیاد بود.»</div>
+          <div class="qa-row"><span class="ar">قالَ الْأَبُ: «كَيْفَ حالُهُ الْآنَ؟» — قالَ سَجّادٌ: «هُوَ مَجْروحٌ.»</span> ← پدر گفت: «الان حالش چطور است؟» — سجاد گفت: «او زخمی است.»</div>
+          <div class="qa-row"><span class="ar">فِي الْيَوْمِ التّالي، طَلَبَ الْمُدَرِّسُ مِنَ التَّلاميذِ كِتابَةَ قَوانينِ الْمُرورِ وَ رَسْمَ إِشاراتِ الْمُرورِ في صَحيفَةٍ جِدارِيَّةٍ. أَخَذَ الْمُديرُ التَّلاميذَ إِلَی مِنْطَقَةِ تَعْليمِ الْمُرورِ. بَعْدَ يَوْمَيْنِ جاءَ شُرْطِيُّ الْمُرورِ إِلَی الْمَدْرَسَةِ وَ شَرَحَ إِشاراتِ الْمُرورِ وَ طَلَبَ مِنْهُمُ الْعُبورَ مِنْ مَمَرِّ الْمُشاةِ. فَصَنَعَ التَّلاميذُ صَحيفَةً جِدارِيَّةً.</span> ← روز بعد معلم از دانش‌آموزان خواست قوانین راهنمایی را بنویسند و تابلوها را در یک روزنامه دیواری بکشند. مدیر دانش‌آموزان را به پارک آموزش ترافیک برد. دو روز بعد پلیس راهور به مدرسه آمد، علائم راهنمایی را توضیح داد و از آن‌ها خواست از گذرگاه پیاده عبور کنند. پس دانش‌آموزان روزنامه دیواری ساختند.</div>
+          <p style="margin-top:10px"><strong>درست و نادرست متن (ص ۲۴):</strong> ۱) درست | ۲) درست | ۳) نادرست (در <span class="ar">مُسْتَشْفَی</span> بستری شد، نه مُسْتَوْصَف) | ۴) نادرست (<span class="ar">حَزيناً</span> برگشت، نه مَسْروراً) | ۵) نادرست (پدر او را می‌شناخت: <span class="ar">أَعْرِفُهُ</span>).</p>
+        </div>
+
+        <div class="notes-section">
+          <h3>۳. قواعد کامل «ریشه و وزن — فاعِل و مَفْعول» (ص ۲۵ تا ۲۷)</h3>
+          <ul>
+            <li><strong>حروف اصلی (ریشه):</strong> ۳ حرفی که در همه هم‌خانواده‌ها با ترتیب ثابت تکرار می‌شوند (مثلاً <span class="ar">ر ف ع</span> در <span class="ar">رافِع، مَرْفوع، رَفَعَ</span>؛ <span class="ar">ن ظ ر</span> در <span class="ar">ناظِر، مَنْظور، مَنْظَر</span>؛ <span class="ar">ق د ر</span> در <span class="ar">قادِر، مَقْدور، قُدْرَة</span>).</li>
+            <li><strong>ترازوی <span class="ar">ف ع ل</span>:</strong> حرف ۱ ریشه = <span class="ar">ف</span>، حرف ۲ = <span class="ar">ع</span>، حرف ۳ = <span class="ar">ل</span>. مثال: <span class="ar">مُجالَسَة = مُفاعَلَة</span>.</li>
+            <li><strong>وزن <span class="ar">فاعِل</span>:</strong> انجام‌دهنده کار (<span class="ar">صانِع</span>: سازنده، <span class="ar">خالِق</span>: آفریننده، <span class="ar">حامِد</span>: ستاینده، <span class="ar">عابِد</span>: پرستنده).</li>
+            <li><strong>وزن <span class="ar">مَفْعول</span>:</strong> کاری که بر آن انجام شده (<span class="ar">مَصْنوع</span>: ساخته‌شده، <span class="ar">مَخْلوق</span>: آفریده‌شده، <span class="ar">مَقْطوع</span>: بریده‌شده، <span class="ar">مَذْكور</span>: یادشده).</li>
+            <li><strong>فن ترجمه (دعای جوشن کبیر):</strong> <span class="ar">يا صانِعَ كُلِّ مَصْنوعٍ، يا خالِقَ كُلِّ مَخْلوقٍ</span> ← ای سازنده هر ساخته‌شده، ای آفریننده هر آفریده‌شده.</li>
+          </ul>
+        </div>
+
+        <div class="notes-section">
+          <h3>۴. حل کامل تمام تمرین‌های کتاب (ص ۲۷ تا ۳۵)</h3>
+          <p><strong>تمرین اول (ص ۲۷):</strong></p>
+          <table class="clean-table">
+            <tr><th>ریشه</th><th>فاعِل</th><th>معنا</th><th>مَفْعول</th><th>معنا</th></tr>
+            <tr><td class="ar">ع ب د</td><td class="ar">عابِد</td><td>پرستنده</td><td class="ar">مَعْبود</td><td>پرستیده‌شده</td></tr>
+            <tr><td class="ar">ف ت ح</td><td class="ar">فاتِح</td><td>گشاینده</td><td class="ar">مَفْتوح</td><td>گشوده‌شده</td></tr>
+            <tr><td class="ar">ك ت ب</td><td class="ar">كاتِب</td><td>نویسنده</td><td class="ar">مَكْتوب</td><td>نوشته‌شده</td></tr>
+            <tr><td class="ar">ض ر ب</td><td class="ar">ضارِب</td><td>زننده</td><td class="ar">مَضْروب</td><td>زده‌شده</td></tr>
+            <tr><td class="ar">خ د م</td><td class="ar">خادِم</td><td>خدمت‌کننده</td><td class="ar">مَخْدوم</td><td>خدمت‌شده</td></tr>
+            <tr><td class="ar">ش ه د</td><td class="ar">شاهِد</td><td>گواه‌دهنده</td><td class="ar">مَشْهود</td><td>گواهی‌داده‌شده</td></tr>
+          </table>
+          <p><strong>تمرین دوم (وزن افعال — ص ۲۸):</strong> <span class="ar">أَخْرَجَ (أَفْعَلَ)</span> | <span class="ar">سَلَّمَ (فَعَّلَ)</span> | <span class="ar">تَعامَلَ (تَفاعَلَ)</span> | <span class="ar">تَعَلَّمَ (تَفَعَّلَ)</span> | <span class="ar">اِسْتَخْدَمَ (اِسْتَفْعَلَ)</span> | <span class="ar">سافَرَ (فاعَلَ)</span> | <span class="ar">اِنْكَسَرَ (اِنْفَعَلَ)</span> | <span class="ar">اِشْتَغَلَ (اِفْتَعَلَ)</span>. (توجه: حفظ نام باب‌های ثلاثی مزید جزو اهداف درس نیست.)</p>
+          <p><strong>تمرین سوم (وصل تعریف‌ها — ص ۲۹):</strong> <span class="ar">قَوانينُ الْمُرورِ</span> (قواعد راهنمایی) | <span class="ar">الْمُسْتَشْفَی</span> (مَكانٌ مُجَهَّزٌ لِفَحْصِ الْمَرْضَی) | <span class="ar">الرَّصيفُ</span> (جانِبٌ مِنَ الشّارِعِ لِمُرورِ الْمُشاةِ) | <span class="ar">الصَّحيفَةُ</span> (أَوْراقٌ فيها أَخْبارٌ وَ مَعْلوماتٌ) | <span class="ar">الْبُكاءُ</span> (جَرَيانُ الدُّموعِ مِنَ الْعَيْنِ).</p>
+          <p><strong>تمرین چهارم (ضمایر — ص ۲۹):</strong> من (<span class="ar">أَنا</span>) | تو (<span class="ar">أَنْتَ / أَنْتِ</span>) | او (<span class="ar">هُوَ / هِيَ</span>) | ما (<span class="ar">نَحْنُ</span>) | شما (<span class="ar">أَنْتُما / أَنْتُم / أَنْتُنَّ</span>) | ایشان (<span class="ar">هُما / هُم / هُنَّ</span>).</p>
+          <p><strong>تمرین پنجم (جای‌خالی — ص ۳۰، کلمه اضافه: <span class="ar">التّالي</span>):</strong> ۱) <span class="ar">حَدَثَ</span> | ۲) <span class="ar">جِدارِيَّةٍ</span> | ۳) <span class="ar">تِلْميذٌ</span> | ۴) <span class="ar">الدُّموعُ</span> | ۵) <span class="ar">شاحِنُ</span>.</p>
+          <p><strong>تمرین ششم (کلمه ناهماهنگ — ص ۳۰):</strong> ۱) <span class="ar">هادِئ</span> (صفت است، بقیه وزن مفعول/اسم مکان) | ۲) <span class="ar">خاتَم</span> (بقیه با ریشه مشترک/نام شغل) | ۳) <span class="ar">أَكَلَ</span> | ۴) <span class="ar">جار</span> | ۵) <span class="ar">نادَی</span>.</p>
+          <p><strong>تمرین هفتم (آیات و وزن‌ها — ص ۳۱):</strong> <span class="ar">فاعِل: عالِم</span> | <span class="ar">يَفْعُلُ: يَسْتُرُ</span> | <span class="ar">فَعالَة: سَعادَة / شَقاوَة</span> | <span class="ar">فِعْل: عِلْم</span> | <span class="ar">فِعال: عِباد</span>.</p>
+          <p><strong>تمرین هشتم (درک مطلب اسحاق — ص ۳۲):</strong> اسحاق دانش‌آموز کلاس نهم از شهر <strong>سراوان</strong> استان سیستان و بلوچستان است. دو خواهر کوچک به نام‌های <strong>مهدیم و لالین</strong> دارد که هنوز مدرسه نمی‌روند و دو برادر دارد: <strong>هاشم</strong> (برادر بزرگ‌تر که فارغ‌التحصیل شده و قناد / <span class="ar">حَلْوانيّ</span> است) و <strong>جواد</strong> (کلاس هفتم).</p>
+          <p><strong>نورُ السَّماء (ص ۳۳):</strong> ۱) بقره ۶۲: کسانی که به خدا و روز آخرت ایمان آوردند و کار شایسته کردند، پاداششان نزد پروردگارشان است. | ۲) صف ۲: ای مؤمنان چرا چیزی می‌گویید که عمل نمی‌کنید؟ | ۳) احزاب ۲۱: همانا در پیامبر خدا برای شما الگویی نیکوست. | ۴) بقره ۱۸۶: هرگاه بندگانم درباره من از تو بپرسند، پس همانا من نزدیکم. | ۵) مجادله ۱۱: خدا کسانی از شما را که ایمان آورده‌اند و اهل دانش‌اند درجاتی بالا می‌برد.</p>
+          <p><strong>تصویرخوانی ص ۳۴ و ۳۵:</strong> <span class="ar">صانِع / مَصْنوع</span> | <span class="ar">كاتِب / مَكْتوب</span> | <span class="ar">حامِل / مَحْمول</span> | <span class="ar">قاطِع / مَقْطوع</span> | <span class="ar">ناصِر / مَنْصور</span> | <span class="ar">رافِع / مَرْفوع</span>.</p>
+        </div>
+
+      </article>
+    </section>
+
+    <section id="view-lab" class="view-section">
+      <div class="lab-pills">
+        
+        <button class="lab-pill active" data-lab="l2-weight">⚙️ کارگاه فاعِل و مَفْعول</button>
+        <button class="lab-pill" data-lab="l2-write">✍️ تمرین عملی نوشتاری</button>
+        <button class="lab-pill" data-lab="l2-signs">🚦 تابلوها و درک متن (ص ۲۴)</button>
+        <button class="lab-pill" data-lab="l2-ex56">🎯 جای‌خالی و ناهماهنگ (تمرین ۵ و ۶)</button>
+        <button class="lab-pill" data-lab="l2-match">🔗 وصل تعریف‌ها (تمرین ۳)</button>
+        <button class="lab-pill" data-lab="l2-fc">🗂 فلش‌کارت ۲۱ واژه</button>
+
+      </div>
+      
+      <div class="lab-panel active" id="l2-weight">
+        <div class="lab-grid">
+          <div class="lab-controls">
+            <div class="control-row">
+              <label>ریشه ۳ حرفی را انتخاب کن:</label>
+              <select id="l2RootSel"></select>
+            </div>
+            <div class="callout tip" style="margin-top:10px;font-size:0.86rem">
+              در <strong>فاعِل</strong> یک «ا» بعد از حرف اول می‌آید.<br>
+              در <strong>مَفْعول</strong> یک «مَـ» در آغاز و یک «و» قبل از حرف سوم می‌آید.
+            </div>
+          </div>
+          <div class="lab-stage" id="l2WeightStage"></div>
+        </div>
+      </div>
+
+      <div class="lab-panel" id="l2-write">
+        <div class="lab-stage">
+          <div class="write-box">
+            <div class="score-pill" id="l2WScore">امتیاز: ۰ از ۸</div>
+            <div class="write-prompt">
+              <div class="write-q" id="l2WQ"></div>
+              <div id="l2WSub" style="color:var(--ink-muted);font-size:0.92rem"></div>
+            </div>
+            <input type="text" id="l2WInput" dir="rtl" placeholder="پاسخ عربی را تایپ کن..." style="width:100%;max-width:420px">
+            <div class="write-actions">
+              <button class="btn btn-primary" id="l2WCheck">بررسی پاسخ ✓</button>
+              <button class="btn btn-secondary" id="l2WHint">💡 راهنمایی</button>
+              <button class="btn btn-secondary" id="l2WNext">سؤال بعدی ←</button>
+            </div>
+            <div class="result-banner" id="l2WRes" style="display:none"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="lab-panel" id="l2-signs">
+        <div class="lab-stage">
+          <div class="score-pill" id="l2SScore">سؤال ۱ از ۱۱ | امتیاز: ۰</div>
+          <div id="l2SQ" style="font-size:1.15rem;font-weight:800;margin-bottom:10px;text-align:center"></div>
+          <div class="quiz-opts" id="l2SOpts"></div>
+          <div class="result-banner" id="l2SRes" style="display:none"></div>
+          <button class="btn btn-secondary btn-sm" id="l2SNext" style="margin-top:10px;display:none">سؤال بعدی ←</button>
+        </div>
+      </div>
+
+      <div class="lab-panel" id="l2-ex56">
+        <div class="lab-stage">
+          <div class="score-pill" id="l2E56Score">سؤال ۱ از ۱۰ | امتیاز: ۰</div>
+          <div id="l2E56Q" style="font-size:1.12rem;font-weight:800;margin-bottom:10px;text-align:center"></div>
+          <div class="quiz-opts" id="l2E56Opts"></div>
+          <div class="result-banner" id="l2E56Res" style="display:none"></div>
+          <button class="btn btn-secondary btn-sm" id="l2E56Next" style="margin-top:10px;display:none">سؤال بعدی ←</button>
+        </div>
+      </div>
+
+      <div class="lab-panel" id="l2-match">
+        <div class="lab-stage">
+          <div class="score-pill" id="l2MScore">سؤال ۱ از ۵ | امتیاز: ۰</div>
+          <div class="ar-block" id="l2MQ" style="width:100%;max-width:560px"></div>
+          <div class="quiz-opts" id="l2MOpts"></div>
+          <div class="result-banner" id="l2MRes" style="display:none"></div>
+          <button class="btn btn-secondary btn-sm" id="l2MNext" style="margin-top:10px;display:none">تعریف بعدی ←</button>
+        </div>
+      </div>
+
+      <div class="lab-panel" id="l2-fc">
+        <p style="margin-bottom:10px;color:var(--ink-muted)">روی هر کارت کلیک کن تا معنایش باز شود (۲۱ واژه کامل درس ۲):</p>
+        <div class="fc-grid" id="fc2"></div>
+      </div>
+
+    </section>
+  </main>
+
+  <script>
+window.CHAPTER_SLIDES = [
+  {
+    title: "درس ۲: اَلْعُبورُ الْآمِنُ — بخش اول داستان (ص ۲۳)",
+    html: `
+      <div class="story-intro">سجاد با ناراحتی از مدرسه به خانه برمی‌گردد و بر سر سفره گریه می‌کند؛ وقتی پدرش علت را می‌پرسد، سجاد ماجرای تصادف دوستش حسین را تعریف می‌کند.</div>
+      <div class="sent-toolbar"><span>💡 روی هر جمله کلیک کن تا ترجمه و واژگان مهم آن زیرش باز شود</span><button type="button" class="btn btn-secondary btn-sm" data-toggle-all-sents>نمایش همه ترجمه‌ها ▾</button></div>
+      <div class="sent-list">
+        <div class="sent-item" role="button" tabindex="0"><div class="sent-ar"><span>رَجَعَ سَجّادٌ مِنَ الْمَدْرَسَةِ حَزيناً، فَبَكَی وَ ذَهَبَ إِلَی غُرْفَتِهِ. سَأَلَهُ أَبوهُ: «لِماذا ما أَكَلْتَ الطَّعامَ؟»</span><span class="sent-chevron">▾</span></div><div class="sent-detail"><div class="sent-fa">ترجمه: سجاد با ناراحتی از مدرسه برگشت، پس گریه کرد و به اتاقش رفت. پدرش از او پرسید: «چرا غذا نخوردی؟»</div><div class="sent-vocab"><span class="sv-chip"><b>حَزيناً</b>: غمگین</span><span class="sv-chip"><b>بَكَی</b>: گریه کرد</span><span class="sv-chip"><b>ما أَكَلْتَ</b>: نخوردی</span></div></div></div>
+        <div class="sent-item" role="button" tabindex="0"><div class="sent-ar"><span>قالَ سَجّادٌ: «هَلْ تَعْرِفُ صَديقي حُسَيْناً؟» — قالَ الْأَبُ: «نَعَم؛ أَعْرِفُهُ؛ هُوَ وَلَدٌ ذَكِيٌّ وَ هادِئٌ. ماذا حَدَثَ لَهُ؟»</span><span class="sent-chevron">▾</span></div><div class="sent-detail"><div class="sent-fa">ترجمه: سجاد گفت: «آیا دوستم حسین را می‌شناسی؟» — پدر گفت: «بله، او را می‌شناسم؛ پسری باهوش و آرام است. چه اتفاقی برایش افتاد؟»</div><div class="sent-vocab"><span class="sv-chip"><b>هادِئ</b>: آرام</span><span class="sv-chip"><b>ذَكِيّ</b>: باهوش</span><span class="sv-chip"><b>حَدَثَ</b>: رخ داد</span></div></div></div>
+        <div class="sent-item" role="button" tabindex="0"><div class="sent-ar"><span>قالَ سَجّادٌ: «هُوَ رَقَدَ فِي الْمُسْتَشْفَی؛ صَدَمَتْهُ سَيّارَةٌ؛ وَقَعَتِ الْحادِثَةُ أَمامي؛»</span><span class="sent-chevron">▾</span></div><div class="sent-detail"><div class="sent-fa">ترجمه: سجاد گفت: «او در بیمارستان بستری شد؛ ماشینی به او زد؛ حادثه جلو چشمم رخ داد؛»</div><div class="sent-vocab"><span class="sv-chip"><b>رَقَدَ</b>: بستری شد</span><span class="sv-chip"><b>صَدَمَتْهُ</b>: به او برخورد کرد</span><span class="sv-chip"><b>الْحادِثَة</b>: حادثه/تصادف</span></div></div></div>
+        <div class="sent-item" role="button" tabindex="0"><div class="sent-ar"><span>«عِنْدَما شاهَدْتُهُ عَلَی الرَّصيفِ الْمُقابِلِ نادَيْتُهُ؛ فَقَصَدَ الْعُبورَ بِدونِ النَّظَرِ إِلَی السَّيّاراتِ وَ مِنْ غَيْرِ مَمَرِّ الْمُشاةِ؛»</span><span class="sent-chevron">▾</span></div><div class="sent-detail"><div class="sent-fa">ترجمه: «وقتی او را در پیاده‌روی روبه‌رو دیدم صدایش زدم؛ پس بدون نگاه کردن به خودروها و از غیر گذرگاه پیاده قصد عبور کرد؛»</div><div class="sent-vocab"><span class="sv-chip"><b>نادَيْتُهُ</b>: صدایش زدم</span><span class="sv-chip"><b>قَصَدَ</b>: قصد کرد</span><span class="sv-chip"><b>بِدونِ / مِنْ غَيْرِ</b>: بدونِ</span></div></div></div>
+        <div class="sent-item" role="button" tabindex="0"><div class="sent-ar"><span>«فَقَرُبَتْ مِنْهُ سَيّارَةٌ وَ صَدَمَتْهُ. كانَتْ سُرْعَةُ السَّيّارَةِ كَثيرَةً.» — «كَيْفَ حالُهُ الْآنَ؟» — «هُوَ مَجْروحٌ.»</span><span class="sent-chevron">▾</span></div><div class="sent-detail"><div class="sent-fa">ترجمه: «پس خودرویی به او نزدیک شد و به او زد. سرعت خودرو زیاد بود.» — «الان حالش چطور است؟» — «او زخمی است.»</div><div class="sent-vocab"><span class="sv-chip"><b>سُرْعَة</b>: سرعت</span><span class="sv-chip"><b>مَجْروح</b>: زخمی</span></div></div></div>
+      </div>`
+  },
+  {
+    title: "اَلْعُبورُ الْآمِنُ — بخش دوم داستان (ص ۲۳)",
+    html: `
+      <div class="story-intro">فردای حادثه، مدرسه برای پیشگیری از تکرار چنین اتفاقی، دانش‌آموزان را به پارک آموزش ترافیک می‌برد و با کمک پلیس راهور روزنامه دیواری می‌سازند.</div>
+      <div class="sent-toolbar"><span>💡 روی هر جمله کلیک کن تا ترجمه و واژگان مهم آن زیرش باز شود</span><button type="button" class="btn btn-secondary btn-sm" data-toggle-all-sents>نمایش همه ترجمه‌ها ▾</button></div>
+      <div class="sent-list">
+        <div class="sent-item" role="button" tabindex="0"><div class="sent-ar"><span>فِي الْيَوْمِ التّالي، طَلَبَ الْمُدَرِّسُ مِنَ التَّلاميذِ كِتابَةَ قَوانينِ الْمُرورِ وَ رَسْمَ إِشاراتِ الْمُرورِ في صَحيفَةٍ جِدارِيَّةٍ.</span><span class="sent-chevron">▾</span></div><div class="sent-detail"><div class="sent-fa">ترجمه: روز بعد، معلم از دانش‌آموزان خواست قوانین رانندگی را بنویسند و علائم راهنمایی را در یک روزنامه دیواری بکشند.</div><div class="sent-vocab"><span class="sv-chip"><b>التّالي</b>: بعدی</span><span class="sv-chip"><b>قَوانينُ الْمُرورِ</b>: قوانین راهنمایی</span><span class="sv-chip"><b>صَحيفَةٍ جِدارِيَّةٍ</b>: روزنامه دیواری</span></div></div></div>
+        <div class="sent-item" role="button" tabindex="0"><div class="sent-ar"><span>أَخَذَ الْمُديرُ التَّلاميذَ إِلَی مِنْطَقَةِ تَعْليمِ الْمُرورِ.</span><span class="sent-chevron">▾</span></div><div class="sent-detail"><div class="sent-fa">ترجمه: مدیر، دانش‌آموزان را به پارک آموزش ترافیک برد.</div><div class="sent-vocab"><span class="sv-chip"><b>أَخَذَ</b>: برد، گرفت</span><span class="sv-chip"><b>مِنْطَقَةُ تَعْليمِ الْمُرورِ</b>: پارک آموزش ترافیک</span></div></div></div>
+        <div class="sent-item" role="button" tabindex="0"><div class="sent-ar"><span>بَعْدَ يَوْمَيْنِ جاءَ شُرْطِيُّ الْمُرورِ إِلَی الْمَدْرَسَةِ وَ شَرَحَ إِشاراتِ الْمُرورِ وَ طَلَبَ مِنْهُمُ الْعُبورَ مِنْ مَمَرِّ الْمُشاةِ.</span><span class="sent-chevron">▾</span></div><div class="sent-detail"><div class="sent-fa">ترجمه: دو روز بعد، پلیس راهور به مدرسه آمد، تابلوهای راهنمایی را توضیح داد و از آن‌ها خواست از گذرگاه پیاده عبور کنند.</div><div class="sent-vocab"><span class="sv-chip"><b>شُرْطِيُّ الْمُرورِ</b>: پلیس راهور</span><span class="sv-chip"><b>شَرَحَ</b>: توضیح داد</span><span class="sv-chip"><b>إِشاراتُ الْمُرورِ</b>: تابلوهای راهنمایی</span></div></div></div>
+        <div class="sent-item" role="button" tabindex="0"><div class="sent-ar"><span>فَصَنَعَ التَّلاميذُ صَحيفَةً جِدارِيَّةً.</span><span class="sent-chevron">▾</span></div><div class="sent-detail"><div class="sent-fa">ترجمه: پس دانش‌آموزان یک روزنامه دیواری ساختند.</div><div class="sent-vocab"><span class="sv-chip"><b>صَنَعَ</b>: ساخت</span><span class="sv-chip"><b>صَحيفَة</b>: روزنامه</span></div></div></div>
+      </div>`
+  },
+  {
+    title: "۶ تابلوی راهنمایی و رانندگی (ص ۲۴)",
+    html: `
+      <div class="sign-grid">
+        <div class="sign-card"><div class="sign-icon">⛔</div><div class="ar">مَمْنوعُ الدُّخولِ</div><div style="font-size:0.85rem;color:var(--ink-muted)">ورود ممنوع</div></div>
+        <div class="sign-card"><div class="sign-icon">🚶🚦</div><div class="ar">إِشارَةُ مُرورِ الْمُشاةِ</div><div style="font-size:0.85rem;color:var(--ink-muted)">چراغ عبور عابر پیاده</div></div>
+        <div class="sign-card"><div class="sign-icon">🚫↪️</div><div class="ar">اَلدَّوَرانُ عَلَی الْيَمينِ مَمْنوعٌ</div><div style="font-size:0.85rem;color:var(--ink-muted)">گردش به راست ممنوع</div></div>
+        <div class="sign-card"><div class="sign-icon">🐄⚠️</div><div class="ar">مُرورُ حَيَواناتٍ أَهْلِيَّةٍ</div><div style="font-size:0.85rem;color:var(--ink-muted)">عبور حیوانات اهلی</div></div>
+        <div class="sign-card"><div class="sign-icon">🚫↩️</div><div class="ar">اَلدَّوَرانُ عَلَی الْيَسارِ مَمْنوعٌ</div><div style="font-size:0.85rem;color:var(--ink-muted)">گردش به چپ ممنوع</div></div>
+        <div class="sign-card"><div class="sign-icon">🚸</div><div class="ar">مَمَرُّ الْمُشاةِ</div><div style="font-size:0.85rem;color:var(--ink-muted)">گذرگاه عابر پیاده</div></div>
+      </div>`
+  },
+  {
+    title: "واژگان کلیدی درس ۲ (المُعْجَم ص ۲۲)",
+    html: `
+      <table class="clean-table">
+        <tr><th>واژه</th><th>معنا</th><th>واژه</th><th>معنا</th></tr>
+        <tr><td class="ar">رَقَدَ / يَرْقُدُ</td><td>بستری شد، خوابید</td><td class="ar">صَدَمَ / يَصْدِمُ</td><td>برخورد کرد، زد</td></tr>
+        <tr><td class="ar">مَجْروح</td><td>زخمی</td><td class="ar">هادِئ</td><td>آرام</td></tr>
+        <tr><td class="ar">صَحيفَة جِدارِيَّة</td><td>روزنامه دیواری</td><td class="ar">بُكاء / دُموع</td><td>گریه / اشک‌ها (م: دَمْع)</td></tr>
+        <tr><td class="ar">نادَی / يُنادي</td><td>صدا زد</td><td class="ar">حَدَثَ / وَقَعَ</td><td>رخ داد، اتفاق افتاد</td></tr>
+        <tr><td class="ar">قَصَدَ / يَقْصِدُ</td><td>قصد کرد</td><td class="ar">اَلتّالي</td><td>بعدی، آینده</td></tr>
+      </table>`
+  },
+  {
+    title: "قواعد ۱: ریشه (جِذْر) و هم‌خانواده‌ها (ص ۲۵)",
+    html: `
+      <p>بیشتر کلمات عربی از <strong>۳ حرف اصلی</strong> ساخته می‌شوند که ترتیب آن‌ها در همه هم‌خانواده‌ها ثابت است:</p>
+      <table class="clean-table">
+        <tr><th>ریشه ۳ حرفی</th><th>کلمات هم‌خانواده</th></tr>
+        <tr><td class="ar"><strong>ح ك م</strong></td><td class="ar">حَكَمَ، حاكِم، مَحْكوم، حِكْمَة، حَكيم، مَحْكَمَة</td></tr>
+        <tr><td class="ar"><strong>ع ل م</strong></td><td class="ar">عَلِمَ، عالِم، مَعْلوم، عِلْم، مُعَلِّم، تَعْليم</td></tr>
+        <tr><td class="ar"><strong>ج ل س</strong></td><td class="ar">جَلَسَ، جالِس، مَجْلِس، جُلوس، مُجالَسَة</td></tr>
+      </table>
+      <div class="reveal-box">
+        <strong>خودآزمایی ص ۲۵:</strong> ریشه ۳ حرفی کلمات <span class="ar">مَرْفوع</span>، <span class="ar">مَنْظَر</span> و <span class="ar">مَقْدور</span> چیست؟
+        <button class="btn btn-secondary btn-sm" data-reveal style="margin-right:8px">نمایش پاسخ</button>
+        <div class="reveal-content">مَرْفوع ← <strong>ر ف ع</strong> | مَنْظَر ← <strong>ن ظ ر</strong> | مَقْدور ← <strong>ق د ر</strong>.</div>
+      </div>`
+  },
+  {
+    title: "قواعد ۲: ترازوی «ف ع ل» و حروف زائد (ص ۲۶)",
+    html: `
+      <p>برای کشف وزن هر کلمه، به جای حرف اول ریشه <strong>ف</strong>، به جای حرف دوم <strong>ع</strong> و به جای حرف سوم <strong>ل</strong> می‌گذاریم؛ حروف اضافه و حرکات عیناً سر جای خود می‌مانند:</p>
+      <div class="ar-block">
+        مُـ + ج + ا + ل + س + ة  ←  مُـ + ف + ا + ع + ل + ة  =  <strong>مُفاعَلَة</strong>
+      </div>
+      <div class="callout tip">
+        <strong>نکته کتاب (تمرین ۲ ص ۲۸):</strong> در عربی وزن‌های فعل دیگری هم هست (مثل <span class="ar">أَفْعَلَ، فَعَّلَ، تَفاعَلَ، اِسْتَفْعَلَ</span>)، اما هدف کتاب نهم فقط آشنایی با مفهوم وزن و شناخت <strong>فاعِل</strong> و <strong>مَفْعول</strong> است، نه حفظ کردن باب‌های مزید!
+      </div>`
+  },
+  {
+    title: "قواعد ۳: وزن‌های فاعِل و مَفْعول + فن ترجمه (ص ۲۶–۲۷)",
+    html: `
+      <table class="clean-table">
+        <tr><th>وزن</th><th>نقش معنایی</th><th>مثال‌ها</th><th>معنا</th></tr>
+        <tr><td class="ar"><strong>فاعِل</strong></td><td>انجام‌دهنده کار (کننده)</td><td class="ar">صانِع، خالِق، عابِد، حامِد</td><td>سازنده، آفریننده، پرستنده، ستاینده</td></tr>
+        <tr><td class="ar"><strong>مَفْعول</strong></td><td>انجام‌شده (کار رویش انجام شده)</td><td class="ar">مَصْنوع، مَخْلوق، مَعْبود، مَقْطوع، مَذْكور</td><td>ساخته‌شده، آفریده‌شده، پرستیده‌شده، بریده‌شده، یادشده</td></tr>
+      </table>
+      <div class="ar-block">
+        <strong>دعای جوشن کبیر (فن ترجمه ص ۲۷):</strong><br>
+        «يا صانِعَ كُلِّ مَصْنوعٍ، يا خالِقَ كُلِّ مَخْلوقٍ»<br>
+        <span style="font-size:0.95rem;color:var(--ink-muted)">ای سازنده هر ساخته‌شده، ای آفریننده هر آفریده‌شده!</span>
+      </div>`
+  },
+  {
+    title: "نورُ السَّماء و وزن در آیات و احادیث (ص ۳۱ و ۳۳)",
+    html: `
+      <div class="qa-row"><strong>بقره ۶۲:</strong> <span class="ar">إِنَّ الَّذينَ آمَنوا... مَنْ آمَنَ بِاللّٰهِ وَ الْيَوْمِ الْآخِرِ وَ عَمِلَ صالِحاً فَلَهُمْ أَجْرُهُمْ عِنْدَ رَبِّهِمْ</span></div>
+      <div class="qa-row"><strong>صف ۲:</strong> <span class="ar">يا أَيُّهَا الَّذينَ آمَنوا لِمَ تَقولونَ ما لا تَفْعَلونَ</span> (ای مؤمنان، چرا چیزی می‌گویید که عمل نمی‌کنید؟)</div>
+      <div class="qa-row"><strong>احزاب ۲۱:</strong> <span class="ar">لَقَدْ كانَ لَكُمْ في رَسولِ اللّٰهِ أُسْوَةٌ حَسَنَةٌ</span> (همانا در پیامبر خدا برای شما الگویی نیکوست.)</div>
+      <div class="reveal-box">
+        <strong>خودآزمایی تمرین ۷ (ص ۳۱):</strong> کلمات <span class="ar">عالِم</span>، <span class="ar">يَسْتُرُ</span> و <span class="ar">عِباد</span> بر چه وزن‌هایی هستند؟
+        <button class="btn btn-secondary btn-sm" data-reveal style="margin-right:8px">نمایش پاسخ</button>
+        <div class="reveal-content">عالِم: <strong>فاعِل</strong> | يَسْتُرُ: <strong>يَفْعُلُ</strong> | عِباد: <strong>فِعال</strong>.</div>
+      </div>`
+  },
+  {
+    title: "آماده برای ۶ آزمایشگاه تعاملی درس ۲! 🔬",
+    html: `
+      <p>در تب <strong>آزمایشگاه تصویری</strong>، مهارت وزن‌شناسی و واژگان درس ۲ را با ۶ ابزار عملی محک بزن:</p>
+      <ul>
+        <li>⚙️ <strong>کارگاه وزن‌ساز فاعِل و مَفْعول</strong> (تفکیک ریشه و حروف زائد برای ۱۰ ریشه)</li>
+        <li>✍️ <strong>تمرین عملی نوشتاری</strong> (تایپ ریشه ۳ حرفی و ساخت فاعل/مفعول)</li>
+        <li>🚦 <strong>تابلوهای راهنمایی و درست/نادرست داستان</strong> (ص ۲۴)</li>
+        <li>🎯 <strong>کلمه ناهماهنگ و جای‌خالی</strong> (تمرین ۵ و ۶ ص ۳۰)</li>
+        <li>🔗 <strong>وصل کردن تعریف‌ها</strong> (تمرین ۳ ص ۲۹)</li>
+        <li>🗂 <strong>فلش‌کارت ۲۱ واژه درس ۲</strong></li>
+      </ul>`
+  }
+];
+  </script>
+  <script src="assets/visuals.js?v=7"></script>
+  <script src="assets/common.js?v=7"></script>
+  <script>
+
+// ۱. فلش‌کارت ۲۱ واژه
+renderFlashcards('fc2', [
+  ['أَخَذَ / يَأْخُذُ', 'برد، گرفت'],
+  ['إِشارَةُ الْمُرورِ', 'تابلو / چراغ راهنمایی'],
+  ['اَلتّالي', 'بعدی، آینده'],
+  ['بُكاء', 'گریه کردن'],
+  ['بِدونِ / مِنْ غَيْرِ', 'بدونِ'],
+  ['جِدارِيَّة', 'دیواری'],
+  ['حادِثَة', 'رویداد، تصادف'],
+  ['حَدَثَ / يَحْدُثُ', 'رخ داد'],
+  ['دَمْع (ج: دُموع)', 'اشک'],
+  ['رَقَدَ / يَرْقُدُ', 'بستری شد، خوابید'],
+  ['سُرْعَة', 'سرعت'],
+  ['شَرَحَ / يَشْرَحُ', 'توضیح داد'],
+  ['شُرْطِيُّ الْمُرورِ', 'پلیس راهنمایی'],
+  ['صَحيفَة', 'روزنامه'],
+  ['صَدَمَ / يَصْدِمُ', 'برخورد کرد'],
+  ['قانون (ج: قَوانين)', 'قانون'],
+  ['قَصَدَ / يَقْصِدُ', 'قصد کرد'],
+  ['مَجْروح', 'زخمی'],
+  ['نادَی / يُنادي', 'صدا زد'],
+  ['هادِئ', 'آرام'],
+  ['وَقَعَ / يَقَعُ', 'اتفاق افتاد']
+]);
+
+// ۲. کارگاه وزن‌ساز فاعل و مفعول
+(function () {
+  const roots = [
+    ['ص ن ع', 'ص', 'ن', 'ع', 'صانِع', 'سازنده', 'مَصْنوع', 'ساخته‌شده'],
+    ['خ ل ق', 'خ', 'ل', 'ق', 'خالِق', 'آفریننده', 'مَخْلوق', 'آفریده‌شده'],
+    ['ع ب د', 'ع', 'ب', 'د', 'عابِد', 'پرستنده', 'مَعْبود', 'پرستیده‌شده'],
+    ['ف ت ح', 'ف', 'ت', 'ح', 'فاتِح', 'گشاینده', 'مَفْتوح', 'گشوده‌شده'],
+    ['ك ت ب', 'ك', 'ت', 'ب', 'كاتِب', 'نویسنده', 'مَكْتوب', 'نوشته‌شده'],
+    ['ض ر ب', 'ض', 'ر', 'ب', 'ضارِب', 'زننده', 'مَضْروب', 'زده‌شده'],
+    ['خ د م', 'خ', 'د', 'م', 'خادِم', 'خدمت‌کننده', 'مَخْدوم', 'خدمت‌شده'],
+    ['ش ه د', 'ش', 'ه', 'د', 'شاهِد', 'گواه‌دهنده', 'مَشْهود', 'گواهی‌داده‌شده'],
+    ['ح م ل', 'ح', 'م', 'ل', 'حامِل', 'حمل‌کننده', 'مَحْمول', 'حمل‌شده'],
+    ['ن ص ر', 'ن', 'ص', 'ر', 'ناصِر', 'یاری‌کننده', 'مَنْصور', 'یاری‌شده']
+  ];
+  const sel = document.getElementById('l2RootSel');
+  sel.innerHTML = roots.map((r, i) => `<option value="${i}">${r[0]} (${r[4]} / ${r[6]})</option>`).join('');
+  function upd() {
+    const r = roots[+sel.value];
+    document.getElementById('l2WeightStage').innerHTML = `
+      <div class="score-pill">ریشه ۳ حرفی: ف = ${r[1]} | ع = ${r[2]} | ل = ${r[3]}</div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;width:100%;margin-top:8px">
+        <div class="step-card" style="text-align:center">
+          <div style="font-size:0.85rem;color:var(--ink-muted)">وزن <strong>فاعِل</strong> (انجام‌دهنده)</div>
+          <div class="ar" style="font-size:1.7rem;font-weight:900;color:var(--accent-dark);margin:6px 0">${r[4]}</div>
+          <div style="font-weight:700">${r[5]}</div>
+        </div>
+        <div class="step-card" style="text-align:center">
+          <div style="font-size:0.85rem;color:var(--ink-muted)">وزن <strong>مَفْعول</strong> (انجام‌شده)</div>
+          <div class="ar" style="font-size:1.7rem;font-weight:900;color:var(--accent-dark);margin:6px 0">${r[6]}</div>
+          <div style="font-weight:700">${r[7]}</div>
+        </div>
+      </div>`;
+  }
+  sel.addEventListener('change', () => { playTone('click'); upd(); });
+  upd();
+})();
+
+// ۳. تمرین عملی نوشتاری (تایپ ریشه و وزن)
+(function () {
+  const qs = [
+    { q: 'بر وزن «فاعِل» از ریشه (ك ت ب) بساز:', sub: 'به معنای نویسنده', ans: ['کاتب', 'كاتب'], hint: 'بعد از «ک» یک الف بگذار: کـ + ا + تـ + ب' },
+    { q: 'بر وزن «مَفْعول» از ریشه (ك ت ب) بساز:', sub: 'به معنای نوشته‌شده', ans: ['مکتوب', 'مكتوب'], hint: 'مـ + ک + ت + و + ب' },
+    { q: 'بر وزن «مَفْعول» از ریشه (ص ن ع) بساز:', sub: 'از دعای جوشن کبیر ص ۲۷', ans: ['مصنوع'], hint: 'مـ + ص + ن + و + ع' },
+    { q: 'بر وزن «فاعِل» از ریشه (ع ب د) بساز:', sub: 'تمرین ۱ ص ۲۷ (پرستنده)', ans: ['عابد'], hint: 'ع + ا + ب + د' },
+    { q: 'بر وزن «مَفْعول» از ریشه (ف ت ح) بساز:', sub: 'تمرین ۱ ص ۲۷ (گشوده‌شده)', ans: ['مفتوح'], hint: 'مـ + ف + ت + و + ح' },
+    { q: 'بر وزن «مَفْعول» از ریشه (ن ص ر) بساز:', sub: 'ص ۳۵ (یاری‌شده)', ans: ['منصور'], hint: 'مـ + ن + ص + و + ر' },
+    { q: 'ریشه ۳ حرفی کلمه «مَرْفوع» را پشت‌سرهم (بدون فاصله یا با فاصله) بنویس:', sub: 'تمرین ص ۲۵', ans: ['رفع', 'ر ف ع'], hint: 'حروف زائد «م» و «و» را حذف کن.' },
+    { q: 'وزن کلمه «عالِم» چیست؟', sub: 'تمرین ۷ ص ۳۱', ans: ['فاعل'], hint: 'با «ف ع ل» بسنج: ع=ف، ل=ع، م=ل.' }
+  ];
+  let idx = 0, score = 0, solved = new Set();
+  const qEl = document.getElementById('l2WQ'), subEl = document.getElementById('l2WSub'), inp = document.getElementById('l2WInput'), res = document.getElementById('l2WRes'), sc = document.getElementById('l2WScore');
+  function show() {
+    const c = qs[idx];
+    qEl.textContent = `${idx + 1}) ${c.q}`;
+    subEl.textContent = c.sub;
+    inp.value = ''; res.style.display = 'none';
+    sc.textContent = `سؤال ${idx + 1} از ${qs.length} | امتیاز: ${score}`;
+    inp.focus();
+  }
+  function check() {
+    const val = normAr(inp.value).replace(/\s+/g, '');
+    if (!val) return;
+    const ok = qs[idx].ans.some(a => normAr(a).replace(/\s+/g, '') === val);
+    res.style.display = 'block';
+    if (ok) {
+      playTone('ok');
+      if (!solved.has(idx)) { solved.add(idx); score++; }
+      res.className = 'result-banner ok';
+      res.textContent = `آفرین! کاملاً درست است: ${qs[idx].ans[0]}`;
+    } else {
+      playTone('bad');
+      res.className = 'result-banner bad';
+      res.textContent = 'دقیق نبود! دوباره امتحان کن یا از دکمه راهنمایی کمک بگیر.';
+    }
+    sc.textContent = `سؤال ${idx + 1} از ${qs.length} | امتیاز: ${score}`;
+  }
+  document.getElementById('l2WCheck').addEventListener('click', check);
+  inp.addEventListener('keydown', e => { if (e.key === 'Enter') check(); });
+  document.getElementById('l2WHint').addEventListener('click', () => { playTone('click'); res.style.display = 'block'; res.className = 'result-banner'; res.textContent = '💡 راهنمایی: ' + qs[idx].hint; });
+  document.getElementById('l2WNext').addEventListener('click', () => { playTone('click'); idx = (idx + 1) % qs.length; show(); });
+  show();
+})();
+
+// ۴. تابلوهای راهنمایی و درست/نادرست (ص ۲۴)
+(function () {
+  const qs = [
+    { q: '⛔ معنای تابلوی «مَمْنوعُ الدُّخولِ» چیست؟', opts: ['ورود ممنوع','گردش به راست ممنوع','گذرگاه پیاده'], ans: 'ورود ممنوع' },
+    { q: '🚫↪️ معنای «اَلدَّوَرانُ عَلَی الْيَمينِ مَمْنوعٌ» چیست؟', opts: ['گردش به راست ممنوع','گردش به چپ ممنوع','عبور حیوانات اهلی'], ans: 'گردش به راست ممنوع' },
+    { q: '🚫↩️ معنای «اَلدَّوَرانُ عَلَی الْيَسارِ مَمْنوعٌ» چیست؟', opts: ['گردش به چپ ممنوع','گردش به راست ممنوع','ورود ممنوع'], ans: 'گردش به چپ ممنوع' },
+    { q: '🐄⚠️ معنای «مُرورُ حَيَواناتٍ أَهْلِيَّةٍ» چیست؟', opts: ['عبور حیوانات اهلی','چراغ عابر پیاده','گذرگاه پیاده'], ans: 'عبور حیوانات اهلی' },
+    { q: '🚶🚦 معنای «إِشارَةُ مُرورِ الْمُشاةِ» چیست؟', opts: ['چراغ عبور عابر پیاده','ورود ممنوع','پارک آموزش ترافیک'], ans: 'چراغ عبور عابر پیاده' },
+    { q: '🚸 معنای «مَمَرُّ الْمُشاةِ» چیست؟', opts: ['گذرگاه عابر پیاده','پیاده‌رو','روزنامه دیواری'], ans: 'گذرگاه عابر پیاده' },
+    { q: 'درست یا نادرست (متن ص ۲۴): سجاد و حسین هم‌کلاسی و دوست بودند.', opts: ['درست ✓','نادرست ✗'], ans: 'درست ✓' },
+    { q: 'درست یا نادرست: سرعت ماشینی که به حسین زد زیاد بود.', opts: ['درست ✓','نادرست ✗'], ans: 'درست ✓' },
+    { q: 'درست یا نادرست: حسین در درمانگاه (مُسْتَوْصَف) بستری شد.', opts: ['درست ✓','نادرست ✗'], ans: 'نادرست ✗' },
+    { q: 'درست یا نادرست: سجاد با خوشحالی (مَسْروراً) به خانه برگشت.', opts: ['درست ✓','نادرست ✗'], ans: 'نادرست ✗' },
+    { q: 'درست یا نادرست: پدر سجاد، حسین را نمی‌شناخت.', opts: ['درست ✓','نادرست ✗'], ans: 'نادرست ✗' }
+  ];
+  let idx = 0, score = 0, answered = false;
+  function render() {
+    answered = false;
+    const c = qs[idx];
+    document.getElementById('l2SScore').textContent = `سؤال ${idx + 1} از ${qs.length} | امتیاز: ${score}`;
+    document.getElementById('l2SQ').textContent = c.q;
+    document.getElementById('l2SRes').style.display = 'none';
+    document.getElementById('l2SNext').style.display = 'none';
+    const box = document.getElementById('l2SOpts');
+    box.innerHTML = c.opts.map(o => `<button class="chip" data-o="${o}">${o}</button>`).join('');
+    box.querySelectorAll('button').forEach(b => b.addEventListener('click', () => {
+      if (answered) return; answered = true;
+      const res = document.getElementById('l2SRes'); res.style.display = 'block';
+      if (b.dataset.o === c.ans) { score++; playTone('ok'); res.className = 'result-banner ok'; res.textContent = 'آفرین! پاسخ درست است.'; }
+      else { playTone('bad'); res.className = 'result-banner bad'; res.textContent = `پاسخ صحیح: ${c.ans}`; }
+      document.getElementById('l2SScore').textContent = `سؤال ${idx + 1} از ${qs.length} | امتیاز: ${score}`;
+      document.getElementById('l2SNext').style.display = 'inline-block';
+    }));
+  }
+  document.getElementById('l2SNext').addEventListener('click', () => { playTone('click'); idx = (idx + 1) % qs.length; render(); });
+  render();
+})();
+
+// ۵. جای‌خالی و ناهماهنگ (تمرین ۵ و ۶ ص ۳۰)
+(function () {
+  const qs = [
+    { q: 'جای‌خالی (تمرین ۵): ماذا ... لِصَديقِكَ حُسَيْنٍ؟', opts: ['حَدَثَ','التّالي','الدُّموعُ','شاحِنُ'], ans: 'حَدَثَ' },
+    { q: 'جای‌خالی: طَلَبَ الْمُدَرِّسُ صُنْعَ صَحيفَةٍ ...', opts: ['جِدارِيَّةٍ','تِلْميذٌ','حَدَثَ','شاحِنُ'], ans: 'جِدارِيَّةٍ' },
+    { q: 'جای‌خالی: سَجّادٌ ... ذَكِيٌّ وَ هادِئٌ.', opts: ['تِلْميذٌ','جِدارِيَّةٍ','الدُّموعُ','التّالي'], ans: 'تِلْميذٌ' },
+    { q: 'جای‌خالی: جَرَتِ ... مِنْ عَيْنَيْهِ.', opts: ['الدُّموعُ','شاحِنُ','حَدَثَ','تِلْميذٌ'], ans: 'الدُّموعُ' },
+    { q: 'جای‌خالی: أَيْنَ ... الْجَوّالِ؟ (شارژر گوشی)', opts: ['شاحِنُ','الدُّموعُ','التّالي','جِدارِيَّةٍ'], ans: 'شاحِنُ' },
+    { q: 'کلمه ناهماهنگ (تمرین ۶ — ردیف ۱):', opts: ['هادِئ','مَكْتوب','مَفْتوح','مَعْبود'], ans: 'هادِئ' },
+    { q: 'کلمه ناهماهنگ (ردیف ۲):', opts: ['خاتَم','كاتِب','خالِق','صانِع'], ans: 'خاتَم' },
+    { q: 'کلمه ناهماهنگ (ردیف ۳):', opts: ['أَكَلَ','شُرْطِيّ','مُدَرِّس','طَبيب'], ans: 'أَكَلَ' },
+    { q: 'کلمه ناهماهنگ (ردیف ۴):', opts: ['جار','رَصيف','شارِع','مَمَرّ'], ans: 'جار' },
+    { q: 'کلمه ناهماهنگ (ردیف ۵):', opts: ['نادَی','سَيّارَة','حافِلَة','طائِرَة'], ans: 'نادَی' }
+  ];
+  let idx = 0, score = 0, answered = false;
+  function render() {
+    answered = false;
+    const c = qs[idx];
+    document.getElementById('l2E56Score').textContent = `سؤال ${idx + 1} از ${qs.length} | امتیاز: ${score}`;
+    document.getElementById('l2E56Q').textContent = c.q;
+    document.getElementById('l2E56Res').style.display = 'none';
+    document.getElementById('l2E56Next').style.display = 'none';
+    const box = document.getElementById('l2E56Opts');
+    box.innerHTML = c.opts.map(o => `<button class="chip ar" data-o="${o}">${o}</button>`).join('');
+    box.querySelectorAll('button').forEach(b => b.addEventListener('click', () => {
+      if (answered) return; answered = true;
+      const res = document.getElementById('l2E56Res'); res.style.display = 'block';
+      if (b.dataset.o === c.ans) { score++; playTone('ok'); res.className = 'result-banner ok'; res.textContent = `آفرین! پاسخ درست: ${c.ans}`; }
+      else { playTone('bad'); res.className = 'result-banner bad'; res.textContent = `پاسخ صحیح: ${c.ans}`; }
+      document.getElementById('l2E56Score').textContent = `سؤال ${idx + 1} از ${qs.length} | امتیاز: ${score}`;
+      document.getElementById('l2E56Next').style.display = 'inline-block';
+    }));
+  }
+  document.getElementById('l2E56Next').addEventListener('click', () => { playTone('click'); idx = (idx + 1) % qs.length; render(); });
+  render();
+})();
+
+// ۶. وصل تعریف‌ها (تمرین ۳ ص ۲۹)
+(function () {
+  const items = [
+    ['قَواعِدُ الْمُرورِ لِلسَّيّاراتِ وَ الْمُشاةِ', 'قَوانينُ الْمُرورِ'],
+    ['مَكانٌ مُجَهَّزٌ لِفَحْصِ الْمَرْضَی وَ عِلاجِهِم', 'اَلْمُسْتَشْفَی'],
+    ['جانِبٌ مِنَ الشّارِعِ لِمُرورِ الْمُشاةِ', 'اَلرَّصيفُ'],
+    ['أَوْراقٌ فيها أَخْبارٌ وَ مَعْلوماتٌ', 'اَلصَّحيفَةُ'],
+    ['جَرَيانُ الدُّموعِ مِنَ الْعَيْنِ', 'اَلْبُكاءُ']
+  ];
+  const pool = items.map(x => x[1]);
+  let idx = 0, score = 0, answered = false;
+  function render() {
+    answered = false;
+    const [def, ans] = items[idx];
+    document.getElementById('l2MScore').textContent = `سؤال ${idx + 1} از ${items.length} | امتیاز: ${score}`;
+    document.getElementById('l2MQ').textContent = def;
+    document.getElementById('l2MRes').style.display = 'none';
+    document.getElementById('l2MNext').style.display = 'none';
+    const box = document.getElementById('l2MOpts');
+    box.innerHTML = pool.map(o => `<button class="chip ar" data-o="${o}">${o}</button>`).join('');
+    box.querySelectorAll('button').forEach(b => b.addEventListener('click', () => {
+      if (answered) return; answered = true;
+      const res = document.getElementById('l2MRes'); res.style.display = 'block';
+      if (b.dataset.o === ans) { score++; playTone('ok'); res.className = 'result-banner ok'; res.textContent = `درست! ${ans}`; }
+      else { playTone('bad'); res.className = 'result-banner bad'; res.textContent = `پاسخ صحیح: ${ans}`; }
+      document.getElementById('l2MScore').textContent = `سؤال ${idx + 1} از ${items.length} | امتیاز: ${score}`;
+      document.getElementById('l2MNext').style.display = 'inline-block';
+    }));
+  }
+  document.getElementById('l2MNext').addEventListener('click', () => { playTone('click'); idx = (idx + 1) % items.length; render(); });
+  render();
+})();
+
+  </script>
+  <script src="../assets/ui.js?v=3"></script>
+  <script src="../assets/sf-persist.js?v=9"></script>
+</body>
+</html>

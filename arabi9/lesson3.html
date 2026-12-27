@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>درس 3: جِسْرُ الصَّداقَةِ | عربی نهم شیرفهم</title>
+  <link rel="stylesheet" href="assets/style.css?v=7">
+  <link rel="stylesheet" href="../assets/ui.css?v=9">
+  <style>
+    .poem-grid { display:grid; grid-template-columns:1fr 1fr; gap:8px 18px; background:var(--bg-soft); border:1px solid var(--border); border-radius:12px; padding:14px 16px; margin:10px 0; }
+    .poem-bayt { display:contents; }
+    .poem-ar { font-weight:800; color:var(--ink); font-size:1.05rem; border-bottom:1px dashed var(--border); padding:6px 0; }
+    .poem-fa { color:var(--ink-muted); font-size:0.93rem; border-bottom:1px dashed var(--border); padding:6px 0; }
+    .write-box { width:100%; max-width:560px; text-align:center; }
+    .write-q { font-size:1.12rem; font-weight:800; margin-bottom:10px; color:var(--ink); }
+    .write-prompt { background:var(--bg-soft); border:1.5px solid var(--border); border-radius:12px; padding:14px; margin-bottom:12px; }
+    .write-actions { display:flex; gap:8px; justify-content:center; flex-wrap:wrap; margin-top:10px; }
+    .score-pill { display:inline-block; padding:4px 12px; border-radius:99px; background:var(--accent-soft); color:var(--accent-dark); font-weight:800; font-size:0.86rem; margin-bottom:10px; }
+    .quiz-opts { display:flex; gap:8px; flex-wrap:wrap; justify-content:center; margin-top:12px; }
+    .step-badge { display:inline-block; background:var(--accent); color:#fff; font-size:0.78rem; font-weight:800; padding:2px 9px; border-radius:99px; margin-left:6px; }
+    .step-card { width:100%; background:#fff; border:1.5px solid var(--border); border-radius:10px; padding:10px 14px; margin:6px 0; text-align:right; }
+    .sign-grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(175px, 1fr)); gap:10px; margin:12px 0; }
+    .sign-card { background:#fff; border:1.5px solid var(--border); border-radius:12px; padding:12px; text-align:center; }
+    .sign-icon { font-size:2rem; line-height:1.2; margin-bottom:6px; }
+    @media (max-width:680px) { .poem-grid { grid-template-columns:1fr; } }
+  </style>
+</head>
+<body class="ar-lesson" data-ch="3">
+  <header class="topbar">
+    <div class="topbar-right">
+      <a class="btn-home" href="index.html">🏠 فهرست عربی ۹</a>
+      <div class="ch-badge">درس 3: جِسْرُ الصَّداقَةِ</div>
+    </div>
+    <nav class="mode-tabs">
+      <button class="mode-tab active" data-mode="slides">📽 ارائه کلاسی</button>
+      <button class="mode-tab" data-mode="notes">📄 درسنامه</button>
+      <button class="mode-tab" data-mode="lab">🔬 آزمایشگاه تصویری</button>
+    </nav>
+    <div class="topbar-tools">
+      <nav class="ui-nav" aria-label="پیمایش">
+        <a href="lesson2.html">→ درس قبلی</a>
+        <a class="home" title="صفحه اصلی" href="../index.html">🏠</a>
+        <a href="lesson4.html">درس بعدی ←</a>
+      </nav>
+      <button class="icon-btn" id="btnSound">🔊 صدا</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="view-slides" class="view-section active">
+      <div class="slide-shell">
+        <div class="slide-progress-bar"><div class="slide-progress-fill" id="slideProgressFill"></div></div>
+        <div class="slide-header">
+          <h1 class="slide-title" id="slideTitle"></h1>
+          <span class="slide-counter" id="slideCounter"></span>
+        </div>
+        <div class="slide-body" id="slideBody"></div>
+        <div class="slide-footer">
+          <button class="btn btn-secondary" id="btnPrevSlide">→ اسلاید قبل</button>
+          <div class="slide-dots" id="slideDots"></div>
+          <button class="btn btn-primary" id="btnNextSlide">اسلاید بعد ←</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="view-notes" class="view-section">
+      <article class="notes-card">
+        <div class="notes-header">
+          <div>
+            <h1 style="font-size:1.45rem">درسنامه جامع درس 3: جِسْرُ الصَّداقَةِ</h1>
+            <p style="color:var(--ink-muted);font-size:0.9rem">داستان کامل پل دوستی، ۱۶ واژه، ساخت فعل امر مفرد مذکر و مؤنث، همزه وصل و التقاء ساکنین و حل کامل همه تمرین‌ها (ص ۳۷ تا ۴۸)</p>
+          </div>
+          <button class="btn btn-secondary btn-sm no-print" onclick="window.print()">🖨 چاپ درسنامه</button>
+        </div>
+        
+        <div class="notes-section">
+          <h3>۱. واژه‌نامه کامل درس ۳ (المُعْجَم — ص ۳۸)</h3>
+          <div style="overflow-x:auto">
+            <table class="clean-table">
+              <tr><th>واژه</th><th>معنا</th><th>واژه</th><th>معنا</th><th>واژه</th><th>معنا</th></tr>
+              <tr><td class="ar">اِعْتَذَرَ / يَعْتَذِرُ</td><td>عذرخواهی کرد</td><td class="ar">باقِيَة</td><td>باقی‌مانده</td><td class="ar">جِدار</td><td>دیوار</td></tr>
+              <tr><td class="ar">جِسْر (ج: جُسور)</td><td>پل</td><td class="ar">حَفَرَ / يَحْفِرُ</td><td>کند، حفر کرد</td><td class="ar">خَشَب (ج: أَخْشاب)</td><td>چوب</td></tr>
+              <tr><td class="ar">صَرَخَ / يَصْرُخُ</td><td>فریاد زد</td><td class="ar">طَرَقَ / يَطْرُقُ</td><td>در زد، کوبید</td><td class="ar">عَلَيَّ الذَّهابُ</td><td>باید بروم</td></tr>
+              <tr><td class="ar">غَضْبان</td><td>خشمگین</td><td class="ar">قَبَّلَ / يُقَبِّلُ</td><td>بوسید</td><td class="ar">قَسَّمَ / يُقَسِّمُ</td><td>تقسیم کرد</td></tr>
+              <tr><td class="ar">قَمْح</td><td>گندم</td><td class="ar">مَخْزَن</td><td>انبار</td><td class="ar">نَجّار</td><td>نجار</td></tr>
+              <tr><td class="ar">نَدِمَ / يَنْدَمُ</td><td>پشیمان شد</td><td class="ar">قاطِعُ الرَّحِمِ</td><td>قطع‌کننده صله رحم</td><td class="ar">جارُ السّوءِ</td><td>همسایه بد</td></tr>
+            </table>
+          </div>
+        </div>
+
+        <div class="notes-section">
+          <h3>۲. متن کامل داستان «جِسْرُ الصَّداقَةِ» با ترجمه خط‌به‌خط (ص ۳۹ و ۴۰)</h3>
+          <div class="qa-row"><span class="ar">كانَ أَخوانِ (حَميدٌ الْأَكْبَرُ وَ سَعيدٌ الْأَصْغَرُ) يَعيشانِ في مَزْرَعَةِ قَمْحٍ بِصَداقَةٍ وَ مَحَبَّةٍ، حَتَّی وَقَعَتْ بَيْنَهُما عَداوَةٌ.</span> ← دو برادر (حمید بزرگ‌تر و سعید کوچک‌تر) در مزرعه گندم با دوستی و محبت زندگی می‌کردند تا اینکه میانشان دشمنی افتاد.</div>
+          <div class="qa-row"><span class="ar">غَضِبَ حَميدٌ وَ صَرَخَ: «اُخْرُجْ مِنْ مَزْرَعَتي!» وَ قالَتْ زَوْجَةُ حَميدٍ لِزَوْجَةِ سَعيدٍ: «اُخْرُجي مِنْ بَيْتِنا!»</span> ← حمید خشمگین شد و فریاد زد: «از مزرعه‌ام بیرون برو!» و همسر حمید به همسر سعید گفت: «از خانه‌مان بیرون برو!»</div>
+          <div class="qa-row"><span class="ar">في صَباحِ أَحَدِ الْأَيّامِ طَرَقَ نَجّارٌ بابَ بَيْتِ حَميدٍ وَ بَحَثَ عَنْ عَمَلٍ.</span> ← صبح یکی از روزها نجاری درِ خانه حمید را زد و به دنبال کار بود.</div>
+          <div class="qa-row"><span class="ar">أَشارَ حَميدٌ إِلَی نَهْرٍ حَفَرَهُ سَعيدٌ لِتَقْسيمِ الْمَزْرَعَةِ نِصْفَيْنِ، وَ طَلَبَ مِنَ النَّجّارِ أَنْ يَصْنَعَ جِداراً خَشَبِيّاً بِالْأَخْشابِ الْمَوْجودَةِ فِي الْمَخْزَنِ، ثُمَّ ذَهَبَ إِلَی السّوقِ.</span> ← حمید به نهری اشاره کرد که سعید برای دو نیم کردن مزرعه حفر کرده بود، و از نجار خواست با چوب‌های موجود در انبار دیواری چوبی بسازد، سپس به بازار رفت.</div>
+          <div class="qa-row"><span class="ar">لَمّا رَجَعَ حَميدٌ مَساءً، تَعَجَّبَ كَثيراً؛ لِأَنَّ النَّجّارَ صَنَعَ جِسْراً فَوْقَ النَّهْرِ بَدَلاً مِنَ الْجِدارِ!</span> ← وقتی حمید عصر برگشت بسیار شگفت‌زده شد؛ زیرا نجار به جای دیوار، روی نهر پلی ساخته بود!</div>
+          <div class="qa-row"><span class="ar">جاءَ سَعيدٌ وَ ظَنَّ أَنَّ أَخاهُ أَمَرَ بِصُنْعِ الْجِسْرِ، فَعَبَرَ الْجِسْرَ باكِياً وَ قَبَّلَ أَخاهُ وَ اعْتَذَرَ مِنْهُ.</span> ← سعید آمد و گمان کرد برادرش دستور ساخت پل را داده است؛ پس گریان از پل عبور کرد، برادرش را بوسید و از او عذرخواهی کرد.</div>
+          <div class="qa-row"><span class="ar">دَعا حَميدٌ النَّجّارَ لِلضِّيافَةِ ثَلاثَةَ أَيّامٍ، فَاِعْتَذَرَ النَّجّارُ وَ قالَ: «جُسورٌ كَثيرَةٌ باقِيَةٌ؛ عَلَيَّ الذَّهابُ لِصُنْعِها.»</span> ← حمید نجار را برای سه روز مهمانی دعوت کرد، اما نجار عذرخواهی کرد و گفت: «پل‌های زیادی باقی مانده‌اند؛ باید برای ساخت آن‌ها بروم.»</div>
+          <div class="callout why"><strong>حدیث درس (ص ۴۰):</strong> <span class="ar">اِثْنانِ لا يَنْظُرُ اللّٰهُ إِلَيْهِما: قاطِعُ الرَّحِمِ وَ جارُ السّوءِ.</span> (خداوند به دو نفر نظر رحمت نمی‌کند: قطع‌کننده پیوند خویشاوندی و همسایه بد.)</div>
+          <p><strong>درست و نادرست متن (ص ۴۱):</strong> ۱) درست | ۲) نادرست (نجار <span class="ar">جِسْراً</span> ساخت، نه جِداراً) | ۳) نادرست (نجار عذرخواهی کرد و رفت) | ۴) درست | ۵) نادرست (پشیمان شد و برادرش را بوسید) | ۶) درست.</p>
+        </div>
+
+        <div class="notes-section">
+          <h3>۳. قواعد کامل «فعل امر مفرد مذکر و مؤنث» (ص ۴۱ و ۴۲)</h3>
+          <ul>
+            <li><strong>مذکر (<span class="ar">اِفْعَلْ / اُفْعُلْ</span>):</strong> از مضارع مخاطب (<span class="ar">تَفْعَلُ</span>)، حرف «تـ» را حذف، آخر را ساکن و اگر اولش ساکن شد همزه می‌گذاریم. اگر عین‌الفعل (دومین حرف ریشه) ضمه (ـُ) داشت همزه <strong>اُ</strong> و در غیر این صورت (فتحه یا کسره) همزه <strong>اِ</strong> می‌گیرد: <span class="ar">تَسْمَعُ ← اِسْمَعْ</span> | <span class="ar">تَجْلِسُ ← اِجْلِسْ</span> | <span class="ar">تَكْتُبُ ← اُكْتُبْ</span>.</li>
+            <li><strong>مؤنث (<span class="ar">اِفْعَلي / اُفْعُلي</span>):</strong> از مضارع مخاطب مؤنث (<span class="ar">تَفْعَلينَ</span>)، حرف «تـ» اول و «نَ» آخر را حذف و همزه مناسب می‌گذاریم: <span class="ar">تَعْلَمينَ ← اِعْلَمي</span> | <span class="ar">تَجْلِبينَ ← اِجْلِبي</span> | <span class="ar">تَصْدُقينَ ← اُصْدُقي</span>.</li>
+            <li><strong>ترجمه ۶ جمله ص ۴۲:</strong> ۱) <span class="ar">اِبْحَثْ عَنِ الْمِفْتاحِ</span> (دنبال کلید بگرد) | ۲) <span class="ar">اِزْرَعي قَمْحاً</span> (گندم بکار) | ۳) <span class="ar">اِرْفَعْ عَلَمَ إيران</span> (پرچم ایران را بالا ببر) | ۴) <span class="ar">اِرْجِعي إِلَیٰ رَبِّكِ</span> (به سوی پروردگارت بازگرد) | ۵) <span class="ar">اُطْلُبْ خَيْرَ الْأُمورِ</span> (بهترین کارها را بخواه) | ۶) <span class="ar">اُشْكُري أُمَّكِ</span> (از مادرت سپاسگزاری کن).</li>
+          </ul>
+        </div>
+
+        <div class="notes-section">
+          <h3>۴. حل کامل تمام تمرین‌های کتاب (ص ۴۳ تا ۴۸)</h3>
+          <p><strong>تمرین اول (درست/نادرست ص ۴۳):</strong> ۱) درست | ۲) نادرست (امام رضا ع امام هشتم است، نه سوم) | ۳) درست | ۴) درست | ۵) نادرست (مُسْتَشْفَی بیمارستان است، نه پل).</p>
+          <p><strong>تمرین دوم (ص ۴۳):</strong> <span class="ar">رَجاءً، اِلْعَبْ مَعَنا كُرَةَ الْقَدَمِ.</span> (لطفاً با ما فوتبال بازی کن — مذکر) | <span class="ar">رَجاءً، اِلْعَبي مَعَنا كُرَةَ الْمِنْضَدَةِ.</span> (لطفاً با ما تنیس روی میز بازی کن — مؤنث).</p>
+          <p><strong>تمرین سوم (آیات قرآنی و استخراج امر — ص ۴۴):</strong> ۱) مؤمنون ۱۰۹: <span class="ar">فَاغْفِرْ</span> (بیامرز)، <span class="ar">وَارْحَمْ</span> (رحم کن) — نکته همزه وصل | ۲) اعراف ۱۵۶: <span class="ar">وَاكْتُبْ</span> (بنویس) | ۳) آل عمران ۱۴۷: <span class="ar">اُنْصُرْ</span> (یاری کن) | ۴) حجر ۳۴: <span class="ar">فَاخْرُجْ</span> (بیرون برو) | ۵) فجر ۳۰: <span class="ar">وَادْخُلي</span> (داخل شو — مؤنث).</p>
+          <p><strong>تمرین چهارم (جدول مفرد/مثنی/جمع — ص ۴۴):</strong> مفرد مؤنث: <span class="ar">زَوْجَة</span> | مثنی مذکر: <span class="ar">جِسْرَيْنِ</span> | مثنی مؤنث: <span class="ar">تِلْميذَتانِ</span> | جمع مذکر سالم: <span class="ar">راحِمونَ</span> | جمع مؤنث سالم: <span class="ar">صالِحات</span> | جمع مکسر: <span class="ar">صِعاب</span>.</p>
+          <p><strong>تمرین پنجم (تبدیل مذکر به مؤنث — ص ۴۵):</strong> <span class="ar">يا أَخي، اِسْمَعْ كَلامَ مُدَرِّسِنا</span> ← <span class="ar">يا أُخْتي، اِسْمَعي كَلامَ مُدَرِّسَتِنا</span> | <span class="ar">يا أَيُّهَا التِّلْميذُ، اُشْكُرْ رَبَّكَ</span> ← <span class="ar">يا أَيَّتُهَا التِّلْميذَةُ، اُشْكُري رَبَّكِ</span>.</p>
+          <p><strong>تمرین ششم (انتخاب گزینه درست — ص ۴۵):</strong> ۱) <span class="ar">اِرْحَمْ</span> | ۲) <span class="ar">جِسْراً</span> | ۳) <span class="ar">قَسَّمَ</span> | ۴) <span class="ar">رَقَدَ</span> | ۵) <span class="ar">غَضْبانُ</span> | ۶) <span class="ar">مَصْنَعِ</span>.</p>
+          <p><strong>تمرین هفتم (مترادف و متضاد — ص ۴۶):</strong> مترادف‌ها: <span class="ar">تِلْميذ = طالِب</span> | <span class="ar">عِنْدَما = لَمّا</span> | <span class="ar">حَزين = مَحْزون</span>. متضادها: <span class="ar">جَمال ≠ قُبْح</span> | <span class="ar">شَقاوَة ≠ سَعادَة</span>.</p>
+          <p><strong>كَنْزُ الْحِكْمَةِ (ص ۴۶):</strong> احادیث با تفکیک افعال ماضی، مضارع و امر و نکته کسره التقاء ساکنین در <span class="ar">فَاجْعَلِ الْعَفْوَ</span>.</p>
+          <p><strong>۱۲ فعل امر تصویری (ص ۴۸):</strong> <span class="ar">اُخْرُجْ</span> (بیرون برو) | <span class="ar">اُشْكُري</span> (تشکر کن-مؤنث) | <span class="ar">اِجْعَلْ</span> (قرار بده) | <span class="ar">اِقْرَئي</span> (بخوان-مؤنث) | <span class="ar">اِسْمَعي</span> (بشنو-مؤنث) | <span class="ar">اِجْلِسْ</span> (بنشین) | <span class="ar">اِصْبِري</span> (صبر کن-مؤنث) | <span class="ar">اِحْفَرْ</span> (حفر کن) | <span class="ar">اُكْتُبْ</span> (بنویس) | <span class="ar">اُنْظُري</span> (نگاه کن-مؤنث) | <span class="ar">اِلْعَبْ</span> (بازی کن) | <span class="ar">اِضْحَكي</span> (بخند-مؤنث).</p>
+        </div>
+
+      </article>
+    </section>
+
+    <section id="view-lab" class="view-section">
+      <div class="lab-pills">
+        
+        <button class="lab-pill active" data-lab="l3-maker">⚙️ ماشین ساخت فعل امر</button>
+        <button class="lab-pill" data-lab="l3-write">✍️ تمرین عملی نوشتاری</button>
+        <button class="lab-pill" data-lab="l3-choice">🎯 گزینه درست (تمرین ۶)</button>
+        <button class="lab-pill" data-lab="l3-syn">⚡ مترادف، متضاد و جمع (تمرین ۴ و ۷)</button>
+        <button class="lab-pill" data-lab="l3-verses">📖 تشخیص امر در آیات و احادیث</button>
+        <button class="lab-pill" data-lab="l3-fc">🗂 فلش‌کارت ۱۶ واژه</button>
+
+      </div>
+      
+      <div class="lab-panel active" id="l3-maker">
+        <div class="lab-grid">
+          <div class="lab-controls">
+            <div class="control-row">
+              <label>فعل را انتخاب کن:</label>
+              <select id="l3VerbSel"></select>
+            </div>
+            <div class="control-row">
+              <label>مخاطب:</label>
+              <select id="l3GenSel">
+                <option value="m">مفرد مذکر (أَنْتَ)</option>
+                <option value="f">مفرد مؤنث (أَنْتِ)</option>
+              </select>
+            </div>
+          </div>
+          <div class="lab-stage" id="l3MakerStage"></div>
+        </div>
+      </div>
+
+      <div class="lab-panel" id="l3-write">
+        <div class="lab-stage">
+          <div class="write-box">
+            <div class="score-pill" id="l3WScore">امتیاز: ۰ از ۸</div>
+            <div class="write-prompt">
+              <div class="write-q" id="l3WQ"></div>
+              <div id="l3WSub" style="color:var(--ink-muted);font-size:0.92rem"></div>
+            </div>
+            <input type="text" id="l3WInput" dir="rtl" placeholder="فعل امر عربی را اینجا تایپ کن..." style="width:100%;max-width:420px">
+            <div class="write-actions">
+              <button class="btn btn-primary" id="l3WCheck">بررسی پاسخ ✓</button>
+              <button class="btn btn-secondary" id="l3WHint">💡 راهنمایی</button>
+              <button class="btn btn-secondary" id="l3WNext">سؤال بعدی ←</button>
+            </div>
+            <div class="result-banner" id="l3WRes" style="display:none"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="lab-panel" id="l3-choice">
+        <div class="lab-stage">
+          <div class="score-pill" id="l3CScore">سؤال ۱ از ۶ | امتیاز: ۰</div>
+          <div class="ar-block" id="l3CQ" style="width:100%;max-width:560px"></div>
+          <div class="quiz-opts" id="l3COpts"></div>
+          <div class="result-banner" id="l3CRes" style="display:none"></div>
+          <button class="btn btn-secondary btn-sm" id="l3CNext" style="margin-top:10px;display:none">جمله بعدی ←</button>
+        </div>
+      </div>
+
+      <div class="lab-panel" id="l3-syn">
+        <div class="lab-stage">
+          <div class="score-pill" id="l3SScore">سؤال ۱ از ۱۱ | امتیاز: ۰</div>
+          <div id="l3SQ" style="font-size:1.15rem;font-weight:800;margin-bottom:10px;text-align:center"></div>
+          <div class="quiz-opts" id="l3SOpts"></div>
+          <div class="result-banner" id="l3SRes" style="display:none"></div>
+          <button class="btn btn-secondary btn-sm" id="l3SNext" style="margin-top:10px;display:none">سؤال بعدی ←</button>
+        </div>
+      </div>
+
+      <div class="lab-panel" id="l3-verses">
+        <div class="lab-stage">
+          <div class="score-pill" id="l3VScore">سؤال ۱ از ۶ | امتیاز: ۰</div>
+          <div class="ar-block" id="l3VQ" style="width:100%;max-width:560px"></div>
+          <div style="color:var(--ink-muted);font-size:0.9rem;margin-bottom:6px">فعل امرِ به کار رفته در این آیه یا حدیث کدام است؟</div>
+          <div class="quiz-opts" id="l3VOpts"></div>
+          <div class="result-banner" id="l3VRes" style="display:none"></div>
+          <button class="btn btn-secondary btn-sm" id="l3VNext" style="margin-top:10px;display:none">آیه/حدیث بعدی ←</button>
+        </div>
+      </div>
+
+      <div class="lab-panel" id="l3-fc">
+        <p style="margin-bottom:10px;color:var(--ink-muted)">روی هر کارت کلیک کن تا معنایش باز شود (۱۶ واژه کلیدی درس ۳):</p>
+        <div class="fc-grid" id="fc3"></div>
+      </div>
+
+    </section>
+  </main>
+
+  <script>
+window.CHAPTER_SLIDES = [
+  {
+    title: "درس ۳: جِسْرُ الصَّداقَةِ — بخش اول داستان (ص ۳۹)",
+    html: `
+      <div class="story-intro">دو برادر (حمید و سعید) پس از سال‌ها دوستی در مزرعه گندم با هم قهر می‌کنند و سعید نهری وسط مزرعه می‌کند؛ حمید از یک نجار می‌خواهد دیواری چوبی بینشان بسازد.</div>
+      <div class="sent-toolbar"><span>💡 روی هر جمله کلیک کن تا ترجمه و واژگان مهم آن زیرش باز شود</span><button type="button" class="btn btn-secondary btn-sm" data-toggle-all-sents>نمایش همه ترجمه‌ها ▾</button></div>
+      <div class="sent-list">
+        <div class="sent-item" role="button" tabindex="0"><div class="sent-ar"><span>غَضِبَ حَميدٌ وَ صَرَخَ: «اُخْرُجْ مِنْ مَزْرَعَتي!» وَ قالَتْ زَوْجَةُ حَميدٍ لِزَوْجَةِ سَعيدٍ: «اُخْرُجي مِنْ بَيْتِنا!»</span><span class="sent-chevron">▾</span></div><div class="sent-detail"><div class="sent-fa">ترجمه: حمید خشمگین شد و فریاد زد: «از مزرعه‌ام بیرون برو!» و همسر حمید به همسر سعید گفت: «از خانه‌مان بیرون برو!»</div><div class="sent-vocab"><span class="sv-chip"><b>صَرَخَ</b>: فریاد زد</span><span class="sv-chip"><b>اُخْرُجْ</b>: بیرون برو (مذکر)</span><span class="sv-chip"><b>اُخْرُجي</b>: بیرون برو (مؤنث)</span></div></div></div>
+        <div class="sent-item" role="button" tabindex="0"><div class="sent-ar"><span>في صَباحِ أَحَدِ الْأَيّامِ طَرَقَ نَجّارٌ بابَ بَيْتِ حَميدٍ بَحْثاً عَنْ عَمَلٍ.</span><span class="sent-chevron">▾</span></div><div class="sent-detail"><div class="sent-fa">ترجمه: صبح یکی از روزها نجاری به دنبال کار درِ خانه حمید را زد.</div><div class="sent-vocab"><span class="sv-chip"><b>طَرَقَ</b>: در زد، کوبید</span><span class="sv-chip"><b>نَجّار</b>: نجار</span><span class="sv-chip"><b>بَحْثاً عَنْ</b>: به دنبالِ</span></div></div></div>
+        <div class="sent-item" role="button" tabindex="0"><div class="sent-ar"><span>أَشارَ حَميدٌ إِلَی نَهْرٍ حَفَرَهُ سَعيدٌ لِتَقْسيمِ الْمَزْرَعَةِ نِصْفَيْنِ،</span><span class="sent-chevron">▾</span></div><div class="sent-detail"><div class="sent-fa">ترجمه: حمید به نهری اشاره کرد که سعید برای دو نیم کردن مزرعه حفر کرده بود،</div><div class="sent-vocab"><span class="sv-chip"><b>حَفَرَ</b>: حفر کرد، کند</span><span class="sv-chip"><b>تَقْسيم</b>: تقسیم کردن</span><span class="sv-chip"><b>نِصْفَيْنِ</b>: دو نیمه</span></div></div></div>
+        <div class="sent-item" role="button" tabindex="0"><div class="sent-ar"><span>وَ طَلَبَ مِنَ النَّجّارِ أَنْ يَصْنَعَ جِداراً خَشَبِيّاً بِالْأَخْشابِ الْمَوْجودَةِ فِي الْمَخْزَنِ، ثُمَّ ذَهَبَ إِلَی السّوقِ.</span><span class="sent-chevron">▾</span></div><div class="sent-detail"><div class="sent-fa">ترجمه: و از نجار خواست با چوب‌های موجود در انبار دیواری چوبی بسازد، سپس به بازار رفت.</div><div class="sent-vocab"><span class="sv-chip"><b>جِدار</b>: دیوار</span><span class="sv-chip"><b>أَخْشاب</b>: چوب‌ها (م: خَشَب)</span><span class="sv-chip"><b>الْمَخْزَن</b>: انبار</span></div></div></div>
+      </div>`
+  },
+  {
+    title: "جِسْرُ الصَّداقَةِ — بخش دوم و حدیث درس (ص ۴۰)",
+    html: `
+      <div class="story-intro">نجار دانا به جای ساختن دیوار جدایی، روی نهر پلی می‌سازد و همین کار هوشمندانه باعث آشتی دو برادر می‌شود.</div>
+      <div class="sent-toolbar"><span>💡 روی هر جمله کلیک کن تا ترجمه و واژگان مهم آن زیرش باز شود</span><button type="button" class="btn btn-secondary btn-sm" data-toggle-all-sents>نمایش همه ترجمه‌ها ▾</button></div>
+      <div class="sent-list">
+        <div class="sent-item" role="button" tabindex="0"><div class="sent-ar"><span>لَمّا رَجَعَ حَميدٌ مَساءً، تَعَجَّبَ كَثيراً؛ لِأَنَّ النَّجّارَ صَنَعَ جِسْراً فَوْقَ النَّهْرِ بَدَلاً مِنَ الْجِدارِ!</span><span class="sent-chevron">▾</span></div><div class="sent-detail"><div class="sent-fa">ترجمه: وقتی حمید عصر برگشت بسیار شگفت‌زده شد؛ زیرا نجار به جای دیوار، روی نهر پلی ساخته بود!</div><div class="sent-vocab"><span class="sv-chip"><b>لَمّا</b>: هنگامی که</span><span class="sv-chip"><b>جِسْر</b>: پل</span><span class="sv-chip"><b>بَدَلاً مِنْ</b>: به جایِ</span></div></div></div>
+        <div class="sent-item" role="button" tabindex="0"><div class="sent-ar"><span>فِي تِلْكَ اللَّحْظَةِ جاءَ سَعيدٌ وَ ظَنَّ أَنَّ حَميداً أَمَرَ بِصُنْعِ الْجِسْرِ، فَعَبَرَ الْجِسْرَ باكِياً وَ قَبَّلَ أَخاهُ وَ اعْتَذَرَ مِنْهُ.</span><span class="sent-chevron">▾</span></div><div class="sent-detail"><div class="sent-fa">ترجمه: در آن لحظه سعید آمد و گمان کرد حمید دستور ساخت پل را داده است؛ پس گریان از پل عبور کرد، برادرش را بوسید و از او عذرخواهی کرد.</div><div class="sent-vocab"><span class="sv-chip"><b>ظَنَّ</b>: گمان کرد</span><span class="sv-chip"><b>قَبَّلَ</b>: بوسید</span><span class="sv-chip"><b>اِعْتَذَرَ</b>: عذرخواهی کرد</span></div></div></div>
+        <div class="sent-item" role="button" tabindex="0"><div class="sent-ar"><span>دَعا حَميدٌ النَّجّارَ لِلضِّيافَةِ ثَلاثَةَ أَيّامٍ، فَاِعْتَذَرَ النَّجّارُ وَ قالَ: «جُسورٌ كَثيرَةٌ باقِيَةٌ؛ عَلَيَّ الذَّهابُ لِصُنْعِها.»</span><span class="sent-chevron">▾</span></div><div class="sent-detail"><div class="sent-fa">ترجمه: حمید نجار را برای سه روز مهمانی دعوت کرد، اما نجار عذرخواهی کرد و گفت: «پل‌های زیادی باقی مانده‌اند؛ باید برای ساخت آن‌ها بروم.»</div><div class="sent-vocab"><span class="sv-chip"><b>جُسور</b>: پل‌ها (م: جِسْر)</span><span class="sv-chip"><b>باقِيَة</b>: باقی‌مانده</span><span class="sv-chip"><b>عَلَيَّ الذَّهابُ</b>: باید بروم</span></div></div></div>
+        <div class="sent-item" role="button" tabindex="0"><div class="sent-ar"><span>اِثْنانِ لا يَنْظُرُ اللّٰهُ إِلَيْهِما: قاطِعُ الرَّحِمِ وَ جارُ السّوءِ.</span><span class="sent-chevron">▾</span></div><div class="sent-detail"><div class="sent-fa">ترجمه: خداوند به دو نفر نظر (رحمت) نمی‌کند: قطع‌کننده پیوند خویشاوندی و همسایه بد.</div><div class="sent-vocab"><span class="sv-chip"><b>قاطِعُ الرَّحِمِ</b>: قطع‌کننده صله رحم</span><span class="sv-chip"><b>جارُ السّوءِ</b>: همسایه بد</span></div></div></div>
+      </div>`
+  },
+  {
+    title: "واژگان کلیدی درس ۳ (المُعْجَم ص ۳۸)",
+    html: `
+      <table class="clean-table">
+        <tr><th>واژه</th><th>معنا</th><th>واژه</th><th>معنا</th></tr>
+        <tr><td class="ar">جِسْر (ج: جُسور)</td><td>پل</td><td class="ar">جِدار</td><td>دیوار</td></tr>
+        <tr><td class="ar">خَشَب (ج: أَخْشاب)</td><td>چوب</td><td class="ar">مَخْزَن</td><td>انبار</td></tr>
+        <tr><td class="ar">نَجّار</td><td>نجار</td><td class="ar">حَفَرَ / يَحْفِرُ</td><td>کند، حفر کرد</td></tr>
+        <tr><td class="ar">طَرَقَ / يَطْرُقُ</td><td>در زد</td><td class="ar">قَسَّمَ / يُقَسِّمُ</td><td>تقسیم کرد</td></tr>
+        <tr><td class="ar">قَبَّلَ / يُقَبِّلُ</td><td>بوسید</td><td class="ar">اِعْتَذَرَ / يَعْتَذِرُ</td><td>عذرخواهی کرد</td></tr>
+        <tr><td class="ar">نَدِمَ / يَنْدَمُ</td><td>پشیمان شد</td><td class="ar">غَضْبان</td><td>خشمگین</td></tr>
+      </table>`
+  },
+  {
+    title: "قواعد ۱: ساخت فعل امر مفرد مذکر (ص ۴۱)",
+    html: `
+      <p>فعل امر از <strong>فعل مضارع مخاطب</strong> ساخته می‌شود. برای <strong>مفرد مذکر (أَنْتَ)</strong> این ۳ گام را اجرا کن:</p>
+      <div class="step-card"><span class="step-badge">گام ۱</span> حرف مضارع <strong>«تَـ»</strong> را از اول فعل حذف کن.</div>
+      <div class="step-card"><span class="step-badge">گام ۲</span> حرکت آخر فعل را <strong>ساکن (ـْ)</strong> کن.</div>
+      <div class="step-card"><span class="step-badge">گام ۳</span> اگر بعد از حذف «تَـ»، حرف اول ساکن بود، در آغاز <strong>همزه (اِ یا اُ)</strong> بگذار:</div>
+      <table class="clean-table">
+        <tr><th>مضارع مخاطب</th><th>حذف تـ و سکون آخر</th><th>حرکت عین‌الفعل</th><th>فعل امر مذکر</th><th>معنا</th></tr>
+        <tr><td class="ar">تَسْمَعُ</td><td class="ar">سْمَعْ</td><td>فتحه (ـَ) ← <strong>اِ</strong></td><td class="ar"><strong>اِسْمَعْ</strong></td><td>بشنو</td></tr>
+        <tr><td class="ar">تَجْلِسُ</td><td class="ar">جْلِسْ</td><td>کسره (ـِ) ← <strong>اِ</strong></td><td class="ar"><strong>اِجْلِسْ</strong></td><td>بنشین</td></tr>
+        <tr><td class="ar">تَكْتُبُ</td><td class="ar">كْتُبْ</td><td>ضمه (ـُ) ← <strong>اُ</strong></td><td class="ar"><strong>اُكْتُبْ</strong></td><td>بنویس</td></tr>
+      </table>`
+  },
+  {
+    title: "قواعد ۲: ساخت فعل امر مفرد مؤنث (ص ۴۱)",
+    html: `
+      <p>برای ساخت فعل امر <strong>مفرد مؤنث (أَنْتِ)</strong>، از مضارع <span class="ar">تَفْعَلينَ</span> استفاده می‌کنیم:</p>
+      <div class="step-card"><span class="step-badge">گام ۱</span> «تَـ» اول و <strong>«نَ» آخر</strong> را حذف کن.</div>
+      <div class="step-card"><span class="step-badge">گام ۲</span> همزه <strong>اِ</strong> (برای فتحه و کسره عین‌الفعل) یا <strong>اُ</strong> (برای ضمه عین‌الفعل) را در آغاز بگذار.</div>
+      <table class="clean-table">
+        <tr><th>مضارع مؤنث</th><th>فعل امر مؤنث</th><th>معنا</th></tr>
+        <tr><td class="ar">تَعْلَمينَ</td><td class="ar"><strong>اِعْلَمي</strong></td><td>بدان (ای خانم)</td></tr>
+        <tr><td class="ar">تَجْلِبينَ</td><td class="ar"><strong>اِجْلِبي</strong></td><td>بیاور (ای خانم)</td></tr>
+        <tr><td class="ar">تَصْدُقينَ</td><td class="ar"><strong>اُصْدُقي</strong></td><td>راست بگو (ای خانم)</td></tr>
+      </table>
+      <div class="reveal-box">
+        <strong>خودآزمایی:</strong> امر مذکر و مؤنث از <span class="ar">تَشْكُرُ / تَشْكُرينَ</span> چیست؟
+        <button class="btn btn-secondary btn-sm" data-reveal style="margin-right:8px">نمایش پاسخ</button>
+        <div class="reveal-content">چون حرف دوم ریشه (ك) ضمه دارد: مذکر ← <strong>اُشْكُرْ</strong> | مؤنث ← <strong>اُشْكُري</strong>.</div>
+      </div>`
+  },
+  {
+    title: "قانون طلایی همزه وصل و التقاء ساکنین (ص ۴۴ و ۴۶)",
+    html: `
+      <div class="callout tip">
+        <strong>۱) همزه وصل (ص ۴۴):</strong> وقتی قبل از فعل امر حرفی مانند <span class="ar">وَ</span> یا <span class="ar">فَـ</span> بیاید، همزه امر نوشته می‌شود اما خوانده نمی‌شود:<br>
+        <span class="ar">فَـ + اِغْفِرْ = فَاغْفِرْ</span> (فَغْفِرْ خوانده می‌شود) | <span class="ar">وَ + اِرْحَمْ = وَارْحَمْ</span> | <span class="ar">وَ + اُدْخُلي = وَادْخُلي</span>.
+      </div>
+      <div class="callout why">
+        <strong>۲) کسره التقاء ساکنین (ص ۴۶):</strong> هرگاه بعد از فعل امر مذکرِ ساکن، اسمی با <span class="ar">الـ</span> بیاید، برای راحتی تلفظ به آخر فعل امر کسره (ـِ) می‌دهند:<br>
+        <span class="ar">فَاجْعَلْ + الْعَفْوَ ← فَاجْعَلِ الْعَفْوَ</span> (پس گذشت را قرار بده).
+      </div>`
+  },
+  {
+    title: "تمرین ترجمه ص ۴۲ و آیات قرآنی ص ۴۴",
+    html: `
+      <div class="qa-row"><span class="ar">اِبْحَثْ عَنِ الْمِفْتاحِ</span> (دنبال کلید بگرد) | <span class="ar">اِزْرَعي قَمْحاً</span> (گندم بکار) | <span class="ar">اِرْفَعْ عَلَمَ إيران</span> (پرچم ایران را بالا ببر)</div>
+      <div class="qa-row"><span class="ar">اِرْجِعي إِلَیٰ رَبِّكِ</span> (به سوی پروردگارت بازگرد) | <span class="ar">اُطْلُبْ خَيْرَ الْأُمورِ</span> (بهترین کارها را بخواه) | <span class="ar">اُشْكُري أُمَّكِ</span> (از مادرت تشکر کن)</div>
+      <div class="reveal-box">
+        <strong>خودآزمایی آیات (تمرین ۳ ص ۴۴):</strong> در آیه <span class="ar">رَبَّنا آمَنّا فَاغْفِرْ لَنا وَارْحَمْنا</span> چند فعل امر وجود دارد؟
+        <button class="btn btn-secondary btn-sm" data-reveal style="margin-right:8px">نمایش پاسخ</button>
+        <div class="reveal-content">دو فعل امر: <strong>اِغْفِرْ</strong> (بیامرز) و <strong>اِرْحَمْ</strong> (رحم کن).</div>
+      </div>`
+  },
+  {
+    title: "كَنْزُ الْحِكْمَةِ — گنجینه حکمت (ص ۴۶)",
+    html: `
+      <p>در احادیث ص ۴۶ باید فعل‌های <strong>ماضی، مضارع و امر</strong> را از هم تشخیص دهید:</p>
+      <div class="qa-row">۱) <span class="ar">اِصْبِرْ عَلَی الشَّدائِدِ.</span> ← بر سختی‌ها شکیبا باش. (امر: اِصْبِرْ)</div>
+      <div class="qa-row">۲) <span class="ar">اُذْكُرِ اللّٰهَ في كُلِّ حالٍ.</span> ← خدا را در هر حالی یاد کن. (امر: اُذْكُرْ ← با کسره التقاء ساکنین)</div>
+      <div class="qa-row">۳) <span class="ar">فَاجْعَلِ الْعَفْوَ شِعارَكَ.</span> ← پس گذشت را شعار خود قرار بده. (امر: اِجْعَلْ)</div>
+      <div class="qa-row">۴) <span class="ar">مَنْ زَرَعَ الْعُدْوانَ حَصَدَ الْخُسْرانَ.</span> ← هر کس دشمنی بکارد، زیان درو می‌کند. (ماضی: زَرَعَ، حَصَدَ)</div>
+      <div class="qa-row">۵) <span class="ar">يَنْجَحُ مَنْ يَجْتَهِدُ.</span> ← هر کس تلاش کند موفق می‌شود. (مضارع: يَنْجَحُ، يَجْتَهِدُ)</div>`
+  },
+  {
+    title: "آماده برای ۶ آزمایشگاه تعاملی درس ۳! 🔬",
+    html: `
+      <p>حالا در تب <strong>آزمایشگاه تصویری</strong>، ساخت فعل امر را عملاً تمرین کن:</p>
+      <ul>
+        <li>⚙️ <strong>ماشین گام‌به‌گام ساخت فعل امر</strong> (مذکر و مؤنث برای ۱۰ فعل)</li>
+        <li>✍️ <strong>تمرین عملی نوشتاری</strong> (تبدیل مضارع به امر به‌صورت تایپی!)</li>
+        <li>🎯 <strong>آزمون انتخاب گزینه درست</strong> (تمرین ۶ ص ۴۵)</li>
+        <li>⚡ <strong>مترادف، متضاد و مفرد/مثنی/جمع</strong> (تمرین ۴ و ۷)</li>
+        <li>📖 <strong>تشخیص فعل امر در آیات و احادیث</strong> (تمرین ۳ و کنزالحکمة)</li>
+        <li>🗂 <strong>فلش‌کارت ۱۶ واژه درس ۳</strong></li>
+      </ul>`
+  }
+];
+  </script>
+  <script src="assets/visuals.js?v=7"></script>
+  <script src="assets/common.js?v=7"></script>
+  <script>
+
+// ۱. فلش‌کارت ۱۶ واژه
+renderFlashcards('fc3', [
+  ['اِعْتَذَرَ / يَعْتَذِرُ', 'عذرخواهی کرد'],
+  ['باقِيَة', 'باقی‌مانده'],
+  ['جِدار', 'دیوار'],
+  ['جِسْر (ج: جُسور)', 'پل'],
+  ['حَفَرَ / يَحْفِرُ', 'کند، حفر کرد'],
+  ['خَشَب (ج: أَخْشاب)', 'چوب'],
+  ['صَرَخَ / يَصْرُخُ', 'فریاد زد'],
+  ['طَرَقَ / يَطْرُقُ', 'در زد، کوبید'],
+  ['عَلَيَّ الذَّهابُ', 'باید بروم'],
+  ['غَضْبان', 'خشمگین'],
+  ['قَبَّلَ / يُقَبِّلُ', 'بوسید'],
+  ['قَسَّمَ / يُقَسِّمُ', 'تقسیم کرد'],
+  ['قَمْح', 'گندم'],
+  ['مَخْزَن', 'انبار'],
+  ['نَجّار', 'نجار'],
+  ['نَدِمَ / يَنْدَمُ', 'پشیمان شد']
+]);
+
+// ۲. ماشین گام‌به‌گام ساخت فعل امر
+(function () {
+  const verbs = [
+    { name: 'س م ع (شنیدن)', m: ['تَسْمَعُ','سْمَعْ','فتحه (ـَ) ← اِ','اِسْمَعْ','بشنو'], f: ['تَسْمَعينَ','سْمَعي','فتحه (ـَ) ← اِ','اِسْمَعي','بشنو (ای خانم)'] },
+    { name: 'ج ل س (نشستن)', m: ['تَجْلِسُ','جْلِسْ','کسره (ـِ) ← اِ','اِجْلِسْ','بنشین'], f: ['تَجْلِسينَ','جْلِسي','کسره (ـِ) ← اِ','اِجْلِسي','بنشین (ای خانم)'] },
+    { name: 'ك ت ب (نوشتن)', m: ['تَكْتُبُ','كْتُبْ','ضمه (ـُ) ← اُ','اُكْتُبْ','بنویس'], f: ['تَكْتُبينَ','كْتُبي','ضمه (ـُ) ← اُ','اُكْتُبي','بنویس (ای خانم)'] },
+    { name: 'خ ر ج (خارج شدن)', m: ['تَخْرُجُ','خْرُجْ','ضمه (ـُ) ← اُ','اُخْرُجْ','بیرون برو'], f: ['تَخْرُجينَ','خْرُجي','ضمه (ـُ) ← اُ','اُخْرُجي','بیرون برو (ای خانم)'] },
+    { name: 'ش ك ر (سپاسگزاری)', m: ['تَشْكُرُ','شْكُرْ','ضمه (ـُ) ← اُ','اُشْكُرْ','تشکر کن'], f: ['تَشْكُرينَ','شْكُري','ضمه (ـُ) ← اُ','اُشْكُري','تشکر کن (ای خانم)'] },
+    { name: 'ل ع ب (بازی کردن)', m: ['تَلْعَبُ','لْعَبْ','فتحه (ـَ) ← اِ','اِلْعَبْ','بازی کن'], f: ['تَلْعَبينَ','لْعَبي','فتحه (ـَ) ← اِ','اِلْعَبي','بازی کن (ای خانم)'] },
+    { name: 'ن ظ ر (نگاه کردن)', m: ['تَنْظُرُ','نْظُرْ','ضمه (ـُ) ← اُ','اُنْظُرْ','نگاه کن'], f: ['تَنْظُرينَ','نْظُري','ضمه (ـُ) ← اُ','اُنْظُري','نگاه کن (ای خانم)'] },
+    { name: 'ص ب ر (شکیبایی)', m: ['تَصْبِرُ','صْبِرْ','کسره (ـِ) ← اِ','اِصْبِرْ','صبر کن'], f: ['تَصْبِرينَ','صْبِري','کسره (ـِ) ← اِ','اِصْبِري','صبر کن (ای خانم)'] },
+    { name: 'ر ج ع (بازگشتن)', m: ['تَرْجِعُ','رْجِعْ','کسره (ـِ) ← اِ','اِرْجِعْ','برگرد'], f: ['تَرْجِعينَ','رْجِعي','کسره (ـِ) ← اِ','اِرْجِعي','برگرد (ای خانم)'] },
+    { name: 'ح ف ر (حفر کردن)', m: ['تَحْفِرُ','حْفِرْ','کسره (ـِ) ← اِ','اِحْفَرْ / اِحْفِرْ','حفر کن'], f: ['تَحْفِرينَ','حْفِري','کسره (ـِ) ← اِ','اِحْفِري','حفر کن (ای خانم)'] }
+  ];
+  const vs = document.getElementById('l3VerbSel'), gs = document.getElementById('l3GenSel');
+  vs.innerHTML = verbs.map((v, i) => `<option value="${i}">${v.name}</option>`).join('');
+  function upd() {
+    const v = verbs[+vs.value][gs.value];
+    const isM = gs.value === 'm';
+    document.getElementById('l3MakerStage').innerHTML = `
+      <div class="step-card"><span class="step-badge">گام ۱</span> مضارع مخاطب: <strong class="ar">${v[0]}</strong></div>
+      <div class="step-card"><span class="step-badge">گام ۲</span> حذف «تـ» ${isM ? 'و ساکن کردن آخر' : 'اول و «نَ» آخر'}: <strong class="ar">${v[1]}</strong></div>
+      <div class="step-card"><span class="step-badge">گام ۳</span> حرکت عین‌الفعل: <strong>${v[2]}</strong></div>
+      <div class="result-banner ok" style="font-size:1.25rem">فعل امر نهایی: <span class="ar" style="font-size:1.5rem">${v[3]}</span> — (${v[4]})</div>`;
+  }
+  vs.addEventListener('change', () => { playTone('click'); upd(); });
+  gs.addEventListener('change', () => { playTone('click'); upd(); });
+  upd();
+})();
+
+// ۳. تمرین عملی نوشتاری (ساخت فعل امر تایپی)
+(function () {
+  const qs = [
+    { q: 'فعل امرِ «تَكْتُبُ» (مفرد مذکر: بنویس) را بنویس:', sub: 'حذف تـ + سکون آخر + همزه', ans: ['اكتب', 'اکتب'], hint: 'تـ را بردار و یک «ا» اولش بگذار: اُکْتُبْ' },
+    { q: 'فعل امرِ «تَشْكُرينَ» (مفرد مؤنث: تشکر کن) را بنویس:', sub: 'حذف تـ اول و ن آخر + همزه', ans: ['اشکري', 'اشكري', 'اشکری'], hint: 'تـ و ن را بردار و «ا» بگذار: اُشْکُري' },
+    { q: 'فعل امرِ «تَخْرُجُ» (مفرد مذکر: بیرون برو) را بنویس:', sub: 'از داستان جِسْرُ الصَّداقَةِ ص ۳۹', ans: ['اخرج'], hint: 'اُخْرُجْ' },
+    { q: 'فعل امرِ «تَجْلِسينَ» (مفرد مؤنث: بنشین) را بنویس:', sub: 'مفرد مؤنث', ans: ['اجلسي', 'اجلسی'], hint: 'اِجْلِسي' },
+    { q: 'فعل امرِ «تَلْعَبُ» (مفرد مذکر: بازی کن) را بنویس:', sub: 'تمرین ۲ ص ۴۳', ans: ['العب'], hint: 'اِلْعَبْ' },
+    { q: 'فعل امرِ «تَسْمَعينَ» (مفرد مؤنث: بشنو) را بنویس:', sub: 'تمرین ۵ ص ۴۵', ans: ['اسمعي', 'اسمعی'], hint: 'اِسْمَعي' },
+    { q: 'فعل امرِ «تَصْبِرينَ» (مفرد مؤنث: صبر کن) را بنویس:', sub: 'ص ۴۸', ans: ['اصبري', 'اصبری'], hint: 'اِصْبِري' },
+    { q: 'فعل امرِ «تَرْجِعينَ» (مفرد مؤنث: بازگرد) را بنویس:', sub: 'ص ۴۲ (اِرْجِعي إِلَیٰ رَبِّكِ)', ans: ['ارجعي', 'ارجعی'], hint: 'اِرْجِعي' }
+  ];
+  let idx = 0, score = 0, solved = new Set();
+  const qEl = document.getElementById('l3WQ'), subEl = document.getElementById('l3WSub'), inp = document.getElementById('l3WInput'), res = document.getElementById('l3WRes'), sc = document.getElementById('l3WScore');
+  function show() {
+    const c = qs[idx];
+    qEl.textContent = `${idx + 1}) ${c.q}`;
+    subEl.textContent = c.sub;
+    inp.value = ''; res.style.display = 'none';
+    sc.textContent = `سؤال ${idx + 1} از ${qs.length} | امتیاز: ${score}`;
+    inp.focus();
+  }
+  function check() {
+    const val = normAr(inp.value);
+    if (!val) return;
+    const ok = qs[idx].ans.some(a => normAr(a) === val);
+    res.style.display = 'block';
+    if (ok) {
+      playTone('ok');
+      if (!solved.has(idx)) { solved.add(idx); score++; }
+      res.className = 'result-banner ok';
+      res.textContent = `آفرین! کاملاً درست نوشتی: ${qs[idx].ans[0]}`;
+    } else {
+      playTone('bad');
+      res.className = 'result-banner bad';
+      res.textContent = 'دوباره تلاش کن یا روی «راهنمایی» کلیک کن.';
+    }
+    sc.textContent = `سؤال ${idx + 1} از ${qs.length} | امتیاز: ${score}`;
+  }
+  document.getElementById('l3WCheck').addEventListener('click', check);
+  inp.addEventListener('keydown', e => { if (e.key === 'Enter') check(); });
+  document.getElementById('l3WHint').addEventListener('click', () => { playTone('click'); res.style.display = 'block'; res.className = 'result-banner'; res.textContent = '💡 راهنمایی: ' + qs[idx].hint; });
+  document.getElementById('l3WNext').addEventListener('click', () => { playTone('click'); idx = (idx + 1) % qs.length; show(); });
+  show();
+})();
+
+// ۴. گزینه درست (تمرین ۶ ص ۴۵)
+(function () {
+  const qs = [
+    { q: 'يا رَبِّ، ... والِدَيَّ.', opts: ['اِرْحَمْ','اِرْحَمي','تَرْحَمُ'], ans: 'اِرْحَمْ', tr: 'پروردگارا، به پدر و مادرم رحم کن.' },
+    { q: 'صَنَعَ النَّجّارُ ... فَوْقَ النَّهْرِ.', opts: ['جِسْراً','جِداراً','مَخْزَناً'], ans: 'جِسْراً', tr: 'نجار روی نهر پلی ساخت.' },
+    { q: '... سَعيدٌ الْمَزْرَعَةَ نِصْفَيْنِ.', opts: ['قَسَّمَ','قَبَّلَ','طَرَقَ'], ans: 'قَسَّمَ', tr: 'سعید مزرعه را دو نیم کرد.' },
+    { q: '... الْمَريضُ فِي الْمُسْتَشْفَی.', opts: ['رَقَدَ','صَرَخَ','نَدِمَ'], ans: 'رَقَدَ', tr: 'بیمار در بیمارستان بستری شد.' },
+    { q: 'كانَ الْأَخُ الْأَكْبَرُ ... جِدّاً.', opts: ['غَضْبانَ','باقِيَةً','مَصْنَعاً'], ans: 'غَضْبانَ', tr: 'برادر بزرگ‌تر بسیار خشمگین بود.' },
+    { q: 'يَعْمَلُ أَبي في ... السَّيّاراتِ.', opts: ['مَصْنَعِ','جِسْرِ','قَمْحِ'], ans: 'مَصْنَعِ', tr: 'پدرم در کارخانه خودروسازی کار می‌کند.' }
+  ];
+  let idx = 0, score = 0, answered = false;
+  function render() {
+    answered = false;
+    const c = qs[idx];
+    document.getElementById('l3CScore').textContent = `سؤال ${idx + 1} از ${qs.length} | امتیاز: ${score}`;
+    document.getElementById('l3CQ').textContent = c.q;
+    document.getElementById('l3CRes').style.display = 'none';
+    document.getElementById('l3CNext').style.display = 'none';
+    const box = document.getElementById('l3COpts');
+    box.innerHTML = c.opts.map(o => `<button class="chip ar" data-o="${o}">${o}</button>`).join('');
+    box.querySelectorAll('button').forEach(b => b.addEventListener('click', () => {
+      if (answered) return; answered = true;
+      const res = document.getElementById('l3CRes'); res.style.display = 'block';
+      if (b.dataset.o === c.ans) { score++; playTone('ok'); res.className = 'result-banner ok'; res.textContent = `درست! (${c.tr})`; }
+      else { playTone('bad'); res.className = 'result-banner bad'; res.textContent = `پاسخ صحیح: ${c.ans} — (${c.tr})`; }
+      document.getElementById('l3CScore').textContent = `سؤال ${idx + 1} از ${qs.length} | امتیاز: ${score}`;
+      document.getElementById('l3CNext').style.display = 'inline-block';
+    }));
+  }
+  document.getElementById('l3CNext').addEventListener('click', () => { playTone('click'); idx = (idx + 1) % qs.length; render(); });
+  render();
+})();
+
+// ۵. مترادف، متضاد و مفرد/مثنی/جمع (تمرین ۴ و ۷)
+(function () {
+  const qs = [
+    { q: 'مترادف «تِلْميذ» چیست؟ (تمرین ۷)', opts: ['طالِب','نَجّار','غَضْبان'], ans: 'طالِب' },
+    { q: 'مترادف «عِنْدَما» چیست؟', opts: ['لَمّا','بَدَلاً','عَلَيَّ'], ans: 'لَمّا' },
+    { q: 'مترادف «حَزين» چیست؟', opts: ['مَحْزون','سَعيد','هادِئ'], ans: 'مَحْزون' },
+    { q: 'متضاد «جَمال» چیست؟', opts: ['قُبْح','سَعادَة','صَداقَة'], ans: 'قُبْح' },
+    { q: 'متضاد «شَقاوَة» (بدبختی) چیست؟', opts: ['سَعادَة','عَداوَة','قُبْح'], ans: 'سَعادَة' },
+    { q: 'نوع اسم «زَوْجَة» (تمرین ۴ ص ۴۴):', opts: ['مفرد مؤنث','مثنی مؤنث','جمع مؤنث سالم'], ans: 'مفرد مؤنث' },
+    { q: 'نوع اسم «جِسْرَيْنِ»:', opts: ['مثنی مذکر','جمع مذکر سالم','جمع مکسر'], ans: 'مثنی مذکر' },
+    { q: 'نوع اسم «تِلْميذَتانِ»:', opts: ['مثنی مؤنث','مفرد مؤنث','جمع مؤنث سالم'], ans: 'مثنی مؤنث' },
+    { q: 'نوع اسم «راحِمونَ»:', opts: ['جمع مذکر سالم','مثنی مذکر','جمع مکسر'], ans: 'جمع مذکر سالم' },
+    { q: 'نوع اسم «صالِحات»:', opts: ['جمع مؤنث سالم','مفرد مؤنث','جمع مکسر'], ans: 'جمع مؤنث سالم' },
+    { q: 'نوع اسم «صِعاب»:', opts: ['جمع مکسر','جمع مذکر سالم','مثنی مذکر'], ans: 'جمع مکسر' }
+  ];
+  let idx = 0, score = 0, answered = false;
+  function render() {
+    answered = false;
+    const c = qs[idx];
+    document.getElementById('l3SScore').textContent = `سؤال ${idx + 1} از ${qs.length} | امتیاز: ${score}`;
+    document.getElementById('l3SQ').textContent = c.q;
+    document.getElementById('l3SRes').style.display = 'none';
+    document.getElementById('l3SNext').style.display = 'none';
+    const box = document.getElementById('l3SOpts');
+    box.innerHTML = c.opts.map(o => `<button class="chip" data-o="${o}">${o}</button>`).join('');
+    box.querySelectorAll('button').forEach(b => b.addEventListener('click', () => {
+      if (answered) return; answered = true;
+      const res = document.getElementById('l3SRes'); res.style.display = 'block';
+      if (b.dataset.o === c.ans) { score++; playTone('ok'); res.className = 'result-banner ok'; res.textContent = `آفرین! پاسخ درست: ${c.ans}`; }
+      else { playTone('bad'); res.className = 'result-banner bad'; res.textContent = `پاسخ صحیح: ${c.ans}`; }
+      document.getElementById('l3SScore').textContent = `سؤال ${idx + 1} از ${qs.length} | امتیاز: ${score}`;
+      document.getElementById('l3SNext').style.display = 'inline-block';
+    }));
+  }
+  document.getElementById('l3SNext').addEventListener('click', () => { playTone('click'); idx = (idx + 1) % qs.length; render(); });
+  render();
+})();
+
+// ۶. تشخیص فعل امر در آیات و احادیث
+(function () {
+  const qs = [
+    { q: 'رَبَّنا آمَنّا فَاغْفِرْ لَنا وَارْحَمْنا (مؤمنون ۱۰۹)', opts: ['فَاغْفِرْ / وَارْحَمْ','آمَنّا','رَبَّنا'], ans: 'فَاغْفِرْ / وَارْحَمْ', note: 'آمَنّا فعل ماضی است؛ فَاغْفِرْ و وَارْحَمْ هر دو فعل امر با همزه وصل هستند.' },
+    { q: 'وَاكْتُبْ لَنا في هٰذِهِ الدُّنْيا حَسَنَةً (اعراف ۱۵۶)', opts: ['وَاكْتُبْ','حَسَنَةً','الدُّنْيا'], ans: 'وَاكْتُبْ', note: 'اُكْتُبْ فعل امر مفرد مذکر به معنای بنویس (مقرر کن).' },
+    { q: 'وَانْصُرْنا عَلَی الْقَوْمِ الْكافِرينَ (آل عمران ۱۴۷)', opts: ['وَانْصُرْ','الْقَوْمِ','الْكافِرينَ'], ans: 'وَانْصُرْ', note: 'اُنْصُرْ فعل امر به معنای یاری کن.' },
+    { q: 'قالَ فَاخْرُجْ مِنْها فَإِنَّكَ رَجيمٌ (حجر ۳۴)', opts: ['فَاخْرُجْ','قالَ','رَجيمٌ'], ans: 'فَاخْرُجْ', note: 'قالَ ماضی است و فَاخْرُجْ فعل امر مفرد مذکر.' },
+    { q: 'فَادْخُلي في عِبادي وَادْخُلي جَنَّتي (فجر ۲۹-۳۰)', opts: ['فَادْخُلي / وَادْخُلي','عِبادي','جَنَّتي'], ans: 'فَادْخُلي / وَادْخُلي', note: 'اُدْخُلي فعل امر مفرد مؤنث به معنای داخل شو.' },
+    { q: 'فَاجْعَلِ الْعَفْوَ شِعارَكَ (كنز الحكمة ص ۴۶)', opts: ['فَاجْعَلِ','الْعَفْوَ','شِعارَكَ'], ans: 'فَاجْعَلِ', note: 'اِجْعَلْ فعل امر است که به خاطر التقاء ساکنین کسره گرفته است.' }
+  ];
+  let idx = 0, score = 0, answered = false;
+  function render() {
+    answered = false;
+    const c = qs[idx];
+    document.getElementById('l3VScore').textContent = `سؤال ${idx + 1} از ${qs.length} | امتیاز: ${score}`;
+    document.getElementById('l3VQ').textContent = c.q;
+    document.getElementById('l3VRes').style.display = 'none';
+    document.getElementById('l3VNext').style.display = 'none';
+    const box = document.getElementById('l3VOpts');
+    box.innerHTML = c.opts.map(o => `<button class="chip ar" data-o="${o}">${o}</button>`).join('');
+    box.querySelectorAll('button').forEach(b => b.addEventListener('click', () => {
+      if (answered) return; answered = true;
+      const res = document.getElementById('l3VRes'); res.style.display = 'block';
+      if (b.dataset.o === c.ans) { score++; playTone('ok'); res.className = 'result-banner ok'; res.textContent = 'آفرین! ' + c.note; }
+      else { playTone('bad'); res.className = 'result-banner bad'; res.textContent = `پاسخ صحیح: ${c.ans} — ${c.note}`; }
+      document.getElementById('l3VScore').textContent = `سؤال ${idx + 1} از ${qs.length} | امتیاز: ${score}`;
+      document.getElementById('l3VNext').style.display = 'inline-block';
+    }));
+  }
+  document.getElementById('l3VNext').addEventListener('click', () => { playTone('click'); idx = (idx + 1) % qs.length; render(); });
+  render();
+})();
+
+  </script>
+  <script src="../assets/ui.js?v=3"></script>
+  <script src="../assets/sf-persist.js?v=9"></script>
+</body>
+</html>

@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>درس 4: سَفينَةُ الطُّلّابِ | عربی نهم شیرفهم</title>
+  <link rel="stylesheet" href="assets/style.css?v=7">
+  <link rel="stylesheet" href="../assets/ui.css?v=9">
+  <style>
+    .write-box { width:100%; max-width:560px; text-align:center; }
+    .write-q { font-size:1.12rem; font-weight:800; margin-bottom:10px; color:var(--ink); }
+    .write-prompt { background:var(--bg-soft); border:1.5px solid var(--border); border-radius:12px; padding:14px; margin-bottom:12px; }
+    .write-actions { display:flex; gap:8px; justify-content:center; flex-wrap:wrap; margin-top:10px; }
+    .score-pill { display:inline-block; padding:4px 12px; border-radius:99px; background:var(--accent-soft); color:var(--accent-dark); font-weight:800; font-size:0.86rem; margin-bottom:10px; }
+    .quiz-opts { display:flex; gap:8px; flex-wrap:wrap; justify-content:center; margin-top:12px; }
+    .step-badge { display:inline-block; background:var(--accent); color:#fff; font-size:0.78rem; font-weight:800; padding:2px 9px; border-radius:99px; margin-left:6px; }
+    .step-card { width:100%; background:#fff; border:1.5px solid var(--border); border-radius:10px; padding:10px 14px; margin:6px 0; text-align:right; }
+    .cmp-grid { display:grid; grid-template-columns:1fr 1fr; gap:12px; width:100%; margin-top:8px; }
+    @media (max-width:680px) { .cmp-grid { grid-template-columns:1fr; } }
+  </style>
+</head>
+<body class="ar-lesson" data-ch="4">
+  <header class="topbar">
+    <div class="topbar-right">
+      <a class="btn-home" href="index.html">🏠 فهرست عربی ۹</a>
+      <div class="ch-badge">درس 4: سَفينَةُ الطُّلّابِ</div>
+    </div>
+    <nav class="mode-tabs">
+      <button class="mode-tab active" data-mode="slides">📽 ارائه کلاسی</button>
+      <button class="mode-tab" data-mode="notes">📄 درسنامه</button>
+      <button class="mode-tab" data-mode="lab">🔬 آزمایشگاه تصویری</button>
+    </nav>
+    <div class="topbar-tools">
+      <nav class="ui-nav" aria-label="پیمایش">
+        <a href="lesson3.html">→ درس قبلی</a>
+        <a class="home" title="صفحه اصلی" href="../index.html">🏠</a>
+        <a href="lesson5.html">درس بعدی ←</a>
+      </nav>
+      <button class="icon-btn" id="btnSound">🔊 صدا</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="view-slides" class="view-section active">
+      <div class="slide-shell">
+        <div class="slide-progress-bar"><div class="slide-progress-fill" id="slideProgressFill"></div></div>
+        <div class="slide-header">
+          <h1 class="slide-title" id="slideTitle"></h1>
+          <span class="slide-counter" id="slideCounter"></span>
+        </div>
+        <div class="slide-body" id="slideBody"></div>
+        <div class="slide-footer">
+          <button class="btn btn-secondary" id="btnPrevSlide">→ اسلاید قبل</button>
+          <div class="slide-dots" id="slideDots"></div>
+          <button class="btn btn-primary" id="btnNextSlide">اسلاید بعد ←</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="view-notes" class="view-section">
+      <article class="notes-card">
+        <div class="notes-header">
+          <div>
+            <h1 style="font-size:1.45rem">درسنامه جامع درس 4: سَفينَةُ الطُّلّابِ</h1>
+            <p style="color:var(--ink-muted);font-size:0.9rem">داستان کامل الصبر مفتاح الفرج، ۲۵ واژه، ساخت فعل امر جمع مذکر و مؤنث و مثنی، کنزالحکمة و حل کامل همه تمرین‌ها (ص ۴۹ تا ۶۰)</p>
+          </div>
+          <button class="btn btn-secondary btn-sm no-print" onclick="window.print()">🖨 چاپ درسنامه</button>
+        </div>
+        
+        <div class="notes-section">
+          <h3>۱. واژه‌نامه کامل درس ۴ (المُعْجَم — ۲۵ واژه ص ۵۰)</h3>
+          <div style="overflow-x:auto">
+            <table class="clean-table">
+              <tr><th>واژه</th><th>معنا</th><th>واژه</th><th>معنا</th><th>واژه</th><th>معنا</th></tr>
+              <tr><td class="ar">أَبْحاث (م: بَحْث)</td><td>پژوهش‌ها</td><td class="ar">اِحْتَرَقَ / يَحْتَرِقُ</td><td>آتش گرفت</td><td class="ar">أَداء</td><td>به‌جا آوردن، انجام دادن</td></tr>
+              <tr><td class="ar">إِذْ</td><td>آنگاه</td><td class="ar">أَصابَ / يُصيبُ</td><td>برخورد کرد</td><td class="ar">أَفْرِقَة (م: فَريق)</td><td>تیم‌ها، گروه‌ها</td></tr>
+              <tr><td class="ar">اِنْكَسَرَ / يَنْكَسِرُ</td><td>شکسته شد</td><td class="ar">بَغْتَةً</td><td>ناگهان</td><td class="ar">تَقْتَرِبُ مِنّا (اِقْتَرَبَ)</td><td>به ما نزدیک می‌شود</td></tr>
+              <tr><td class="ar">جامِعَة</td><td>دانشگاه</td><td class="ar">حَرْب (حَرْبِيَّة)</td><td>جنگ (جنگی)</td><td class="ar">دُخان</td><td>دود</td></tr>
+              <tr><td class="ar">رِياح (م: ريح)</td><td>بادها</td><td class="ar">شَباب (م: شابّ)</td><td>جوانان، دوره جوانی</td><td class="ar">صَرَخَ / يَصْرُخُ</td><td>فریاد زد</td></tr>
+              <tr><td class="ar">اَلصّين</td><td>چین</td><td class="ar">عَصَفَ / يَعْصِفُ</td><td>وزید</td><td class="ar">فَرَج</td><td>گشایش، رهایی از سختی</td></tr>
+              <tr><td class="ar">فَقَدَ / يَفْقِدُ</td><td>از دست داد</td><td class="ar">مُحاوَلَة</td><td>تلاش کردن</td><td class="ar">مَضَیٰ / يَمْضي</td><td>گذشت</td></tr>
+              <tr><td class="ar">مَطَر (ج: أَمْطار)</td><td>باران</td><td class="ar">مُواصَلَة</td><td>ادامه دادن</td><td class="ar">مِياه (م: ماء)</td><td>آب‌ها</td></tr>
+              <tr><td class="ar">نَباتات (م: نَبات)</td><td>گیاهان</td><td colspan="4" style="color:var(--ink-muted)">کل واژگان جدید درس چهارم: ۲۵ کلمه</td></tr>
+            </table>
+          </div>
+        </div>
+
+        <div class="notes-section">
+          <h3>۲. متن کامل داستان «اَلصَّبْرُ مِفْتاحُ الْفَرَجِ» با ترجمه خط‌به‌خط (ص ۵۱–۵۲)</h3>
+          <div class="qa-row"><span class="ar">وَقَعَتْ هٰذِهِ الْحِكايَةُ قَبْلَ سَنَواتٍ بَعيدَةٍ في أَحَدِ الْبِلادِ. ذَهَبَ اثْناعَشَرَ طالِباً مِنْ طُلّابِ الْجامِعَةِ مَعَ أُستاذِهِمْ إِلَیٰ سَفْرَةٍ عِلْمِيَّةٍ لِتَهْيِئَةِ أَبْحاثٍ عَنِ الْأَسْماكِ.</span> ← این داستان سال‌های دوری پیش در یکی از کشورها رخ داد. دوازده نفر از دانشجویان دانشگاه با استادشان برای تهیه پژوهش‌هایی درباره ماهی‌ها به سفر علمی رفتند.</div>
+          <div class="qa-row"><span class="ar">كانَتْ مِياهُ الْبَحْرِ هادِئَةً؛ فَجْأَةً ظَهَرَ سَحابٌ فِي السَّماءِ؛ ثُمَّ عَصَفَتْ رِياحٌ شَديدَةٌ وَ صارَ الْبَحْرُ مَوّاجاً. فَأَصابَتْ سَفينَتُهُمْ صَخْرَةً؛ فَخافوا؛ اَلسَّفينَةُ انْكَسَرَتْ قَليلاً وَلٰكِنَّها ما غَرِقَتْ.</span> ← آب‌های دریا آرام بود؛ ناگهان ابری در آسمان پدیدار شد؛ سپس بادهای شدیدی وزید و دریا مواج شد. پس کشتیشان به صخره‌ای برخورد کرد؛ ترسیدند؛ کشتی اندکی شکست اما غرق نشد.</div>
+          <div class="qa-row"><span class="ar">عِنْدَما وَصَلوا إِلَیٰ جَزيرَةٍ مَجْهولَةٍ، فَرِحوا كَثيراً وَ شَكَروا رَبَّهُمْ وَ نَزَلوا فيها؛ مَضَیٰ يَوْمانِ؛ فَما وَجَدوا أَحَداً فِي الْجَزيرَةِ وَ ما جاءَ أَحَدٌ لِنَجاتِهِمْ.</span> ← وقتی به جزیره‌ای ناشناخته رسیدند، بسیار شاد شدند و پروردگارشان را شکر کردند و در آن پیاده شدند؛ دو روز گذشت؛ کسی را در جزیره نیافتند و کسی برای نجاتشان نیامد.</div>
+          <div class="qa-row"><span class="ar">قالَ لَهُمُ الْأُستاذُ: «يا شَبابُ، عَلَيْكُمْ بِالْمُحاوَلَةِ. اِسْمَعوا كَلامي وَ اعْمَلوا بِهِ، كَأَنَّهُ ما حَدَثَ شَيءٌ. عَلَيْكُمْ بِمُواصَلَةِ أَبْحاثِكُمْ.»</span> ← استاد به آن‌ها گفت: «ای جوانان، بر شما باد تلاش کردن. سخنم را بشنوید و به آن عمل کنید، گویی هیچ اتفاقی نیفتاده است. بر شما باد ادامه دادن پژوهش‌هایتان.»</div>
+          <div class="qa-row"><span class="ar">ثُمَّ قَسَّمَهُمْ إِلَیٰ أَرْبَعَةِ أَفْرِقَةٍ: لِلْفَريقِ الْأَوَّلِ: «يا طُلّابُ، اِبْحَثوا عَنْ صَيْدٍ وَ اجْمَعُوا الْحَطَبَ.» لِلْفَريقِ الثّاني: «يا طالِبانِ، اِجْلِبا بَعْضَ الْأَشْياءِ الضَّرورِيَّةِ مِنَ السَّفينَةِ.» لِلْفَريقِ الثّالِثِ: «يا طالِباتُ، اُطْبُخْنَ طَعاماً.» لِلْفَريقِ الرّابِعِ: «يا طالِبَتانِ، اِبْحَثا عَنْ مَوادَّ غِذائِيَّةٍ.»</span> ← سپس آن‌ها را به ۴ گروه تقسیم کرد: به گروه اول: «ای دانشجویان پسر، دنبال شکار بگردید و هیزم جمع کنید.» به گروه دوم: «ای دو دانشجوی پسر، برخی وسایل ضروری را از کشتی بیاورید.» به گروه سوم: «ای دانشجویان دختر، غذا بپزید.» به گروه چهارم: «ای دو دانشجوی دختر، دنبال مواد غذایی بگردید.»</div>
+          <div class="qa-row"><span class="ar">ثُمَّ قالَ لِلْجَميعِ: «﴿اِصْبِروا إِنَّ اللّٰهَ مَعَ الصّابِرينَ﴾» مَضَیٰ أُسْبوعٌ. في يَوْمٍ مِنَ الْأَيّامِ نَزَلَ مَطَرٌ شَديدٌ وَ أَصابَتْ صاعِقَةٌ سَفينَتَهُمْ فَاحْتَرَقَتْ. حَزِنَ الطُّلّابُ وَ قالوا: «فَقَدْنا سَفينَتَنا؛ لا رَجاءَ لِنَجاتِنا.» فَقَرَأَ الْأُستاذُ: ﴿يا أَيُّهَا الَّذينَ آمَنُوا اصْبِروا﴾.</span> ← سپس به همه گفت: «صبر کنید که خدا با صابران است.» یک هفته گذشت. روزی باران شدیدی بارید و صاعقه‌ای به کشتیشان زد و آتش گرفت. دانشجویان غمگین شدند و گفتند: «کشتیمان را از دست دادیم؛ امیدی به نجاتمان نیست.» پس استاد این آیه را خواند: «ای کسانی که ایمان آورده‌اید، شکیبایی کنید.»</div>
+          <div class="qa-row"><span class="ar">وَ بَعْدَ أَداءِ الصَّلاةِ وَ الدُّعاءِ صَرَخَ أَحَدُهُمْ بَغْتَةً: «اُنْظُروا يا زُمَلائي. اُنْظُرْنَ يا زَميلاتي. تِلْكَ سَفينَةٌ حَرْبِيَّةٌ تَقْتَرِبُ مِنّا.» اَلسَّفينَةُ الْحَرْبِيَّةُ اقْتَرَبَتْ مِنْهُمْ وَ نَزَلَ مِنْها جُنودٌ. فَرِحَ الطُّلّابُ وَ سَأَلُوا الْجُنودَ: «كَيْفَ وَجَدْتُمْ مَكانَنا؟» أَجابَ الْجُنودُ: «رَأَيْنا دُخاناً مِنْ بَعيدٍ. فَأَتَيْنا وَ شاهَدْناكُمْ.»</span> ← و پس از به‌جا آوردن نماز و دعا، یکی از آن‌ها ناگهان فریاد زد: «نگاه کنید ای هم‌کلاسی‌هایم (پسر و دختر)! آن یک کشتی جنگی است که به ما نزدیک می‌شود.» کشتی جنگی نزدیک شد و سربازانی پیاده شدند. دانشجویان شاد شدند و پرسیدند: «چگونه جای ما را یافتید؟» سربازان پاسخ دادند: «از دور دودی دیدیم؛ پس آمدیم و شما را مشاهده کردیم.»</div>
+          <p style="margin-top:8px"><strong>درست و نادرست متن (ص ۵۲):</strong> ۱) نادرست (پژوهش درباره ماهی‌ها <span class="ar">الْأَسْماكِ</span> بود، نه گیاهان) | ۲) درست | ۳) نادرست (۱۲ دانشجو بودند، نه ۱۰) | ۴) درست | ۵) نادرست (سال‌های دوری پیش <span class="ar">سَنَواتٍ بَعيدَةٍ</span> بود، نه یک سال پیش).</p>
+        </div>
+
+        <div class="notes-section">
+          <h3>۳. قواعد کامل فعل امر (۲) و ترجمه جملات ص ۵۳–۵۴</h3>
+          <ul>
+            <li><strong>جمع مذکر:</strong> <span class="ar">تَفْعَلونَ ← اِفْعَلوا / اُفْعُلوا</span> (مثال: <span class="ar">اِنْزِلوا، اُشْكُروا</span>)</li>
+            <li><strong>جمع مؤنث:</strong> <span class="ar">تَفْعَلْنَ ← اِفْعَلْنَ / اُفْعُلْنَ</span> (مثال: <span class="ar">اِنْزِلْنَ، اُرْسُمْنَ</span>)</li>
+            <li><strong>مثنی (مذکر و مؤنث):</strong> <span class="ar">تَفْعَلانِ ← اِفْعَلا / اُفْعُلا</span> (مثال: <span class="ar">اِبْحَثا، اِنْزِلا</span>)</li>
+            <li><strong>ترجمه ۶ جمله ص ۵۴:</strong> <span class="ar">اِقْبَلِ الْكَلامَ الْحَقَّ</span> (سخن حق را بپذیر) | <span class="ar">اُرْسُمي صورَةَ الشَّهيدِ</span> (تصویر شهید را نقاشی کن) | <span class="ar">اِغْسِلا أَيْدِيَكُما قَبْلَ الْغَداءِ</span> (دست‌هایتان را پیش از ناهار بشویید) | <span class="ar">اُسْجُدا لِلّٰهِ رَبِّ الْعالَمينَ</span> (برای خدا پروردگار جهانیان سجده کنید) | <span class="ar">اُذْكُروا نِعْمَةَ اللّٰهِ عَلَيْكُمْ</span> (نعمت خدا را بر خود یاد کنید) | <span class="ar">اُهْرُبْنَ مِنْ جَليساتِ السّوءِ</span> (از همنشینان بد دوری کنید/بگریزید).</li>
+          </ul>
+        </div>
+
+        <div class="notes-section">
+          <h3>۴. حل کامل تمام تمرین‌های درس ۴ (ص ۵۵ تا ۶۰)</h3>
+          <p><strong>تمرین اول (واژه‌شناسی ص ۵۵):</strong> ۱) <span class="ar">اَلصّين</span> | ۲) <span class="ar">اَلْمُواصَلَة</span> | ۳) <span class="ar">اَلْماء / اَلْمِياه</span> | ۴) <span class="ar">اَلْجامِعَة</span> | ۵) <span class="ar">اَلشَّباب</span> | ۶) <span class="ar">اَلْفَريق</span>.</p>
+          <p><strong>تمرین دوم (ترجمه ص ۵۵–۵۶):</strong> ۱) ای دوستانم، لطفاً از کلاس بیرون بروید. | ۲) ای دوستان دخترم، لطفاً از کتابخانه بیرون بروید. | ۳) ای دو دوست (پسر)، این میز را حمل کنید. | ۴) ای دو دوست (دختر)، پاسخ دو سؤال را بنویسید.</p>
+          <p><strong>تمرین سوم (آیات و امرها ص ۵۶):</strong> ۱) <span class="ar">فَاغْفِرْ</span> (پس مرا بیامرز) | ۲) <span class="ar">اِذْهَبا</span> (به سوی فرعون بروید) | ۳) <span class="ar">اغْفِرْ، ارْحَمْ</span> (بیامرز و رحم کن) | ۴) <span class="ar">اِعْمَلوا</span> (کار شایسته کنید) | ۵) <span class="ar">اسْجُدوا</span> (برای آدم سجده کنید).</p>
+          <p><strong>تمرین چهارم (ص ۵۷):</strong> ترجمه هر دو جفت یکسان است، زیرا در فارسی صیغه فعل بر اساس مذکر/مؤنث یا مثنی/جمع تغییر نمی‌کند.</p>
+          <p><strong>تمرین پنجم (وصل تعریف‌ها ص ۵۷ — ۲ کلمه اضافه: <span class="ar">اَلْمُواصَلَةُ</span> و <span class="ar">اَلْحَرْبُ</span>):</strong> ۱) <span class="ar">اَلْجامِعَةُ</span> (مکان آموزش عالی) | ۲) <span class="ar">قاطِعُ الرَّحِمِ</span> (کسی که به دیدار خویشاوندانش نمی‌رود) | ۳) <span class="ar">اَلدُّخانُ</span> (چیزی که از آتش بالا می‌رود) | ۴) <span class="ar">اَلْحَطَبُ</span> (چوب‌های مناسب سوختن) | ۵) <span class="ar">اَلْفَرَجُ</span> (حل سختی‌ها و مشکلات).</p>
+          <p><strong>۱۲ فعل امر تصویری (ص ۶۰):</strong> <span class="ar">اِلْعَبا / اِلْعَبوا / اِلْعَبْنَ</span> (بازی کنید) | <span class="ar">اُكْتُبا / اُكْتُبوا / اُكْتُبْنَ</span> (بنویسید) | <span class="ar">اِنْزِلا / اِنْزِلوا / اِنْزِلْنَ</span> (پایین بیایید).</p>
+        </div>
+
+      </article>
+    </section>
+
+    <section id="view-lab" class="view-section">
+      <div class="lab-pills">
+        
+        <button class="lab-pill active" data-lab="l4-maker">⚙️ ماشین امر جمع و مثنی</button>
+        <button class="lab-pill" data-lab="l4-write">✍️ تمرین عملی نوشتاری</button>
+        <button class="lab-pill" data-lab="l4-tf">🧭 درک متن و واژه‌شناسی (ص ۵۲ و ۵۵)</button>
+        <button class="lab-pill" data-lab="l4-match">🔗 وصل تعریف‌ها (تمرین ۵)</button>
+        <button class="lab-pill" data-lab="l4-verses">📖 امر در آیات و احادیث</button>
+        <button class="lab-pill" data-lab="l4-fc">🗂 فلش‌کارت ۲۵ واژه</button>
+
+      </div>
+      
+      <div class="lab-panel active" id="l4-maker">
+        <div class="lab-grid">
+          <div class="lab-controls">
+            <div class="control-row"><label>فعل را انتخاب کن:</label><select id="l4VerbSel"></select></div>
+            <div class="control-row"><label>نوع مخاطب:</label>
+              <select id="l4TypeSel">
+                <option value="gm">جمع مذکر (أَنْتُمْ)</option>
+                <option value="gf">جمع مؤنث (أَنْتُنَّ)</option>
+                <option value="du">مثنی مذکر و مؤنث (أَنْتُما)</option>
+              </select>
+            </div>
+          </div>
+          <div class="lab-stage" id="l4MakerStage"></div>
+        </div>
+      </div>
+
+      <div class="lab-panel" id="l4-write">
+        <div class="lab-stage">
+          <div class="write-box">
+            <div class="score-pill" id="l4WScore">امتیاز: ۰ از ۸</div>
+            <div class="write-prompt">
+              <div class="write-q" id="l4WQ"></div>
+              <div id="l4WSub" style="color:var(--ink-muted);font-size:0.92rem"></div>
+            </div>
+            <input type="text" id="l4WInput" dir="rtl" placeholder="فعل امر عربی را اینجا بنویس..." style="width:100%;max-width:420px">
+            <div class="write-actions">
+              <button class="btn btn-primary" id="l4WCheck">بررسی پاسخ ✓</button>
+              <button class="btn btn-secondary" id="l4WHint">💡 راهنمایی</button>
+              <button class="btn btn-secondary" id="l4WNext">سؤال بعدی ←</button>
+            </div>
+            <div class="result-banner" id="l4WRes" style="display:none"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="lab-panel" id="l4-tf">
+        <div class="lab-stage">
+          <div class="score-pill" id="l4TFScore">سؤال ۱ از ۱۱ | امتیاز: ۰</div>
+          <div id="l4TFQ" style="font-size:1.12rem;font-weight:800;margin-bottom:10px;text-align:center"></div>
+          <div class="quiz-opts" id="l4TFOpts"></div>
+          <div class="result-banner" id="l4TFRes" style="display:none"></div>
+          <button class="btn btn-secondary btn-sm" id="l4TFNext" style="margin-top:10px;display:none">سؤال بعدی ←</button>
+        </div>
+      </div>
+
+      <div class="lab-panel" id="l4-match">
+        <div class="lab-stage">
+          <div class="score-pill" id="l4MScore">سؤال ۱ از ۵ | امتیاز: ۰</div>
+          <div class="ar-block" id="l4MQ" style="width:100%;max-width:560px"></div>
+          <div class="quiz-opts" id="l4MOpts"></div>
+          <div class="result-banner" id="l4MRes" style="display:none"></div>
+          <button class="btn btn-secondary btn-sm" id="l4MNext" style="margin-top:10px;display:none">تعریف بعدی ←</button>
+        </div>
+      </div>
+
+      <div class="lab-panel" id="l4-verses">
+        <div class="lab-stage">
+          <div class="score-pill" id="l4VScore">سؤال ۱ از ۵ | امتیاز: ۰</div>
+          <div class="ar-block" id="l4VQ" style="width:100%;max-width:560px"></div>
+          <div class="quiz-opts" id="l4VOpts"></div>
+          <div class="result-banner" id="l4VRes" style="display:none"></div>
+          <button class="btn btn-secondary btn-sm" id="l4VNext" style="margin-top:10px;display:none">آیه بعدی ←</button>
+        </div>
+      </div>
+
+      <div class="lab-panel" id="l4-fc">
+        <p style="margin-bottom:10px;color:var(--ink-muted)">روی هر کارت کلیک کن تا معنای فارسی باز شود (۲۵ واژه کامل درس ۴):</p>
+        <div class="fc-grid" id="fc4"></div>
+      </div>
+
+    </section>
+  </main>
+
+  <script>
+window.CHAPTER_SLIDES = [
+  {
+    title: "درس ۴: اَلصَّبْرُ مِفْتاحُ الْفَرَجِ — بخش اول داستان (ص ۵۱)",
+    html: `
+      <div class="story-intro">دوازده دانشجو با استادشان در یک سفر علمی دریایی گرفتار توفان می‌شوند و به جزیره‌ای ناشناخته می‌افتند؛ استاد با آرامش آن‌ها را به چهار گروه کاری تقسیم می‌کند.</div>
+      <div class="sent-toolbar"><span>💡 روی هر جمله کلیک کن تا ترجمه و واژگان مهم آن زیرش باز شود</span><button type="button" class="btn btn-secondary btn-sm" data-toggle-all-sents>نمایش همه ترجمه‌ها ▾</button></div>
+      <div class="sent-list">
+        <div class="sent-item" role="button" tabindex="0"><div class="sent-ar"><span>قالَ لَهُمُ الْأُستاذُ: «يا شَبابُ، عَلَيْكُمْ بِالْمُحاوَلَةِ. اِسْمَعوا كَلامي وَ اعْمَلوا بِهِ، كَأَنَّهُ ما حَدَثَ شَيءٌ. عَلَيْكُمْ بِمُواصَلَةِ أَبْحاثِكُمْ.»</span><span class="sent-chevron">▾</span></div><div class="sent-detail"><div class="sent-fa">ترجمه: استاد به آن‌ها گفت: «ای جوانان، بر شما باد تلاش کردن. سخنم را بشنوید و به آن عمل کنید، گویی اتفاقی نیفتاده است. بر شما باد ادامه دادن پژوهش‌هایتان.»</div><div class="sent-vocab"><span class="sv-chip"><b>شَباب</b>: جوانان</span><span class="sv-chip"><b>الْمُحاوَلَة</b>: تلاش کردن</span><span class="sv-chip"><b>مُواصَلَة</b>: ادامه دادن</span><span class="sv-chip"><b>أَبْحاث</b>: پژوهش‌ها</span></div></div></div>
+        <div class="sent-item" role="button" tabindex="0"><div class="sent-ar"><span>ثُمَّ قَسَّمَهُمْ إِلَیٰ أَرْبَعَةِ أَفْرِقَةٍ وَ قالَ لِلْفَريقِ الْأَوَّلِ: «يا طُلّابُ، اِبْحَثوا عَنْ صَيْدٍ وَ اجْمَعُوا الْحَطَبَ.»</span><span class="sent-chevron">▾</span></div><div class="sent-detail"><div class="sent-fa">ترجمه: سپس آن‌ها را به چهار گروه تقسیم کرد و به گروه اول گفت: «ای دانشجویان (پسر)، دنبال شکار بگردید و هیزم جمع کنید.»</div><div class="sent-vocab"><span class="sv-chip"><b>أَفْرِقَة</b>: گروه‌ها (م: فَريق)</span><span class="sv-chip"><b>اِبْحَثوا</b>: بگردید (جمع مذکر)</span><span class="sv-chip"><b>الْحَطَب</b>: هیزم</span></div></div></div>
+        <div class="sent-item" role="button" tabindex="0"><div class="sent-ar"><span>وَ قالَ لِلْفَريقِ الثّاني: «يا طالِبانِ، اِجْلِبا بَعْضَ الْأَشْياءِ الضَّرورِيَّةِ مِنَ السَّفينَةِ.»</span><span class="sent-chevron">▾</span></div><div class="sent-detail"><div class="sent-fa">ترجمه: و به گروه دوم گفت: «ای دو دانشجوی پسر، برخی وسایل ضروری را از کشتی بیاورید.»</div><div class="sent-vocab"><span class="sv-chip"><b>اِجْلِبا</b>: بیاورید (مثنی)</span><span class="sv-chip"><b>الضَّرورِيَّة</b>: ضروری</span></div></div></div>
+        <div class="sent-item" role="button" tabindex="0"><div class="sent-ar"><span>وَ قالَ لِلْفَريقِ الثّالِثِ: «يا طالِباتُ، اُطْبُخْنَ طَعاماً.» — وَ لِلْفَريقِ الرّابِعِ: «يا طالِبَتانِ، اِبْحَثا عَنْ مَوادَّ غِذائِيَّةٍ.»</span><span class="sent-chevron">▾</span></div><div class="sent-detail"><div class="sent-fa">ترجمه: و به گروه سوم گفت: «ای دانشجویان دختر، غذا بپزید.» — و به گروه چهارم: «ای دو دانشجوی دختر، دنبال مواد غذایی بگردید.»</div><div class="sent-vocab"><span class="sv-chip"><b>اُطْبُخْنَ</b>: بپزید (جمع مؤنث)</span><span class="sv-chip"><b>اِبْحَثا</b>: بگردید (مثنی)</span></div></div></div>
+      </div>`
+  },
+  {
+    title: "اَلصَّبْرُ مِفْتاحُ الْفَرَجِ — بخش دوم داستان (ص ۵۲)",
+    html: `
+      <div class="story-intro">پس از یک هفته، صاعقه کشتی آن‌ها را می‌سوزاند و دانشجویان ناامید می‌شوند؛ اما همان دود کشتی باعث می‌شود یک کشتی جنگی جای آن‌ها را پیدا کند و نجاتشان دهد.</div>
+      <div class="sent-toolbar"><span>💡 روی هر جمله کلیک کن تا ترجمه و واژگان مهم آن زیرش باز شود</span><button type="button" class="btn btn-secondary btn-sm" data-toggle-all-sents>نمایش همه ترجمه‌ها ▾</button></div>
+      <div class="sent-list">
+        <div class="sent-item" role="button" tabindex="0"><div class="sent-ar"><span>مَضَیٰ أُسْبوعٌ. في يَوْمٍ مِنَ الْأَيّامِ نَزَلَ مَطَرٌ شَديدٌ وَ أَصابَتْ صاعِقَةٌ سَفينَتَهُمْ فَاحْتَرَقَتْ.</span><span class="sent-chevron">▾</span></div><div class="sent-detail"><div class="sent-fa">ترجمه: یک هفته گذشت. روزی باران شدیدی بارید و صاعقه‌ای به کشتیشان برخورد کرد و آتش گرفت.</div><div class="sent-vocab"><span class="sv-chip"><b>مَضَیٰ</b>: گذشت</span><span class="sv-chip"><b>مَطَر</b>: باران</span><span class="sv-chip"><b>أَصابَتْ</b>: برخورد کرد</span><span class="sv-chip"><b>اِحْتَرَقَتْ</b>: آتش گرفت</span></div></div></div>
+        <div class="sent-item" role="button" tabindex="0"><div class="sent-ar"><span>حَزِنَ الطُّلّابُ وَ قالوا: «فَقَدْنا سَفينَتَنا؛ لا رَجاءَ لِنَجاتِنا.» فَقَرَأَ الْأُستاذُ: ﴿يا أَيُّهَا الَّذينَ آمَنُوا اصْبِروا﴾.</span><span class="sent-chevron">▾</span></div><div class="sent-detail"><div class="sent-fa">ترجمه: دانشجویان غمگین شدند و گفتند: «کشتیمان را از دست دادیم؛ امیدی به نجاتمان نیست.» پس استاد این آیه را خواند: «ای مؤمنان، شکیبایی کنید.»</div><div class="sent-vocab"><span class="sv-chip"><b>فَقَدْنا</b>: از دست دادیم</span><span class="sv-chip"><b>لا رَجاءَ</b>: امیدی نیست</span><span class="sv-chip"><b>اصْبِروا</b>: صبر کنید</span></div></div></div>
+        <div class="sent-item" role="button" tabindex="0"><div class="sent-ar"><span>وَ بَعْدَ أَداءِ الصَّلاةِ وَ الدُّعاءِ صَرَخَ أَحَدُهُمْ بَغْتَةً: «اُنْظُروا يا زُمَلائي. اُنْظُرْنَ يا زَميلاتي. تِلْكَ سَفينَةٌ حَرْبِيَّةٌ تَقْتَرِبُ مِنّا.»</span><span class="sent-chevron">▾</span></div><div class="sent-detail"><div class="sent-fa">ترجمه: و پس از به‌جا آوردن نماز و دعا، یکی از آن‌ها ناگهان فریاد زد: «نگاه کنید ای هم‌کلاسی‌هایم (پسر و دختر)! آن یک کشتی جنگی است که به ما نزدیک می‌شود.»</div><div class="sent-vocab"><span class="sv-chip"><b>أَداء</b>: به‌جا آوردن</span><span class="sv-chip"><b>بَغْتَةً</b>: ناگهان</span><span class="sv-chip"><b>حَرْبِيَّة</b>: جنگی</span><span class="sv-chip"><b>تَقْتَرِبُ مِنّا</b>: به ما نزدیک می‌شود</span></div></div></div>
+        <div class="sent-item" role="button" tabindex="0"><div class="sent-ar"><span>سَأَلُوا الْجُنودَ: «كَيْفَ وَجَدْتُمْ مَكانَنا؟» أَجابَ الْجُنودُ: «رَأَيْنا دُخاناً مِنْ بَعيدٍ. فَأَتَيْنا وَ شاهَدْناكُمْ.»</span><span class="sent-chevron">▾</span></div><div class="sent-detail"><div class="sent-fa">ترجمه: از سربازان پرسیدند: «چگونه جای ما را یافتید؟» سربازان پاسخ دادند: «از دور دودی دیدیم؛ پس آمدیم و شما را مشاهده کردیم.»</div><div class="sent-vocab"><span class="sv-chip"><b>دُخان</b>: دود</span><span class="sv-chip"><b>فَأَتَيْنا</b>: پس آمدیم</span></div></div></div>
+      </div>`
+  },
+  {
+    title: "واژگان کلیدی درس ۴ (المُعْجَم ص ۵۰ — ۲۵ واژه)",
+    html: `
+      <table class="clean-table">
+        <tr><th>واژه</th><th>معنا</th><th>واژه</th><th>معنا</th></tr>
+        <tr><td class="ar">أَبْحاث (م: بَحْث)</td><td>پژوهش‌ها</td><td class="ar">أَفْرِقَة (م: فَريق)</td><td>تیم‌ها، گروه‌ها</td></tr>
+        <tr><td class="ar">اِحْتَرَقَ / يَحْتَرِقُ</td><td>آتش گرفت</td><td class="ar">اِنْكَسَرَ / يَنْكَسِرُ</td><td>شکسته شد</td></tr>
+        <tr><td class="ar">بَغْتَةً</td><td>ناگهان</td><td class="ar">عَصَفَ / يَعْصِفُ</td><td>وزید</td></tr>
+        <tr><td class="ar">فَرَج</td><td>گشایش، رهایی</td><td class="ar">فَقَدَ / يَفْقِدُ</td><td>از دست داد</td></tr>
+        <tr><td class="ar">مُحاوَلَة / مُواصَلَة</td><td>تلاش کردن / ادامه دادن</td><td class="ar">مَضَیٰ / يَمْضي</td><td>گذشت</td></tr>
+      </table>`
+  },
+  {
+    title: "قواعد: ساخت فعل امر جمع و مثنی (ص ۵۳–۵۴)",
+    html: `
+      <p>برای ساخت فعل امر <strong>جمع مذکر، جمع مؤنث و مثنی</strong>، از فعل مضارع مخاطب کمک می‌گیریم:</p>
+      <table class="clean-table">
+        <tr><th>مخاطب</th><th>مضارع</th><th>قانون تبدیل</th><th>فعل امر</th><th>معنا</th></tr>
+        <tr><td>جمع مذکر (أَنْتُمْ)</td><td class="ar">تَفْعَلونَ</td><td>حذف «تـ» و «نَ» + الف پس از واو + همزه</td><td class="ar"><strong>اِفْعَلوا</strong></td><td>انجام دهید</td></tr>
+        <tr><td>جمع مؤنث (أَنْتُنَّ)</td><td class="ar">تَفْعَلْنَ</td><td>حذف «تـ» + همزه (<strong>نَ باقی می‌ماند!</strong>)</td><td class="ar"><strong>اِفْعَلْنَ</strong></td><td>انجام دهید</td></tr>
+        <tr><td>مثنی (أَنْتُما)</td><td class="ar">تَفْعَلانِ</td><td>حذف «تـ» و «نِ» + همزه (مذکر و مؤنث یکی)</td><td class="ar"><strong>اِفْعَلا</strong></td><td>انجام دهید</td></tr>
+      </table>
+      <div class="callout tip">حرکت همزه دقیقاً مثل درس ۳ است: اگر عین‌الفعل ضمه (ـُ) داشت <strong>اُ</strong> (مثل <span class="ar">اُشْكُروا، اُرْسُمْنَ</span>) وگرنه <strong>اِ</strong> (مثل <span class="ar">اِرْحَموا، اِصْعَدْنَ، اِنْزِلا</span>).</div>`
+  },
+  {
+    title: "مقایسه مضارع و امر جمع و مثنی (ص ۵۴)",
+    html: `
+      <table class="clean-table">
+        <tr><th>مضارع</th><th>امر</th><th>معنا</th></tr>
+        <tr><td class="ar">تَرْحَمونَ (رحم می‌کنید)</td><td class="ar">اِرْحَموا</td><td>رحم کنید</td></tr>
+        <tr><td class="ar">تَصْعَدْنَ (بالا می‌آیید)</td><td class="ar">اِصْعَدْنَ</td><td>بالا بیایید</td></tr>
+        <tr><td class="ar">تَنْزِلانِ (پایین می‌آیید)</td><td class="ar">اِنْزِلا</td><td>پایین بیایید</td></tr>
+        <tr><td class="ar">تَقْبَلانِ (می‌پذیرید)</td><td class="ar">اِقْبَلا</td><td>بپذیرید</td></tr>
+        <tr><td class="ar">تَشْكُرونَ (تشکر می‌کنید)</td><td class="ar">اُشْكُروا</td><td>تشکر کنید</td></tr>
+        <tr><td class="ar">تَرْسُمْنَ (نقاشی می‌کنید)</td><td class="ar">اُرْسُمْنَ</td><td>نقاشی کنید</td></tr>
+      </table>
+      <div class="reveal-box">
+        <strong>خودآزمایی:</strong> امر از <span class="ar">تَغْسِلانِ</span> و <span class="ar">تَهْرُبْنَ</span> چیست؟
+        <button class="btn btn-secondary btn-sm" data-reveal style="margin-right:8px">نمایش پاسخ</button>
+        <div class="reveal-content"><span class="ar">اِغْسِلا</span> (بشویید — دو نفر) | <span class="ar">اُهْرُبْنَ</span> (بگریزید — جمع مؤنث).</div>
+      </div>`
+  },
+  {
+    title: "نکته مهم تمرین ۴ (ص ۵۷): چرا ترجمه فارسی یکی است؟",
+    html: `
+      <div class="qa-row"><span class="ar">يا طُلّابُ، اُنْظُروا إِلَیٰ نُزولِ الْمَطَرِ.</span> / <span class="ar">يا طالِباتُ، اُنْظُرْنَ إِلَیٰ نُزولِ الْمَطَرِ.</span><br>ترجمه هر دو: <strong>ای دانش‌آموزان، به باریدن باران نگاه کنید.</strong></div>
+      <div class="qa-row"><span class="ar">يا طالِبانِ، اِلْبَسا مَلابِسَ مُناسِبَةً.</span> / <span class="ar">يا طالِبَتانِ، اِلْبَسا مَلابِسَ مُناسِبَةً.</span><br>ترجمه هر دو: <strong>ای دو دانش‌آموز، لباس‌های مناسب بپوشید.</strong></div>
+      <div class="callout why"><strong>دلیل یکسانی ترجمه:</strong> در زبان فارسی فعل‌ها برای مذکر و مؤنث (و همچنین مثنی و جمع) شکل جداگانه‌ای ندارند و برای همه از «...ید» (نگاه کنید / بپوشید) استفاده می‌شود.</div>`
+  },
+  {
+    title: "آیات قرآنی درس ۴ (تمرین ۳ ص ۵۶)",
+    html: `
+      <div class="qa-row">۱) <span class="ar">رَبِّ إِنّي ظَلَمْتُ نَفْسي فَاغْفِرْ لي</span> (قصص ۱۶) ← امر: <strong>فَاغْفِرْ</strong></div>
+      <div class="qa-row">۲) <span class="ar">اِذْهَبا إِلَیٰ فِرْعَوْنَ</span> (طه ۴۳) ← امر مثنی: <strong>اِذْهَبا</strong> (شما دو نفر بروید)</div>
+      <div class="qa-row">۳) <span class="ar">رَبِّ اغْفِرْ وَ ارْحَمْ وَ أَنْتَ خَيْرُ الرّاحِمينَ</span> (مؤمنون ۱۱۸) ← امر: <strong>اغْفِرْ، ارْحَمْ</strong></div>
+      <div class="qa-row">۴) <span class="ar">اِعْمَلوا صالِحاً إِنّي بِما تَعْمَلونَ عَليمٌ</span> (مؤمنون ۵۱) ← امر جمع: <strong>اِعْمَلوا</strong></div>
+      <div class="qa-row">۵) <span class="ar">وَ إِذْ قُلْنا لِلْمَلائِكَةِ اسْجُدوا لِآدَمَ فَسَجَدوا إِلّا إِبْليسَ</span> (بقره ۳۴) ← امر جمع: <strong>اسْجُدوا</strong></div>`
+  },
+  {
+    title: "كَنْزُ الْحِكْمَةِ — گنجینه حکمت (ص ۵۸)",
+    html: `
+      <div class="qa-row">۱) <span class="ar">لا عَمَلَ كَالتَّحْقيقِ.</span> ← هیچ کاری مانند پژوهش نیست.</div>
+      <div class="qa-row">۲) <span class="ar">اَلْعِلْمُ أَصْلُ كُلِّ خَيْرٍ وَ الْجَهْلُ أَصْلُ كُلِّ شَرٍّ.</span> ← دانش ریشه هر نیکی و نادانی ریشه هر بدی است.</div>
+      <div class="qa-row">۳) <span class="ar">اُطْلُبُوا الْعِلْمَ وَلَوْ بِالصّينِ؛ فَإِنَّ طَلَبَ الْعِلْمِ فَريضَةٌ.</span> ← دانش را بجویید گرچه در چین باشد؛ زیرا دانش‌آموزی واجب است.</div>
+      <div class="qa-row">۴) <span class="ar">خَيْرُ الدُّنْيا وَ الْآخِرَةِ مَعَ الْعِلْمِ وَ شَرُّ الدُّنْيا وَ الْآخِرَةِ مَعَ الْجَهْلِ.</span> ← خیر دنیا و آخرت با علم و شر آن‌ها با جهل است.</div>
+      <div class="qa-row">۵) <span class="ar">لَيْسَ الْعاقِلُ مَنْ يَعْرِفُ الْخَيْرَ مِنَ الشَّرِّ وَلٰكِنَّ الْعاقِلَ مَنْ يَعْرِفُ خَيْرَ الشَّرَّيْنِ.</span> ← خردمند کسی نیست که خیر را از شر بشناسد، بلکه کسی است که بهترین از میان دو شر را بشناسد.</div>`
+  },
+  {
+    title: "آماده برای ۶ آزمایشگاه تعاملی درس ۴! 🔬",
+    html: `
+      <ul>
+        <li>⚙️ <strong>ماشین ساخت فعل امر (جمع و مثنی)</strong></li>
+        <li>✍️ <strong>تمرین عملی نوشتاری</strong> (تایپ امر جمع مذکر، جمع مؤنث و مثنی)</li>
+        <li>🧭 <strong>درست/نادرست داستان و واژه‌شناسی</strong> (ص ۵۲ و تمرین ۱)</li>
+        <li>🔗 <strong>وصل کردن تعریف‌ها</strong> (تمرین ۵ ص ۵۷)</li>
+        <li>📖 <strong>تشخیص فعل امر در آیات و احادیث</strong> (تمرین ۳ و ص ۵۸)</li>
+        <li>🗂 <strong>فلش‌کارت ۲۵ واژه درس ۴</strong></li>
+      </ul>`
+  }
+];
+  </script>
+  <script src="assets/visuals.js?v=7"></script>
+  <script src="assets/common.js?v=7"></script>
+  <script>
+
+renderFlashcards('fc4', [
+  ['أَبْحاث (م: بَحْث)','پژوهش‌ها'],['اِحْتَرَقَ / يَحْتَرِقُ','آتش گرفت'],['أَداء','به‌جا آوردن، انجام دادن'],
+  ['إِذْ','آنگاه'],['أَصابَ / يُصيبُ','برخورد کرد'],['أَفْرِقَة (م: فَريق)','تیم‌ها، گروه‌ها'],
+  ['اِنْكَسَرَ / يَنْكَسِرُ','شکسته شد'],['بَغْتَةً','ناگهان'],['تَقْتَرِبُ مِنّا','به ما نزدیک می‌شود'],
+  ['جامِعَة','دانشگاه'],['حَرْب / حَرْبِيَّة','جنگ / جنگی'],['دُخان','دود'],
+  ['رِياح (م: ريح)','بادها'],['شَباب (م: شابّ)','جوانان، دوره جوانی'],['صَرَخَ / يَصْرُخُ','فریاد زد'],
+  ['اَلصّين','چین'],['عَصَفَ / يَعْصِفُ','وزید'],['فَرَج','گشایش، رهایی'],
+  ['فَقَدَ / يَفْقِدُ','از دست داد'],['مُحاوَلَة','تلاش کردن'],['مَضَیٰ / يَمْضي','گذشت'],
+  ['مَطَر (ج: أَمْطار)','باران'],['مُواصَلَة','ادامه دادن'],['مِياه (م: ماء)','آب‌ها'],['نَباتات (م: نَبات)','گیاهان']
+]);
+
+(function(){
+  const verbs = [
+    { name:'ن ز ل (پایین آمدن)', gm:['تَنْزِلونَ','اِنْزِلوا','پایین بیایید (آقایان)'], gf:['تَنْزِلْنَ','اِنْزِلْنَ','پایین بیایید (خانم‌ها)'], du:['تَنْزِلانِ','اِنْزِلا','پایین بیایید (دو نفر)'] },
+    { name:'ب ح ث (جستجو کردن)', gm:['تَبْحَثونَ','اِبْحَثوا','جستجو کنید (آقایان)'], gf:['تَبْحَثْنَ','اِبْحَثْنَ','جستجو کنید (خانم‌ها)'], du:['تَبْحَثانِ','اِبْحَثا','جستجو کنید (دو نفر)'] },
+    { name:'ش ك ر (تشکر کردن)', gm:['تَشْكُرونَ','اُشْكُروا','تشکر کنید (آقایان)'], gf:['تَشْكُرْنَ','اُشْكُرْنَ','تشکر کنید (خانم‌ها)'], du:['تَشْكُرانِ','اُشْكُرا','تشکر کنید (دو نفر)'] },
+    { name:'ط ب خ (پختن)', gm:['تَطْبُخونَ','اُطْبُخوا','بپزید (آقایان)'], gf:['تَطْبُخْنَ','اُطْبُخْنَ','بپزید (خانم‌ها)'], du:['تَطْبُخانِ','اُطْبُخا','بپزید (دو نفر)'] },
+    { name:'ن ظ ر (نگاه کردن)', gm:['تَنْظُرونَ','اُنْظُروا','نگاه کنید (آقایان)'], gf:['تَنْظُرْنَ','اُنْظُرْنَ','نگاه کنید (خانم‌ها)'], du:['تَنْظُرانِ','اُنْظُرا','نگاه کنید (دو نفر)'] },
+    { name:'ص ع د (بالا آمدن)', gm:['تَصْعَدونَ','اِصْعَدوا','بالا بیایید (آقایان)'], gf:['تَصْعَدْنَ','اِصْعَدْنَ','بالا بیایید (خانم‌ها)'], du:['تَصْعَدانِ','اِصْعَدا','بالا بیایید (دو نفر)'] },
+    { name:'ك ت ب (نوشتن)', gm:['تَكْتُبونَ','اُكْتُبوا','بنویسید (آقایان)'], gf:['تَكْتُبْنَ','اُكْتُبْنَ','بنویسید (خانم‌ها)'], du:['تَكْتُبانِ','اُكْتُبا','بنویسید (دو نفر)'] }
+  ];
+  const vs = document.getElementById('l4VerbSel'), ts = document.getElementById('l4TypeSel');
+  vs.innerHTML = verbs.map((v,i)=>`<option value="${i}">${v.name}</option>`).join('');
+  function upd(){
+    const t = ts.value, v = verbs[+vs.value][t];
+    const rule = t==='gm' ? 'حذف «تـ» اول و «نَ» آخر + افزودن الف پس از واو + همزه' : t==='gf' ? 'حذف «تـ» اول + همزه (توجه: نون جمع مؤنث حذف نمی‌شود!)' : 'حذف «تـ» اول و «نِ» آخر + همزه';
+    document.getElementById('l4MakerStage').innerHTML = `
+      <div class="step-card"><span class="step-badge">گام ۱</span> مضارع مخاطب: <strong class="ar">${v[0]}</strong></div>
+      <div class="step-card"><span class="step-badge">گام ۲</span> قانون: ${rule}</div>
+      <div class="result-banner ok" style="font-size:1.25rem">فعل امر نهایی: <span class="ar" style="font-size:1.5rem">${v[1]}</span> — (${v[2]})</div>`;
+  }
+  vs.addEventListener('change',()=>{playTone('click');upd();});
+  ts.addEventListener('change',()=>{playTone('click');upd();});
+  upd();
+})();
+
+(function(){
+  const qs = [
+    { q:'فعل امرِ «تَذْهَبونَ» (جمع مذکر: بروید) را بنویس:', sub:'حذف تـ و ن + الف پس از واو', ans:['اذهبوا'], hint:'اِذْهَبوا' },
+    { q:'فعل امرِ «تَطْبُخْنَ» (جمع مؤنث: بپزید) را بنویس:', sub:'از داستان درس ۴ ص ۵۱ (نون حذف نمی‌شود)', ans:['اطبخن'], hint:'اُطْبُخْنَ' },
+    { q:'فعل امرِ «تَبْحَثانِ» (مثنی: جستجو کنید) را بنویس:', sub:'از داستان درس ۴ ص ۵۱', ans:['ابحثا'], hint:'اِبْحَثا' },
+    { q:'فعل امرِ «تَشْكُرونَ» (جمع مذکر: تشکر کنید) را بنویس:', sub:'جدول ص ۵۴', ans:['اشکروا','اشكروا'], hint:'اُشْكُروا' },
+    { q:'فعل امرِ «تَنْظُرْنَ» (جمع مؤنث: نگاه کنید) را بنویس:', sub:'ص ۵۲ (يا زَميلاتي...)', ans:['انظرن'], hint:'اُنْظُرْنَ' },
+    { q:'فعل امرِ «تَجْلِبانِ» (مثنی: بیاورید) را بنویس:', sub:'ص ۵۱ (يا طالِبانِ...)', ans:['اجلبا'], hint:'اِجْلِبا' },
+    { q:'فعل امرِ «تَسْجُدونَ» (جمع مذکر: سجده کنید) را بنویس:', sub:'تمرین ۳ ص ۵۶ (بقره ۳۴)', ans:['اسجدوا'], hint:'اُسْجُدوا' },
+    { q:'فعل امرِ «تَكْتُبانِ» (مثنی: بنویسید) را بنویس:', sub:'تمرین ۲ ص ۵۶', ans:['اکتبا','اكتبا'], hint:'اُكْتُبا' }
+  ];
+  let idx=0, score=0, solved=new Set();
+  const qEl=document.getElementById('l4WQ'), subEl=document.getElementById('l4WSub'), inp=document.getElementById('l4WInput'), res=document.getElementById('l4WRes'), sc=document.getElementById('l4WScore');
+  function show(){ const c=qs[idx]; qEl.textContent=`${idx+1}) ${c.q}`; subEl.textContent=c.sub; inp.value=''; res.style.display='none'; sc.textContent=`سؤال ${idx+1} از ${qs.length} | امتیاز: ${score}`; inp.focus(); }
+  function check(){
+    const val=normAr(inp.value); if(!val) return;
+    const ok=qs[idx].ans.some(a=>normAr(a)===val); res.style.display='block';
+    if(ok){ playTone('ok'); if(!solved.has(idx)){solved.add(idx);score++;} res.className='result-banner ok'; res.textContent=`آفرین! کاملاً درست: ${qs[idx].ans[0]}`; }
+    else { playTone('bad'); res.className='result-banner bad'; res.textContent='دوباره امتحان کن یا روی «راهنمایی» کلیک کن.'; }
+    sc.textContent=`سؤال ${idx+1} از ${qs.length} | امتیاز: ${score}`;
+  }
+  document.getElementById('l4WCheck').addEventListener('click', check);
+  inp.addEventListener('keydown', e=>{if(e.key==='Enter') check();});
+  document.getElementById('l4WHint').addEventListener('click', ()=>{playTone('click');res.style.display='block';res.className='result-banner';res.textContent='💡 راهنمایی: '+qs[idx].hint;});
+  document.getElementById('l4WNext').addEventListener('click', ()=>{playTone('click');idx=(idx+1)%qs.length;show();});
+  show();
+})();
+
+(function(){
+  const qs = [
+    { q:'درست یا نادرست (ص ۵۲): دانشجویان برای پژوهش درباره گیاهان به سفر رفتند.', opts:['درست ✓','نادرست ✗'], ans:'نادرست ✗' },
+    { q:'درست یا نادرست: دانشجویان غیر از خودشان کسی را در جزیره نیافتند.', opts:['درست ✓','نادرست ✗'], ans:'درست ✓' },
+    { q:'درست یا نادرست: ده دانشجو در این سفر علمی بودند.', opts:['درست ✓','نادرست ✗'], ans:'نادرست ✗' },
+    { q:'درست یا نادرست: آب‌های دریا در ابتدا آرام بود.', opts:['درست ✓','نادرست ✗'], ans:'درست ✓' },
+    { q:'درست یا نادرست: این داستان یک سال پیش رخ داد.', opts:['درست ✓','نادرست ✗'], ans:'نادرست ✗' },
+    { q:'تمرین ۱ (ص ۵۵): «بِلادٌ كَبيرَةٌ جِدّاً في شَرْقِ آسيا» کدام واژه است؟', opts:['اَلصّين','اَلْجامِعَة','اَلْفَريق'], ans:'اَلصّين' },
+    { q:'تمرین ۱: «إِدامَةُ الْعَمَلِ وَ الْاِسْتِمْرارُ عَلَيْهِ» کدام واژه است؟', opts:['اَلْمُواصَلَة','اَلْمُحاوَلَة','اَلْفَرَج'], ans:'اَلْمُواصَلَة' },
+    { q:'تمرین ۱: «شَيءٌ ضَرورِيٌّ لِلْحَياةِ، نَشْرَبُهُ وَ لا لَوْنَ لَهُ»', opts:['اَلْماء / اَلْمِياه','اَلدُّخان','اَلنَّباتات'], ans:'اَلْماء / اَلْمِياه' },
+    { q:'تمرین ۱: «يُدَرِّسُ فيهَا الْأُستاذُ وَ يَتَخَرَّجُ مِنْهَا الطُّلّابُ»', opts:['اَلْجامِعَة','اَلْمَدْرَسَة','اَلْمَخْزَن'], ans:'اَلْجامِعَة' },
+    { q:'تمرین ۱: «اَلَّذينَ وَصَلوا إِلَیٰ سِنِّ الْبُلوغِ وَ لَيْسوا أَطْفالاً»', opts:['اَلشَّباب','اَلْأَفْرِقَة','اَلتَّلاميذ'], ans:'اَلشَّباب' },
+    { q:'تمرین ۱: «مَجْموعَةٌ مِنَ الرِّياضِيّينَ أَوْ جَماعَةٌ مِنَ الزُّمَلاءِ فِي الْعَمَلِ»', opts:['اَلْفَريق','اَلْجامِعَة','اَلْحَرْب'], ans:'اَلْفَريق' }
+  ];
+  let idx=0, score=0, ansd=false;
+  function render(){
+    ansd=false; const c=qs[idx];
+    document.getElementById('l4TFScore').textContent=`سؤال ${idx+1} از ${qs.length} | امتیاز: ${score}`;
+    document.getElementById('l4TFQ').textContent=c.q;
+    document.getElementById('l4TFRes').style.display='none'; document.getElementById('l4TFNext').style.display='none';
+    const box=document.getElementById('l4TFOpts');
+    box.innerHTML=c.opts.map(o=>`<button class="chip" data-o="${o}">${o}</button>`).join('');
+    box.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{
+      if(ansd) return; ansd=true; const res=document.getElementById('l4TFRes'); res.style.display='block';
+      if(b.dataset.o===c.ans){score++;playTone('ok');res.className='result-banner ok';res.textContent='آفرین! پاسخ درست است.';}
+      else{playTone('bad');res.className='result-banner bad';res.textContent=`پاسخ صحیح: ${c.ans}`;}
+      document.getElementById('l4TFScore').textContent=`سؤال ${idx+1} از ${qs.length} | امتیاز: ${score}`;
+      document.getElementById('l4TFNext').style.display='inline-block';
+    }));
+  }
+  document.getElementById('l4TFNext').addEventListener('click',()=>{playTone('click');idx=(idx+1)%qs.length;render();});
+  render();
+})();
+
+(function(){
+  const items = [
+    ['مَكانٌ لِلتَّعْليمِ الْعالي بَعْدَ الْمَدْرَسَةِ','اَلْجامِعَةُ'],
+    ['هُوَ الَّذي لا يَذْهَبُ لِزِيارَةِ أَقْرِبائِهِ','قاطِعُ الرَّحِمِ'],
+    ['اَلشَّيءُ الَّذي يَصْعَدُ مِنَ النّارِ','اَلدُّخانُ'],
+    ['أَخْشابٌ مُناسِبَةٌ لِلاِحْتِراقِ','اَلْحَطَبُ'],
+    ['حَلُّ الصِّعابِ وَ الْمُشْكِلاتِ','اَلْفَرَجُ']
+  ];
+  const pool = ['قاطِعُ الرَّحِمِ','اَلْمُواصَلَةُ','اَلْجامِعَةُ','اَلْحَطَبُ','اَلدُّخانُ','اَلْحَرْبُ','اَلْفَرَجُ'];
+  let idx=0, score=0, ansd=false;
+  function render(){
+    ansd=false; const [def,ans]=items[idx];
+    document.getElementById('l4MScore').textContent=`سؤال ${idx+1} از ${items.length} | امتیاز: ${score}`;
+    document.getElementById('l4MQ').textContent=def;
+    document.getElementById('l4MRes').style.display='none'; document.getElementById('l4MNext').style.display='none';
+    const box=document.getElementById('l4MOpts');
+    box.innerHTML=pool.map(o=>`<button class="chip ar" data-o="${o}">${o}</button>`).join('');
+    box.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{
+      if(ansd) return; ansd=true; const res=document.getElementById('l4MRes'); res.style.display='block';
+      if(b.dataset.o===ans){score++;playTone('ok');res.className='result-banner ok';res.textContent=`درست! ${ans}`;}
+      else{playTone('bad');res.className='result-banner bad';res.textContent=`پاسخ صحیح: ${ans}`;}
+      document.getElementById('l4MScore').textContent=`سؤال ${idx+1} از ${items.length} | امتیاز: ${score}`;
+      document.getElementById('l4MNext').style.display='inline-block';
+    }));
+  }
+  document.getElementById('l4MNext').addEventListener('click',()=>{playTone('click');idx=(idx+1)%items.length;render();});
+  render();
+})();
+
+(function(){
+  const qs = [
+    { q:'اِذْهَبا إِلَیٰ فِرْعَوْنَ (طه ۴۳) — فعل امر کدام و چه صیغه‌ای است؟', opts:['اِذْهَبا (مثنی)','اِذْهَبا (جمع مذکر)','فِرْعَوْنَ'], ans:'اِذْهَبا (مثنی)' },
+    { q:'اِعْمَلوا صالِحاً إِنّي بِما تَعْمَلونَ عَليمٌ (مؤمنون ۵۱) — فعل امر کدام است؟', opts:['اِعْمَلوا (جمع مذکر)','تَعْمَلونَ (مضارع)','عَليمٌ'], ans:'اِعْمَلوا (جمع مذکر)' },
+    { q:'وَ إِذْ قُلْنا لِلْمَلائِكَةِ اسْجُدوا لِآدَمَ فَسَجَدوا (بقره ۳۴) — فعل امر کدام است؟', opts:['اسْجُدوا','فَسَجَدوا','قُلْنا'], ans:'اسْجُدوا' },
+    { q:'رَبِّ إِنّي ظَلَمْتُ نَفْسي فَاغْفِرْ لي (قصص ۱۶) — فعل امر کدام است؟', opts:['فَاغْفِرْ','ظَلَمْتُ','نَفْسي'], ans:'فَاغْفِرْ' },
+    { q:'اُطْلُبُوا الْعِلْمَ وَلَوْ بِالصّينِ (كنز الحكمة ص ۵۸) — فعل امر کدام است؟', opts:['اُطْلُبُوا (جمع مذکر)','طَلَبَ','فَريضَةٌ'], ans:'اُطْلُبُوا (جمع مذکر)' }
+  ];
+  let idx=0, score=0, ansd=false;
+  function render(){
+    ansd=false; const c=qs[idx];
+    document.getElementById('l4VScore').textContent=`سؤال ${idx+1} از ${qs.length} | امتیاز: ${score}`;
+    document.getElementById('l4VQ').textContent=c.q;
+    document.getElementById('l4VRes').style.display='none'; document.getElementById('l4VNext').style.display='none';
+    const box=document.getElementById('l4VOpts');
+    box.innerHTML=c.opts.map(o=>`<button class="chip ar" data-o="${o}">${o}</button>`).join('');
+    box.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{
+      if(ansd) return; ansd=true; const res=document.getElementById('l4VRes'); res.style.display='block';
+      if(b.dataset.o===c.ans){score++;playTone('ok');res.className='result-banner ok';res.textContent=`آفرین! ${c.ans}`;}
+      else{playTone('bad');res.className='result-banner bad';res.textContent=`پاسخ صحیح: ${c.ans}`;}
+      document.getElementById('l4VScore').textContent=`سؤال ${idx+1} از ${qs.length} | امتیاز: ${score}`;
+      document.getElementById('l4VNext').style.display='inline-block';
+    }));
+  }
+  document.getElementById('l4VNext').addEventListener('click',()=>{playTone('click');idx=(idx+1)%qs.length;render();});
+  render();
+})();
+
+  </script>
+  <script src="../assets/ui.js?v=3"></script>
+  <script src="../assets/sf-persist.js?v=9"></script>
+</body>
+</html>

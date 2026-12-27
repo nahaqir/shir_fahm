@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>درس 7: مُخْتَبَرُ إدیسون | عربی نهم شیرفهم</title>
+  <link rel="stylesheet" href="assets/style.css?v=7">
+  <link rel="stylesheet" href="../assets/ui.css?v=9">
+  <style>
+    .write-box { width:100%; max-width:560px; text-align:center; }
+    .write-q { font-size:1.12rem; font-weight:800; margin-bottom:10px; color:var(--ink); }
+    .write-prompt { background:var(--bg-soft); border:1.5px solid var(--border); border-radius:12px; padding:14px; margin-bottom:12px; }
+    .write-actions { display:flex; gap:8px; justify-content:center; flex-wrap:wrap; margin-top:10px; }
+    .score-pill { display:inline-block; padding:4px 12px; border-radius:99px; background:var(--accent-soft); color:var(--accent-dark); font-weight:800; font-size:0.86rem; margin-bottom:10px; }
+    .quiz-opts { display:flex; gap:8px; flex-wrap:wrap; justify-content:center; margin-top:12px; }
+    .step-badge { display:inline-block; background:var(--accent); color:#fff; font-size:0.78rem; font-weight:800; padding:2px 9px; border-radius:99px; margin-left:6px; }
+    .step-card { width:100%; background:#fff; border:1.5px solid var(--border); border-radius:10px; padding:10px 14px; margin:6px 0; text-align:right; }
+    .cmp-grid { display:grid; grid-template-columns:1fr 1fr; gap:12px; width:100%; margin-top:8px; }
+    @media (max-width:680px) { .cmp-grid { grid-template-columns:1fr; } }
+  </style>
+</head>
+<body class="ar-lesson" data-ch="7">
+  <header class="topbar">
+    <div class="topbar-right">
+      <a class="btn-home" href="index.html">🏠 فهرست عربی ۹</a>
+      <div class="ch-badge">درس 7: مُخْتَبَرُ إدیسون</div>
+    </div>
+    <nav class="mode-tabs">
+      <button class="mode-tab active" data-mode="slides">📽 ارائه کلاسی</button>
+      <button class="mode-tab" data-mode="notes">📄 درسنامه</button>
+      <button class="mode-tab" data-mode="lab">🔬 آزمایشگاه تصویری</button>
+    </nav>
+    <div class="topbar-tools">
+      <nav class="ui-nav" aria-label="پیمایش">
+        <a href="lesson6.html">→ درس قبلی</a>
+        <a class="home" title="صفحه اصلی" href="../index.html">🏠</a>
+        <a href="lesson8.html">درس بعدی ←</a>
+      </nav>
+      <button class="icon-btn" id="btnSound">🔊 صدا</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="view-slides" class="view-section active">
+      <div class="slide-shell">
+        <div class="slide-progress-bar"><div class="slide-progress-fill" id="slideProgressFill"></div></div>
+        <div class="slide-header">
+          <h1 class="slide-title" id="slideTitle"></h1>
+          <span class="slide-counter" id="slideCounter"></span>
+        </div>
+        <div class="slide-body" id="slideBody"></div>
+        <div class="slide-footer">
+          <button class="btn btn-secondary" id="btnPrevSlide">→ اسلاید قبل</button>
+          <div class="slide-dots" id="slideDots"></div>
+          <button class="btn btn-primary" id="btnNextSlide">اسلاید بعد ←</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="view-notes" class="view-section">
+      <article class="notes-card">
+        <div class="notes-header">
+          <div>
+            <h1 style="font-size:1.45rem">درسنامه جامع درس 7: مُخْتَبَرُ إدیسون</h1>
+            <p style="color:var(--ink-muted);font-size:0.9rem">داستان کامل ثمرة الجد (ادیسون)، ۲۳ واژه، ترکیب وصفی، ترکیب اضافی و ترکیب اضافی-وصفی و حل کامل همه تمرین‌ها (ص ۸۷ تا ۹۸)</p>
+          </div>
+          <button class="btn btn-secondary btn-sm no-print" onclick="window.print()">🖨 چاپ درسنامه</button>
+        </div>
+        
+        <div class="notes-section">
+          <h3>۱. واژه‌نامه کامل درس ۷ (المُعْجَم — ۲۳ واژه ص ۸۸)</h3>
+          <div style="overflow-x:auto">
+            <table class="clean-table">
+              <tr><th>واژه</th><th>معنا</th><th>واژه</th><th>معنا</th><th>واژه</th><th>معنا</th></tr>
+              <tr><td class="ar">آلَة (آلَةُ طِباعَةٍ)</td><td>دستگاه (دستگاه چاپ)</td><td class="ar">أَحْسَنَ عَمَلاً</td><td>کاری را نیکو انجام داد</td><td class="ar">أَدَوات (م: أَداة)</td><td>ابزارها</td></tr>
+              <tr><td class="ar">أَضاعَ / يُضيعُ</td><td>تباه کرد</td><td class="ar">أَنْقَذَ / يُنْقِذُ</td><td>نجات داد</td><td class="ar">بَضائِع (م: بِضاعَة)</td><td>کالاها</td></tr>
+              <tr><td class="ar">بَطّارِيَّة</td><td>باتری</td><td class="ar">تِمْثال (ج: تَماثيل)</td><td>تندیس</td><td class="ar">رَئيسيّ</td><td>اصلی</td></tr>
+              <tr><td class="ar">شَرِكَة</td><td>شرکت</td><td class="ar">صِناعَة (صِناعِيَّة)</td><td>صنعت (صنعتی)</td><td class="ar">طاقَة كَهْرَبائِيَّة</td><td>نیروی برق</td></tr>
+              <tr><td class="ar">طَبَعَ / يَطْبَعُ</td><td>چاپ کرد</td><td class="ar">طَرَدَ / يَطْرُدُ</td><td>با تندی راند</td><td class="ar">طُفولَة</td><td>کودکی</td></tr>
+              <tr><td class="ar">عَرَبَة</td><td>واگن، گاری</td><td class="ar">كَمَّلَ</td><td>کامل کرد</td><td class="ar">كيمياوِيّ</td><td>شیمیایی</td></tr>
+              <tr><td class="ar">مُسَجِّل</td><td>دستگاه ضبط</td><td class="ar">مَطْبَعَة (ج: مَطابِع)</td><td>چاپخانه</td><td class="ar">نَفَقات (م: نَفَقَة)</td><td>هزینه‌ها</td></tr>
+              <tr><td class="ar">نَوْم</td><td>خواب</td><td class="ar">وَضَعَ (= جَعَلَ)</td><td>گذاشت</td><td>—</td><td>—</td></tr>
+            </table>
+          </div>
+        </div>
+
+        <div class="notes-section">
+          <h3>۲. متن کامل داستان «ثَمَرَةُ الْجِدِّ» با ترجمه خط‌به‌خط (ص ۸۹–۹۰)</h3>
+          <div class="qa-row"><span class="ar">كانَ إديسون فِي السّابِعَةِ مِنْ عُمْرِهِ، عِنْدَما عَجَزَتْ أُسْرَتُهُ عَنْ دَفْعِ نَفَقاتِ دِراسَتِهِ؛ فَطَرَدَهُ مُديرُ مَدْرَسَتِهِ مِنَ الْمَدْرَسَةِ وَ قالَ عَنْهُ: «إِنَّهُ تِلْميذٌ أَحْمَقُ.» فَصارَ بائِعَ الْفَواكِهِ؛ وَلٰكِنَّهُ ما تَرَكَ الدِّراسَةَ؛ بَلْ دَرَسَ بِمُساعَدَةِ أُمِّهِ؛ هِيَ ساعَدَتْهُ كَثيراً.</span> ← ادیسون هفت‌ساله بود که خانواده‌اش از پرداخت هزینه‌های تحصیلش ناتوان شد؛ پس مدیر مدرسه او را راند و گفت: «او دانش‌آموز نادانی است.» پس میوه‌فروش شد؛ اما درس خواندن را رها نکرد بلکه با کمک مادرش درس خواند.</div>
+          <div class="qa-row"><span class="ar">كانَ إديسون ثَقيلَ السَّمْعِ بِسَبَبِ حادِثَةٍ أَوْ مَرَضٍ أَصابَهُ أَيّامَ الطُّفولَةِ. إديسون أَحَبَّ الْكيمياءَ. فَصَنَعَ مُخْتَبَراً صَغيراً في مَنْزِلِهِ وَ بَعْدَ مُدَّةٍ قَدَرَ عَلَیٰ شِراءِ بَعْضِ الْمَوادِّ الْكيمياوِيَّةِ وَ الْأَدَواتِ الْعِلْمِيَّةِ.</span> ← ادیسون به دلیل حادثه یا بیماری دوران کودکی کم‌شنوا بود. او شیمی را دوست داشت و آزمایشگاه کوچکی در خانه‌اش ساخت و توانست برخی مواد شیمیایی و ابزارهای علمی بخرد.</div>
+          <div class="qa-row"><span class="ar">وَ بَعْدَ مُحاوَلاتٍ كَثيرَةٍ صارَ مَسْؤولاً في أَحَدِ الْقِطاراتِ وَ قَدَرَ عَلَیٰ شِراءِ آلَةِ طِباعَةٍ وَ وَضَعَها في عَرَبَةِ الْبَضائِعِ. وَ فِي السَّنَةِ الْخامِسَةَ عَشْرَةَ مِنْ عُمْرِهِ كَتَبَ صَحيفَةً أُسْبوعِيَّةً وَ طَبَعَها فِي الْقِطارِ.</span> ← پس از تلاش‌های فراوان در یکی از قطارها مسئول شد و توانست دستگاه چاپی بخرد و آن را در واگن کالاها گذاشت و در ۱۵ سالگی هفته‌نامه‌ای نوشت و در قطار چاپ کرد.</div>
+          <div class="qa-row"><span class="ar">في أَحَدِ الْأَيّامِ انْكَسَرَتْ إِحْدَیٰ زُجاجاتِ الْمَوادِّ الْكيمياوِيَّةِ فِي الْمَطْبَعَةِ؛ فَحَدَثَ حَريقٌ؛ فَطَرَدَهُ رَئيسُ الْقِطارِ، وَ عِنْدَما أَنْقَذَ طِفْلاً مِنْ تَحْتِ الْقِطارِ، جَعَلَهُ والِدُ الطِّفْلِ رَئيساً في شَرِكَتِهِ.</span> ← روزی یکی از شیشه‌های مواد شیمیایی در چاپخانه شکست و آتش‌سوزی رخ داد؛ پس رئیس قطار او را بیرون کرد و هنگامی که کودکی را از زیر قطار نجات داد، پدر کودک او را در شرکتش رئیس کرد.</div>
+          <div class="qa-row"><span class="ar">كانَ إديسون مَشْغولاً في مُخْتَبَرِهِ لَيْلاً وَ نَهاراً. هُوَ أَوَّلُ مَنْ صَنَعَ مُخْتَبَراً لِلْأَبْحاثِ الصِّناعِيَّةِ. اِخْتَرَعَ وَ كَمَّلَ إديسون أَكْثَرَ مِنْ أَلْفِ اخْتِراعٍ مُهِمٍّ؛ مِنْهَا الْمِصْباحُ الْكَهْرَبائِيُّ وَ الْمُسَجِّلُ وَ الصُّوَرُ الْمُتَحَرِّكَةُ وَ آلَةُ السّينَما وَ بَطّارِيَّةُ السَّيّارَةِ. إِنَّهُ قَدَرَ عَلَیٰ تَأْسيسِ أَوَّلِ شَرِكَةٍ لِتَوْزيعِ الطّاقَةِ الْكَهْرَبائِيَّةِ.</span> ← ادیسون شبانه‌روز در آزمایشگاهش مشغول بود. او نخستین کسی بود که آزمایشگاه پژوهش‌های صنعتی ساخت. بیش از هزار اختراع مهم از جمله لامپ برق، دستگاه ضبط، تصاویر متحرک، دوربین سینما و باتری خودرو اختراع و تکمیل کرد و نخستین شرکت توزیع برق را بنیان نهاد.</div>
+          <p style="margin-top:8px"><strong>درست و نادرست متن (ص ۹۰):</strong> ۱) نادرست (بیش از ۱۰۰۰ اختراع، نه ۷۰) | ۲) درست | ۳) درست | ۴) درست | ۵) نادرست (در واگن کالاهای قطار گذاشت، نه در خانه).</p>
+        </div>
+
+        <div class="notes-section">
+          <h3>۳. قواعد کامل ترکیب وصفی، اضافی و اضافی-وصفی + حل ص ۹۳</h3>
+          <p><strong>ترجمه ۶ جمله ص ۹۳ و تشخیص مضافٌ‌الیه/صفت:</strong></p>
+          <ol>
+            <li><span class="ar">لَبِسَتْ أُمّي خاتَمَهَا الذَّهَبِيَّ في حَفْلَةِ ميلادِ أَخِيَ الْأَكْبَرِ.</span> ← مادرم انگشتر طلایی‌اش را در جشن تولد برادر بزرگ‌ترم پوشید. (ها، ي: مضافٌ‌الیه | الذَّهَبِيَّ، الْأَكْبَرِ: صفت)</li>
+            <li><span class="ar">شَجَّعْنا فَريقَنَا الْفائِزَ في نِهايَةِ الْمُسابَقَةِ.</span> ← تیم برنده‌مان را در پایان مسابقه تشویق کردیم. (نا: مضافٌ‌الیه | الْفائِزَ: صفت)</li>
+            <li><span class="ar">قَسَّمْتَ مَزْرَعَتَنَا الْكبيرَةَ إِلَیٰ نِصْفَيْنِ.</span> ← مزرعه بزرگمان را به دو نیم تقسیم کردی. (نا: مضافٌ‌الیه | الْكبيرَةَ: صفت)</li>
+            <li><span class="ar">هُوَ يَعْمَلُ بِواجِباتِهِ الْمَدْرَسِيَّةِ.</span> ← او به تکالیف مدرسه‌اش عمل می‌کند. (ه: مضافٌ‌الیه | الْمَدْرَسِيَّةِ: صفت)</li>
+            <li><span class="ar">كانَتْ سَفْرَتُنَا الْعِلْمِيَّةُ مُفيدَةً.</span> ← سفر علمی‌مان سودمند بود. (نا: مضافٌ‌الیه | الْعِلْمِيَّةُ: صفت)</li>
+            <li><span class="ar">أَشْكُرُكَ عَلَیٰ عَمَلِكَ الصّالِحِ.</span> ← از تو به خاطر کار شایسته‌ات تشکر می‌کنم. (كَ: مضافٌ‌الیه | الصّالِحِ: صفت)</li>
+          </ol>
+        </div>
+
+        <div class="notes-section">
+          <h3>۴. حل کامل تمام تمرین‌های درس ۷ (ص ۹۴ تا ۹۸)</h3>
+          <p><strong>تمرین اول (درست/نادرست ص ۹۴):</strong> ۱) درست (شرکت) | ۲) نادرست (قطار محل فروش کالا نیست) | ۳) نادرست (چاپخانه انبار نان نیست) | ۴) درست (طفولة) | ۵) درست (صاعقة).</p>
+          <p><strong>تمرین دوم (ص ۹۴–۹۵):</strong> ۱) مسجد امام اثری قدیمی در استان اصفهان است (الْإِمامِ: مضافٌ‌الیه | قَديمٌ: صفت) | ۲) سربازان نیرومندمان، سربازانی مؤمن هستند (نا: مضافٌ‌الیه | الْأَقْوِياءُ، مُؤْمِنونَ: صفت) | ۳) آرامگاه دانشمند ایرانی ابن‌سینا در شهر همدان است (الْعالِمِ: مضافٌ‌الیه | الْإيرانِيِّ: صفت) | ۴) پل سفید روی رود کارون است (الْأَبْيَضُ: صفت | كارون: مضافٌ‌الیه).</p>
+          <p><strong>تمرین سوم (مترادف و متضاد ص ۹۵):</strong> <span class="ar">راسِب ≠ ناجِح</span> | <span class="ar">نامَ = رَقَدَ</span> | <span class="ar">عاقِل ≠ مَجْنون</span> | <span class="ar">طَويل ≠ قَصير</span> | <span class="ar">جَدَّ = حاوَلَ</span> | <span class="ar">جُلوس ≠ قِيام</span> | <span class="ar">وَضَعَ = جَعَلَ</span> | <span class="ar">صَعْب ≠ سَهْل</span> | <span class="ar">جاءَ = أَتَیٰ</span> | <span class="ar">أَعْداء ≠ أَصْدِقاء</span> | <span class="ar">قَبيح ≠ جَميل</span> | <span class="ar">قَرَعَ = طَرَقَ</span>.</p>
+          <p><strong>تمرین چهارم (جای‌خالی ص ۹۶ — ۲ اضافه: <span class="ar">رَئيسيّ، طَبَعَ</span>):</strong> ۱) <span class="ar">نَفَقاتُ</span> | ۲) <span class="ar">اِحْتَرَقَ</span> | ۳) <span class="ar">بَضائِعَ</span> | ۴) <span class="ar">الصَّحيفَةِ</span> | ۵) <span class="ar">أَنْقَذَ</span>.</p>
+          <p><strong>تمرین پنجم (جدول ۵ فعل ص ۹۶):</strong> <span class="ar">لا يَذْهَبُ</span> (نمی‌رود) / <span class="ar">سَيَذْهَبُ</span> (خواهد رفت) / <span class="ar">اِذْهَبْ</span> (برو) / <span class="ar">لا تَذْهَبْ</span> (نرو) | <span class="ar">لا يَشْرَبونَ</span> (نمی‌نوشند) / <span class="ar">سَيَشْرَبونَ</span> (خواهند نوشید) / <span class="ar">اِشْرَبوا</span> (بنوشید) / <span class="ar">لا تَشْرَبوا</span> (ننوشید) | <span class="ar">لا يَغْسِلُ</span> (نمی‌شوید) / <span class="ar">سَوْفَ يَغْسِلُ</span> (خواهد شست) / <span class="ar">اِغْسِلْ</span> (بشوی) / <span class="ar">لا تَغْسِلْ</span> (نشوی).</p>
+          <p><strong>۱۲ ترکیب اضافی-وصفی (ص ۹۸):</strong> <span class="ar">أَخِيَ الْأَصْغَرُ</span> (برادر کوچک‌ترم) | <span class="ar">كِتابُهَا الْكَبيرُ</span> (کتاب بزرگش) | <span class="ar">عَباءَتُهَا الْجَميلَةُ</span> (چادر/عبای زیبایش) | <span class="ar">بَيْتُهُنَّ الْخَشَبِيُّ</span> (خانه چوبی‌شان) | <span class="ar">خاتَمُكِ الذَّهَبِيُّ</span> (انگشتر طلایی‌ات) | <span class="ar">عَرَباتُهُمُ الْبَسيطَةُ</span> (واگن‌های ساده‌شان) | <span class="ar">قَميصُكَ الْأَخْضَرُ</span> (پیراهن سبزت) | <span class="ar">شارِعُنَا الْمُزْدَحِمُ</span> (خیابان شلوغمان) | <span class="ar">حَقيبَتي الصَّغيرَةُ</span> (کیف کوچکم) | <span class="ar">مَدْرَسَتُنَا الْكبيرَةُ</span> (مدرسه بزرگمان) | <span class="ar">صَديقُكُمُ الْفائِزُ</span> (دوست برنده‌تان) | <span class="ar">مُديرَتُنَا الْمُحْتَرَمَةُ</span> (مدیر محترممان).</p>
+        </div>
+
+      </article>
+    </section>
+
+    <section id="view-lab" class="view-section">
+      <div class="lab-pills">
+        
+        <button class="lab-pill active" data-lab="l7-builder">⚙️ کارگاه وصفی و اضافی</button>
+        <button class="lab-pill" data-lab="l7-write">✍️ تمرین عملی نوشتاری</button>
+        <button class="lab-pill" data-lab="l7-classify">⚖️ تشخیص صفت و مضافٌ‌الیه</button>
+        <button class="lab-pill" data-lab="l7-syn">⚡ مترادف و متضاد (تمرین ۳)</button>
+        <button class="lab-pill" data-lab="l7-fill">🎯 جای‌خالی و درک متن ادیسون</button>
+        <button class="lab-pill" data-lab="l7-fc">🗂 فلش‌کارت ۲۳ واژه</button>
+
+      </div>
+      
+      <div class="lab-panel active" id="l7-builder">
+        <div class="lab-grid">
+          <div class="lab-controls">
+            <div class="control-row"><label>ترکیب کتاب را انتخاب کن:</label><select id="l7CombSel"></select></div>
+          </div>
+          <div class="lab-stage" id="l7BuilderStage"></div>
+        </div>
+      </div>
+
+      <div class="lab-panel" id="l7-write">
+        <div class="lab-stage">
+          <div class="write-box">
+            <div class="score-pill" id="l7WScore">امتیاز: ۰ از ۸</div>
+            <div class="write-prompt">
+              <div class="write-q" id="l7WQ"></div>
+              <div id="l7WSub" style="color:var(--ink-muted);font-size:0.92rem"></div>
+            </div>
+            <input type="text" id="l7WInput" dir="rtl" placeholder="پاسخ عربی را اینجا تایپ کن..." style="width:100%;max-width:420px">
+            <div class="write-actions">
+              <button class="btn btn-primary" id="l7WCheck">بررسی پاسخ ✓</button>
+              <button class="btn btn-secondary" id="l7WHint">💡 راهنمایی</button>
+              <button class="btn btn-secondary" id="l7WNext">سؤال بعدی ←</button>
+            </div>
+            <div class="result-banner" id="l7WRes" style="display:none"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="lab-panel" id="l7-classify">
+        <div class="lab-stage">
+          <div class="score-pill" id="l7CScore">سؤال ۱ از ۱۰ | امتیاز: ۰</div>
+          <div class="ar-block" id="l7CQ" style="width:100%;max-width:560px"></div>
+          <div class="quiz-opts" id="l7COpts"></div>
+          <div class="result-banner" id="l7CRes" style="display:none"></div>
+          <button class="btn btn-secondary btn-sm" id="l7CNext" style="margin-top:10px;display:none">عبارت بعدی ←</button>
+        </div>
+      </div>
+
+      <div class="lab-panel" id="l7-syn">
+        <div class="lab-stage">
+          <div class="score-pill" id="l7SScore">سؤال ۱ از ۱۲ | امتیاز: ۰</div>
+          <div id="l7SQ" style="font-size:1.2rem;font-weight:900;margin-bottom:10px;text-align:center"></div>
+          <div class="quiz-opts" id="l7SOpts"></div>
+          <div class="result-banner" id="l7SRes" style="display:none"></div>
+          <button class="btn btn-secondary btn-sm" id="l7SNext" style="margin-top:10px;display:none">جفت بعدی ←</button>
+        </div>
+      </div>
+
+      <div class="lab-panel" id="l7-fill">
+        <div class="lab-stage">
+          <div class="score-pill" id="l7FScore">سؤال ۱ از ۱۰ | امتیاز: ۰</div>
+          <div id="l7FQ" style="font-size:1.12rem;font-weight:800;margin-bottom:10px;text-align:center"></div>
+          <div class="quiz-opts" id="l7FOpts"></div>
+          <div class="result-banner" id="l7FRes" style="display:none"></div>
+          <button class="btn btn-secondary btn-sm" id="l7FNext" style="margin-top:10px;display:none">سؤال بعدی ←</button>
+        </div>
+      </div>
+
+      <div class="lab-panel" id="l7-fc">
+        <p style="margin-bottom:10px;color:var(--ink-muted)">روی هر کارت کلیک کن تا معنای فارسی باز شود (۲۳ واژه کامل درس ۷):</p>
+        <div class="fc-grid" id="fc7"></div>
+      </div>
+
+    </section>
+  </main>
+
+  <script>
+window.CHAPTER_SLIDES = [
+  {
+    title: "درس ۷: ثَمَرَةُ الْجِدِّ (ادیسون) — بخش اول داستان (ص ۸۹)",
+    html: `
+      <div class="story-intro">داستان زندگی توماس ادیسون نشان می‌دهد چگونه با وجود فقر، اخراج از مدرسه و کم‌شنوایی، با کمک مادرش و پشتکار علمی به کار در قطار و چاپ روزنامه رسید.</div>
+      <div class="sent-toolbar"><span>💡 روی هر جمله کلیک کن تا ترجمه و واژگان مهم آن زیرش باز شود</span><button type="button" class="btn btn-secondary btn-sm" data-toggle-all-sents>نمایش همه ترجمه‌ها ▾</button></div>
+      <div class="sent-list">
+        <div class="sent-item" role="button" tabindex="0"><div class="sent-ar"><span>كانَ إديسون فِي السّابِعَةِ مِنْ عُمْرِهِ، عِنْدَما عَجَزَتْ أُسْرَتُهُ عَنْ دَفْعِ نَفَقاتِ دِراسَتِهِ؛ فَطَرَدَهُ مُديرُ مَدْرَسَتِهِ وَ قالَ: «إِنَّهُ تِلْميذٌ أَحْمَقُ.»</span><span class="sent-chevron">▾</span></div><div class="sent-detail"><div class="sent-fa">ترجمه: ادیسون هفت‌ساله بود که خانواده‌اش از پرداخت هزینه‌های تحصیلش ناتوان شد؛ پس مدیر او را از مدرسه راند و گفت: «او دانش‌آموز نادانی است.»</div><div class="sent-vocab"><span class="sv-chip"><b>نَفَقات</b>: هزینه‌ها (م: نَفَقَة)</span><span class="sv-chip"><b>طَرَدَ</b>: با تندی راند</span></div></div></div>
+        <div class="sent-item" role="button" tabindex="0"><div class="sent-ar"><span>فَصارَ بائِعَ الْفَواكِهِ؛ وَلٰكِنَّهُ ما تَرَكَ الدِّراسَةَ؛ بَلْ دَرَسَ بِمُساعَدَةِ أُمِّهِ.</span><span class="sent-chevron">▾</span></div><div class="sent-detail"><div class="sent-fa">ترجمه: پس میوه‌فروش شد؛ اما درس خواندن را رها نکرد، بلکه با کمک مادرش درس خواند.</div><div class="sent-vocab"><span class="sv-chip"><b>بائِع</b>: فروشنده</span><span class="sv-chip"><b>ما تَرَكَ</b>: رها نکرد</span></div></div></div>
+        <div class="sent-item" role="button" tabindex="0"><div class="sent-ar"><span>كانَ إديسون ثَقيلَ السَّمْعِ بِسَبَبِ حادِثَةٍ أَوْ مَرَضٍ أَصابَهُ أَيّامَ الطُّفولَةِ.</span><span class="sent-chevron">▾</span></div><div class="sent-detail"><div class="sent-fa">ترجمه: ادیسون به دلیل حادثه یا بیماری دوران کودکی کم‌شنوا بود.</div><div class="sent-vocab"><span class="sv-chip"><b>ثَقيلُ السَّمْعِ</b>: کم‌شنوا</span><span class="sv-chip"><b>الطُّفولَة</b>: کودکی</span></div></div></div>
+        <div class="sent-item" role="button" tabindex="0"><div class="sent-ar"><span>أَحَبَّ الْكيمياءَ فَصَنَعَ مُخْتَبَراً صَغيراً في مَنْزِلِهِ، ثُمَّ اشْتَرَیٰ آلَةَ طِباعَةٍ وَ وَضَعَها في عَرَبَةِ الْبَضائِعِ وَ طَبَعَ صَحيفَةً أُسْبوعِيَّةً فِي الْقِطارِ.</span><span class="sent-chevron">▾</span></div><div class="sent-detail"><div class="sent-fa">ترجمه: شیمی را دوست داشت و آزمایشگاه کوچکی در خانه ساخت؛ سپس دستگاه چاپی خرید و در واگن کالاها گذاشت و در قطار هفته‌نامه چاپ کرد.</div><div class="sent-vocab"><span class="sv-chip"><b>آلَةُ طِباعَةٍ</b>: دستگاه چاپ</span><span class="sv-chip"><b>وَضَعَ</b>: گذاشت</span><span class="sv-chip"><b>عَرَبَة</b>: واگن</span><span class="sv-chip"><b>الْبَضائِع</b>: کالاها</span><span class="sv-chip"><b>طَبَعَ</b>: چاپ کرد</span></div></div></div>
+      </div>`
+  },
+  {
+    title: "ثَمَرَةُ الْجِدِّ — بخش دوم و آیه درس (ص ۸۹–۹۰)",
+    html: `
+      <div class="story-intro">پس از آتش‌سوزی در چاپخانه قطار و اخراج شدن، ادیسون با نجات جان کودکی وارد شرکت پدر او شد و با بیش از هزار اختراع، دنیای صنعت و برق را دگرگون کرد.</div>
+      <div class="sent-toolbar"><span>💡 روی هر جمله کلیک کن تا ترجمه و واژگان مهم آن زیرش باز شود</span><button type="button" class="btn btn-secondary btn-sm" data-toggle-all-sents>نمایش همه ترجمه‌ها ▾</button></div>
+      <div class="sent-list">
+        <div class="sent-item" role="button" tabindex="0"><div class="sent-ar"><span>انْكَسَرَتْ إِحْدَیٰ زُجاجاتِ الْمَوادِّ الْكيمياوِيَّةِ فِي الْمَطْبَعَةِ؛ فَحَدَثَ حَريقٌ؛ فَطَرَدَهُ رَئيسُ الْقِطارِ،</span><span class="sent-chevron">▾</span></div><div class="sent-detail"><div class="sent-fa">ترجمه: یکی از شیشه‌های مواد شیمیایی در چاپخانه شکست و آتش‌سوزی رخ داد؛ پس رئیس قطار او را بیرون کرد،</div><div class="sent-vocab"><span class="sv-chip"><b>كيمياوِيَّة</b>: شیمیایی</span><span class="sv-chip"><b>الْمَطْبَعَة</b>: چاپخانه</span></div></div></div>
+        <div class="sent-item" role="button" tabindex="0"><div class="sent-ar"><span>وَ عِنْدَما أَنْقَذَ طِفْلاً مِنْ تَحْتِ الْقِطارِ، جَعَلَهُ والِدُ الطِّفْلِ رَئيساً في شَرِكَتِهِ.</span><span class="sent-chevron">▾</span></div><div class="sent-detail"><div class="sent-fa">ترجمه: و هنگامی که کودکی را از زیر قطار نجات داد، پدر کودک او را در شرکتش رئیس کرد.</div><div class="sent-vocab"><span class="sv-chip"><b>أَنْقَذَ</b>: نجات داد</span><span class="sv-chip"><b>شَرِكَة</b>: شرکت</span></div></div></div>
+        <div class="sent-item" role="button" tabindex="0"><div class="sent-ar"><span>اِخْتَرَعَ وَ كَمَّلَ إديسون أَكْثَرَ مِنْ أَلْفِ اخْتِراعٍ مُهِمٍّ؛ مِنْهَا الْمِصْباحُ الْكَهْرَبائِيُّ وَ الْمُسَجِّلُ وَ آلَةُ السّينَما وَ بَطّارِيَّةُ السَّيّارَةِ.</span><span class="sent-chevron">▾</span></div><div class="sent-detail"><div class="sent-fa">ترجمه: ادیسون بیش از هزار اختراع مهم از جمله لامپ برقی، دستگاه ضبط، دوربین سینما و باتری خودرو را اختراع و تکمیل کرد.</div><div class="sent-vocab"><span class="sv-chip"><b>كَمَّلَ</b>: کامل کرد</span><span class="sv-chip"><b>الْمُسَجِّل</b>: دستگاه ضبط</span><span class="sv-chip"><b>بَطّارِيَّة</b>: باتری</span></div></div></div>
+        <div class="sent-item" role="button" tabindex="0"><div class="sent-ar"><span>إِنَّهُ قَدَرَ عَلَیٰ تَأْسيسِ أَوَّلِ شَرِكَةٍ لِتَوْزيعِ الطّاقَةِ الْكَهْرَبائِيَّةِ.</span><span class="sent-chevron">▾</span></div><div class="sent-detail"><div class="sent-fa">ترجمه: او توانست نخستین شرکت توزیع نیروی برق را بنیان نهد.</div><div class="sent-vocab"><span class="sv-chip"><b>الطّاقَةُ الْكَهْرَبائِيَّةُ</b>: نیروی برق</span><span class="sv-chip"><b>رَئيسيّ</b>: اصلی</span></div></div></div>
+        <div class="sent-item" role="button" tabindex="0"><div class="sent-ar"><span>﴿إِنَّ الَّذينَ آمَنوا وَ عَمِلُوا الصّالِحاتِ إِنّا لا نُضيعُ أَجْرَ مَنْ أَحْسَنَ عَمَلاً﴾ (کهف ۳۰)</span><span class="sent-chevron">▾</span></div><div class="sent-detail"><div class="sent-fa">ترجمه: همانا کسانی که ایمان آوردند و کارهای شایسته کردند، ما پاداش کسی را که کاری را نیکو انجام دهد تباه نمی‌کنیم.</div><div class="sent-vocab"><span class="sv-chip"><b>لا نُضيعُ</b>: تباه نمی‌کنیم (أَضاعَ)</span><span class="sv-chip"><b>أَحْسَنَ عَمَلاً</b>: کاری را نیکو انجام داد</span></div></div></div>
+      </div>`
+  },
+  {
+    title: "واژگان کلیدی درس ۷ (المُعْجَم ص ۸۸ — ۲۳ واژه)",
+    html: `
+      <table class="clean-table">
+        <tr><th>واژه</th><th>معنا</th><th>واژه</th><th>معنا</th></tr>
+        <tr><td class="ar">آلَة (آلَةُ طِباعَةٍ)</td><td>دستگاه (دستگاه چاپ)</td><td class="ar">أَدَوات (م: أَداة)</td><td>ابزارها</td></tr>
+        <tr><td class="ar">أَضاعَ / أَنْقَذَ</td><td>تباه کرد / نجات داد</td><td class="ar">بَضائِع (م: بِضاعَة)</td><td>کالاها</td></tr>
+        <tr><td class="ar">تِمْثال (ج: تَماثيل)</td><td>تندیس</td><td class="ar">طَرَدَ / طُفولَة</td><td>با تندی راند / کودکی</td></tr>
+        <tr><td class="ar">عَرَبَة / مَطْبَعَة</td><td>واگن / چاپخانه</td><td class="ar">طاقَة كَهْرَبائِيَّة</td><td>نیروی برق</td></tr>
+        <tr><td class="ar">نَفَقات (م: نَفَقَة)</td><td>هزینه‌ها</td><td class="ar">وَضَعَ = جَعَلَ</td><td>گذاشت</td></tr>
+      </table>`
+  },
+  {
+    title: "قواعد ۱: ترکیب وصفی در برابر ترکیب اضافی (ص ۹۱–۹۲)",
+    html: `
+      <table class="clean-table">
+        <tr><th>ترکیب وصفی (موصوف + صفت)</th><th>ترکیب اضافی (مضاف + مضافٌ‌الیه)</th></tr>
+        <tr><td class="ar">مُخْتَبَرٌ صَغيرٌ (آزمایشگاهی کوچک)</td><td class="ar">مُخْتَبَرُ الْمَدْرَسَةِ (آزمایشگاهِ مدرسه)</td></tr>
+        <tr><td class="ar">اَلصِّناعَةُ الْجَديدَةُ (صنعتِ جدید)</td><td class="ar">صِناعَةُ الْوَرَقِ (صنعتِ کاغذ)</td></tr>
+        <tr><td class="ar">طُلّابٌ مُجْتَهِدونَ (دانشجویانی کوشا)</td><td class="ar">طُلّابُ الْجامِعَةِ (دانشجویانِ دانشگاه)</td></tr>
+        <tr><td>صفت در الـ/تنوین و جنس با موصوف هماهنگ است.</td><td class="ar">حَقيبَةُ الْمُعَلِّمِ / حَقيبَتُهُ (ضمیر = مضافٌ‌الیه!)</td></tr>
+      </table>
+      <div class="callout tip"><strong>نشانه سریع:</strong> در ترکیب اضافی، کلمه اول (مضاف) هرگز «الـ» و تنوین ندارد و کلمه دوم (مضافٌ‌الیه) مجرور (ـِ) یا ضمیر است.</div>`
+  },
+  {
+    title: "قواعد ۲: فن ترجمه «ترکیب اضافی ـ وصفی» (ص ۹۲–۹۳)",
+    html: `
+      <p>در عربی <strong>برخلاف فارسی</strong>، بین مضاف و مضافٌ‌الیه صفت قرار نمی‌گیرد؛ بلکه صفت بعد از هر دو می‌آید:</p>
+      <div class="ar-block">
+        عربی: <strong>غُرْفَتي الصَّغيرَةُ</strong> (مضاف + مضافٌ‌الیه + صفت)<br>
+        فارسی: <strong>اتاقِ کوچکم</strong> (مضاف + صفت + مضافٌ‌الیه)
+      </div>
+      <div class="qa-row">۱) <span class="ar">ساعَدَتْ أُخْتِيَ الْكبيرَةُ جَدَّتَنا.</span> ← خواهر بزرگم به مادربزرگمان کمک کرد.</div>
+      <div class="qa-row">۲) <span class="ar">نادَيْتُ أَخِيَ الْأَصْغَرَ لِكِتابَةِ واجِباتِهِ.</span> ← برادر کوچک‌ترم را برای نوشتن تکلیف‌هایش صدا زدم.</div>
+      <div class="reveal-box">
+        <strong>خودآزمایی ص ۹۳:</strong> <span class="ar">خاتَمَهَا الذَّهَبِيَّ</span> و <span class="ar">سَفْرَتُنَا الْعِلْمِيَّةُ</span> چگونه ترجمه می‌شوند؟
+        <button class="btn btn-secondary btn-sm" data-reveal style="margin-right:8px">نمایش پاسخ</button>
+        <div class="reveal-content"><strong>انگشتر طلایی‌اش</strong> | <strong>سفر علمی‌مان</strong>.</div>
+      </div>`
+  },
+  {
+    title: "مرور تمرین ۲ (ص ۹۴–۹۵) و ۵ زمان فعل (تمرین ۵ ص ۹۶)",
+    html: `
+      <div class="qa-row"><span class="ar">مَسْجِدُ الْإِمامِ، أَثَرٌ قَديمٌ في مُحافَظَةِ إِصْفَهان.</span> (الْإِمامِ: مضافٌ‌الیه | قَديمٌ: صفت)</div>
+      <div class="qa-row"><span class="ar">جُنودُنَا الْأَقْوِياءُ، جُنودٌ مُؤْمِنونَ.</span> (نا: مضافٌ‌الیه | الْأَقْوِياءُ و مُؤْمِنونَ: صفت)</div>
+      <div class="qa-row"><span class="ar">مَرْقَدُ الْعالِمِ الْإيرانِيِّ ابْنِ سينا في مَدينَةِ هَمَدان.</span> (الْعالِمِ: مضافٌ‌الیه | الْإيرانِيِّ: صفت)</div>
+      <div class="qa-row"><span class="ar">اَلْجِسْرُ الْأَبْيَضُ عَلَیٰ نَهْرِ كارون.</span> (الْأَبْيَضُ: صفت | كارون: مضافٌ‌الیه)</div>`
+  },
+  {
+    title: "مترادف‌ها و متضادهای درس ۷ (تمرین ۳ ص ۹۵)",
+    html: `
+      <table class="clean-table">
+        <tr><th>مترادف (=)</th><th>معنا</th><th>متضاد (≠)</th><th>معنا</th></tr>
+        <tr><td class="ar">نامَ = رَقَدَ</td><td>خوابید</td><td class="ar">راسِب ≠ ناجِح</td><td>مردود / موفق</td></tr>
+        <tr><td class="ar">جَدَّ = حاوَلَ</td><td>کوشید</td><td class="ar">عاقِل ≠ مَجْنون</td><td>خردمند / دیوانه</td></tr>
+        <tr><td class="ar">وَضَعَ = جَعَلَ</td><td>گذاشت</td><td class="ar">طَويل ≠ قَصير</td><td>بلند / کوتاه</td></tr>
+        <tr><td class="ar">جاءَ = أَتَیٰ</td><td>آمد</td><td class="ar">جُلوس ≠ قِيام</td><td>نشستن / برخاستن</td></tr>
+        <tr><td class="ar">قَرَعَ = طَرَقَ</td><td>کوبید</td><td class="ar">صَعْب ≠ سَهْل / أَعْداء ≠ أَصْدِقاء</td><td>سخت/آسان — دشمنان/دوستان</td></tr>
+      </table>`
+  },
+  {
+    title: "كَنْزُ الْحِكْمَةِ — گنجینه حکمت (ص ۹۷)",
+    html: `
+      <div class="qa-row">۱) <span class="ar">عَلَيْكَ بِذِكْرِ اللّٰهِ؛ فَإِنَّهُ نورُ الْقَلْبِ.</span> ← بر تو باد یاد خدا؛ زیرا آن نور دل است.</div>
+      <div class="qa-row">۲) <span class="ar">جَليسُ السّوءِ شَيْطانٌ.</span> ← همنشین بد شیطان است.</div>
+      <div class="qa-row">۳) <span class="ar">اَلدُّنْيا مَزْرَعَةُ الْآخِرَةِ.</span> ← دنیا کشتزار آخرت است.</div>
+      <div class="qa-row">۴) <span class="ar">اَلْعِلْمُ كَنْزٌ عَظيمٌ.</span> ← دانش گنجی بزرگ است.</div>
+      <div class="qa-row">۵) <span class="ar">اَلنَّوْمُ أَخُو الْمَوْتِ.</span> ← خواب برادر مرگ است.</div>`
+  },
+  {
+    title: "آماده برای ۶ آزمایشگاه تعاملی درس ۷! 🔬",
+    html: `
+      <ul>
+        <li>⚙️ <strong>سازنده ترکیب وصفی، اضافی و اضافی-وصفی</strong></li>
+        <li>✍️ <strong>تمرین عملی نوشتاری</strong> (ساخت ترکیب اضافی-وصفی و واژه‌شناسی)</li>
+        <li>⚖️ <strong>تشخیص مضافٌ‌الیه و صفت در جملات کتاب</strong></li>
+        <li>⚡ <strong>بازی ۱۲ جفت مترادف و متضاد</strong> (تمرین ۳ ص ۹۵)</li>
+        <li>🎯 <strong>جای‌خالی و درست/نادرست داستان ادیسون</strong></li>
+        <li>🗂 <strong>فلش‌کارت ۲۳ واژه درس ۷</strong></li>
+      </ul>`
+  }
+];
+  </script>
+  <script src="assets/visuals.js?v=7"></script>
+  <script src="assets/common.js?v=7"></script>
+  <script>
+
+renderFlashcards('fc7', [
+  ['آلَة (ج: آلات)','دستگاه'],['أَحْسَنَ عَمَلاً','کاری را نیکو انجام داد'],['أَدَوات (م: أَداة)','ابزارها'],
+  ['أَضاعَ / يُضيعُ','تباه کرد'],['أَنْقَذَ / يُنْقِذُ','نجات داد'],['بَضائِع (م: بِضاعَة)','کالاها'],
+  ['بَطّارِيَّة','باتری'],['تِمْثال (ج: تَماثيل)','تندیس'],['رَئيسيّ','اصلی'],
+  ['شَرِكَة','شرکت'],['صِناعَة / صِناعِيَّة','صنعت / صنعتی'],['طاقَة كَهْرَبائِيَّة','نیروی برق'],
+  ['طَبَعَ / يَطْبَعُ','چاپ کرد'],['طَرَدَ / يَطْرُدُ','با تندی راند'],['طُفولَة','کودکی'],
+  ['عَرَبَة','واگن، گاری'],['كَمَّلَ','کامل کرد'],['كيمياوِيّ','شیمیایی'],
+  ['مُسَجِّل','دستگاه ضبط'],['مَطْبَعَة (ج: مَطابِع)','چاپخانه'],['نَفَقات (م: نَفَقَة)','هزینه‌ها'],
+  ['نَوْم','خواب'],['وَضَعَ = جَعَلَ','گذاشت']
+]);
+
+(function(){
+  const items = [
+    ['غُرْفَتي الصَّغيرَةُ','اضافی ـ وصفی','غُرْفَة (مضاف) + ي (مضافٌ‌الیه) + الصَّغيرَةُ (صفت)','اتاقِ کوچکم'],
+    ['حَقيبَتي الصَّغيرَةُ','اضافی ـ وصفی','حَقيبَة (مضاف) + ي (مضافٌ‌الیه) + الصَّغيرَةُ (صفت)','کیفِ کوچکم'],
+    ['خاتَمُكِ الذَّهَبِيُّ','اضافی ـ وصفی','خاتَمُ (مضاف) + كِ (مضافٌ‌الیه) + الذَّهَبِيُّ (صفت)','انگشترِ طلایی‌ات'],
+    ['سَفْرَتُنَا الْعِلْمِيَّةُ','اضافی ـ وصفی','سَفْرَةُ (مضاف) + نا (مضافٌ‌الیه) + الْعِلْمِيَّةُ (صفت)','سفرِ علمی‌مان'],
+    ['شارِعُنَا الْمُزْدَحِمُ','اضافی ـ وصفی','شارِعُ (مضاف) + نا (مضافٌ‌الیه) + الْمُزْدَحِمُ (صفت)','خیابانِ شلوغمان'],
+    ['مُخْتَبَرٌ صَغيرٌ','وصفی (موصوف + صفت)','مُخْتَبَرٌ (موصوف) + صَغيرٌ (صفت)','آزمایشگاهی کوچک'],
+    ['مُخْتَبَرُ الْمَدْرَسَةِ','اضافی (مضاف + مضافٌ‌الیه)','مُخْتَبَرُ (مضاف) + الْمَدْرَسَةِ (مضافٌ‌الیه)','آزمایشگاهِ مدرسه'],
+    ['اَلْجِسْرُ الْأَبْيَضُ','وصفی (موصوف + صفت)','اَلْجِسْرُ (موصوف) + الْأَبْيَضُ (صفت)','پلِ سفید']
+  ];
+  const sel=document.getElementById('l7CombSel');
+  sel.innerHTML=items.map((x,i)=>`<option value="${i}">${x[0]} (${x[1]})</option>`).join('');
+  function upd(){
+    const x=items[+sel.value];
+    document.getElementById('l7BuilderStage').innerHTML = `
+      <div class="score-pill">نوع ترکیب: ${x[1]}</div>
+      <div class="ar-block" style="width:100%">${x[0]}</div>
+      <div class="step-card"><strong>تجزیه اجزا:</strong> ${x[2]}</div>
+      <div class="result-banner ok">ترجمه روان فارسی: <strong>${x[3]}</strong></div>`;
+  }
+  sel.addEventListener('change',()=>{playTone('click');upd();});
+  upd();
+})();
+
+(function(){
+  const qs = [
+    { q:'عربی ترکیب «اتاق کوچکم» را بنویس (مضاف + مضافٌ‌الیه + صفت):', sub:'مثال کلیدی ص ۹۳', ans:['غرفتي الصغيره','غرفتی الصغیره','غرفتي الصغيرة'], hint:'غُرْفَتي الصَّغيرَةُ' },
+    { q:'عربی ترکیب «کیف کوچکم» را بنویس:', sub:'ص ۹۸', ans:['حقيبتي الصغيره','حقیبتی الصغیره','حقيبتي الصغيرة'], hint:'حَقيبَتي الصَّغيرَةُ' },
+    { q:'عربی ترکیب «مدرسه بزرگمان» را بنویس:', sub:'ص ۹۸', ans:['مدرستنا الکبیره','مدرستنا الكبيرة','مدرستنا الکبیرة'], hint:'مَدْرَسَتُنَا الْكبيرَةُ' },
+    { q:'مترادف عربی فعل «وَضَعَ» (گذاشت) را بنویس:', sub:'تمرین ۳ ص ۹۵', ans:['جعل'], hint:'جَعَلَ' },
+    { q:'متضاد عربی کلمه «راسِب» (مردود) را بنویس:', sub:'تمرین ۳ ص ۹۵', ans:['ناجح'], hint:'ناجِح (موفق)' },
+    { q:'مترادف عربی فعل «قَرَعَ» (کوبید) را بنویس:', sub:'تمرین ۳ ص ۹۵', ans:['طرق'], hint:'طَرَقَ' },
+    { q:'جای خالی را با فعل مناسب (به معنای نجات داد) پر کن: «... إديسون طِفْلاً مِنْ تَحْتِ الْقِطارِ»', sub:'تمرین ۴ ص ۹۶', ans:['انقذ','أنقذ'], hint:'أَنْقَذَ' },
+    { q:'عربی ترکیب «خیابان شلوغمان» را بنویس:', sub:'ص ۹۸', ans:['شارعنا المزدحم'], hint:'شارِعُنَا الْمُزْدَحِمُ' }
+  ];
+  let idx=0, score=0, solved=new Set();
+  const qEl=document.getElementById('l7WQ'), subEl=document.getElementById('l7WSub'), inp=document.getElementById('l7WInput'), res=document.getElementById('l7WRes'), sc=document.getElementById('l7WScore');
+  function show(){ const c=qs[idx]; qEl.textContent=`${idx+1}) ${c.q}`; subEl.textContent=c.sub; inp.value=''; res.style.display='none'; sc.textContent=`سؤال ${idx+1} از ${qs.length} | امتیاز: ${score}`; inp.focus(); }
+  function check(){
+    const val=normAr(inp.value); if(!val) return;
+    const ok=qs[idx].ans.some(a=>normAr(a)===val); res.style.display='block';
+    if(ok){ playTone('ok'); if(!solved.has(idx)){solved.add(idx);score++;} res.className='result-banner ok'; res.textContent=`آفرین! کاملاً درست: ${qs[idx].ans[0]}`; }
+    else { playTone('bad'); res.className='result-banner bad'; res.textContent='دوباره امتحان کن یا روی «راهنمایی» کلیک کن.'; }
+    sc.textContent=`سؤال ${idx+1} از ${qs.length} | امتیاز: ${score}`;
+  }
+  document.getElementById('l7WCheck').addEventListener('click', check);
+  inp.addEventListener('keydown', e=>{if(e.key==='Enter') check();});
+  document.getElementById('l7WHint').addEventListener('click', ()=>{playTone('click');res.style.display='block';res.className='result-banner';res.textContent='💡 راهنمایی: '+qs[idx].hint;});
+  document.getElementById('l7WNext').addEventListener('click', ()=>{playTone('click');idx=(idx+1)%qs.length;show();});
+  show();
+})();
+
+(function(){
+  const qs = [
+    { q:'«مُخْتَبَرٌ صَغيرٌ» — نوع این ترکیب چیست؟', opts:['ترکیب وصفی','ترکیب اضافی'], ans:'ترکیب وصفی' },
+    { q:'«مُخْتَبَرُ الْمَدْرَسَةِ» — نوع این ترکیب چیست؟', opts:['ترکیب اضافی','ترکیب وصفی'], ans:'ترکیب اضافی' },
+    { q:'«حَقيبَتُهُ» — ضمیر «ـهُ» چه نقشی دارد؟', opts:['مضافٌ‌الیه','صفت'], ans:'مضافٌ‌الیه' },
+    { q:'«اَلصِّناعَةُ الْجَديدَةُ» — «الْجَديدَةُ» چیست؟', opts:['صفت','مضافٌ‌الیه'], ans:'صفت' },
+    { q:'«صِناعَةُ الْوَرَقِ» — «الْوَرَقِ» چیست؟', opts:['مضافٌ‌الیه','صفت'], ans:'مضافٌ‌الیه' },
+    { q:'«مَسْجِدُ الْإِمامِ» — «الْإِمامِ» چیست؟', opts:['مضافٌ‌الیه','صفت'], ans:'مضافٌ‌الیه' },
+    { q:'«أَثَرٌ قَديمٌ» — «قَديمٌ» چیست؟', opts:['صفت','مضافٌ‌الیه'], ans:'صفت' },
+    { q:'«جُنودُنَا الْأَقْوِياءُ» — «الْأَقْوِياءُ» چیست؟', opts:['صفت','مضافٌ‌الیه'], ans:'صفت' },
+    { q:'«اَلْجِسْرُ الْأَبْيَضُ» — «الْأَبْيَضُ» چیست؟', opts:['صفت','مضافٌ‌الیه'], ans:'صفت' },
+    { q:'«نَهْرِ كارون» — نوع این ترکیب چیست؟', opts:['ترکیب اضافی','ترکیب وصفی'], ans:'ترکیب اضافی' }
+  ];
+  let idx=0, score=0, ansd=false;
+  function render(){
+    ansd=false; const c=qs[idx];
+    document.getElementById('l7CScore').textContent=`سؤال ${idx+1} از ${qs.length} | امتیاز: ${score}`;
+    document.getElementById('l7CQ').textContent=c.q;
+    document.getElementById('l7CRes').style.display='none'; document.getElementById('l7CNext').style.display='none';
+    const box=document.getElementById('l7COpts');
+    box.innerHTML=c.opts.map(o=>`<button class="chip" data-o="${o}">${o}</button>`).join('');
+    box.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{
+      if(ansd) return; ansd=true; const res=document.getElementById('l7CRes'); res.style.display='block';
+      if(b.dataset.o===c.ans){score++;playTone('ok');res.className='result-banner ok';res.textContent=`درست! ${c.ans}`;}
+      else{playTone('bad');res.className='result-banner bad';res.textContent=`پاسخ صحیح: ${c.ans}`;}
+      document.getElementById('l7CScore').textContent=`سؤال ${idx+1} از ${qs.length} | امتیاز: ${score}`;
+      document.getElementById('l7CNext').style.display='inline-block';
+    }));
+  }
+  document.getElementById('l7CNext').addEventListener('click',()=>{playTone('click');idx=(idx+1)%qs.length;render();});
+  render();
+})();
+
+(function(){
+  const pairs = [
+    ['راسِب / ناجِح','متضاد (≠)'], ['نامَ / رَقَدَ','مترادف (=)'], ['عاقِل / مَجْنون','متضاد (≠)'],
+    ['طَويل / قَصير','متضاد (≠)'], ['جَدَّ / حاوَلَ','مترادف (=)'], ['جُلوس / قِيام','متضاد (≠)'],
+    ['وَضَعَ / جَعَلَ','مترادف (=)'], ['صَعْب / سَهْل','متضاد (≠)'], ['جاءَ / أَتَیٰ','مترادف (=)'],
+    ['أَعْداء / أَصْدِقاء','متضاد (≠)'], ['قَبيح / جَميل','متضاد (≠)'], ['قَرَعَ / طَرَقَ','مترادف (=)']
+  ];
+  let idx=0, score=0, ansd=false;
+  function render(){
+    ansd=false; const [p,ans]=pairs[idx];
+    document.getElementById('l7SScore').textContent=`سؤال ${idx+1} از ${pairs.length} | امتیاز: ${score}`;
+    document.getElementById('l7SQ').innerHTML=`رابطه <span class="ar" style="color:var(--accent-dark)">${p}</span> چیست؟`;
+    document.getElementById('l7SRes').style.display='none'; document.getElementById('l7SNext').style.display='none';
+    const box=document.getElementById('l7SOpts');
+    box.innerHTML=['مترادف (=)','متضاد (≠)'].map(o=>`<button class="chip" data-o="${o}">${o}</button>`).join('');
+    box.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{
+      if(ansd) return; ansd=true; const res=document.getElementById('l7SRes'); res.style.display='block';
+      if(b.dataset.o===ans){score++;playTone('ok');res.className='result-banner ok';res.textContent=`آفرین! ${p} ← ${ans}`;}
+      else{playTone('bad');res.className='result-banner bad';res.textContent=`پاسخ صحیح: ${ans}`;}
+      document.getElementById('l7SScore').textContent=`سؤال ${idx+1} از ${pairs.length} | امتیاز: ${score}`;
+      document.getElementById('l7SNext').style.display='inline-block';
+    }));
+  }
+  document.getElementById('l7SNext').addEventListener('click',()=>{playTone('click');idx=(idx+1)%pairs.length;render();});
+  render();
+})();
+
+(function(){
+  const qs = [
+    { q:'جای‌خالی (تمرین ۴ ص ۹۶): كانَتْ ... الْجامِعَةِ غالِيَةً.', opts:['نَفَقاتُ','بَضائِعَ','الصَّحيفَةِ'], ans:'نَفَقاتُ' },
+    { q:'جای‌خالی: اِنْكَسَرَتْ إِحْدَی الزُّجاجاتِ؛ فَـ... كُلُّ الْأَشْياءِ.', opts:['اِحْتَرَقَ','أَنْقَذَ','طَبَعَ'], ans:'اِحْتَرَقَ' },
+    { q:'جای‌خالی: يَجْلِبُ التّاجِرُ ... جَديدَةً إِلَیٰ دُكّانِهِ لِلْبَيْعِ.', opts:['بَضائِعَ','نَفَقاتُ','رَئيسيّ'], ans:'بَضائِعَ' },
+    { q:'جای‌خالی: يَبْدَأُ والِدي يَوْمَهُ بِقِراءَةِ ... دائِماً.', opts:['الصَّحيفَةِ','بَضائِعَ','نَفَقاتُ'], ans:'الصَّحيفَةِ' },
+    { q:'جای‌خالی: ... إديسون طِفْلاً مِنْ تَحْتِ الْقِطارِ.', opts:['أَنْقَذَ','طَبَعَ','اِحْتَرَقَ'], ans:'أَنْقَذَ' },
+    { q:'درست یا نادرست (ص ۹۰): تعداد اختراعات ادیسون ۷۰ عدد بود.', opts:['درست ✓','نادرست ✗'], ans:'نادرست ✗' },
+    { q:'درست یا نادرست: ادیسون در کودکی به علم شیمی علاقه داشت.', opts:['درست ✓','نادرست ✗'], ans:'درست ✓' },
+    { q:'درست یا نادرست: مادر ادیسون به او در درس خواندن کمک کرد.', opts:['درست ✓','نادرست ✗'], ans:'درست ✓' },
+    { q:'درست یا نادرست: ادیسون دستگاه چاپ را در خانه‌اش گذاشت.', opts:['درست ✓','نادرست ✗'], ans:'نادرست ✗' },
+    { q:'تمرین ۱ (ص ۹۴): «اَلصّاعِقَةُ: كَهْرَباءُ تَنْزِلُ مِنَ السَّماءِ مَعَ الرَّعْدِ»', opts:['درست ✓','نادرست ✗'], ans:'درست ✓' }
+  ];
+  let idx=0, score=0, ansd=false;
+  function render(){
+    ansd=false; const c=qs[idx];
+    document.getElementById('l7FScore').textContent=`سؤال ${idx+1} از ${qs.length} | امتیاز: ${score}`;
+    document.getElementById('l7FQ').textContent=c.q;
+    document.getElementById('l7FRes').style.display='none'; document.getElementById('l7FNext').style.display='none';
+    const box=document.getElementById('l7FOpts');
+    box.innerHTML=c.opts.map(o=>`<button class="chip ar" data-o="${o}">${o}</button>`).join('');
+    box.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{
+      if(ansd) return; ansd=true; const res=document.getElementById('l7FRes'); res.style.display='block';
+      if(b.dataset.o===c.ans){score++;playTone('ok');res.className='result-banner ok';res.textContent=`آفرین! پاسخ درست: ${c.ans}`;}
+      else{playTone('bad');res.className='result-banner bad';res.textContent=`پاسخ صحیح: ${c.ans}`;}
+      document.getElementById('l7FScore').textContent=`سؤال ${idx+1} از ${qs.length} | امتیاز: ${score}`;
+      document.getElementById('l7FNext').style.display='inline-block';
+    }));
+  }
+  document.getElementById('l7FNext').addEventListener('click',()=>{playTone('click');idx=(idx+1)%qs.length;render();});
+  render();
+})();
+
+  </script>
+  <script src="../assets/ui.js?v=3"></script>
+  <script src="../assets/sf-persist.js?v=9"></script>
+</body>
+</html>

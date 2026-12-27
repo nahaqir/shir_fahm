@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>درس 9: تَأْثيرُ الْأَلْوانِ | عربی نهم شیرفهم</title>
+  <link rel="stylesheet" href="assets/style.css?v=7">
+  <link rel="stylesheet" href="../assets/ui.css?v=9">
+  <style>
+    .write-box { width:100%; max-width:560px; text-align:center; }
+    .write-q { font-size:1.12rem; font-weight:800; margin-bottom:10px; color:var(--ink); }
+    .write-prompt { background:var(--bg-soft); border:1.5px solid var(--border); border-radius:12px; padding:14px; margin-bottom:12px; }
+    .write-actions { display:flex; gap:8px; justify-content:center; flex-wrap:wrap; margin-top:10px; }
+    .score-pill { display:inline-block; padding:4px 12px; border-radius:99px; background:var(--accent-soft); color:var(--accent-dark); font-weight:800; font-size:0.86rem; margin-bottom:10px; }
+    .quiz-opts { display:flex; gap:8px; flex-wrap:wrap; justify-content:center; margin-top:12px; }
+    .step-badge { display:inline-block; background:var(--accent); color:#fff; font-size:0.78rem; font-weight:800; padding:2px 9px; border-radius:99px; margin-left:6px; }
+    .step-card { width:100%; background:#fff; border:1.5px solid var(--border); border-radius:10px; padding:10px 14px; margin:6px 0; text-align:right; }
+    .clock-face { font-size:2.4rem; font-weight:900; color:var(--accent-dark); background:var(--accent-soft); border:2px solid var(--accent); border-radius:16px; padding:12px 26px; margin:8px 0; direction:ltr; display:inline-block; }
+  </style>
+</head>
+<body class="ar-lesson" data-ch="9">
+  <header class="topbar">
+    <div class="topbar-right">
+      <a class="btn-home" href="index.html">🏠 فهرست عربی ۹</a>
+      <div class="ch-badge">درس 9: تَأْثيرُ الْأَلْوانِ</div>
+    </div>
+    <nav class="mode-tabs">
+      <button class="mode-tab active" data-mode="slides">📽 ارائه کلاسی</button>
+      <button class="mode-tab" data-mode="notes">📄 درسنامه</button>
+      <button class="mode-tab" data-mode="lab">🔬 آزمایشگاه تصویری</button>
+    </nav>
+    <div class="topbar-tools">
+      <nav class="ui-nav" aria-label="پیمایش">
+        <a href="lesson8.html">→ درس قبلی</a>
+        <a class="home" title="صفحه اصلی" href="../index.html">🏠</a>
+        <a href="lesson10.html">درس بعدی ←</a>
+      </nav>
+      <button class="icon-btn" id="btnSound">🔊 صدا</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="view-slides" class="view-section active">
+      <div class="slide-shell">
+        <div class="slide-progress-bar"><div class="slide-progress-fill" id="slideProgressFill"></div></div>
+        <div class="slide-header">
+          <h1 class="slide-title" id="slideTitle"></h1>
+          <span class="slide-counter" id="slideCounter"></span>
+        </div>
+        <div class="slide-body" id="slideBody"></div>
+        <div class="slide-footer">
+          <button class="btn btn-secondary" id="btnPrevSlide">→ اسلاید قبل</button>
+          <div class="slide-dots" id="slideDots"></div>
+          <button class="btn btn-primary" id="btnNextSlide">اسلاید بعد ←</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="view-notes" class="view-section">
+      <article class="notes-card">
+        <div class="notes-header">
+          <div>
+            <h1 style="font-size:1.45rem">درسنامه جامع درس 9: تَأْثيرُ الْأَلْوانِ</h1>
+            <p style="color:var(--ink-muted);font-size:0.9rem">متن کامل رنگ‌ها و ویتامین‌های A و C، ۲۷ واژه، آموزش کامل ساعت‌خوانی عربی، کنزالحکمة و حل کامل همه تمرین‌ها (ص ۱۱۱ تا ۱۲۴)</p>
+          </div>
+          <button class="btn btn-secondary btn-sm no-print" onclick="window.print()">🖨 چاپ درسنامه</button>
+        </div>
+        
+        <div class="notes-section">
+          <h3>۱. واژه‌نامه کامل درس ۹ (المُعْجَم — ۲۷ واژه ص ۱۱۲)</h3>
+          <div style="overflow-x:auto">
+            <table class="clean-table">
+              <tr><th>واژه</th><th>معنا</th><th>واژه</th><th>معنا</th><th>واژه</th><th>معنا</th></tr>
+              <tr><td class="ar">أَحْسَن</td><td>بهتر، بهترین</td><td class="ar">اِعْتَقَدَ / يَعْتَقِدُ</td><td>اعتقاد داشت</td><td class="ar">أَمْكَنَ / يُمْكِنُ</td><td>امکان داشت</td></tr>
+              <tr><td class="ar">اِنْتِباه</td><td>توجه</td><td class="ar">بَنَفْسَجِيّ</td><td>بنفش</td><td class="ar">تَعَب</td><td>خستگی</td></tr>
+              <tr><td class="ar">تَعْويض</td><td>جبران کردن</td><td class="ar">تَلْوين</td><td>رنگ‌آمیزی</td><td class="ar">تَناوَلَ / يَتَناوَلُ</td><td>خورد</td></tr>
+              <tr><td class="ar">جَزَر</td><td>هویج</td><td class="ar">حَرَّكَ / يُحَرِّكُ</td><td>تحریک کرد</td><td class="ar">حَليب</td><td>شیر</td></tr>
+              <tr><td class="ar">خَطَأ (ج: أَخْطاء)</td><td>خطا</td><td class="ar">سَخاء</td><td>بخشندگی</td><td class="ar">سَماوِيّ</td><td>آسمانی</td></tr>
+              <tr><td class="ar">طازَج</td><td>تازه</td><td class="ar">طَيّار</td><td>خلبان</td><td class="ar">عَصيرُ الْفاكِهَةِ</td><td>آبمیوه</td></tr>
+              <tr><td class="ar">غارَة (غارات لَيْلِيَّة)</td><td>حمله (حملات شبانه)</td><td class="ar">قِشْر</td><td>پوست</td><td class="ar">قَلَّ / يَقِلُّ</td><td>کم شد</td></tr>
+              <tr><td class="ar">لَيْمون</td><td>لیمو</td><td class="ar">مُجَفَّف</td><td>خشک‌شده</td><td class="ar">مِشْمِش</td><td>زردآلو</td></tr>
+              <tr><td class="ar">مُهَدِّئ</td><td>آرام‌بخش</td><td class="ar">وَرَع</td><td>پارسایی</td><td class="ar">يَسْتَخْدِمُهُ (اِسْتَخْدَمَ)</td><td>آن را به کار می‌گیرد</td></tr>
+            </table>
+          </div>
+        </div>
+
+        <div class="notes-section">
+          <h3>۲. متن کامل «نُصوصٌ حَوْلَ الصِّحَّةِ» و حل درست/نادرست (ص ۱۱۳–۱۱۴)</h3>
+          <p><strong>خلاصه خط‌به‌خط:</strong> بهترین رنگ‌ها برای چشم سبز، آبی آسمانی و زرد هستند. نور قرمز اعصاب را تحریک و چشم را خسته می‌کند، بنابراین در چراغ‌های راهنمایی برای جلب توجه به کار می‌رود. برای اتاق خواب رنگ‌های آرام‌بخش مانند بنفش بهتر است. ویتامین A برای رشد کودکان و چشم مفید است (خلبانان جنگ جهانی دوم قبل از حملات شبانه مصرف می‌کردند) و در زردآلو، هویج و پوست پرتقال هست. ویتامین C در شیر تازه هست اما در شیر خشک نیست و کمبود آن را می‌توان با آب‌لیمو یا آب‌پرتقال جبران کرد.</p>
+          <p><strong>درست و نادرست متن (ص ۱۱۴):</strong> ۱) درست | ۲) نادرست (با آب‌لیمو/پرتقال، نه برنج) | ۳) نادرست (بنفش، نه سیاه) | ۴) نادرست (معتقدند تأثیر دارد) | ۵) درست.</p>
+        </div>
+
+        <div class="notes-section">
+          <h3>۳. ساعت‌خوانی و حل کامل تمام تمرین‌های درس ۹ (ص ۱۱۵ تا ۱۲۳)</h3>
+          <ul>
+            <li><strong>ترجمه ساعت‌های ص ۱۱۷:</strong> <span class="ar">اَلْحادِيَةَ عَشْرَةَ تَماماً</span> (۱۱ تمام) | <span class="ar">اَلْعاشِرَةُ وَ الرُّبْعُ</span> (۱۰ و ربع) | <span class="ar">اَلثّانِيَةَ عَشْرَةَ تَماماً</span> (۱۲ تمام) | <span class="ar">اَلْواحِدَةُ وَ النِّصْفُ</span> (۱ و نیم).</li>
+            <li><strong>تمرین اول (ص ۱۱۷):</strong> ۱) <span class="ar">اَللَّيْمون</span> | ۲) <span class="ar">إِشاراتُ الْمُرورِ</span> | ۳) <span class="ar">اَلْغارَةُ اللَّيْلِيَّةُ</span> | ۴) <span class="ar">اَلطّازَجُ</span> | ۵) <span class="ar">اَلطَّيّارُ</span> | ۶) <span class="ar">عَصيرُ الْفاكِهَةِ</span>.</li>
+            <li><strong>تمرین دوم (رنگ‌ها ص ۱۱۸–۱۱۹):</strong> ۱) الْأَخْضَرُ | ۲) الْأَسْوَدُ | ۳) الْأَزْرَقُ | ۴) الْأَحْمَرُ | ۵) الْأَصْفَرُ | ۶) الْأَبْيَضُ.</li>
+            <li><strong>تمرین سوم (ساعت تصاویر ص ۱۱۹–۱۲۰):</strong> رفتن به جبهه: <span class="ar">فِي السّاعَةِ الثّامِنَةِ لَيْلاً</span> | اذان ظهر: <span class="ar">فِي السّاعَةِ الثّانِيَةَ عَشْرَةَ</span> | شام: <span class="ar">فِي السّاعَةِ السّادِسَةِ مَساءً</span> | موزه: <span class="ar">فِي السّاعَةِ التّاسِعَةِ صَباحاً</span>.</li>
+            <li><strong>تمرین چهارم (جای‌خالی ص ۱۲۰ — ۲ اضافه: <span class="ar">تَعْويضٌ، اَلْاِنْتِباهُ</span>):</strong> ۱) <span class="ar">مُهَدِّئَةً</span> | ۲) <span class="ar">اِشْرَبْ</span> | ۳) <span class="ar">تَعَبِ</span> | ۴) <span class="ar">الْجَزَرَ</span> | ۵) <span class="ar">الْمِشْمِشِ</span>.</li>
+            <li><strong>تمرین پنجم (وصل تعریف‌ها ص ۱۲۱ — ۲ اضافه: <span class="ar">اَلْعامِلُ، اَلْمُجَفَّفُ</span>):</strong> ۱) <span class="ar">اَلرَّسْمُ</span> | ۲) <span class="ar">اَلْمُتْحَفُ</span> | ۳) <span class="ar">اَلْأَزْرَقُ</span> | ۴) <span class="ar">اَلطّازَجُ</span> | ۵) <span class="ar">اَلنَّهارُ</span> | ۶) <span class="ar">اَلتَّلْوينُ</span>.</li>
+            <li><strong>تمرین ششم (مترادف و متضاد ص ۱۲۱):</strong> مترادف: أَحْسَن=أَفْضَل، إِشارات=عَلامات، بَغْتَةً=فَجْأَةً، تَناوَلَ=أَكَلَ، سَتَرَ=كَتَمَ، وَرَع=تَقْوَیٰ، فَرَح=سُرور. متضاد: اِسْتَلَمَ≠دَفَعَ، تَعالَ≠اِذْهَبْ، حَرْب≠صُلْح، مَوْت≠حَياة، قَلَّ≠كَثُرَ، قُبْح≠حُسْن، رَسَبَ≠نَجَحَ، إِعْطاء≠أَخْذ، أَبْيَض≠أَسْوَد، زادَ≠نَقَصَ، يَنْقُصُ≠يَزيدُ، رَكِبَ≠نَزَلَ، صِغَر≠كِبَر.</li>
+          </ul>
+        </div>
+
+      </article>
+    </section>
+
+    <section id="view-lab" class="view-section">
+      <div class="lab-pills">
+        
+        <button class="lab-pill active" data-lab="l9-clock">⏰ ساعت‌ساز تعاملی عربی</button>
+        <button class="lab-pill" data-lab="l9-write">✍️ تمرین عملی نوشتاری</button>
+        <button class="lab-pill" data-lab="l9-tf">🩺 درک متن و واژه‌ها (ص ۱۱۴ و ۱۱۷)</button>
+        <button class="lab-pill" data-lab="l9-fill">🎯 جای‌خالی (تمرین ۴)</button>
+        <button class="lab-pill" data-lab="l9-syn">⚡ مترادف و متضاد (تمرین ۶)</button>
+        <button class="lab-pill" data-lab="l9-fc">🗂 فلش‌کارت ۲۷ واژه</button>
+
+      </div>
+      
+      <div class="lab-panel active" id="l9-clock">
+        <div class="lab-grid">
+          <div class="lab-controls">
+            <div class="control-row"><label>ساعت (۱ تا ۱۲):</label><select id="l9HrSel"></select></div>
+            <div class="control-row"><label>دقیقه:</label>
+              <select id="l9MinSel">
+                <option value="00">۰۰ (تَماماً)</option>
+                <option value="15">۱۵ (وَ الرُّبْعُ)</option>
+                <option value="30">۳۰ (وَ النِّصْفُ)</option>
+                <option value="45">۴۵ (إِلّا رُبْعاً — ربع به ساعت بعد)</option>
+              </select>
+            </div>
+          </div>
+          <div class="lab-stage" id="l9ClockStage"></div>
+        </div>
+      </div>
+
+      <div class="lab-panel" id="l9-write">
+        <div class="lab-stage">
+          <div class="write-box">
+            <div class="score-pill" id="l9WScore">امتیاز: ۰ از ۸</div>
+            <div class="write-prompt">
+              <div class="write-q" id="l9WQ"></div>
+              <div id="l9WSub" style="color:var(--ink-muted);font-size:0.92rem"></div>
+            </div>
+            <input type="text" id="l9WInput" dir="rtl" placeholder="پاسخ عربی را تایپ کن..." style="width:100%;max-width:420px">
+            <div class="write-actions">
+              <button class="btn btn-primary" id="l9WCheck">بررسی پاسخ ✓</button>
+              <button class="btn btn-secondary" id="l9WHint">💡 راهنمایی</button>
+              <button class="btn btn-secondary" id="l9WNext">سؤال بعدی ←</button>
+            </div>
+            <div class="result-banner" id="l9WRes" style="display:none"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="lab-panel" id="l9-tf">
+        <div class="lab-stage">
+          <div class="score-pill" id="l9TFScore">سؤال ۱ از ۱۱ | امتیاز: ۰</div>
+          <div id="l9TFQ" style="font-size:1.12rem;font-weight:800;margin-bottom:10px;text-align:center"></div>
+          <div class="quiz-opts" id="l9TFOpts"></div>
+          <div class="result-banner" id="l9TFRes" style="display:none"></div>
+          <button class="btn btn-secondary btn-sm" id="l9TFNext" style="margin-top:10px;display:none">سؤال بعدی ←</button>
+        </div>
+      </div>
+
+      <div class="lab-panel" id="l9-fill">
+        <div class="lab-stage">
+          <div class="score-pill" id="l9FScore">سؤال ۱ از ۵ | امتیاز: ۰</div>
+          <div class="ar-block" id="l9FQ" style="width:100%;max-width:560px"></div>
+          <div class="quiz-opts" id="l9FOpts"></div>
+          <div class="result-banner" id="l9FRes" style="display:none"></div>
+          <button class="btn btn-secondary btn-sm" id="l9FNext" style="margin-top:10px;display:none">جمله بعدی ←</button>
+        </div>
+      </div>
+
+      <div class="lab-panel" id="l9-syn">
+        <div class="lab-stage">
+          <div class="score-pill" id="l9SScore">سؤال ۱ از ۱۲ | امتیاز: ۰</div>
+          <div id="l9SQ" style="font-size:1.2rem;font-weight:900;margin-bottom:10px;text-align:center"></div>
+          <div class="quiz-opts" id="l9SOpts"></div>
+          <div class="result-banner" id="l9SRes" style="display:none"></div>
+          <button class="btn btn-secondary btn-sm" id="l9SNext" style="margin-top:10px;display:none">جفت بعدی ←</button>
+        </div>
+      </div>
+
+      <div class="lab-panel" id="l9-fc">
+        <p style="margin-bottom:10px;color:var(--ink-muted)">روی هر کارت کلیک کن تا معنای فارسی باز شود (۲۷ واژه کامل درس ۹):</p>
+        <div class="fc-grid" id="fc9"></div>
+      </div>
+
+    </section>
+  </main>
+
+  <script>
+window.CHAPTER_SLIDES = [
+  {
+    title: "درس ۹: نُصوصٌ حَوْلَ الصِّحَّةِ — بهترین رنگ‌ها (ص ۱۱۳)",
+    html: `
+      <div class="story-intro">این متن علمی درباره تأثیر رنگ‌ها بر روحیه و اعصاب انسان است؛ رنگ‌های طبیعی مثل سبز و آبی آرامش‌بخش‌اند، قرمز محرک توجه است و بنفش برای اتاق خواب مناسب است.</div>
+      <div class="sent-toolbar"><span>💡 روی هر جمله کلیک کن تا ترجمه و واژگان مهم آن زیرش باز شود</span><button type="button" class="btn btn-secondary btn-sm" data-toggle-all-sents>نمایش همه ترجمه‌ها ▾</button></div>
+      <div class="sent-list">
+        <div class="sent-item" role="button" tabindex="0"><div class="sent-ar"><span>بَعْضُ النّاسِ يَظُنّونَ بِأَنَّ الْأَلْوانَ لِلتَّلْوينِ أَوْ لِلرَّسْمِ أَوْ لِلتَّزْيينِ فَقَطْ.</span><span class="sent-chevron">▾</span></div><div class="sent-detail"><div class="sent-fa">ترجمه: برخی مردم گمان می‌کنند که رنگ‌ها فقط برای رنگ‌آمیزی یا نقاشی یا تزئین هستند.</div><div class="sent-vocab"><span class="sv-chip"><b>التَّلْوين</b>: رنگ‌آمیزی</span><span class="sv-chip"><b>الرَّسْم</b>: نقاشی</span></div></div></div>
+        <div class="sent-item" role="button" tabindex="0"><div class="sent-ar"><span>يَعْتَقِدُ بَعْضُ الْعُلَماءِ أَنَّ لِلْأَلْوانِ تَأْثيراً عَلَيْنا؛ أَحَبُّ الْأَلْوانِ إِلَی الْعَيْنِ اَلْأَخْضَرُ وَ الْأَزْرَقُ السَّماوِيُّ ثُمَّ الْأَصْفَرُ.</span><span class="sent-chevron">▾</span></div><div class="sent-detail"><div class="sent-fa">ترجمه: برخی دانشمندان معتقدند رنگ‌ها بر ما تأثیر دارند؛ محبوب‌ترین رنگ‌ها برای چشم، سبز و آبی آسمانی و سپس زرد است.</div><div class="sent-vocab"><span class="sv-chip"><b>يَعْتَقِدُ</b>: اعتقاد دارد (اِعْتَقَدَ)</span><span class="sv-chip"><b>السَّماوِيّ</b>: آسمانی</span></div></div></div>
+        <div class="sent-item" role="button" tabindex="0"><div class="sent-ar"><span>أَمَّا النّورُ الْأَحْمَرُ، فَنَشْعُرُ بِالتَّعَبِ عِنْدَما نَنْظُرُ إِلَيْهِ؛ لِأَنَّهُ يُحَرِّكُ الْأَعْصابَ. فَقانونُ الْمُرورِ يَسْتَخْدِمُهُ لِلْاِنْتِباهِ كَإِشاراتِ الْمُرورِ.</span><span class="sent-chevron">▾</span></div><div class="sent-detail"><div class="sent-fa">ترجمه: اما نور قرمز وقتی به آن نگاه می‌کنیم احساس خستگی می‌کنیم چون اعصاب را تحریک می‌کند؛ پس قانون رانندگی از آن برای جلب توجه مثل چراغ راهنمایی استفاده می‌کند.</div><div class="sent-vocab"><span class="sv-chip"><b>التَّعَب</b>: خستگی</span><span class="sv-chip"><b>يُحَرِّكُ</b>: تحریک می‌کند</span><span class="sv-chip"><b>يَسْتَخْدِمُهُ</b>: آن را به کار می‌گیرد</span><span class="sv-chip"><b>الْاِنْتِباه</b>: توجه</span></div></div></div>
+        <div class="sent-item" role="button" tabindex="0"><div class="sent-ar"><span>أَمّا غُرَفُ النَّوْمِ، فَالْأَفْضَلُ فيهَا اسْتِخْدامُ الْأَلْوانِ الْمُهَدِّئَةِ لِلْأَعْصابِ كَاللَّوْنِ الْبَنَفْسَجِيِّ.</span><span class="sent-chevron">▾</span></div><div class="sent-detail"><div class="sent-fa">ترجمه: اما در اتاق‌های خواب، بهتر است از رنگ‌های آرام‌بخش اعصاب مانند رنگ بنفش استفاده شود.</div><div class="sent-vocab"><span class="sv-chip"><b>الْمُهَدِّئَة</b>: آرام‌بخش</span><span class="sv-chip"><b>الْبَنَفْسَجِيّ</b>: بنفش</span></div></div></div>
+      </div>`
+  },
+  {
+    title: "نُصوصٌ حَوْلَ الصِّحَّةِ — ویتامین A و ویتامین C (ص ۱۱۳–۱۱۴)",
+    html: `
+      <div class="story-intro">بخش دوم متن درباره فواید ویتامین A (برای چشم و خلبانان جنگ جهانی دوم) و ویتامین C (در شیر تازه و آب مرکبات برای جلوگیری از ضعف پاهای کودکان) است.</div>
+      <div class="sent-toolbar"><span>💡 روی هر جمله کلیک کن تا ترجمه و واژگان مهم آن زیرش باز شود</span><button type="button" class="btn btn-secondary btn-sm" data-toggle-all-sents>نمایش همه ترجمه‌ها ▾</button></div>
+      <div class="sent-list">
+        <div class="sent-item" role="button" tabindex="0"><div class="sent-ar"><span>مِنْ فَوائِدِ فيتامين «A» زِيادَةُ وَزْنِ الْأَطْفالِ وَ هُوَ مُفيدٌ لِلْعَيْنِ.</span><span class="sent-chevron">▾</span></div><div class="sent-detail"><div class="sent-fa">ترجمه: از فواید ویتامین A افزایش وزن کودکان است و برای چشم سودمند است.</div><div class="sent-vocab"><span class="sv-chip"><b>فَوائِد</b>: فواید</span><span class="sv-chip"><b>مُفيد</b>: سودمند</span></div></div></div>
+        <div class="sent-item" role="button" tabindex="0"><div class="sent-ar"><span>كانَ الطَّيّارونَ فِي الْحَرْبِ الْعالَمِيَّةِ الثّانِيَةِ يَتَناوَلونَهُ قَبْلَ ابْتِداءِ الْغاراتِ اللَّيْلِيَّةِ، وَ هُوَ مَوْجودٌ فِي الْمِشْمِشِ وَ الْجَزَرِ وَ قِشْرِ الْبُرْتُقالِ.</span><span class="sent-chevron">▾</span></div><div class="sent-detail"><div class="sent-fa">ترجمه: خلبانان در جنگ جهانی دوم پیش از آغاز حملات شبانه آن را می‌خوردند و در زردآلو، هویج و پوست پرتقال موجود است.</div><div class="sent-vocab"><span class="sv-chip"><b>الطَّيّار</b>: خلبان</span><span class="sv-chip"><b>يَتَناوَلونَهُ</b>: آن را می‌خوردند</span><span class="sv-chip"><b>الْغارات اللَّيْلِيَّة</b>: حملات شبانه</span><span class="sv-chip"><b>الْمِشْمِش / الْجَزَر</b>: زردآلو / هویج</span><span class="sv-chip"><b>قِشْر</b>: پوست</span></div></div></div>
+        <div class="sent-item" role="button" tabindex="0"><div class="sent-ar"><span>فيتامين «C» يوجَدُ فِي الْحَليبِ الطّازَجِ، وَلٰكِنَّهُ لا يوجَدُ فِي الْحَليبِ الْمُجَفَّفِ.</span><span class="sent-chevron">▾</span></div><div class="sent-detail"><div class="sent-fa">ترجمه: ویتامین C در شیر تازه یافت می‌شود، اما در شیر خشک وجود ندارد.</div><div class="sent-vocab"><span class="sv-chip"><b>الْحَليب الطّازَج</b>: شیر تازه</span><span class="sv-chip"><b>الْمُجَفَّف</b>: خشک‌شده</span></div></div></div>
+        <div class="sent-item" role="button" tabindex="0"><div class="sent-ar"><span>وَ يُمْكِنُ تَعْويضُ هٰذَا النَّقْصِ فِي التَّغْذِيَةِ بِتَناوُلِ عَصيرِ اللَّيْمونِ أَوْ عَصيرِ الْبُرْتُقالِ.</span><span class="sent-chevron">▾</span></div><div class="sent-detail"><div class="sent-fa">ترجمه: و می‌توان این کمبود تغذیه را با خوردن آب‌لیمو یا آب‌پرتقال جبران کرد.</div><div class="sent-vocab"><span class="sv-chip"><b>تَعْويض</b>: جبران کردن</span><span class="sv-chip"><b>عَصيرُ اللَّيْمونِ</b>: آب‌لیمو</span></div></div></div>
+      </div>`
+  },
+  {
+    title: "واژگان کلیدی درس ۹ (المُعْجَم ص ۱۱۲ — ۲۷ واژه)",
+    html: `
+      <table class="clean-table">
+        <tr><th>واژه</th><th>معنا</th><th>واژه</th><th>معنا</th></tr>
+        <tr><td class="ar">اِعْتَقَدَ / أَمْكَنَ</td><td>اعتقاد داشت / امکان داشت</td><td class="ar">تَناوَلَ / تَعْويض</td><td>خورد / جبران کردن</td></tr>
+        <tr><td class="ar">جَزَر / مِشْمِش / لَيْمون</td><td>هویج / زردآلو / لیمو</td><td class="ar">حَليب / طازَج / مُجَفَّف</td><td>شیر / تازه / خشک</td></tr>
+        <tr><td class="ar">طَيّار / غارَة</td><td>خلبان / حمله</td><td class="ar">مُهَدِّئ / بَنَفْسَجِيّ</td><td>آرام‌بخش / بنفش</td></tr>
+        <tr><td class="ar">قَلَّ / خَطَأ</td><td>کم شد / خطا</td><td class="ar">سَخاء / وَرَع</td><td>بخشندگی / پارسایی</td></tr>
+      </table>`
+  },
+  {
+    title: "قواعد: ساعت‌خوانی در زبان عربی (ص ۱۱۵–۱۱۷)",
+    html: `
+      <p>در زبان ادبی عربی برای بیان ساعت از <strong>اعداد ترتیبی مؤنث</strong> استفاده می‌شود (جز ساعت یک که <span class="ar">اَلْواحِدَةُ</span> است):</p>
+      <table class="clean-table">
+        <tr><th>حالت ساعت</th><th>فرمول عربی</th><th>مثال</th><th>زمان</th></tr>
+        <tr><td>ساعت کامل</td><td class="ar">الـ... تَماماً</td><td class="ar">اَلتّاسِعَةُ تَماماً</td><td>۹:۰۰</td></tr>
+        <tr><td>و ربع (+۱۵ دقیقه)</td><td class="ar">الـ... وَ الرُّبْعُ</td><td class="ar">اَلْخامِسَةُ وَ الرُّبْعُ</td><td>۵:۱۵</td></tr>
+        <tr><td>و نیم (+۳۰ دقیقه)</td><td class="ar">الـ... وَ النِّصْفُ</td><td class="ar">اَلرّابِعَةُ وَ النِّصْفُ</td><td>۴:۳۰</td></tr>
+        <tr><td>یک ربع مانده (-۱۵ دقیقه)</td><td class="ar">الـ... إِلّا رُبْعاً</td><td class="ar">اَلْخامِسَةُ إِلّا رُبْعاً</td><td>۴:۴۵</td></tr>
+      </table>
+      <div class="callout tip">دقت کن: ساعت ۱۱ = <span class="ar">اَلْحادِيَةَ عَشْرَةَ</span> | ساعت ۱۲ = <span class="ar">اَلثّانِيَةَ عَشْرَةَ</span>.</div>`
+  },
+  {
+    title: "مرور رنگ‌ها و تمرین ۲ (ص ۱۱۸–۱۱۹)",
+    html: `
+      <table class="clean-table">
+        <tr><th>رنگ عربی</th><th>معنا</th><th>جمله تمرین ۲</th></tr>
+        <tr><td class="ar">أَخْضَر</td><td>سبز</td><td class="ar">هٰذَا الْبُسْتانُ الْأَخْضَرُ جَميلٌ.</td></tr>
+        <tr><td class="ar">أَسْوَد</td><td>سیاه</td><td class="ar">اَلْفَرَسُ الْأَسْوَدُ جَنْبَ ساحِلِ الْبَحْرِ.</td></tr>
+        <tr><td class="ar">أَزْرَق / أَصْفَر</td><td>آبی / زرد</td><td class="ar">اَلطّائِرُ الْأَزْرَقُ عَلَیٰ خَشَبَةٍ.</td></tr>
+        <tr><td class="ar">أَحْمَر</td><td>قرمز</td><td class="ar">اَلرُّمّانُ الْأَحْمَرُ فاكِهَةُ الْجَنَّةِ.</td></tr>
+        <tr><td class="ar">أَبْيَض</td><td>سفید</td><td class="ar">اَللَّوْنُ الْأَبْيَضُ عَلامَةُ النَّظافَةِ وَ الصَّفاءِ.</td></tr>
+      </table>`
+  },
+  {
+    title: "مترادف‌ها و متضادهای مهم درس ۹ (تمرین ۶ ص ۱۲۱)",
+    html: `
+      <table class="clean-table">
+        <tr><th>مترادف (=)</th><th>متضاد (≠)</th></tr>
+        <tr><td class="ar">أَحْسَن = أَفْضَل</td><td class="ar">اِسْتَلَمَ ≠ دَفَعَ (گرفت/پرداخت)</td></tr>
+        <tr><td class="ar">إِشارات = عَلامات</td><td class="ar">تَعالَ ≠ اِذْهَبْ (بیا/برو)</td></tr>
+        <tr><td class="ar">بَغْتَةً = فَجْأَةً</td><td class="ar">حَرْب ≠ صُلْح | مَوْت ≠ حَياة</td></tr>
+        <tr><td class="ar">تَناوَلَ = أَكَلَ | سَتَرَ = كَتَمَ</td><td class="ar">قَلَّ ≠ كَثُرَ | قُبْح ≠ حُسْن</td></tr>
+        <tr><td class="ar">وَرَع = تَقْوَیٰ | فَرَح = سُرور</td><td class="ar">رَسَبَ ≠ نَجَحَ | زادَ ≠ نَقَصَ | رَكِبَ ≠ نَزَلَ</td></tr>
+      </table>`
+  },
+  {
+    title: "كَنْزُ الْحِكْمَةِ — بخش ۱: شش زیبایی در شش گروه (ص ۱۲۲)",
+    html: `
+      <div class="ar-block" style="text-align:right;font-size:1.05rem">
+        اَلْعَدْلُ حَسَنٌ وَلٰكِنْ فِي الْأُمَراءِ أَحْسَنُ، وَ السَّخاءُ حَسَنٌ وَلٰكِنْ فِي الْأَغْنِياءِ أَحْسَنُ،<br>
+        اَلْوَرَعُ حَسَنٌ وَلٰكِنْ فِي الْعُلَماءِ أَحْسَنُ، اَلصَّبْرُ حَسَنٌ وَلٰكِنْ فِي الْفُقَراءِ أَحْسَنُ،<br>
+        اَلتَّوْبَةُ حَسَنٌ وَلٰكِنْ فِي الشَّبابِ أَحْسَنُ، اَلْحَياءُ حَسَنٌ وَلٰكِنْ فِي النِّساءِ أَحْسَنُ.
+      </div>
+      <div class="callout tip">عدالت در فرمانروایان، بخشندگی در ثروتمندان، پارسایی در دانشمندان، صبر در نیازمندان، توبه در جوانان و حیا در بانوان نیکوتر است.</div>`
+  },
+  {
+    title: "كَنْزُ الْحِكْمَةِ — بخش ۲: زنجیره سخن امام علی (ع) (ص ۱۲۳)",
+    html: `
+      <div class="ar-block">
+        مَنْ كَثُرَ كَلامُهُ كَثُرَ خَطَؤُهُ، وَ مَنْ كَثُرَ خَطَؤُهُ قَلَّ حَياؤُهُ،<br>
+        وَ مَنْ قَلَّ حَياؤُهُ قَلَّ وَرَعُهُ، وَ مَنْ قَلَّ وَرَعُهُ ماتَ قَلْبُهُ، وَ مَنْ ماتَ قَلْبُهُ دَخَلَ النّارَ.
+      </div>
+      <div class="callout why"><strong>ترجمه:</strong> هر کس سخنش بسیار شود خطایش بسیار می‌شود، و هر کس خطایش بسیار شود حیایش کم می‌شود، و هر کس حیایش کم شود پارسایی‌اش کم می‌شود، و هر کس پارسایی‌اش کم شود دلش می‌میرد، و هر کس دلش بمیرد وارد آتش می‌شود.</div>`
+  },
+  {
+    title: "آماده برای ۶ آزمایشگاه تعاملی درس ۹! 🔬",
+    html: `
+      <ul>
+        <li>⏰ <strong>ساعت‌ساز تعاملی عربی</strong> (تنظیم ساعت و دقیقه و نمایش دقیق عربی)</li>
+        <li>✍️ <strong>تمرین عملی نوشتاری</strong> (تایپ ساعت به عربی و واژگان درس ۹)</li>
+        <li>🩺 <strong>درک متن رنگ‌ها و ویتامین‌ها + تمرین ۱</strong></li>
+        <li>🎯 <strong>جای‌خالی تمرین ۴ (ص ۱۲۰)</strong></li>
+        <li>⚡ <strong>مترادف و متضاد (تمرین ۶ ص ۱۲۱)</strong></li>
+        <li>🗂 <strong>فلش‌کارت ۲۷ واژه درس ۹</strong></li>
+      </ul>`
+  }
+];
+  </script>
+  <script src="assets/visuals.js?v=7"></script>
+  <script src="assets/common.js?v=7"></script>
+  <script>
+
+renderFlashcards('fc9', [
+  ['أَحْسَن','بهتر، بهترین'],['اِعْتَقَدَ','اعتقاد داشت'],['أَمْكَنَ','امکان داشت'],
+  ['اِنْتِباه','توجه'],['بَنَفْسَجِيّ','بنفش'],['تَعَب','خستگی'],
+  ['تَعْويض','جبران کردن'],['تَلْوين','رنگ‌آمیزی'],['تَناوَلَ','خورد'],
+  ['جَزَر','هویج'],['حَرَّكَ','تحریک کرد'],['حَليب','شیر'],
+  ['خَطَأ (ج: أَخْطاء)','خطا'],['سَخاء','بخشندگی'],['سَماوِيّ','آسمانی'],
+  ['طازَج','تازه'],['طَيّار','خلبان'],['عَصيرُ الْفاكِهَةِ','آبمیوه'],
+  ['غارَة','حمله'],['قِشْر','پوست'],['قَلَّ / يَقِلُّ','کم شد'],
+  ['لَيْمون','لیمو'],['مُجَفَّف','خشک‌شده'],['مِشْمِش','زردآلو'],
+  ['مُهَدِّئ','آرام‌بخش'],['وَرَع','پارسایی'],['يَسْتَخْدِمُهُ','آن را به کار می‌گیرد']
+]);
+
+(function(){
+  const hrs = ['اَلْواحِدَةُ','اَلثّانِيَةُ','اَلثّالِثَةُ','اَلرّابِعَةُ','اَلْخامِسَةُ','اَلسّادِسَةُ','اَلسّابِعَةُ','اَلثّامِنَةُ','اَلتّاسِعَةُ','اَلْعاشِرَةُ','اَلْحادِيَةَ عَشْرَةَ','اَلثّانِيَةَ عَشْرَةَ'];
+  const hs=document.getElementById('l9HrSel'), ms=document.getElementById('l9MinSel');
+  hs.innerHTML=hrs.map((h,i)=>`<option value="${i+1}">${i+1} (${h})</option>`).join('');
+  hs.value='5';
+  function upd(){
+    const h=+hs.value, m=ms.value;
+    let ar='', fa='';
+    if(m==='00'){ ar=`${hrs[h-1]} تَماماً`; fa=`ساعت ${h} تمام`; }
+    else if(m==='15'){ ar=`${hrs[h-1]} وَ الرُّبْعُ`; fa=`ساعت ${h} و ربع`; }
+    else if(m==='30'){ ar=`${hrs[h-1]} وَ النِّصْفُ`; fa=`ساعت ${h} و نیم`; }
+    else { const nh=(h%12)+1; ar=`${hrs[nh-1]} إِلّا رُبْعاً`; fa=`یک ربع مانده به ${nh} (${h}:45)`; }
+    document.getElementById('l9ClockStage').innerHTML = `
+      <div class="clock-face">${String(h).padStart(2,'0')}:${m}</div>
+      <div class="ar-block" style="width:100%;font-size:1.4rem">${ar}</div>
+      <div class="result-banner ok">${fa}</div>`;
+  }
+  hs.addEventListener('change',()=>{playTone('click');upd();});
+  ms.addEventListener('change',()=>{playTone('click');upd();});
+  upd();
+})();
+
+(function(){
+  const qs = [
+    { q:'ساعت «۹:۰۰» را به عربی بنویس:', sub:'الـ... تَماماً (ص ۱۱۵)', ans:['التاسعه تماما','التاسعة تماما'], hint:'اَلتّاسِعَةُ تَماماً' },
+    { q:'ساعت «۵:۱۵» را به عربی بنویس:', sub:'الـ... وَ الرُّبْعُ', ans:['الخامسه و الربع','الخامسة و الربع','الخامسه والربع'], hint:'اَلْخامِسَةُ وَ الرُّبْعُ' },
+    { q:'ساعت «۴:۳۰» را به عربی بنویس:', sub:'الـ... وَ النِّصْفُ', ans:['الرابعه و النصف','الرابعة و النصف','الرابعه والنصف'], hint:'اَلرّابِعَةُ وَ النِّصْفُ' },
+    { q:'ساعت «۸:۴۵» (ربع به ۹) را به عربی بنویس:', sub:'الـ... إِلّا رُبْعاً', ans:['التاسعه الا ربعا','التاسعة إلا ربعا'], hint:'اَلتّاسِعَةُ إِلّا رُبْعاً' },
+    { q:'عربی کلمه «خلبان» را بنویس:', sub:'تمرین ۱ ص ۱۱۷', ans:['طیار','الطیار','طيار','الطيار'], hint:'طَيّار' },
+    { q:'عربی کلمه «هویج» را بنویس:', sub:'المعجم ص ۱۱۲', ans:['جزر','الجزر'], hint:'جَزَر' },
+    { q:'مترادف عربی کلمه «بَغْتَةً» (ناگهان) را بنویس:', sub:'تمرین ۶ ص ۱۲۱', ans:['فجاه','فجأة','فجاة'], hint:'فَجْأَةً' },
+    { q:'متضاد عربی کلمه «قَلَّ» (کم شد) را بنویس:', sub:'تمرین ۶ ص ۱۲۱', ans:['کثر','كثر'], hint:'كَثُرَ' }
+  ];
+  let idx=0, score=0, solved=new Set();
+  const qEl=document.getElementById('l9WQ'), subEl=document.getElementById('l9WSub'), inp=document.getElementById('l9WInput'), res=document.getElementById('l9WRes'), sc=document.getElementById('l9WScore');
+  function show(){ const c=qs[idx]; qEl.textContent=`${idx+1}) ${c.q}`; subEl.textContent=c.sub; inp.value=''; res.style.display='none'; sc.textContent=`سؤال ${idx+1} از ${qs.length} | امتیاز: ${score}`; inp.focus(); }
+  function check(){
+    const val=normAr(inp.value); if(!val) return;
+    const ok=qs[idx].ans.some(a=>normAr(a)===val); res.style.display='block';
+    if(ok){ playTone('ok'); if(!solved.has(idx)){solved.add(idx);score++;} res.className='result-banner ok'; res.textContent=`آفرین! کاملاً درست: ${qs[idx].ans[0]}`; }
+    else { playTone('bad'); res.className='result-banner bad'; res.textContent='دوباره امتحان کن یا روی «راهنمایی» کلیک کن.'; }
+    sc.textContent=`سؤال ${idx+1} از ${qs.length} | امتیاز: ${score}`;
+  }
+  document.getElementById('l9WCheck').addEventListener('click', check);
+  inp.addEventListener('keydown', e=>{if(e.key==='Enter') check();});
+  document.getElementById('l9WHint').addEventListener('click', ()=>{playTone('click');res.style.display='block';res.className='result-banner';res.textContent='💡 راهنمایی: '+qs[idx].hint;});
+  document.getElementById('l9WNext').addEventListener('click', ()=>{playTone('click');idx=(idx+1)%qs.length;show();});
+  show();
+})();
+
+(function(){
+  const qs = [
+    { q:'ص ۱۱۴: خلبانان جنگ جهانی دوم قبل از حملات شبانه ویتامین A می‌خوردند.', opts:['درست ✓','نادرست ✗'], ans:'درست ✓' },
+    { q:'ص ۱۱۴: ضعف پاهای کودکان با خوردن برنج جبران می‌شود.', opts:['درست ✓','نادرست ✗'], ans:'نادرست ✗' },
+    { q:'ص ۱۱۴: رنگ سیاه بهترین رنگ آرام‌بخش برای اتاق خواب است.', opts:['درست ✓','نادرست ✗'], ans:'نادرست ✗' },
+    { q:'ص ۱۱۴: دانشمندان به تأثیر رنگ‌ها بر ما اعتقاد ندارند.', opts:['درست ✓','نادرست ✗'], ans:'نادرست ✗' },
+    { q:'ص ۱۱۴: ویتامین C در شیر تازه وجود دارد.', opts:['درست ✓','نادرست ✗'], ans:'درست ✓' },
+    { q:'تمرین ۱ (ص ۱۱۷): «فاكِهَةٌ شَبيهَةٌ بِالْبُرْتُقالِ وَلٰكِنَّها أَصْغَرُ مِنْهُ»', opts:['اَللَّيْمون','اَلْمِشْمِش','اَلْجَزَر'], ans:'اَللَّيْمون' },
+    { q:'تمرین ۱: «عَلاماتٌ لِلسّائِقِ وَ الْعابِرِ فِي الطَّريقِ»', opts:['إِشاراتُ الْمُرورِ','اَلْغارَةُ اللَّيْلِيَّةُ','عَصيرُ الْفاكِهَةِ'], ans:'إِشاراتُ الْمُرورِ' },
+    { q:'تمرین ۱: «اَلْهُجومُ بِالطّائِرَةِ عَلَی الْعَدُوِّ فِي اللَّيْلِ»', opts:['اَلْغارَةُ اللَّيْلِيَّةُ','اَلطَّيّارُ','اَلْاِنْتِباهُ'], ans:'اَلْغارَةُ اللَّيْلِيَّةُ' },
+    { q:'تمرین ۱: «أَحْسَنُ صِفَةٍ لِلْحَليبِ»', opts:['اَلطّازَجُ','اَلْمُجَفَّفُ','اَلْمُهَدِّئُ'], ans:'اَلطّازَجُ' },
+    { q:'تمرین ۱: «اِسْمُ سائِقِ الطّائِرَةِ»', opts:['اَلطَّيّارُ','اَلشُّرْطِيُّ','اَلدَّليلُ'], ans:'اَلطَّيّارُ' },
+    { q:'تمرین ۱: «ماءُ الثَّمَرِ»', opts:['عَصيرُ الْفاكِهَةِ','اَلْحَليبُ','اَلْقِشْرُ'], ans:'عَصيرُ الْفاكِهَةِ' }
+  ];
+  let idx=0, score=0, ansd=false;
+  function render(){
+    ansd=false; const c=qs[idx];
+    document.getElementById('l9TFScore').textContent=`سؤال ${idx+1} از ${qs.length} | امتیاز: ${score}`;
+    document.getElementById('l9TFQ').textContent=c.q;
+    document.getElementById('l9TFRes').style.display='none'; document.getElementById('l9TFNext').style.display='none';
+    const box=document.getElementById('l9TFOpts');
+    box.innerHTML=c.opts.map(o=>`<button class="chip" data-o="${o}">${o}</button>`).join('');
+    box.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{
+      if(ansd) return; ansd=true; const res=document.getElementById('l9TFRes'); res.style.display='block';
+      if(b.dataset.o===c.ans){score++;playTone('ok');res.className='result-banner ok';res.textContent='درست است!';}
+      else{playTone('bad');res.className='result-banner bad';res.textContent=`پاسخ صحیح: ${c.ans}`;}
+      document.getElementById('l9TFScore').textContent=`سؤال ${idx+1} از ${qs.length} | امتیاز: ${score}`;
+      document.getElementById('l9TFNext').style.display='inline-block';
+    }));
+  }
+  document.getElementById('l9TFNext').addEventListener('click',()=>{playTone('click');idx=(idx+1)%qs.length;render();});
+  render();
+})();
+
+(function(){
+  const qs = [
+    { q:'كَتَبَ الطَّبيبُ لِلْمَريضِ حُبوباً ... لِمُعالَجَةِ صُداعِهِ.', opts:['مُهَدِّئَةً','تَعَبِ','اِشْرَبْ'], ans:'مُهَدِّئَةً' },
+    { q:'... عَصيرَ اللَّيْمونِ وَ الْبُرْتُقالِ لِصِحَّتِكَ.', opts:['اِشْرَبْ','الْجَزَرَ','مُهَدِّئَةً'], ans:'اِشْرَبْ' },
+    { q:'عِنْدَما نَنْظُرُ إِلَی النّورِ الْأَحْمَرِ، نَشْعُرُ بِالـ... .', opts:['تَعَبِ','مُهَدِّئَةً','تَعْويضٌ'], ans:'تَعَبِ' },
+    { q:'إِنَّ ... مُفيدٌ لِتَقْوِيَةِ الْعُيونِ.', opts:['الْجَزَرَ','الْمِشْمِشِ','تَعَبِ'], ans:'الْجَزَرَ' },
+    { q:'ثَمَرُ ... في بِدايَةِ الصَّيْفِ.', opts:['الْمِشْمِشِ','الْجَزَرَ','اِشْرَبْ'], ans:'الْمِشْمِشِ' }
+  ];
+  let idx=0, score=0, ansd=false;
+  function render(){
+    ansd=false; const c=qs[idx];
+    document.getElementById('l9FScore').textContent=`سؤال ${idx+1} از ${qs.length} | امتیاز: ${score}`;
+    document.getElementById('l9FQ').textContent=c.q;
+    document.getElementById('l9FRes').style.display='none'; document.getElementById('l9FNext').style.display='none';
+    const box=document.getElementById('l9FOpts');
+    box.innerHTML=c.opts.map(o=>`<button class="chip ar" data-o="${o}">${o}</button>`).join('');
+    box.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{
+      if(ansd) return; ansd=true; const res=document.getElementById('l9FRes'); res.style.display='block';
+      if(b.dataset.o===c.ans){score++;playTone('ok');res.className='result-banner ok';res.textContent=`آفرین! ${c.ans}`;}
+      else{playTone('bad');res.className='result-banner bad';res.textContent=`پاسخ صحیح: ${c.ans}`;}
+      document.getElementById('l9FScore').textContent=`سؤال ${idx+1} از ${qs.length} | امتیاز: ${score}`;
+      document.getElementById('l9FNext').style.display='inline-block';
+    }));
+  }
+  document.getElementById('l9FNext').addEventListener('click',()=>{playTone('click');idx=(idx+1)%qs.length;render();});
+  render();
+})();
+
+(function(){
+  const pairs = [
+    ['أَحْسَن / أَفْضَل','مترادف (=)'],['اِسْتَلَمَ / دَفَعَ','متضاد (≠)'],['إِشارات / عَلامات','مترادف (=)'],
+    ['تَعالَ / اِذْهَبْ','متضاد (≠)'],['بَغْتَةً / فَجْأَةً','مترادف (=)'],['حَرْب / صُلْح','متضاد (≠)'],
+    ['تَناوَلَ / أَكَلَ','مترادف (=)'],['قَلَّ / كَثُرَ','متضاد (≠)'],['وَرَع / تَقْوَیٰ','مترادف (=)'],
+    ['رَسَبَ / نَجَحَ','متضاد (≠)'],['فَرَح / سُرور','مترادف (=)'],['رَكِبَ / نَزَلَ','متضاد (≠)']
+  ];
+  let idx=0, score=0, ansd=false;
+  function render(){
+    ansd=false; const [p,ans]=pairs[idx];
+    document.getElementById('l9SScore').textContent=`سؤال ${idx+1} از ${pairs.length} | امتیاز: ${score}`;
+    document.getElementById('l9SQ').innerHTML=`رابطه <span class="ar" style="color:var(--accent-dark)">${p}</span> چیست؟`;
+    document.getElementById('l9SRes').style.display='none'; document.getElementById('l9SNext').style.display='none';
+    const box=document.getElementById('l9SOpts');
+    box.innerHTML=['مترادف (=)','متضاد (≠)'].map(o=>`<button class="chip" data-o="${o}">${o}</button>`).join('');
+    box.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{
+      if(ansd) return; ansd=true; const res=document.getElementById('l9SRes'); res.style.display='block';
+      if(b.dataset.o===ans){score++;playTone('ok');res.className='result-banner ok';res.textContent=`آفرین! ${p} ← ${ans}`;}
+      else{playTone('bad');res.className='result-banner bad';res.textContent=`پاسخ صحیح: ${ans}`;}
+      document.getElementById('l9SScore').textContent=`سؤال ${idx+1} از ${pairs.length} | امتیاز: ${score}`;
+      document.getElementById('l9SNext').style.display='inline-block';
+    }));
+  }
+  document.getElementById('l9SNext').addEventListener('click',()=>{playTone('click');idx=(idx+1)%pairs.length;render();});
+  render();
+})();
+
+  </script>
+  <script src="../assets/ui.js?v=3"></script>
+  <script src="../assets/sf-persist.js?v=9"></script>
+</body>
+</html>

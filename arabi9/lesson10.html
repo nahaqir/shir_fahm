@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>درس 10: رِسالَةُ الشَّهيدِ سُلَيْماني | عربی نهم شیرفهم</title>
+  <link rel="stylesheet" href="assets/style.css?v=7">
+  <link rel="stylesheet" href="../assets/ui.css?v=9">
+  <style>
+    .write-box { width:100%; max-width:560px; text-align:center; }
+    .write-q { font-size:1.12rem; font-weight:800; margin-bottom:10px; color:var(--ink); }
+    .write-prompt { background:var(--bg-soft); border:1.5px solid var(--border); border-radius:12px; padding:14px; margin-bottom:12px; }
+    .write-actions { display:flex; gap:8px; justify-content:center; flex-wrap:wrap; margin-top:10px; }
+    .score-pill { display:inline-block; padding:4px 12px; border-radius:99px; background:var(--accent-soft); color:var(--accent-dark); font-weight:800; font-size:0.86rem; margin-bottom:10px; }
+    .quiz-opts { display:flex; gap:8px; flex-wrap:wrap; justify-content:center; margin-top:12px; }
+    .step-badge { display:inline-block; background:var(--accent); color:#fff; font-size:0.78rem; font-weight:800; padding:2px 9px; border-radius:99px; margin-left:6px; }
+    .step-card { width:100%; background:#fff; border:1.5px solid var(--border); border-radius:10px; padding:10px 14px; margin:6px 0; text-align:right; }
+    .clock-face { font-size:2.4rem; font-weight:900; color:var(--accent-dark); background:var(--accent-soft); border:2px solid var(--accent); border-radius:16px; padding:12px 26px; margin:8px 0; direction:ltr; display:inline-block; }
+  </style>
+</head>
+<body class="ar-lesson" data-ch="10">
+  <header class="topbar">
+    <div class="topbar-right">
+      <a class="btn-home" href="index.html">🏠 فهرست عربی ۹</a>
+      <div class="ch-badge">درس 10: رِسالَةُ الشَّهيدِ سُلَيْماني</div>
+    </div>
+    <nav class="mode-tabs">
+      <button class="mode-tab active" data-mode="slides">📽 ارائه کلاسی</button>
+      <button class="mode-tab" data-mode="notes">📄 درسنامه</button>
+      <button class="mode-tab" data-mode="lab">🔬 آزمایشگاه تصویری</button>
+    </nav>
+    <div class="topbar-tools">
+      <nav class="ui-nav" aria-label="پیمایش">
+        <a href="lesson9.html">→ درس قبلی</a>
+        <a class="home" title="صفحه اصلی" href="../index.html">🏠</a>
+        <span class="off">درس بعدی ←</span>
+      </nav>
+      <button class="icon-btn" id="btnSound">🔊 صدا</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="view-slides" class="view-section active">
+      <div class="slide-shell">
+        <div class="slide-progress-bar"><div class="slide-progress-fill" id="slideProgressFill"></div></div>
+        <div class="slide-header">
+          <h1 class="slide-title" id="slideTitle"></h1>
+          <span class="slide-counter" id="slideCounter"></span>
+        </div>
+        <div class="slide-body" id="slideBody"></div>
+        <div class="slide-footer">
+          <button class="btn btn-secondary" id="btnPrevSlide">→ اسلاید قبل</button>
+          <div class="slide-dots" id="slideDots"></div>
+          <button class="btn btn-primary" id="btnNextSlide">اسلاید بعد ←</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="view-notes" class="view-section">
+      <article class="notes-card">
+        <div class="notes-header">
+          <div>
+            <h1 style="font-size:1.45rem">درسنامه جامع درس 10: رِسالَةُ الشَّهيدِ سُلَيْماني</h1>
+            <p style="color:var(--ink-muted);font-size:0.9rem">متن کامل نامه شهید سلیمانی، ۱۹ واژه و حل کامل هر ۹ تمرین جامع مرور کل کتاب عربی نهم (ص ۱۲۵ تا ۱۳۵)</p>
+          </div>
+          <button class="btn btn-secondary btn-sm no-print" onclick="window.print()">🖨 چاپ درسنامه</button>
+        </div>
+        
+        <div class="notes-section">
+          <h3>۱. واژه‌نامه کامل درس ۱۰ (المُعْجَم — ۱۹ واژه ص ۱۲۶)</h3>
+          <div style="overflow-x:auto">
+            <table class="clean-table">
+              <tr><th>واژه</th><th>معنا</th><th>واژه</th><th>معنا</th><th>واژه</th><th>معنا</th></tr>
+              <tr><td class="ar">اِتِّصال</td><td>تماس گرفتن</td><td class="ar">أَرْجو</td><td>خواهش می‌کنم</td><td class="ar">اِسْتَخْدَمَ</td><td>به کار گرفت</td></tr>
+              <tr><td class="ar">أَضْرار (م: ضَرَر)</td><td>زیان‌ها</td><td class="ar">اِلْتِزام</td><td>پایبندی</td><td class="ar">أَهْدَيْتُ</td><td>هدیه کردم</td></tr>
+              <tr><td class="ar">تَحْرير</td><td>آزادسازی</td><td class="ar">تَعْرِفونَني</td><td>مرا می‌شناسید</td><td class="ar">ثَمَن (= سِعْر، قيمَة)</td><td>بها</td></tr>
+              <tr><td class="ar">حاسوب</td><td>رایانه</td><td class="ar">اَلْخامِسَةَ عَشْرَةَ</td><td>پانزدهم</td><td class="ar">دونَ إِذْنِكُمْ</td><td>بدون اجازه شما</td></tr>
+              <tr><td class="ar">عائِلَة (= أُسْرَة)</td><td>خانواده</td><td class="ar">لِأَيِّ شَيءٍ</td><td>برای هر چیزی</td><td class="ar">لَحِقَ بِبَيْتِكُمْ</td><td>به خانه شما رسیده است</td></tr>
+              <tr><td class="ar">مُسْتَعِدّ</td><td>آماده</td><td class="ar">نَسيرُ (سارَ)</td><td>حرکت می‌کنیم</td><td class="ar">يُمْكِنُ الْقَوْلُ</td><td>می‌شود گفت</td></tr>
+              <tr><td class="ar">يَنْهَضُ (نَهَضَ)</td><td>برمی‌خیزد</td><td colspan="4" style="color:var(--ink-muted)">پایان واژگان عربی پایه نهم</td></tr>
+            </table>
+          </div>
+        </div>
+
+        <div class="notes-section">
+          <h3>۲. پاسخ ۶ پرسش متن درس (ص ۱۲۹)</h3>
+          <ol>
+            <li>عملیات آزادسازی «الْبوكَمال» در سوریه (<span class="ar">عَمَلِيّاتُ تَحْريرِ الْبوكَمال</span>).</li>
+            <li>از وجود قرآن کریم و صحیح بخاری و کتب دینی دیگر در خانه (<span class="ar">مِنْ خِلالِ وُجودِ الْقُرْآنِ الْكَريمِ وَ صَحيحِ الْبُخارِيِّ</span>).</li>
+            <li>بله (<span class="ar">نَعَم، كَتَبَ رَقَمَ هاتِفِهِ</span>).</li>
+            <li>به عنوان مقر عملیاتی (<span class="ar">اِسْتَخْدَمَهُ كَمَقَرٍّ لَهُ</span>).</li>
+            <li>تواضع و پایبندی او به حق (<span class="ar">تَواضُعُهُ وَ الْتِزامُهُ بِالْحَقِّ</span>).</li>
+            <li>شهید حاج قاسم سلیمانی (<span class="ar">اَلشَّهيدُ الْحاجّ قاسِم سُلَيْماني</span>).</li>
+          </ol>
+        </div>
+
+        <div class="notes-section">
+          <h3>۳. حل کامل تمام تمرین‌های جامع پایانی (تمرین ۱ تا ۹ — ص ۱۲۹ تا ۱۳۴)</h3>
+          <ul>
+            <li><strong>تمرین ۳ (هماهنگ معنایی ص ۱۳۰):</strong> ۱) السَّحاب ← <span class="ar">اَلْمَطَر</span> | ۲) حَفْلَةُ الزَّواجِ ← <span class="ar">اَلْعَروس</span> | ۳) عَصَفَتْ ← <span class="ar">اَلرِّياح</span> | ۴) الْكَهْرَباء ← <span class="ar">اَلْبَطّارِيَّة</span> | ۵) الدُّخان ← <span class="ar">اَلْحَريق</span> | ۶) الْباب ← <span class="ar">قَرَعَ</span>.</li>
+            <li><strong>تمرین ۴ (جای‌خالی احادیث ص ۱۳۱ — ۲ اضافه: <span class="ar">اَلتَّقاعُدُ، اَلْمَمَرُّ</span>):</strong> ۱) <span class="ar">تَموتُ</span> | ۲) <span class="ar">شَقاوَةِ</span> | ۳) <span class="ar">اِجْعَلْ</span> | ۴) <span class="ar">فَريضَةٌ</span> | ۵) <span class="ar">أَنْفَعُهُمْ</span> | ۶) <span class="ar">الْأُمَّهاتِ</span>.</li>
+            <li><strong>تمرین ۵ (اعداد اصلی و ترتیبی ص ۱۳۱):</strong> اصلی: ۳ ثَلاثَة، ۴ أَرْبَعَة، ۵ خَمْسَة، ۶ سِتَّة، ۱۰ عَشَرَة، ۱۲ اِثْناعَشَرَ | ترتیبی: ۲ الثّاني، ۴ الرّابِعُ، ۵ الْخامِسُ، ۷ السّابِعُ، ۹ التّاسِعُ، ۱۲ الثّانِيَ عَشَرَ.</li>
+            <li><strong>تمرین ۶ (تعریف‌ها ص ۱۳۲):</strong> ۱) <span class="ar">اَلْبُكاءُ</span> | ۲) <span class="ar">اَلْجامِعَةُ</span> | ۳) <span class="ar">اَلطُّلّابُ</span> | ۴) <span class="ar">اَلرُّزُّ مَعَ السَّمَكِ</span> | ۵) <span class="ar">اَلْخَريفُ</span>.</li>
+            <li><strong>تمرین ۷ (مفرد/مثنی/جمع ص ۱۳۲):</strong> مفرد مذکر: <span class="ar">تَحْرير</span> | مفرد مؤنث: <span class="ar">رِسالَة</span> | مثنی مذکر: <span class="ar">شُرْطِيّانِ</span> | مثنی مؤنث: <span class="ar">نافِذَتَيْنِ</span> | جمع مذکر سالم: <span class="ar">حَدّادونَ</span> | جمع مؤنث سالم: <span class="ar">سَيِّداتٌ</span> | جمع مکسر: <span class="ar">أَضْرار</span>.</li>
+            <li><strong>تمرین ۸ (تشخیص افعال ص ۱۳۳):</strong> ۱) لا تَيْأَسْ (نهی)، تَقْدِرُ (مضارع)، اُطْلُبْ و اجْتَهِدْ (امر) | ۲) اِضْحَكي (امر مؤنث)، لا تَحْزَني (نهی مؤنث)، سَتَنْجَحينَ (مستقبل) | ۳) اُنْصُروا (امر جمع)، لا تَتْرُكوا (نهی جمع)، سَوْفَ يُساعِدونَ (مستقبل).</li>
+            <li><strong>تمرین ۹ (داستان حامد ص ۱۳۴):</strong> ۱) درست | ۲) نادرست (۱۵ ساله) | ۳) نادرست (عصر می‌نوشت) | ۴) نادرست (بازی کرد) | ۵) نادرست (دو روز، نه دو ماه).</li>
+          </ul>
+        </div>
+
+      </article>
+    </section>
+
+    <section id="view-lab" class="view-section">
+      <div class="lab-pills">
+        
+        <button class="lab-pill active" data-lab="l10-review">⚙️ مرورگر جامع افعال نهم</button>
+        <button class="lab-pill" data-lab="l10-write">✍️ تمرین عملی نوشتاری جامع</button>
+        <button class="lab-pill" data-lab="l10-prov">🔗 ضرب‌المثل‌های فارسی و عربی</button>
+        <button class="lab-pill" data-lab="l10-ex34">🎯 هماهنگ معنایی و احادیث (تمرین ۳ و ۴)</button>
+        <button class="lab-pill" data-lab="l10-ex79">📦 مفرد/جمع و داستان حامد</button>
+        <button class="lab-pill" data-lab="l10-fc">🗂 فلش‌کارت ۱۹ واژه</button>
+
+      </div>
+      
+      <div class="lab-panel active" id="l10-review">
+        <div class="lab-grid">
+          <div class="lab-controls">
+            <div class="control-row"><label>فعل نمونه کل کتاب را انتخاب کن:</label><select id="l10VerbSel"></select></div>
+          </div>
+          <div class="lab-stage" id="l10RevStage"></div>
+        </div>
+      </div>
+
+      <div class="lab-panel" id="l10-write">
+        <div class="lab-stage">
+          <div class="write-box">
+            <div class="score-pill" id="l10WScore">امتیاز: ۰ از ۸</div>
+            <div class="write-prompt">
+              <div class="write-q" id="l10WQ"></div>
+              <div id="l10WSub" style="color:var(--ink-muted);font-size:0.92rem"></div>
+            </div>
+            <input type="text" id="l10WInput" dir="rtl" placeholder="پاسخ عربی را تایپ کن..." style="width:100%;max-width:420px">
+            <div class="write-actions">
+              <button class="btn btn-primary" id="l10WCheck">بررسی پاسخ ✓</button>
+              <button class="btn btn-secondary" id="l10WHint">💡 راهنمایی</button>
+              <button class="btn btn-secondary" id="l10WNext">سؤال بعدی ←</button>
+            </div>
+            <div class="result-banner" id="l10WRes" style="display:none"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="lab-panel" id="l10-prov">
+        <div class="lab-stage">
+          <div class="score-pill" id="l10PScore">سؤال ۱ از ۶ | امتیاز: ۰</div>
+          <div class="ar-block" id="l10PQ" style="width:100%;max-width:560px"></div>
+          <div class="quiz-opts" id="l10POpts"></div>
+          <div class="result-banner" id="l10PRes" style="display:none"></div>
+          <button class="btn btn-secondary btn-sm" id="l10PNext" style="margin-top:10px;display:none">ضرب‌المثل بعدی ←</button>
+        </div>
+      </div>
+
+      <div class="lab-panel" id="l10-ex34">
+        <div class="lab-stage">
+          <div class="score-pill" id="l10E34Score">سؤال ۱ از ۱۲ | امتیاز: ۰</div>
+          <div id="l10E34Q" style="font-size:1.12rem;font-weight:800;margin-bottom:10px;text-align:center"></div>
+          <div class="quiz-opts" id="l10E34Opts"></div>
+          <div class="result-banner" id="l10E34Res" style="display:none"></div>
+          <button class="btn btn-secondary btn-sm" id="l10E34Next" style="margin-top:10px;display:none">سؤال بعدی ←</button>
+        </div>
+      </div>
+
+      <div class="lab-panel" id="l10-ex79">
+        <div class="lab-stage">
+          <div class="score-pill" id="l10E79Score">سؤال ۱ از ۱۲ | امتیاز: ۰</div>
+          <div id="l10E79Q" style="font-size:1.12rem;font-weight:800;margin-bottom:10px;text-align:center"></div>
+          <div class="quiz-opts" id="l10E79Opts"></div>
+          <div class="result-banner" id="l10E79Res" style="display:none"></div>
+          <button class="btn btn-secondary btn-sm" id="l10E79Next" style="margin-top:10px;display:none">سؤال بعدی ←</button>
+        </div>
+      </div>
+
+      <div class="lab-panel" id="l10-fc">
+        <p style="margin-bottom:10px;color:var(--ink-muted)">روی هر کارت کلیک کن تا معنای فارسی باز شود (۱۹ واژه کامل درس ۱۰):</p>
+        <div class="fc-grid" id="fc10"></div>
+      </div>
+
+    </section>
+  </main>
+
+  <script>
+window.CHAPTER_SLIDES = [
+  {
+    title: "درس ۱۰: رِسالَةُ الشَّهيدِ سُلَيْماني — بخش اول (ص ۱۲۷)",
+    html: `
+      <div class="story-intro">شهید حاج قاسم سلیمانی در جریان عملیات آزادسازی شهر البوکمال سوریه، نامه‌ای سرشار از تواضع و حق‌الناس برای صاحب‌خانه‌ای نوشت که از منزلش به عنوان مقر استفاده کرده بودند.</div>
+      <div class="sent-toolbar"><span>💡 روی هر جمله کلیک کن تا ترجمه و واژگان مهم آن زیرش باز شود</span><button type="button" class="btn btn-secondary btn-sm" data-toggle-all-sents>نمایش همه ترجمه‌ها ▾</button></div>
+      <div class="sent-list">
+        <div class="sent-item" role="button" tabindex="0"><div class="sent-ar"><span>كَتَبَ الشَّهيدُ الْحاجّ قاسِم سُلَيْماني رِسالَةً لِصاحِبِ الْمَنْزِلِ الَّذِي اسْتَخْدَمَهُ كَمَقَرٍّ لَهُ خِلالَ عَمَلِيّاتِ تَحْريرِ «الْبوكَمال» في سورِيَّة، يَظْهَرُ فيها تَواضُعُهُ وَ الْتِزامُهُ بِالْحَقِّ.</span><span class="sent-chevron">▾</span></div><div class="sent-detail"><div class="sent-fa">ترجمه: شهید حاج قاسم سلیمانی نامه‌ای برای صاحب منزلی نوشت که در عملیات آزادسازی البوکمال سوریه از آن به عنوان مقر استفاده کرده بود و در آن فروتنی و پایبندی او به حق آشکار است.</div><div class="sent-vocab"><span class="sv-chip"><b>اِسْتَخْدَمَ</b>: به کار گرفت</span><span class="sv-chip"><b>تَحْرير</b>: آزادسازی</span><span class="sv-chip"><b>اِلْتِزام</b>: پایبندی</span></div></div></div>
+        <div class="sent-item" role="button" tabindex="0"><div class="sent-ar"><span>مِنْ قاسِمِ سُلَيْماني إِلَی الْعائِلَةِ الْعَزيزَةِ وَ الْمُحْتَرَمَةِ. إِنَّكُمْ تَعْرِفونَني حَقّاً. نَحْنُ الْمُجاهِدينَ ساعَدْنَا الْمُسْلِمينَ مِنْ أَهْلِ السُّنَّةِ في جَميعِ الْعالَمِ.</span><span class="sent-chevron">▾</span></div><div class="sent-detail"><div class="sent-fa">ترجمه: از قاسم سلیمانی به خانواده عزیز و محترم. شما حقیقتاً مرا می‌شناسید. ما مجاهدان به مسلمانان اهل سنت در سراسر جهان کمک کرده‌ایم.</div><div class="sent-vocab"><span class="sv-chip"><b>عائِلَة</b>: خانواده (= أُسْرَة)</span><span class="sv-chip"><b>تَعْرِفونَني</b>: مرا می‌شناسید</span></div></div></div>
+        <div class="sent-item" role="button" tabindex="0"><div class="sent-ar"><span>نَحْنُ شيعَةٌ وَ يُمْكِنُ الْقَوْلُ بِأَنَّنا مِنْ أَهْلِ السُّنَّةِ؛ لِأَنَّنا نَسيرُ عَلَیٰ سُنَّةِ رَسولِ اللّٰهِ وَ نَعْمَلُ بِها. وَ أَنْتُمْ شيعَةٌ لِأَنَّكُمْ تُحِبّونَ أَهْلَ الْبَيْتِ.</span><span class="sent-chevron">▾</span></div><div class="sent-detail"><div class="sent-fa">ترجمه: ما شیعه‌ایم و می‌شود گفت از اهل سنتیم، زیرا بر سنت پیامبر خدا حرکت و عمل می‌کنیم؛ و شما شیعه‌اید زیرا اهل‌بیت را دوست دارید.</div><div class="sent-vocab"><span class="sv-chip"><b>يُمْكِنُ الْقَوْلُ</b>: می‌شود گفت</span><span class="sv-chip"><b>نَسيرُ</b>: حرکت می‌کنیم (سارَ)</span></div></div></div>
+        <div class="sent-item" role="button" tabindex="0"><div class="sent-ar"><span>لَقَدْ عَرَفْتُ مِنْ خِلالِ وُجودِ كِتابِ الْقُرْآنِ الْكَريمِ وَ صَحيحِ الْبُخارِيِّ في بَيْتِكُمْ أَنَّكُمْ مُتَدَيِّنونَ؛ لِهٰذا أَطْلُبُ مِنْكُمْ شَيْئَيْنِ:</span><span class="sent-chevron">▾</span></div><div class="sent-detail"><div class="sent-fa">ترجمه: از وجود قرآن کریم و صحیح بخاری در خانه‌تان دریافتم که شما متدین هستید؛ بنابراین از شما دو چیز می‌خواهم:</div><div class="sent-vocab"><span class="sv-chip"><b>مُتَدَيِّنونَ</b>: متدین‌ها، دینداران</span></div></div></div>
+      </div>`
+  },
+  {
+    title: "رِسالَةُ الشَّهيدِ سُلَيْماني — بخش دوم (ص ۱۲۷–۱۲۸)",
+    html: `
+      <div class="story-intro">در ادامه نامه، شهید سلیمانی به خاطر استفاده بدون اجازه از خانه عذرخواهی می‌کند، شماره تلفن خود در ایران را برای جبران هرگونه خسارت می‌نویسد و دو رکعت نماز به نیابت از صاحب‌خانه می‌خواند.</div>
+      <div class="sent-toolbar"><span>💡 روی هر جمله کلیک کن تا ترجمه و واژگان مهم آن زیرش باز شود</span><button type="button" class="btn btn-secondary btn-sm" data-toggle-all-sents>نمایش همه ترجمه‌ها ▾</button></div>
+      <div class="sent-list">
+        <div class="sent-item" role="button" tabindex="0"><div class="sent-ar"><span>اَلْأَوَّلُ: أَرْجو مِنْكُمُ الْمَعْذِرَةَ؛ لِأَنَّنا جَعَلْنا بَيْتَكُمْ مَقَرّاً لَنا دونَ إِذْنِكُمْ.</span><span class="sent-chevron">▾</span></div><div class="sent-detail"><div class="sent-fa">ترجمه: اول: از شما خواهش می‌کنم ببخشید، زیرا بدون اجازه شما خانه‌تان را مقر خود قرار دادیم.</div><div class="sent-vocab"><span class="sv-chip"><b>أَرْجو</b>: خواهش می‌کنم</span><span class="sv-chip"><b>دونَ إِذْنِكُمْ</b>: بدون اجازه شما</span></div></div></div>
+        <div class="sent-item" role="button" tabindex="0"><div class="sent-ar"><span>اَلثّاني: أَرْجو مِنْكُمْ طَلَبَ الضَّرَرِ الَّذي لَحِقَ بِبَيْتِكُمْ. فَنَحْنُ مُسْتَعِدّونَ لِدَفْعِ الثَّمَنِ.</span><span class="sent-chevron">▾</span></div><div class="sent-detail"><div class="sent-fa">ترجمه: دوم: از شما می‌خواهم خسارتی را که به خانه‌تان رسیده مطالبه کنید؛ پس ما آماده پرداخت بها هستیم.</div><div class="sent-vocab"><span class="sv-chip"><b>لَحِقَ بِبَيْتِكُمْ</b>: به خانه‌تان رسیده است</span><span class="sv-chip"><b>مُسْتَعِدّ</b>: آماده</span><span class="sv-chip"><b>ثَمَن</b>: بها</span></div></div></div>
+        <div class="sent-item" role="button" tabindex="0"><div class="sent-ar"><span>نَحْنُ صَلَّيْنا في بَيْتِكُمْ، وَ صَلَّيْتُ رَكْعَتَيْنِ وَ أَهْدَيْتُ ثَوابَها لَكُمْ وَ طَلَبْتُ مِنَ اللّٰهِ حُسْنَ الْعاقِبَةِ لَكُمْ.</span><span class="sent-chevron">▾</span></div><div class="sent-detail"><div class="sent-fa">ترجمه: ما در خانه‌تان نماز خواندیم و دو رکعت نماز خواندم و ثوابش را به شما هدیه کردم و از خدا خوش‌عاقبتی برایتان خواستم.</div><div class="sent-vocab"><span class="sv-chip"><b>أَهْدَيْتُ</b>: هدیه کردم</span></div></div></div>
+        <div class="sent-item" role="button" tabindex="0"><div class="sent-ar"><span>رَجاءً، اُطْلُبوا مِنّي ثَمَنَ الْأَضْرارِ، فَهٰذا رَقَمُ هاتِفي في إيران، أَرْجو مِنْكُمُ الْاِتِّصالَ بي، وَ أَنا مُسْتَعِدٌّ لِأَيِّ شَيءٍ تُريدونَهُ. اِبْنُكُمْ أَوْ أَخوكُمْ: سُلَيْماني.</span><span class="sent-chevron">▾</span></div><div class="sent-detail"><div class="sent-fa">ترجمه: لطفاً بهای زیان‌ها را از من بخواهید؛ این شماره تلفنم در ایران است، خواهش می‌کنم با من تماس بگیرید و من برای هر چیزی که بخواهید آماده‌ام. فرزند یا برادرتان: سلیمانی.</div><div class="sent-vocab"><span class="sv-chip"><b>أَضْرار</b>: زیان‌ها (م: ضَرَر)</span><span class="sv-chip"><b>اِتِّصال</b>: تماس گرفتن</span><span class="sv-chip"><b>لِأَيِّ شَيءٍ</b>: برای هر چیزی</span></div></div></div>
+      </div>`
+  },
+  {
+    title: "واژگان کلیدی درس ۱۰ (المُعْجَم ص ۱۲۶ — ۱۹ واژه)",
+    html: `
+      <table class="clean-table">
+        <tr><th>واژه</th><th>معنا</th><th>واژه</th><th>معنا</th></tr>
+        <tr><td class="ar">اِتِّصال / أَرْجو</td><td>تماس گرفتن / خواهش می‌کنم</td><td class="ar">أَضْرار (م: ضَرَر)</td><td>زیان‌ها</td></tr>
+        <tr><td class="ar">اِلْتِزام / تَحْرير</td><td>پایبندی / آزادسازی</td><td class="ar">أَهْدَيْتُ / ثَمَن</td><td>هدیه کردم / بها</td></tr>
+        <tr><td class="ar">حاسوب / عائِلَة</td><td>رایانه / خانواده</td><td class="ar">دونَ إِذْنِكُمْ</td><td>بدون اجازه شما</td></tr>
+        <tr><td class="ar">مُسْتَعِدّ / نَسيرُ</td><td>آماده / حرکت می‌کنیم</td><td class="ar">يَنْهَضُ (نَهَضَ)</td><td>برمی‌خیزد</td></tr>
+      </table>`
+  },
+  {
+    title: "مرور جامع ۱: سخنان حکیمانه فارسی و عربی (تمرین ۱ ص ۱۲۹)",
+    html: `
+      <table class="clean-table">
+        <tr><th>عربی</th><th>معادل فارسی</th></tr>
+        <tr><td class="ar">عَداوَةُ الْعاقِلِ خَيْرٌ مِنْ صَداقَةِ الْجاهِلِ</td><td>دشمن دانا بهتر از دوست نادان است</td></tr>
+        <tr><td class="ar">اَلْعالِمُ بِلا عَمَلٍ كَالشَّجَرِ بِلا ثَمَرٍ</td><td>عالِمِ بی‌عمل به چه ماند؟ به زنبور بی‌عسل</td></tr>
+        <tr><td class="ar">مَنْ حَفَرَ بِئْراً لِأَخيهِ وَقَعَ فيها</td><td>چاه مکن بهر کسی اول خودت دوم کسی</td></tr>
+        <tr><td class="ar">اَلْوَحْدَةُ خَيْرٌ مِنْ جَليسِ السّوءِ</td><td>تا توانی می‌گریز از یار بد</td></tr>
+        <tr><td class="ar">مَنْ طَلَبَ شَيْئاً وَ جَدَّ وَجَدَ</td><td>عاقبت جوینده یابنده بود</td></tr>
+        <tr><td class="ar">لِكُلِّ جَديدٍ لَذَّةٌ</td><td>نو که آمد به بازار کهنه شود دل‌آزار</td></tr>
+      </table>`
+  },
+  {
+    title: "مرور جامع ۲: ضرب‌المثل‌های عربی (تمرین ۲ ص ۱۳۰)",
+    html: `
+      <div class="qa-row">۱) <span class="ar">عُصْفورٌ فِي الْيَدِ خَيْرٌ مِنْ عَشَرَةٍ عَلَی الشَّجَرَةِ.</span> ← سیلی نقد به از حلوای نسیه (یک گنجشک در دست بهتر از ده تا روی درخت).</div>
+      <div class="qa-row">۲) <span class="ar">ما تَزْرَعْ فِي الدُّنْيا تَحْصُدْ فِي الْآخِرَةِ.</span> ← از هر دست بدهی از همان دست می‌گیری (آنچه در دنیا بکاری در آخرت درو می‌کنی).</div>
+      <div class="qa-row">۳) <span class="ar">مَنْ طَلَبَ أَخاً بِلا عَيْبٍ بَقِيَ بِلا أَخٍ.</span> ← هر کس دوستی بی‌عیب بخواهد بی‌دوست می‌ماند.</div>
+      <div class="qa-row">۴) <span class="ar">هٰذَا الْفَرَسُ وَ هٰذَا الْمَيْدانُ.</span> ← این گوی و این میدان!</div>
+      <div class="qa-row">۵) <span class="ar">يَوْمٌ لَنا وَ يَوْمٌ عَلَيْنا.</span> ← روزی به سود ما و روزی به زیان ماست.</div>`
+  },
+  {
+    title: "مرور جامع ۳: تشخیص همه زمان‌ها و انواع فعل (تمرین ۸ ص ۱۳۳)",
+    html: `
+      <div class="qa-row">۱) <span class="ar">يا وَلَدي، <strong>لا تَيْأَسْ</strong> في حَياتِكَ. أَنْتَ <strong>تَقْدِرُ</strong>. <strong>اُطْلُبْ</strong> وَ <strong>اجْتَهِدْ</strong>.</span><br>نهی: لا تَيْأَسْ | مضارع: تَقْدِرُ | امر: اُطْلُبْ، اِجْتَهِدْ.</div>
+      <div class="qa-row">۲) <span class="ar">يا بِنْتي، <strong>اِضْحَكي</strong> لِلْحَياةِ. <strong>لا تَحْزَني</strong>. <strong>سَتَنْجَحينَ</strong> غَداً.</span><br>امر مؤنث: اِضْحَكي | نهی مؤنث: لا تَحْزَني | مستقبل: سَتَنْجَحينَ.</div>
+      <div class="qa-row">۳) <span class="ar"><strong>اُنْصُروا</strong> أَصْدِقاءَكُمْ وَ <strong>لا تَتْرُكوهُمْ</strong> فِي الْمَشاكِلِ. فَهُمْ <strong>سَوْفَ يُساعِدونَكُمْ</strong> أَيْضاً.</span><br>امر جمع: اُنْصُروا | نهی جمع: لا تَتْرُكوا | مستقبل: سَوْفَ يُساعِدونَ.</div>`
+  },
+  {
+    title: "مرور جامع ۴: مفرد، مثنی و جمع (تمرین ۷ ص ۱۳۲)",
+    html: `
+      <table class="clean-table">
+        <tr><th>دسته دستوری</th><th>کلمه تمرین ۷</th><th>نکته تشخیص</th></tr>
+        <tr><td>مفرد مذکر</td><td class="ar">تَحْرير</td><td>بدون ة و بدون علامت مثنی/جمع</td></tr>
+        <tr><td>مفرد مؤنث</td><td class="ar">رِسالَة</td><td>پایان با «ة»</td></tr>
+        <tr><td>مثنی مذکر</td><td class="ar">شُرْطِيّانِ</td><td>پایان با «انِ»</td></tr>
+        <tr><td>مثنی مؤنث</td><td class="ar">نافِذَتَيْنِ</td><td>مفردش نافِذَة + «يْنِ»</td></tr>
+        <tr><td>جمع مذکر سالم</td><td class="ar">حَدّادونَ</td><td>پایان با «ونَ»</td></tr>
+        <tr><td>جمع مؤنث سالم</td><td class="ar">سَيِّداتٌ</td><td>پایان با «ات»</td></tr>
+        <tr><td>جمع مکسر</td><td class="ar">أَضْرار</td><td>شکل مفرد (ضَرَر) شکسته شده</td></tr>
+      </table>`
+  },
+  {
+    title: "مرور جامع ۵: داستان حامد و رایانه (تمرین ۹ ص ۱۳۳–۱۳۴)",
+    html: `
+      <div class="callout tip">
+        حامد پسر ۱۵ ساله‌ای است که همیشه تکالیفش را عصر می‌نوشت و ۵:۴۵ بیدار می‌شد. پدرش برایش رایانه خرید؛ وقتی پدر و مادرش به مأموریت اداری ۲ روزه رفتند، حامد به جای پژوهش علمی، ساعت‌ها بازی کرد، صبح دیر بیدار شد (۶:۴۵)، در کلاس خوابش گرفت و اشتباهاً دفتر خواهرش را آورد و پشیمان شد: <span class="ar">يا لَيْتَني كُنْتُ مُنَظَّماً!</span> (ای کاش منظم بودم!)
+      </div>
+      <div class="reveal-box">
+        <strong>خودآزمایی:</strong> کدام یک از جملات ۵گانه ص ۱۳۴ درست است؟
+        <button class="btn btn-secondary btn-sm" data-reveal style="margin-right:8px">نمایش پاسخ</button>
+        <div class="reveal-content">فقط جمله <strong>اول</strong> درست است (پدر حامد برایش رایانه خرید). جملات ۲ تا ۵ همگی نادرست‌اند (۱۵ ساله نه ۱۲، عصر نه ظهر، بازی کرد نه پژوهش ریاضی، دو روز نه دو ماه).</div>
+      </div>`
+  },
+  {
+    title: "آماده برای ۶ آزمایشگاه جامع پایانی درس ۱۰! 🎓🔬",
+    html: `
+      <ul>
+        <li>⚙️ <strong>مرورگر جامع همه افعال نهم</strong> (ماضی، مضارع، مستقبل، امر، نهی، ماضی استمراری)</li>
+        <li>✍️ <strong>تمرین عملی نوشتاری جامع</strong> (اعداد، واژگان و افعال کل کتاب)</li>
+        <li>🔗 <strong>تطبیق ضرب‌المثل‌های فارسی و عربی (تمرین ۱)</strong></li>
+        <li>🎯 <strong>هماهنگ معنایی و جای‌خالی احادیث (تمرین ۳ و ۴)</strong></li>
+        <li>📦 <strong>مفرد، مثنی و جمع + درک داستان حامد (تمرین ۷ و ۹)</strong></li>
+        <li>🗂 <strong>فلش‌کارت ۱۹ واژه درس ۱۰</strong></li>
+      </ul>`
+  }
+];
+  </script>
+  <script src="assets/visuals.js?v=7"></script>
+  <script src="assets/common.js?v=7"></script>
+  <script>
+
+renderFlashcards('fc10', [
+  ['اِتِّصال','تماس گرفتن'],['أَرْجو','خواهش می‌کنم'],['اِسْتَخْدَمَ','به کار گرفت'],
+  ['أَضْرار (م: ضَرَر)','زیان‌ها'],['اِلْتِزام','پایبندی'],['أَهْدَيْتُ','هدیه کردم'],
+  ['تَحْرير','آزادسازی'],['تَعْرِفونَني','مرا می‌شناسید'],['ثَمَن','بها (= سِعْر، قيمَة)'],
+  ['حاسوب','رایانه'],['اَلْخامِسَةَ عَشْرَةَ','پانزدهم'],['دونَ إِذْنِكُمْ','بدون اجازه شما'],
+  ['عائِلَة','خانواده (= أُسْرَة)'],['لِأَيِّ شَيءٍ','برای هر چیزی'],['لَحِقَ بِبَيْتِكُمْ','به خانه شما رسیده است'],
+  ['مُسْتَعِدّ','آماده'],['نَسيرُ (سارَ)','حرکت می‌کنیم'],['يُمْكِنُ الْقَوْلُ','می‌شود گفت'],['يَنْهَضُ (نَهَضَ)','برمی‌خیزد']
+]);
+
+(function(){
+  const list = [
+    ['ن ص ر (یاری کردن)','نَصَرَ (ماضی)','يَنْصُرُ (مضارع)','سَيَنْصُرُ (آینده)','اُنْصُرْ / اُنْصُروا (امر)','لا تَنْصُرْ / لا تَنْصُروا (نهی)','كانَ يَنْصُرُ (ماضی استمراری)'],
+    ['ك ت ب (نوشتن)','كَتَبَ (ماضی)','يَكْتُبُ (مضارع)','سَيَكْتُبُ (آینده)','اُكْتُبْ / اُكْتُبي (امر)','لا تَكْتُبْ / لا تَكْتُبي (نهی)','كانَ يَكْتُبُ (ماضی استمراری)'],
+    ['ذ ه ب (رفتن)','ذَهَبَ (ماضی)','يَذْهَبُ (مضارع)','سَوْفَ يَذْهَبُ (آینده)','اِذْهَبْ / اِذْهَبا (امر)','لا تَذْهَبْ / لا تَذْهَبوا (نهی)','كانَ يَذْهَبُ (ماضی استمراری)'],
+    ['ض ح ك (خندیدن)','ضَحِكَ (ماضی)','يَضْحَكُ (مضارع)','سَيَضْحَكُ (آینده)','اِضْحَكْ / اِضْحَكي (امر)','لا تَضْحَكوا / لا تَضْحَكْنَ (نهی)','كانَ يَضْحَكُ (ماضی استمراری)']
+  ];
+  const sel=document.getElementById('l10VerbSel');
+  sel.innerHTML=list.map((x,i)=>`<option value="${i}">${x[0]}</option>`).join('');
+  function upd(){
+    const x=list[+sel.value];
+    document.getElementById('l10RevStage').innerHTML = `
+      <div class="score-pill">مرور ۶ ساختار اصلی عربی نهم: ${x[0]}</div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;width:100%">
+        ${x.slice(1).map(s=>`<div class="step-card" style="text-align:center"><strong class="ar">${s}</strong></div>`).join('')}
+      </div>`;
+  }
+  sel.addEventListener('change',()=>{playTone('click');upd();});
+  upd();
+})();
+
+(function(){
+  const qs = [
+    { q:'عربی کلمه «رایانه» را بنویس:', sub:'المعجم ص ۱۲۶', ans:['حاسوب','الحاسوب'], hint:'حاسوب' },
+    { q:'عربی کلمه «آزادسازی» را بنویس:', sub:'عَمَلِيّاتِ ... الْبوكَمال', ans:['تحریر','تحرير'], hint:'تَحْرير' },
+    { q:'عربی عدد ترتیبی «دوم» (مذکر) را بنویس:', sub:'تمرین ۵ ص ۱۳۱', ans:['الثانی','الثاني'], hint:'اَلثّاني' },
+    { q:'عربی عدد اصلی «دوازده» را بنویس:', sub:'تمرین ۵ ص ۱۳۱', ans:['اثناعشر','اثنا عشر'], hint:'اِثْناعَشَرَ' },
+    { q:'فعل امر مؤنثِ «تَضْحَكينَ» (بخند!) را بنویس:', sub:'تمرین ۸ ص ۱۳۳', ans:['اضحکی','اضحكي'], hint:'اِضْحَكي' },
+    { q:'فعل نهی مفرد مذکرِ «تَيْأَسُ» (ناامید نشو) را بنویس:', sub:'تمرین ۸ ص ۱۳۳', ans:['لا تیاس','لا تيأس','لا تیأس'], hint:'لا تَيْأَسْ' },
+    { q:'فعل امر جمع مذکرِ «تَنْصُرونَ» (یاری کنید) را بنویس:', sub:'تمرین ۸ ص ۱۳۳', ans:['انصروا'], hint:'اُنْصُروا' },
+    { q:'جای خالی حدیث را کامل کن: «اَلْجَنَّةُ تَحْتَ أَقْدامِ ...»', sub:'تمرین ۴ ص ۱۳۱ (مادران)', ans:['الامهات','الأمهات'], hint:'الْأُمَّهاتِ' }
+  ];
+  let idx=0, score=0, solved=new Set();
+  const qEl=document.getElementById('l10WQ'), subEl=document.getElementById('l10WSub'), inp=document.getElementById('l10WInput'), res=document.getElementById('l10WRes'), sc=document.getElementById('l10WScore');
+  function show(){ const c=qs[idx]; qEl.textContent=`${idx+1}) ${c.q}`; subEl.textContent=c.sub; inp.value=''; res.style.display='none'; sc.textContent=`سؤال ${idx+1} از ${qs.length} | امتیاز: ${score}`; inp.focus(); }
+  function check(){
+    const val=normAr(inp.value); if(!val) return;
+    const ok=qs[idx].ans.some(a=>normAr(a)===val); res.style.display='block';
+    if(ok){ playTone('ok'); if(!solved.has(idx)){solved.add(idx);score++;} res.className='result-banner ok'; res.textContent=`آفرین! کاملاً درست: ${qs[idx].ans[0]}`; }
+    else { playTone('bad'); res.className='result-banner bad'; res.textContent='دوباره امتحان کن یا روی «راهنمایی» کلیک کن.'; }
+    sc.textContent=`سؤال ${idx+1} از ${qs.length} | امتیاز: ${score}`;
+  }
+  document.getElementById('l10WCheck').addEventListener('click', check);
+  inp.addEventListener('keydown', e=>{if(e.key==='Enter') check();});
+  document.getElementById('l10WHint').addEventListener('click', ()=>{playTone('click');res.style.display='block';res.className='result-banner';res.textContent='💡 راهنمایی: '+qs[idx].hint;});
+  document.getElementById('l10WNext').addEventListener('click', ()=>{playTone('click');idx=(idx+1)%qs.length;show();});
+  show();
+})();
+
+(function(){
+  const items = [
+    ['عَداوَةُ الْعاقِلِ خَيْرٌ مِنْ صَداقَةِ الْجاهِلِ','دشمن دانا بهتر از دوست نادان است'],
+    ['اَلْعالِمُ بِلا عَمَلٍ كَالشَّجَرِ بِلا ثَمَرٍ','عالم بی‌عمل به زنبور بی‌عسل می‌ماند'],
+    ['مَنْ حَفَرَ بِئْراً لِأَخيهِ وَقَعَ فيها','چاه مکن بهر کسی اول خودت دوم کسی'],
+    ['اَلْوَحْدَةُ خَيْرٌ مِنْ جَليسِ السّوءِ','تا توانی می‌گریز از یار بد'],
+    ['مَنْ طَلَبَ شَيْئاً وَ جَدَّ وَجَدَ','عاقبت جوینده یابنده بود'],
+    ['لِكُلِّ جَديدٍ لَذَّةٌ','نو که آمد به بازار کهنه شود دل‌آزار']
+  ];
+  const pool = items.map(x=>x[1]);
+  let idx=0, score=0, ansd=false;
+  function render(){
+    ansd=false; const [ar,ans]=items[idx];
+    document.getElementById('l10PScore').textContent=`سؤال ${idx+1} از ${items.length} | امتیاز: ${score}`;
+    document.getElementById('l10PQ').textContent=ar;
+    document.getElementById('l10PRes').style.display='none'; document.getElementById('l10PNext').style.display='none';
+    const box=document.getElementById('l10POpts');
+    box.innerHTML=pool.map(o=>`<button class="chip" data-o="${o}">${o}</button>`).join('');
+    box.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{
+      if(ansd) return; ansd=true; const res=document.getElementById('l10PRes'); res.style.display='block';
+      if(b.dataset.o===ans){score++;playTone('ok');res.className='result-banner ok';res.textContent=`آفرین! ${ans}`;}
+      else{playTone('bad');res.className='result-banner bad';res.textContent=`پاسخ صحیح: ${ans}`;}
+      document.getElementById('l10PScore').textContent=`سؤال ${idx+1} از ${items.length} | امتیاز: ${score}`;
+      document.getElementById('l10PNext').style.display='inline-block';
+    }));
+  }
+  document.getElementById('l10PNext').addEventListener('click',()=>{playTone('click');idx=(idx+1)%items.length;render();});
+  render();
+})();
+
+(function(){
+  const qs = [
+    { q:'هماهنگ معنایی با «اَلسَّحاب» (تمرین ۳ ص ۱۳۰):', opts:['اَلْمَطَر','اَلصَّحيفَة','اَلْعَرَبَة'], ans:'اَلْمَطَر' },
+    { q:'هماهنگ معنایی با «حَفْلَةُ الزَّواجِ»:', opts:['اَلْعَروس','اَلرّاقِد','اَلصَّوْم'], ans:'اَلْعَروس' },
+    { q:'هماهنگ معنایی با «عَصَفَتْ»:', opts:['اَلرِّياح','اَلْأَسَد','اَلْجُسور'], ans:'اَلرِّياح' },
+    { q:'هماهنگ معنایی با «اَلْكَهْرَباء»:', opts:['اَلْبَطّارِيَّة','اَلنَّبات','اَلزُّجاجَة'], ans:'اَلْبَطّارِيَّة' },
+    { q:'هماهنگ معنایی با «اَلدُّخان»:', opts:['اَلْحَريق','اَلطَّريق','اَلْفَريق'], ans:'اَلْحَريق' },
+    { q:'هماهنگ معنایی با «اَلْباب»:', opts:['قَرَعَ','لَجَّ','نَهَضَ'], ans:'قَرَعَ' },
+    { q:'جای‌خالی حدیث (تمرین ۴ ص ۱۳۱): اِعْمَلْ لِآخِرَتِكَ كَأَنَّكَ ... غَداً.', opts:['تَموتُ','فَريضَةٌ','شَقاوَةِ'], ans:'تَموتُ' },
+    { q:'جای‌خالی: مِنْ سَعادَةِ ابْنِ آدَمَ حُسْنُ الْخُلُقِ وَ مِنْ ... سوءُ الْخُلُقِ.', opts:['شَقاوَةِ','فَريضَةٌ','اِجْعَلْ'], ans:'شَقاوَةِ' },
+    { q:'جای‌خالی: إِذا قَدَرْتَ عَلَیٰ عَدُوِّكَ فَـ... الْعَفْوَ عَنْهُ شُكْراً.', opts:['اِجْعَلْ','تَموتُ','أَنْفَعُهُمْ'], ans:'اِجْعَلْ' },
+    { q:'جای‌خالی: فَإِنَّ طَلَبَ الْعِلْمِ ... .', opts:['فَريضَةٌ','شَقاوَةِ','اَلتَّقاعُدُ'], ans:'فَريضَةٌ' },
+    { q:'جای‌خالی: أَفْضَلُ النّاسِ ... لِلنّاسِ.', opts:['أَنْفَعُهُمْ','اَلْأُمَّهاتِ','تَموتُ'], ans:'أَنْفَعُهُمْ' },
+    { q:'جای‌خالی: اَلْجَنَّةُ تَحْتَ أَقْدامِ ... .', opts:['الْأُمَّهاتِ','أَنْفَعُهُمْ','فَريضَةٌ'], ans:'الْأُمَّهاتِ' }
+  ];
+  let idx=0, score=0, ansd=false;
+  function render(){
+    ansd=false; const c=qs[idx];
+    document.getElementById('l10E34Score').textContent=`سؤال ${idx+1} از ${qs.length} | امتیاز: ${score}`;
+    document.getElementById('l10E34Q').textContent=c.q;
+    document.getElementById('l10E34Res').style.display='none'; document.getElementById('l10E34Next').style.display='none';
+    const box=document.getElementById('l10E34Opts');
+    box.innerHTML=c.opts.map(o=>`<button class="chip ar" data-o="${o}">${o}</button>`).join('');
+    box.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{
+      if(ansd) return; ansd=true; const res=document.getElementById('l10E34Res'); res.style.display='block';
+      if(b.dataset.o===c.ans){score++;playTone('ok');res.className='result-banner ok';res.textContent=`درست! ${c.ans}`;}
+      else{playTone('bad');res.className='result-banner bad';res.textContent=`پاسخ صحیح: ${c.ans}`;}
+      document.getElementById('l10E34Score').textContent=`سؤال ${idx+1} از ${qs.length} | امتیاز: ${score}`;
+      document.getElementById('l10E34Next').style.display='inline-block';
+    }));
+  }
+  document.getElementById('l10E34Next').addEventListener('click',()=>{playTone('click');idx=(idx+1)%qs.length;render();});
+  render();
+})();
+
+(function(){
+  const qs = [
+    { q:'نوع اسم «تَحْرير» (تمرین ۷ ص ۱۳۲):', opts:['مفرد مذکر','مفرد مؤنث','جمع مکسر'], ans:'مفرد مذکر' },
+    { q:'نوع اسم «رِسالَة»:', opts:['مفرد مؤنث','مثنی مؤنث','جمع مؤنث سالم'], ans:'مفرد مؤنث' },
+    { q:'نوع اسم «شُرْطِيّانِ»:', opts:['مثنی مذکر','جمع مذکر سالم','مفرد مذکر'], ans:'مثنی مذکر' },
+    { q:'نوع اسم «نافِذَتَيْنِ»:', opts:['مثنی مؤنث','مفرد مؤنث','جمع مؤنث سالم'], ans:'مثنی مؤنث' },
+    { q:'نوع اسم «حَدّادونَ»:', opts:['جمع مذکر سالم','مثنی مذکر','جمع مکسر'], ans:'جمع مذکر سالم' },
+    { q:'نوع اسم «سَيِّداتٌ»:', opts:['جمع مؤنث سالم','مفرد مؤنث','جمع مکسر'], ans:'جمع مؤنث سالم' },
+    { q:'نوع اسم «أَضْرار»:', opts:['جمع مکسر','جمع مذکر سالم','مفرد مذکر'], ans:'جمع مکسر' },
+    { q:'داستان حامد (ص ۱۳۴): پدر حامد برایش رایانه خرید.', opts:['درست ✓','نادرست ✗'], ans:'درست ✓' },
+    { q:'داستان حامد: حامد دوازده‌ساله است.', opts:['درست ✓','نادرست ✗'], ans:'نادرست ✗' },
+    { q:'داستان حامد: او تکالیفش را ظهر می‌نویسد.', opts:['درست ✓','نادرست ✗'], ans:'نادرست ✗' },
+    { q:'داستان حامد: حامد در اینترنت درباره ریاضی پژوهش کرد.', opts:['درست ✓','نادرست ✗'], ans:'نادرست ✗' },
+    { q:'داستان حامد: پدر و مادرش به مأموریت دوماهه رفتند.', opts:['درست ✓','نادرست ✗'], ans:'نادرست ✗' }
+  ];
+  let idx=0, score=0, ansd=false;
+  function render(){
+    ansd=false; const c=qs[idx];
+    document.getElementById('l10E79Score').textContent=`سؤال ${idx+1} از ${qs.length} | امتیاز: ${score}`;
+    document.getElementById('l10E79Q').textContent=c.q;
+    document.getElementById('l10E79Res').style.display='none'; document.getElementById('l10E79Next').style.display='none';
+    const box=document.getElementById('l10E79Opts');
+    box.innerHTML=c.opts.map(o=>`<button class="chip" data-o="${o}">${o}</button>`).join('');
+    box.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{
+      if(ansd) return; ansd=true; const res=document.getElementById('l10E79Res'); res.style.display='block';
+      if(b.dataset.o===c.ans){score++;playTone('ok');res.className='result-banner ok';res.textContent=`آفرین! ${c.ans}`;}
+      else{playTone('bad');res.className='result-banner bad';res.textContent=`پاسخ صحیح: ${c.ans}`;}
+      document.getElementById('l10E79Score').textContent=`سؤال ${idx+1} از ${qs.length} | امتیاز: ${score}`;
+      document.getElementById('l10E79Next').style.display='inline-block';
+    }));
+  }
+  document.getElementById('l10E79Next').addEventListener('click',()=>{playTone('click');idx=(idx+1)%qs.length;render();});
+  render();
+})();
+
+  </script>
+  <script src="../assets/ui.js?v=3"></script>
+  <script src="../assets/sf-persist.js?v=9"></script>
+</body>
+</html>
