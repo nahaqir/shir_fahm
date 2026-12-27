@@ -84,17 +84,18 @@
       justify-content: space-between;
       text-align: right;
       background: var(--sf-surface);
-      border: 1.5px solid var(--sf-border);
+      border: 1px solid var(--sf-border);
       border-radius: var(--r-xl);
-      padding: 24px 22px 20px;
+      padding: 0;
+      overflow: hidden;
       cursor: pointer;
       box-shadow: var(--sf-shadow-xs);
-      transition: transform 0.18s var(--sf-ease), border-color 0.18s var(--sf-ease), box-shadow 0.18s var(--sf-ease);
+      transition: transform 0.2s var(--sf-ease), border-color 0.2s var(--sf-ease), box-shadow 0.2s var(--sf-ease);
       color: inherit;
       width: 100%;
     }
     .sf-grade-card:not(:disabled):hover {
-      transform: translateY(-4px);
+      transform: translateY(-5px);
       border-color: var(--sf-emerald-600);
       box-shadow: var(--sf-shadow-md);
     }
@@ -107,38 +108,48 @@
     .sf-grade-card:disabled {
       cursor: not-allowed;
       background: var(--sf-surface-2);
-      border-style: dashed;
-      opacity: 0.78;
+    }
+    .sf-grade-card:disabled .sf-grade-media img {
+      filter: saturate(0.72);
+      opacity: 0.9;
     }
 
-    .sf-grade-top {
+    .sf-grade-media {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      overflow: hidden;
+      border-bottom: 1px solid rgba(15, 23, 42, 0.05);
+    }
+    .sf-grade-card.grade-7 .sf-grade-media { background: #EAE6F5; }
+    .sf-grade-card.grade-8 .sf-grade-media { background: #DCECFB; }
+    .sf-grade-card.grade-9 .sf-grade-media { background: #D8F0E3; }
+    .sf-grade-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+      transition: transform 0.3s var(--sf-ease);
+    }
+    .sf-grade-card:not(:disabled):hover .sf-grade-media img {
+      transform: scale(1.04);
+    }
+    .sf-grade-body {
       display: flex;
-      align-items: flex-start;
+      flex-direction: column;
+      flex: 1 1 auto;
+      padding: 18px 20px 20px;
+    }
+    .sf-grade-head-row {
+      display: flex;
+      align-items: center;
       justify-content: space-between;
-      gap: 12px;
-      margin-bottom: 16px;
+      gap: 10px;
+      margin-bottom: 8px;
     }
-    .sf-grade-num {
-      width: 54px;
-      height: 54px;
-      border-radius: 16px;
-      display: grid;
-      place-items: center;
-      font-size: 1.55rem;
-      font-weight: 800;
-      flex-shrink: 0;
-    }
-    .sf-grade-card.grade-7 .sf-grade-num {
-      background: var(--sf-surface-3);
-      color: var(--sf-muted);
-    }
-    .sf-grade-card.grade-8 .sf-grade-num {
-      background: var(--sf-math-soft);
-      color: var(--sf-math-dark);
-    }
-    .sf-grade-card.grade-9 .sf-grade-num {
-      background: var(--sf-emerald-100);
-      color: var(--sf-emerald-900);
+    .sf-grade-head-row h2 {
+      margin: 0;
     }
 
     .sf-grade-pill {
@@ -146,8 +157,10 @@
       align-items: center;
       padding: 4px 10px;
       border-radius: 999px;
-      font-size: 0.75rem;
+      font-size: 0.74rem;
       font-weight: 700;
+      white-space: nowrap;
+      flex-shrink: 0;
     }
     .sf-grade-pill.active {
       background: var(--sf-emerald-50);
@@ -374,74 +387,86 @@
 
       <div class="sf-grade-grid">
         <button type="button" class="sf-grade-card grade-7" disabled aria-disabled="true">
-          <div>
-            <div class="sf-grade-top">
-              <div class="sf-grade-num">۷</div>
-              <span class="sf-grade-pill soon">به‌زودی</span>
-            </div>
-            <h2>پایه هفتم</h2>
-            <p class="sf-grade-desc">کتاب‌های تعاملی پایه هفتم در حال آماده‌سازی هستند و به‌زودی به شیرفهم اضافه می‌شوند.</p>
-            <div class="sf-grade-chips">
-              <span class="sf-grade-chip">ریاضی هفتم</span>
-              <span class="sf-grade-chip">عربی هفتم</span>
-            </div>
+          <div class="sf-grade-media">
+            <img src="assets/clay3d/grade7.jpg" alt="پایه هفتم" loading="eager" decoding="async" referrerpolicy="no-referrer">
           </div>
-          <div class="sf-grade-prog">
-            <div class="sf-grade-cta">
-              <span>در حال آماده‌سازی</span>
-              <span>🔒</span>
+          <div class="sf-grade-body">
+            <div>
+              <div class="sf-grade-head-row">
+                <h2>پایه هفتم</h2>
+                <span class="sf-grade-pill soon">به‌زودی</span>
+              </div>
+              <p class="sf-grade-desc">کتاب‌های تعاملی پایه هفتم در حال آماده‌سازی هستند و به‌زودی به شیرفهم اضافه می‌شوند.</p>
+              <div class="sf-grade-chips">
+                <span class="sf-grade-chip">ریاضی هفتم</span>
+                <span class="sf-grade-chip">عربی هفتم</span>
+              </div>
+            </div>
+            <div class="sf-grade-prog">
+              <div class="sf-grade-cta">
+                <span>در حال آماده‌سازی</span>
+                <span>به‌زودی</span>
+              </div>
             </div>
           </div>
         </button>
 
         <button type="button" class="sf-grade-card grade-8" data-select-grade="8">
-          <div>
-            <div class="sf-grade-top">
-              <div class="sf-grade-num">۸</div>
-              <span class="sf-grade-pill math">۲ کتاب فعال</span>
-            </div>
-            <h2>پایه هشتم</h2>
-            <p class="sf-grade-desc">مجموعه کامل ریاضی و عربی پایه هشتم با ارائه اسلایدی، درسنامه قابل چاپ و آزمایشگاه تعاملی.</p>
-            <div class="sf-grade-chips">
-              <span class="sf-grade-chip">ریاضی هشتم · ۹ فصل</span>
-              <span class="sf-grade-chip">عربی هشتم · ۱۰ درس</span>
-            </div>
+          <div class="sf-grade-media">
+            <img src="assets/clay3d/grade8.jpg" alt="پایه هشتم" loading="eager" decoding="async" referrerpolicy="no-referrer">
           </div>
-          <div class="sf-grade-prog">
-            <div class="sf-grade-prog-row">
-              <span>پیشرفت پایه هشتم</span>
-              <strong data-sf-grade8-count>۰ از ۱۹</strong>
+          <div class="sf-grade-body">
+            <div>
+              <div class="sf-grade-head-row">
+                <h2>پایه هشتم</h2>
+                <span class="sf-grade-pill math">۲ کتاب فعال</span>
+              </div>
+              <p class="sf-grade-desc">مجموعه کامل ریاضی و عربی پایه هشتم با ارائه اسلایدی، درسنامه قابل چاپ و آزمایشگاه تعاملی.</p>
+              <div class="sf-grade-chips">
+                <span class="sf-grade-chip">ریاضی هشتم · ۹ فصل</span>
+                <span class="sf-grade-chip">عربی هشتم · ۱۰ درس</span>
+              </div>
             </div>
-            <div class="sf-grade-bar"><span data-sf-grade8-bar style="width:0%"></span></div>
-            <div class="sf-grade-cta">
-              <span>ورود به دروس پایه هشتم</span>
-              <span>←</span>
+            <div class="sf-grade-prog">
+              <div class="sf-grade-prog-row">
+                <span>پیشرفت پایه هشتم</span>
+                <strong data-sf-grade8-count>۰ از ۱۹</strong>
+              </div>
+              <div class="sf-grade-bar"><span data-sf-grade8-bar style="width:0%"></span></div>
+              <div class="sf-grade-cta">
+                <span>ورود به دروس پایه هشتم</span>
+                <span>←</span>
+              </div>
             </div>
           </div>
         </button>
 
         <button type="button" class="sf-grade-card grade-9" data-select-grade="9">
-          <div>
-            <div class="sf-grade-top">
-              <div class="sf-grade-num">۹</div>
-              <span class="sf-grade-pill active">۱ کتاب فعال · جدید</span>
-            </div>
-            <h2>پایه نهم</h2>
-            <p class="sf-grade-desc">کتاب کامل عربی نهم با ارائه کلیک‌محور، حل کامل تمارین، ۶۰+ آزمایشگاه تعاملی و مرجع جامع قواعد نهم.</p>
-            <div class="sf-grade-chips">
-              <span class="sf-grade-chip">عربی نهم · ۱۰ درس</span>
-              <span class="sf-grade-chip">مرجع قواعد و افعال</span>
-            </div>
+          <div class="sf-grade-media">
+            <img src="assets/clay3d/grade9.jpg" alt="پایه نهم" loading="eager" decoding="async" referrerpolicy="no-referrer">
           </div>
-          <div class="sf-grade-prog">
-            <div class="sf-grade-prog-row">
-              <span>پیشرفت پایه نهم</span>
-              <strong data-sf-grade9-count>۰ از ۱۰</strong>
+          <div class="sf-grade-body">
+            <div>
+              <div class="sf-grade-head-row">
+                <h2>پایه نهم</h2>
+                <span class="sf-grade-pill active">۱ کتاب فعال · جدید</span>
+              </div>
+              <p class="sf-grade-desc">کتاب کامل عربی نهم با ارائه کلیک‌محور، حل کامل تمارین، ۶۰+ آزمایشگاه تعاملی و مرجع جامع قواعد نهم.</p>
+              <div class="sf-grade-chips">
+                <span class="sf-grade-chip">عربی نهم · ۱۰ درس</span>
+                <span class="sf-grade-chip">مرجع قواعد و افعال</span>
+              </div>
             </div>
-            <div class="sf-grade-bar"><span data-sf-grade9-bar style="width:0%"></span></div>
-            <div class="sf-grade-cta">
-              <span>ورود به دروس پایه نهم</span>
-              <span>←</span>
+            <div class="sf-grade-prog">
+              <div class="sf-grade-prog-row">
+                <span>پیشرفت پایه نهم</span>
+                <strong data-sf-grade9-count>۰ از ۱۰</strong>
+              </div>
+              <div class="sf-grade-bar"><span data-sf-grade9-bar style="width:0%"></span></div>
+              <div class="sf-grade-cta">
+                <span>ورود به دروس پایه نهم</span>
+                <span>←</span>
+              </div>
             </div>
           </div>
         </button>
@@ -500,7 +525,7 @@
         <section class="grid">
           <a class="book-card riazi" href="riazi8/index.html" data-sf-subject="riazi8">
             <div class="book-card-media">
-              <img src="assets/art/riazi.jpg" alt="کتاب ریاضی پایه هشتم">
+              <img src="assets/clay3d/riazi8_c6.jpg" alt="کتاب ریاضی پایه هشتم">
             </div>
             <div class="book-card-body">
               <div class="book-card-top">
@@ -516,7 +541,7 @@
 
           <a class="book-card arabi" href="arabi8/index.html" data-sf-subject="arabi8">
             <div class="book-card-media">
-              <img src="assets/art/arabi.jpg" alt="کتاب عربی پایه هشتم">
+              <img src="assets/clay3d/arabi8_l2.jpg" alt="کتاب عربی پایه هشتم">
             </div>
             <div class="book-card-body">
               <div class="book-card-top">
