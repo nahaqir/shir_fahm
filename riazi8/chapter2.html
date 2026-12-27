@@ -74,6 +74,16 @@
   <p>جذر تقریبی عدد را می‌گیریم و عدد را فقط بر عددهای اول کوچک‌تر یا مساوی جذر تقسیم می‌کنیم. اگر همه تقسیم‌ها باقی‌مانده داشتند، عدد اول است.</p>
 </div>
 
+      
+<div class="notes-section">
+  <h3>۵. خلاصه طلایی مرور فصل ۲ (صفحه ۲۸ کتاب)</h3>
+  <ul>
+    <li><strong>عدد ۱</strong> نه اول است و نه مرکب! کوچک‌ترین عدد اول <strong>۲</strong> (تنها عدد اول زوج) است.</li>
+    <li><strong>دو عدد نسبت به هم اول:</strong> دو عددی که ب.م.م آن‌ها ۱ است (حتی اگر هیچ‌کدام اول نباشند؛ مثل <strong>۸ و ۹</strong> یا <strong>۹ و ۱۴</strong>).</li>
+    <li><strong>قاعده توقف در غربال و آزمایش اول بودن:</strong> برای بررسی اول بودن عدد <span dir="ltr">n</span> فقط کافی است بخش‌پذیری آن را بر عددهای اول کوچک‌تر یا مساوی <span dir="ltr">√n</span> بررسی کنیم (مثلاً برای ۱۰۰ تا ۷ و برای ۱۴۳ تا ۱۱).</li>
+    <li><strong>مثال مهم امتحانی:</strong> عدد <strong>۹۱ = ۷ × ۱۳</strong> و <strong>۱۴۳ = ۱۱ × ۱۳</strong> مرکب هستند، ولی <strong>۹۷</strong> و <strong>۱۰۱</strong> اول هستند.</li>
+  </ul>
+</div>
       </article>
     </section>
 
@@ -86,6 +96,9 @@
 <button class="lab-pill" data-lab="lab2-check">🔍 آزمایشگر اول بودن (۱۴۳، ۹۷...)</button>
 <button class="lab-pill" data-lab="lab2-coprime">🤝 نسبت به هم اول + معمای ۹۹</button>
 
+      
+<button class="lab-pill" data-lab="c2-fact">🔢 تجزیه و شمارنده‌یاب زنده</button>
+<button class="lab-pill" data-lab="c2-quiz">📝 آزمون مرور فصل ۲ (ص ۲۸)</button>
       </div>
       
 <!-- آزمایشگاه ۱: آرایش مستطیلی -->
@@ -188,6 +201,27 @@
   </div>
 </div>
 
+    
+
+<div id="c2-fact" class="lab-panel">
+  <div class="quiz-box">
+    <h3>تجزیه به عوامل اول و فهرست کامل شمارنده‌ها</h3>
+    <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:12px">
+      <label style="font-weight:700">عدد دلخواه (۲ تا ۱۰۰۰):</label>
+      <input id="c2_num" type="number" min="2" max="1000" value="84" style="width:110px;padding:7px 10px;border:1px solid var(--border);border-radius:8px;text-align:center">
+      <button type="button" class="btn btn-primary" onclick="analyzeC2Num()">بررسی و تجزیه</button>
+    </div>
+    <div id="c2_fact_out" class="feedback show ok" style="line-height:1.9"></div>
+  </div>
+</div>
+
+<div id="c2-quiz" class="lab-panel">
+  <div class="quiz-box">
+    <h3>آزمون سریع مرور فصل ۲ (صفحه ۲۸ کتاب)</h3>
+    <div id="c2_quiz_items"></div>
+    <div id="c2_quiz_fb" class="feedback"></div>
+  </div>
+</div>
     </section>
   </main>
 
@@ -197,6 +231,24 @@
     title: "۱. شمارنده چیست و چه فرقی بین اول و مرکب هست؟",
     html: `
       <p><span class="term">شمارنده</span> (مقسوم‌علیه) یعنی عددهایی که عددِ ما بدون باقی‌مانده بر آن‌ها تقسیم می‌شود. اگر بخواهیم تعدادی صندلی را در ردیف‌های مساوی بچینیم:</p>
+      <figure class="sf-diagram">
+        <svg viewBox="0 0 420 120" role="img" aria-label="تفاوت عدد مرکب 6 و عدد اول 7 با آرایش نقطه‌ها">
+          <!-- عدد 6: مستطیل 2x3 -->
+          <rect x="24" y="16" width="160" height="84" rx="12" fill="#FEF3C7" stroke="#D97706" stroke-width="1.6"/>
+          <g fill="#D97706">
+            <circle cx="68" cy="46" r="10"/><circle cx="104" cy="46" r="10"/><circle cx="140" cy="46" r="10"/>
+            <circle cx="68" cy="74" r="10"/><circle cx="104" cy="74" r="10"/><circle cx="140" cy="74" r="10"/>
+          </g>
+          <text x="104" y="113" font-size="11.5" font-weight="800" fill="#B45309" text-anchor="middle">۶ = ۲ × ۳ (مرکب، ۴ شمارنده)</text>
+          <!-- عدد 7: فقط یک ردیف -->
+          <rect x="210" y="16" width="190" height="84" rx="12" fill="#ECFDF5" stroke="#0C4A36" stroke-width="1.6"/>
+          <g fill="#0C4A36">
+            <circle cx="233" cy="58" r="9"/><circle cx="257" cy="58" r="9"/><circle cx="281" cy="58" r="9"/><circle cx="305" cy="58" r="9"/><circle cx="329" cy="58" r="9"/><circle cx="353" cy="58" r="9"/><circle cx="377" cy="58" r="9"/>
+          </g>
+          <text x="305" y="113" font-size="11.5" font-weight="800" fill="#065F46" text-anchor="middle">۷ = ۱ × ۷ (اول، فقط ۲ شمارنده)</text>
+        </svg>
+        <figcaption>عددهای مرکب را می‌توان در بیش از یک ردیف منظم مستطیلی چید، اما عددهای اول فقط در یک ردیف جا می‌شوند.</figcaption>
+      </figure>
       <ul style="padding-right:22px;margin:10px 0">
         <li><strong>عدد ۶:</strong> ردیف‌های ۱×۶، ۲×۳، ۳×۲، ۶×۱ ← <strong>۴ شمارنده</strong> دارد ← <span class="term">عدد مرکب</span></li>
         <li><strong>عدد ۷:</strong> فقط ۱×۷ و ۷×۱ ← دقیقاً <strong>۲ شمارنده</strong> (۱ و خودش) ← <span class="term">عدد اول</span></li>
@@ -444,5 +496,49 @@ checkCoprime();
   </script>
 <script src="../assets/ui.js?v=3"></script>
 <script src="../assets/sf-persist.js?v=9"></script>
+<script>
+
+function analyzeC2Num(){
+  const n=parseInt(document.getElementById('c2_num').value,10);
+  const out=document.getElementById('c2_fact_out');
+  if(!n||n<2||n>1000){ out.className='feedback show bad'; out.textContent='لطفاً عددی بین ۲ تا ۱۰۰۰ وارد کنید.'; return; }
+  const divs=[];
+  for(let i=1;i<=n;i++) if(n%i===0) divs.push(i);
+  let t=n; const pf=[];
+  for(let d=2;d*d<=t;d++){
+    while(t%d===0){ pf.push(d); t/=d; }
+  }
+  if(t>1) pf.push(t);
+  const isPrime = divs.length===2;
+  out.className='feedback show ok';
+  out.innerHTML=`<div>وضعیت <strong>${n}</strong>: <strong>${isPrime ? 'عدد اول ✅' : 'عدد مرکب'}</strong></div>
+    <div>تجزیه به عوامل اول: <span dir="ltr"><strong>${pf.join(' × ')}</strong></span></div>
+    <div>همه شمارنده‌ها (${divs.length} عدد): <span dir="ltr">${divs.join(' , ')}</span></div>`;
+  if(window.playTone) playTone('ok');
+}
+analyzeC2Num();
+(function(){
+  const qs = [
+    ["۱. کدام عدد نه اول است و نه مرکب؟", ["1", "2"], 0],
+    ["۲. کدام جفت عدد «نسبت به هم اول» هستند؟", ["9 و 14", "9 و 15"], 0],
+    ["۳. برای بررسی اول بودن 97 فقط تقسیم بر اعداد اول تا چند کافی است؟", ["7", "13"], 0],
+    ["۴. کدام عدد زیر مرکب است؟", ["97", "91"], 1],
+    ["۵. در غربال اعداد 1 تا 100، پس از خط زدن مضرب‌های 2، 3، 5 و 7:", ["همه اعداد باقی‌مانده اولند", "باید مضرب 11 را هم خط زد"], 0],
+    ["۶. عدد 143 برابر است با:", ["11 × 13", "7 × 19"], 0]
+  ];
+  const box=document.getElementById('c2_quiz_items'); if(!box) return;
+  let score=0; const done=new Set();
+  box.innerHTML=qs.map((q,i)=>`<div class="prac-item" style="margin-bottom:10px"><div style="font-weight:700;margin-bottom:6px">${q[0]}</div><div style="display:flex;gap:8px;flex-wrap:wrap">${q[1].map((o,oi)=>`<button type="button" class="btn btn-secondary btn-sm" data-c2q="${i}" data-c2o="${oi}">${o}</button>`).join('')}</div></div>`).join('');
+  box.addEventListener('click',e=>{
+    const b=e.target.closest('[data-c2q]'); if(!b) return;
+    const i=+b.dataset.c2q, ok=+b.dataset.c2o===qs[i][2];
+    b.style.background=ok?'var(--success-soft)':'var(--danger-soft)';
+    if(ok&&!done.has(i)){ done.add(i); score++; if(window.playTone) playTone('ok'); } else if(!ok&&window.playTone) playTone('bad');
+    const fb=document.getElementById('c2_quiz_fb');
+    fb.className='feedback show '+(ok?'ok':'bad');
+    fb.textContent=ok?`آفرین! (${score} از ${qs.length})`:'دقت کن! دوباره بررسی کن.';
+  });
+})();
+</script>
 </body>
 </html>

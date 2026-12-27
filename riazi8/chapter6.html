@@ -76,6 +76,17 @@
   <p>هر نقطه روی عمودمنصف پاره‌خط <span class="math" dir="ltr">AB</span> از <span class="math" dir="ltr">A</span> و <span class="math" dir="ltr">B</span> هم‌فاصله است. هر نقطه روی نیمساز یک زاویه از دو ضلع زاویه هم‌فاصله است.</p>
 </div>
 
+      
+<div class="notes-section">
+  <h3>۵. خلاصه طلایی مرور فصل ۶ (صفحه ۱۰۰ کتاب)</h3>
+  <ul>
+    <li><strong>اعداد فیثاغورسی معروف:</strong> <span dir="ltr">(3, 4, 5)</span> · <span dir="ltr">(6, 8, 10)</span> · <span dir="ltr">(5, 12, 13)</span> · <span dir="ltr">(8, 15, 17)</span>.</li>
+    <li><strong>۳ حالت کلی هم‌نهشتی مثلث:</strong> سه ضلع (ض‌ض‌ض)، دو ضلع و زاویه بین (ض‌ز‌ض)، دو زاویه و ضلع بین (ز‌ض‌ز).</li>
+    <li><strong>تله امتحانی:</strong> حالت <strong>سه‌زاویه (ز‌ز‌ز)</strong> هم‌نهشتی را ثابت نمی‌کند (فقط تشابه می‌دهد)!</li>
+    <li><strong>۲ حالت ویژه قائم‌الزاویه:</strong> وتر و یک ضلع (و‌ض) و وتر و یک زاویه تند (و‌ز).</li>
+    <li><strong>عمودمنصف و نیمساز:</strong> هر نقطه روی عمودمنصف یک پاره‌خط از دو سر آن به یک فاصله است؛ هر نقطه روی نیمساز یک زاویه از دو ضلع آن به یک فاصله است.</li>
+  </ul>
+</div>
       </article>
     </section>
 
@@ -87,6 +98,9 @@
 <button class="lab-pill" data-lab="lab6-cong">🔺 ۵ حالت هم‌نهشتی + تله (ز ز ز)</button>
 <button class="lab-pill" data-lab="lab6-bisect">📍 عمودمنصف و نیمساز زنده (ص ۹۸)</button>
 
+      
+<button class="lab-pill" data-lab="c6-pyth">📐 محاسبه‌گر وتر و ضلع فیثاغورس</button>
+<button class="lab-pill" data-lab="c6-quiz">📝 آزمون مرور فصل ۶ (ص ۱۰۰)</button>
       </div>
       
 <!-- آزمایشگاه ۱: فیثاغورس -->
@@ -197,6 +211,33 @@
   </div>
 </div>
 
+    
+
+<div id="c6-pyth" class="lab-panel">
+  <div class="quiz-box">
+    <h3>محاسبه‌گر ضلع مجهول مثلث قائم‌الزاویه</h3>
+    <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:12px">
+      <select id="c6_mode" onchange="calcC6Pyth()" style="padding:7px 10px;border:1px solid var(--border);border-radius:8px">
+        <option value="hyp">یافتن وتر (c)</option>
+        <option value="leg">یافتن یک ضلع قائم (b)</option>
+      </select>
+      <label style="font-weight:700" id="c6_l1">ضلع a:</label>
+      <input id="c6_v1" type="number" value="6" min="1" style="width:76px;padding:6px;border:1px solid var(--border);border-radius:8px;text-align:center">
+      <label style="font-weight:700" id="c6_l2">ضلع b:</label>
+      <input id="c6_v2" type="number" value="8" min="1" style="width:76px;padding:6px;border:1px solid var(--border);border-radius:8px;text-align:center">
+      <button type="button" class="btn btn-primary" onclick="calcC6Pyth()">محاسبه</button>
+    </div>
+    <div id="c6_pyth_out" class="feedback show ok" style="line-height:1.95"></div>
+  </div>
+</div>
+
+<div id="c6-quiz" class="lab-panel">
+  <div class="quiz-box">
+    <h3>آزمون سریع مرور فصل ۶ (صفحه ۱۰۰ کتاب)</h3>
+    <div id="c6_quiz_items"></div>
+    <div id="c6_quiz_fb" class="feedback"></div>
+  </div>
+</div>
     </section>
   </main>
 
@@ -206,6 +247,29 @@
     title: "۱. رابطه فیثاغورس (مربع روی وتر = جمع دو مربع دیگر)",
     html: `
       <p>در هر مثلث قائم‌الزاویه، به ضلع روبه‌روی زاویه ۹۰ درجه (بزرگ‌ترین ضلع) <span class="term">وتر</span> می‌گوییم. <span class="term">رابطه فیثاغورس</span> می‌گوید:</p>
+      <figure class="sf-diagram">
+        <svg viewBox="0 0 360 220" role="img" aria-label="رابطه فیثاغورس با مربع‌های روی اضلاع 3 و 4 و 5">
+          <!-- مربع روی ضلع 3 (عمودی چپ) -->
+          <rect x="64" y="88" width="54" height="54" fill="#DBEAFE" stroke="#2563EB" stroke-width="2" rx="3"/>
+          <text x="91" y="120" font-size="13" font-weight="800" fill="#1D4ED8" text-anchor="middle">3² = 9</text>
+          <!-- مربع روی ضلع 4 (افقی پایین) -->
+          <rect x="118" y="142" width="72" height="72" fill="#D1FAE5" stroke="#0C4A36" stroke-width="2" rx="3"/>
+          <text x="154" y="183" font-size="13" font-weight="800" fill="#065F46" text-anchor="middle">4² = 16</text>
+          <!-- مربع روی وتر 5 -->
+          <polygon points="118,88 190,142 244,70 172,16" fill="#FEF3C7" stroke="#D97706" stroke-width="2"/>
+          <text x="181" y="85" font-size="13" font-weight="800" fill="#B45309" text-anchor="middle">5² = 25</text>
+          <!-- مثلث قائم‌الزاویه -->
+          <polygon points="118,88 118,142 190,142" fill="#FFFFFF" stroke="#0F172A" stroke-width="2.6" stroke-linejoin="round"/>
+          <!-- مربع زاویه قائمه -->
+          <polyline points="118,130 130,130 130,142" fill="none" stroke="#DC2626" stroke-width="2"/>
+          <text x="109" y="119" font-size="12" font-weight="800" fill="#1D4ED8" text-anchor="end">3</text>
+          <text x="154" y="136" font-size="12" font-weight="800" fill="#065F46" text-anchor="middle">4</text>
+          <text x="159" y="109" font-size="12" font-weight="800" fill="#B45309">5 (وتر)</text>
+          <text x="292" y="150" font-size="13" font-weight="800" fill="#0F172A" text-anchor="middle">9 + 16 = 25</text>
+          <text x="292" y="170" font-size="11.5" font-weight="700" fill="#64748B" text-anchor="middle">a² = b² + c²</text>
+        </svg>
+        <figcaption>مساحت مربع ساخته شده روی وتر (۲۵) دقیقاً برابر جمع مساحت مربع‌های دو ضلع قائم (۹ و ۱۶) است.</figcaption>
+      </figure>
       <div class="math-block" dir="rtl">a² = b² + c² &nbsp;&nbsp;(وتر² = ضلع قائم اول² + ضلع قائم دوم²)</div>
       <div class="callout why">
         <div class="callout-title">💡 عکس رابطه فیثاغورس (تشخیص قائم‌الزاویه بودن)</div>
@@ -258,6 +322,47 @@
     title: "۵. کاربرد طلایی: عمودمنصف و نیمساز (ص ۹۸)",
     html: `
       <p>دو قضیه بسیار مهم امتحانی که هر دو با هم‌نهشتی مثلث‌های قائم‌الزاویه ثابت می‌شوند:</p>
+      <div class="sf-diagram-row">
+        <figure class="sf-diagram">
+          <svg viewBox="0 0 240 165" role="img" aria-label="عمودمنصف پاره‌خط AB">
+            <line x1="35" y1="126" x2="205" y2="126" stroke="#0F172A" stroke-width="2.6" stroke-linecap="round"/>
+            <line x1="120" y1="16" x2="120" y2="152" stroke="#0C4A36" stroke-width="2.4" stroke-dasharray="6 4"/>
+            <polyline points="120,114 132,114 132,126" fill="none" stroke="#DC2626" stroke-width="1.8"/>
+            <line x1="120" y1="42" x2="35" y2="126" stroke="#2563EB" stroke-width="2.2"/>
+            <line x1="120" y1="42" x2="205" y2="126" stroke="#2563EB" stroke-width="2.2"/>
+            <line x1="74" y1="120" x2="74" y2="132" stroke="#0F172A" stroke-width="2"/>
+            <line x1="166" y1="120" x2="166" y2="132" stroke="#0F172A" stroke-width="2"/>
+            <circle cx="120" cy="42" r="4.5" fill="#2563EB"/>
+            <circle cx="35" cy="126" r="4" fill="#0F172A"/>
+            <circle cx="205" cy="126" r="4" fill="#0F172A"/>
+            <text x="128" y="38" font-size="13" font-weight="800" fill="#2563EB">O</text>
+            <text x="26" y="143" font-size="13" font-weight="800" fill="#0F172A">A</text>
+            <text x="201" y="143" font-size="13" font-weight="800" fill="#0F172A">B</text>
+            <text x="64" y="79" font-size="11.5" font-weight="800" fill="#1D4ED8">OA</text>
+            <text x="166" y="79" font-size="11.5" font-weight="800" fill="#1D4ED8">OB</text>
+          </svg>
+          <figcaption>عمودمنصف: OA = OB (فاصله مساوی از دو سر پاره‌خط)</figcaption>
+        </figure>
+        <figure class="sf-diagram">
+          <svg viewBox="0 0 240 165" role="img" aria-label="نیمساز زاویه">
+            <line x1="30" y1="128" x2="210" y2="128" stroke="#0F172A" stroke-width="2.4"/>
+            <line x1="30" y1="128" x2="180" y2="28" stroke="#0F172A" stroke-width="2.4"/>
+            <line x1="30" y1="128" x2="205" y2="75" stroke="#0C4A36" stroke-width="2.3" stroke-dasharray="6 4"/>
+            <!-- خطوط عمود از D بر دو ضلع -->
+            <line x1="150" y1="92" x2="150" y2="128" stroke="#D97706" stroke-width="2.2"/>
+            <line x1="150" y1="92" x2="127" y2="63" stroke="#D97706" stroke-width="2.2"/>
+            <polyline points="140,128 140,118 150,118" fill="none" stroke="#DC2626" stroke-width="1.6"/>
+            <circle cx="150" cy="92" r="4.5" fill="#D97706"/>
+            <text x="159" y="94" font-size="13" font-weight="800" fill="#B45309">D</text>
+            <text x="148" y="144" font-size="12" font-weight="800" fill="#0F172A">H</text>
+            <text x="115" y="55" font-size="12" font-weight="800" fill="#0F172A">H′</text>
+            <path d="M62 128 A32 32 0 0 0 60 118" fill="none" stroke="#0C4A36" stroke-width="1.8"/>
+            <path d="M60 118 A32 32 0 0 0 55 111" fill="none" stroke="#0C4A36" stroke-width="1.8"/>
+            <text x="19" y="140" font-size="13" font-weight="800" fill="#0F172A">O</text>
+          </svg>
+          <figcaption>نیمساز: DH = DH′ (فاصله مساوی از دو ضلع زاویه)</figcaption>
+        </figure>
+      </div>
       <ul style="padding-right:22px;margin:10px 0">
         <li><strong>قضیه <span class="term">عمودمنصف</span>:</strong> هر نقطه روی عمودمنصف یک پاره‌خط، از دو سر آن پاره‌خط به یک فاصله است (<span class="math" dir="ltr">OA = OB</span>). <em>(اثبات با حالت ض ز ض)</em></li>
         <li><strong>قضیه <span class="term">نیمساز</span>:</strong> هر نقطه روی نیمساز یک زاویه، از دو ضلع آن زاویه به یک فاصله است (<span class="math" dir="ltr">DH = DH'</span>). <em>(اثبات با حالت و ز)</em></li>
@@ -493,5 +598,49 @@ drawPyth(); drawBisect();
   </script>
 <script src="../assets/ui.js?v=3"></script>
 <script src="../assets/sf-persist.js?v=9"></script>
+<script>
+
+function calcC6Pyth(){
+  const mode=document.getElementById('c6_mode').value;
+  const v1=parseFloat(document.getElementById('c6_v1').value)||0;
+  const v2=parseFloat(document.getElementById('c6_v2').value)||0;
+  const out=document.getElementById('c6_pyth_out');
+  document.getElementById('c6_l1').textContent = mode==='hyp' ? 'ضلع a:' : 'وتر c:';
+  document.getElementById('c6_l2').textContent = mode==='hyp' ? 'ضلع b:' : 'ضلع معلوم a:';
+  if(mode==='hyp'){
+    const sq=v1*v1+v2*v2; const res=Math.sqrt(sq);
+    out.className='feedback show ok';
+    out.innerHTML=`<div dir="ltr">c² = a² + b² = ${v1*v1} + ${v2*v2} = ${sq}</div><div dir="ltr"><strong>c = √${sq} ≈ ${res.toFixed(2).replace(/\.00$/,'')}</strong></div>`;
+  } else {
+    if(v1<=v2){ out.className='feedback show bad'; out.textContent='وتر باید بزرگ‌تر از ضلع قائم باشد!'; return; }
+    const sq=v1*v1-v2*v2; const res=Math.sqrt(sq);
+    out.className='feedback show ok';
+    out.innerHTML=`<div dir="ltr">b² = c² − a² = ${v1*v1} − ${v2*v2} = ${sq}</div><div dir="ltr"><strong>b = √${sq} ≈ ${res.toFixed(2).replace(/\.00$/,'')}</strong></div>`;
+  }
+}
+calcC6Pyth();
+(function(){
+  const qs = [
+    ["۱. اگر دو ضلع قائم مثلث 5 و 12 باشند، وتر چند است؟", ["13", "17"], 0],
+    ["۲. کدام حالت هم‌نهشتی دو مثلث را ثابت نمی‌کند؟", ["ز ز ز (سه زاویه)", "ض ز ض"], 0],
+    ["۳. مثلثی با اضلاع <span dir='ltr'>(6, 8, 10)</span> چه نوع مثلثی است؟", ["قائم‌الزاویه", "منفرجه‌الزاویه"], 0],
+    ["۴. هر نقطه روی عمودمنصف یک پاره‌خط:", ["از دو سر آن به یک فاصله است", "فقط به وسط آن عمود است"], 0],
+    ["۵. کدام حالت مخصوص مثلث‌های قائم‌الزاویه است؟", ["و ض (وتر و یک ضلع)", "ز ز ز"], 0],
+    ["۶. هر نقطه روی نیمساز یک زاویه از چه چیزهایی هم‌فاصله است؟", ["دو ضلع زاویه", "دو رأس مثلث"], 0]
+  ];
+  const box=document.getElementById('c6_quiz_items'); if(!box) return;
+  let score=0; const done=new Set();
+  box.innerHTML=qs.map((q,i)=>`<div class="prac-item" style="margin-bottom:10px"><div style="font-weight:700;margin-bottom:6px">${q[0]}</div><div style="display:flex;gap:8px;flex-wrap:wrap">${q[1].map((o,oi)=>`<button type="button" class="btn btn-secondary btn-sm" data-c6q="${i}" data-c6o="${oi}">${o}</button>`).join('')}</div></div>`).join('');
+  box.addEventListener('click',e=>{
+    const b=e.target.closest('[data-c6q]'); if(!b) return;
+    const i=+b.dataset.c6q, ok=+b.dataset.c6o===qs[i][2];
+    b.style.background=ok?'var(--success-soft)':'var(--danger-soft)';
+    if(ok&&!done.has(i)){ done.add(i); score++; if(window.playTone) playTone('ok'); } else if(!ok&&window.playTone) playTone('bad');
+    const fb=document.getElementById('c6_quiz_fb');
+    fb.className='feedback show '+(ok?'ok':'bad');
+    fb.textContent=ok?`آفرین! (${score} از ${qs.length})`:'دقت کن! دوباره بررسی کن.';
+  });
+})();
+</script>
 </body>
 </html>

@@ -72,6 +72,17 @@
   <p>اندازه هر زاویه محاطی برابر نصف کمان روبه‌رو است. همه زاویه‌های محاطی مقابل به یک کمان برابرند. هر زاویه محاطی مقابل به قطر دایره، قائمه (۹۰°) است. در هر چهارضلعی محاطی، زوایای روبه‌رو مکمل (جمعشان ۱۸۰°) هستند.</p>
 </div>
 
+      
+<div class="notes-section">
+  <h3>۵. خلاصه طلایی مرور فصل ۹ (صفحه ۱۵۴ کتاب)</h3>
+  <ul>
+    <li><strong>مماس بر دایره:</strong> خط مماس در نقطه تماس همیشه بر شعاع عمود است (<span dir="ltr">90°</span>).</li>
+    <li><strong>عمود از مرکز بر وتر:</strong> وتر و کمان روبه‌روی آن را نصف می‌کند.</li>
+    <li><strong>زاویه مرکزی:</strong> برابر با کمان روبه‌رو است.</li>
+    <li><strong>زاویه محاطی:</strong> برابر با <strong>نصف کمان روبه‌رو</strong> (و نصف زاویه مرکزی هم‌کمان) است.</li>
+    <li><strong>چهارضلعی محاطی:</strong> مجموع هر دو زاویه روبه‌رو همیشه <strong>۱۸۰°</strong> (مکمل هم) است.</li>
+  </ul>
+</div>
       </article>
     </section>
 
@@ -83,6 +94,9 @@
 <button class="lab-pill" data-lab="lab9-angles">⭕ زاویه مرکزی و محاطی زنده</button>
 <button class="lab-pill" data-lab="lab9-cyclic">🔷 چهارضلعی محاطی و شش‌ضلعی پرگار</button>
 
+      
+<button class="lab-pill" data-lab="c9-calc">⭕ محاسبه‌گر کمان و زوایای دایره</button>
+<button class="lab-pill" data-lab="c9-quiz">📝 آزمون مرور فصل ۹ (ص ۱۵۴)</button>
       </div>
       
 <!-- آزمایشگاه ۱: خط و دایره + مماس -->
@@ -183,6 +197,27 @@
   </div>
 </div>
 
+    
+
+<div id="c9-calc" class="lab-panel">
+  <div class="quiz-box">
+    <h3>محاسبه‌گر زاویه مرکزی، محاطی و زاویه مقابل در چهارضلعی محاطی</h3>
+    <div style="display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-bottom:12px">
+      <label style="font-weight:700">اندازه کمان روبه‌رو:</label>
+      <input id="c9_arc" type="range" min="20" max="320" step="2" value="120" oninput="calcC9Arc()" style="width:200px">
+      <strong id="c9_arc_lbl">120°</strong>
+    </div>
+    <div id="c9_calc_out" class="feedback show ok" style="line-height:1.95"></div>
+  </div>
+</div>
+
+<div id="c9-quiz" class="lab-panel">
+  <div class="quiz-box">
+    <h3>آزمون سریع مرور فصل ۹ (صفحه ۱۵۴ کتاب)</h3>
+    <div id="c9_quiz_items"></div>
+    <div id="c9_quiz_fb" class="feedback"></div>
+  </div>
+</div>
     </section>
   </main>
 
@@ -192,6 +227,40 @@
     title: "۱. خط و دایره + خاصیت طلایی مماس (ص ۱۳۸–۱۳۹)",
     html: `
       <p>یک خط نسبت به دایره‌ای به شعاع <span class="math" dir="ltr">r</span> (با فاصله مرکز تا خط <span class="math" dir="ltr">OH</span>) فقط ۳ حالت دارد:</p>
+      <figure class="sf-diagram">
+        <svg viewBox="0 0 480 165" role="img" aria-label="خط متقاطع، مماس و خارج دایره">
+          <!-- متقاطع -->
+          <g transform="translate(80,78)">
+            <circle r="44" fill="#EFF6FF" stroke="#2563EB" stroke-width="2.4"/>
+            <line x1="-58" y1="22" x2="58" y2="22" stroke="#1E293B" stroke-width="2.4"/>
+            <circle cx="-38" cy="22" r="3.5" fill="#DC2626"/>
+            <circle cx="38" cy="22" r="3.5" fill="#DC2626"/>
+            <line x1="0" y1="0" x2="0" y2="22" stroke="#2563EB" stroke-width="2" stroke-dasharray="3 2"/>
+            <circle cx="0" cy="0" r="3" fill="#0F172A"/>
+            <text x="0" y="68" font-size="12" font-weight="800" fill="#1D4ED8" text-anchor="middle">متقاطع (۲ نقطه)</text>
+          </g>
+          <!-- مماس -->
+          <g transform="translate(240,78)">
+            <circle r="44" fill="#ECFDF5" stroke="#0C4A36" stroke-width="2.4"/>
+            <line x1="-58" y1="44" x2="58" y2="44" stroke="#DC2626" stroke-width="2.6"/>
+            <line x1="0" y1="0" x2="0" y2="44" stroke="#0C4A36" stroke-width="2.2"/>
+            <polyline points="0,33 11,33 11,44" fill="none" stroke="#DC2626" stroke-width="1.8"/>
+            <circle cx="0" cy="44" r="4" fill="#DC2626"/>
+            <circle cx="0" cy="0" r="3" fill="#0F172A"/>
+            <text x="9" y="25" font-size="11" font-weight="800" fill="#065F46">r</text>
+            <text x="0" y="68" font-size="12" font-weight="800" fill="#065F46" text-anchor="middle">مماس (۱ نقطه، 90°)</text>
+          </g>
+          <!-- خارج دایره -->
+          <g transform="translate(400,78)">
+            <circle r="44" fill="#FEF3C7" stroke="#D97706" stroke-width="2.4"/>
+            <line x1="-58" y1="54" x2="58" y2="54" stroke="#475569" stroke-width="2.4"/>
+            <line x1="0" y1="0" x2="0" y2="54" stroke="#D97706" stroke-width="2" stroke-dasharray="3 2"/>
+            <circle cx="0" cy="0" r="3" fill="#0F172A"/>
+            <text x="0" y="68" font-size="12" font-weight="800" fill="#B45309" text-anchor="middle">خارج دایره (۰ نقطه)</text>
+          </g>
+        </svg>
+        <figcaption>شعاع دایره در نقطه تماس همیشه بر خط مماس عمود است (زاویه ۹۰°).</figcaption>
+      </figure>
       <table class="clean-table">
         <tr><th>وضعیت</th><th>تعداد نقطه مشترک</th><th>رابطه فاصله با شعاع</th></tr>
         <tr><td>خط متقاطع</td><td>۲ نقطه</td><td><span class="math" dir="ltr">OH < r</span></td></tr>
@@ -208,6 +277,28 @@
     title: "۲. عمود از مرکز بر وتر (ص ۱۴۰–۱۴۱)",
     html: `
       <p>دو قضیه بسیار کاربردی برای <span class="term">وتر دایره</span>:</p>
+      <figure class="sf-diagram">
+        <svg viewBox="0 0 280 185" role="img" aria-label="عمود از مرکز دایره بر وتر">
+          <circle cx="140" cy="92" r="72" fill="#F0FDFA" stroke="#0C4A36" stroke-width="2.5"/>
+          <!-- وتر AB -->
+          <line x1="80" y1="132" x2="200" y2="132" stroke="#1E293B" stroke-width="3" stroke-linecap="round"/>
+          <!-- عمود از مرکز OH -->
+          <line x1="140" y1="92" x2="140" y2="132" stroke="#DC2626" stroke-width="2.4"/>
+          <!-- شعاع OA و OB کم‌رنگ -->
+          <line x1="140" y1="92" x2="80" y2="132" stroke="#2563EB" stroke-width="1.6" stroke-dasharray="4 3"/>
+          <line x1="140" y1="92" x2="200" y2="132" stroke="#2563EB" stroke-width="1.6" stroke-dasharray="4 3"/>
+          <polyline points="140,120 152,120 152,132" fill="none" stroke="#DC2626" stroke-width="1.8"/>
+          <line x1="110" y1="126" x2="110" y2="138" stroke="#0F172A" stroke-width="2"/>
+          <line x1="170" y1="126" x2="170" y2="138" stroke="#0F172A" stroke-width="2"/>
+          <circle cx="140" cy="92" r="4" fill="#0F172A"/>
+          <circle cx="140" cy="132" r="3.5" fill="#DC2626"/>
+          <text x="140" y="80" font-size="13" font-weight="800" fill="#0F172A" text-anchor="middle">O</text>
+          <text x="68" y="140" font-size="13" font-weight="800" fill="#0F172A">A</text>
+          <text x="204" y="140" font-size="13" font-weight="800" fill="#0F172A">B</text>
+          <text x="140" y="152" font-size="12" font-weight="800" fill="#DC2626" text-anchor="middle">H (AH = HB)</text>
+        </svg>
+        <figcaption>عمود از مرکز بر وتر (OH ⊥ AB) آن را دقیقاً به دو قسمت مساوی تقسیم می‌کند.</figcaption>
+      </figure>
       <ul style="padding-right:22px;margin:10px 0">
         <li>خطی که از مرکز دایره بر وتر عمود شود، آن وتر را <strong>نصف می‌کند</strong>.</li>
         <li>برعکس: پاره‌خطی که مرکز دایره را به وسط وتر وصل کند، بر وتر <strong>عمود است</strong>.</li>
@@ -221,6 +312,28 @@
     title: "۳. زاویه مرکزی و کمان روبه‌رو (ص ۱۴۲–۱۴۴)",
     html: `
       <p><span class="term">زاویه مرکزی</span> زاویه‌ای است که رأس آن در مرکز دایره قرار دارد. اندازه کمان روبه‌رو (برحسب درجه) <strong>دقیقاً برابر</strong> اندازه زاویه مرکزی است.</p>
+      <figure class="sf-diagram">
+        <svg viewBox="0 0 320 205" role="img" aria-label="زاویه مرکزی و کمان روبه‌رو در دایره">
+          <circle cx="160" cy="105" r="74" fill="#F8FAFC" stroke="#94A3B8" stroke-width="2"/>
+          <!-- قطاع مرکزی ۸۰ درجه -->
+          <path d="M160,105 L207,162 A74,74 0 0 1 113,162 Z" fill="#FEF3C7" fill-opacity="0.65"/>
+          <!-- کمان AB پررنگ -->
+          <path d="M207,162 A74,74 0 0 1 113,162" fill="none" stroke="#D97706" stroke-width="5.5" stroke-linecap="round"/>
+          <!-- شعاع‌ها -->
+          <line x1="160" y1="105" x2="113" y2="162" stroke="#0C4A36" stroke-width="2.4"/>
+          <line x1="160" y1="105" x2="207" y2="162" stroke="#0C4A36" stroke-width="2.4"/>
+          <path d="M144,124 A24,24 0 0 0 176,124" fill="none" stroke="#D97706" stroke-width="2.2"/>
+          <circle cx="160" cy="105" r="4" fill="#0F172A"/>
+          <circle cx="113" cy="162" r="4" fill="#D97706"/>
+          <circle cx="207" cy="162" r="4" fill="#D97706"/>
+          <text x="160" y="92" font-size="13" font-weight="800" fill="#0F172A" text-anchor="middle">O</text>
+          <text x="98" y="176" font-size="13" font-weight="800" fill="#0F172A">A</text>
+          <text x="212" y="176" font-size="13" font-weight="800" fill="#0F172A">B</text>
+          <text x="160" y="142" font-size="12" font-weight="800" fill="#B45309" text-anchor="middle">80°</text>
+          <text x="160" y="196" font-size="12.5" font-weight="800" fill="#B45309" text-anchor="middle">کمان AB = 80°</text>
+        </svg>
+        <figcaption>رأس زاویه مرکزی در مرکز (O) است و اندازه‌اش دقیقاً با کمان روبه‌رو (AB) برابر است.</figcaption>
+      </figure>
       <div class="math-block" dir="rtl">اندازه کمان AB = اندازه زاویه مرکزی AOB</div>
       <div class="callout why">
         <div class="callout-title">💡 دو نکته مهم فصل ۹</div>
@@ -232,6 +345,30 @@
     title: "۴. زاویه محاطی = نصف کمان روبه‌رو! (ص ۱۴۶–۱۴۷)",
     html: `
       <p><span class="term">زاویه محاطی</span> زاویه‌ای است که رأس آن <strong>روی محیط دایره</strong> و دو ضلعش وتر باشند.</p>
+      <figure class="sf-diagram">
+        <svg viewBox="0 0 360 205" role="img" aria-label="مقایسه زاویه محاطی و مرکزی روی یک کمان">
+          <circle cx="180" cy="106" r="74" fill="#F8FAFC" stroke="#94A3B8" stroke-width="2"/>
+          <!-- کمان AB -->
+          <path d="M227,163 A74,74 0 0 1 133,163" fill="none" stroke="#D97706" stroke-width="5.5" stroke-linecap="round"/>
+          <!-- زاویه مرکزی -->
+          <line x1="180" y1="106" x2="133" y2="163" stroke="#0C4A36" stroke-width="2.1" stroke-dasharray="5 3"/>
+          <line x1="180" y1="106" x2="227" y2="163" stroke="#0C4A36" stroke-width="2.1" stroke-dasharray="5 3"/>
+          <!-- زاویه محاطی -->
+          <line x1="158" y1="36" x2="133" y2="163" stroke="#2563EB" stroke-width="2.6"/>
+          <line x1="158" y1="36" x2="227" y2="163" stroke="#2563EB" stroke-width="2.6"/>
+          <path d="M153,61 A26,26 0 0 0 170,58" fill="none" stroke="#2563EB" stroke-width="2.2"/>
+          <circle cx="180" cy="106" r="4" fill="#0C4A36"/>
+          <circle cx="158" cy="36" r="4.5" fill="#2563EB"/>
+          <circle cx="133" cy="163" r="4" fill="#D97706"/>
+          <circle cx="227" cy="163" r="4" fill="#D97706"/>
+          <text x="158" y="23" font-size="12.5" font-weight="800" fill="#1D4ED8" text-anchor="middle">C (محاطی = 40°)</text>
+          <text x="193" y="109" font-size="12" font-weight="800" fill="#065F46">O (80°)</text>
+          <text x="118" y="176" font-size="13" font-weight="800" fill="#0F172A">A</text>
+          <text x="233" y="176" font-size="13" font-weight="800" fill="#0F172A">B</text>
+          <text x="180" y="197" font-size="12" font-weight="800" fill="#B45309" text-anchor="middle">کمان AB = 80°</text>
+        </svg>
+        <figcaption>زاویه محاطی (C) دقیقاً نصف زاویه مرکزی (O) و نصف کمان روبه‌رو (AB) است.</figcaption>
+      </figure>
       <div class="math-block" dir="rtl">زاویه محاطی = (کمان روبه‌رو) ÷ 2 = (زاویه مرکزی هم‌کمان) ÷ 2</div>
       <div class="callout trap">
         <div class="callout-title">⭐ نتیجه طلایی امتحانی (زاویه روبه‌رو به قطر)</div>
@@ -459,5 +596,41 @@ drawTan(); drawChord(); drawAngles();
   </script>
 <script src="../assets/ui.js?v=3"></script>
 <script src="../assets/sf-persist.js?v=9"></script>
+<script>
+
+function calcC9Arc(){
+  const arc=parseInt(document.getElementById('c9_arc').value,10);
+  document.getElementById('c9_arc_lbl').textContent=`${arc}°`;
+  const insc = arc/2;
+  const opp = 180 - insc;
+  document.getElementById('c9_calc_out').innerHTML=`
+    <div>زاویه مرکزی روبه‌رو به کمان ${arc}°: <strong>${arc}°</strong></div>
+    <div>زاویه محاطی روبه‌رو به کمان ${arc}°: <strong>${insc}°</strong> (نصف کمان)</div>
+    <div>زاویه مقابل آن در چهارضلعی محاطی: <strong>${opp}°</strong> <span dir="ltr">(180° − ${insc}°)</span></div>`;
+}
+calcC9Arc();
+(function(){
+  const qs = [
+    ["۱. زاویه بین خط مماس و شعاع در نقطه تماس چند درجه است؟", ["90°", "60°"], 0],
+    ["۲. اگر کمان روبه‌روی زاویه محاطی 110° باشد، زاویه محاطی چند است؟", ["55°", "110°"], 0],
+    ["۳. زاویه محاطی روبه‌رو به قطر (نیم‌دایره) همیشه:", ["90° (قائمه)", "180°"], 0],
+    ["۴. اگر یک زاویه چهارضلعی محاطی 75° باشد، زاویه روبه‌روی آن:", ["105°", "75°"], 0],
+    ["۵. عمود از مرکز دایره بر یک وتر:", ["وتر را نصف می‌کند", "با وتر موازی است"], 0],
+    ["۶. اگر زاویه مرکزی 80° باشد، زاویه محاطی هم‌کمان با آن:", ["40°", "160°"], 0]
+  ];
+  const box=document.getElementById('c9_quiz_items'); if(!box) return;
+  let score=0; const done=new Set();
+  box.innerHTML=qs.map((q,i)=>`<div class="prac-item" style="margin-bottom:10px"><div style="font-weight:700;margin-bottom:6px">${q[0]}</div><div style="display:flex;gap:8px;flex-wrap:wrap">${q[1].map((o,oi)=>`<button type="button" class="btn btn-secondary btn-sm" data-c9q="${i}" data-c9o="${oi}">${o}</button>`).join('')}</div></div>`).join('');
+  box.addEventListener('click',e=>{
+    const b=e.target.closest('[data-c9q]'); if(!b) return;
+    const i=+b.dataset.c9q, ok=+b.dataset.c9o===qs[i][2];
+    b.style.background=ok?'var(--success-soft)':'var(--danger-soft)';
+    if(ok&&!done.has(i)){ done.add(i); score++; if(window.playTone) playTone('ok'); } else if(!ok&&window.playTone) playTone('bad');
+    const fb=document.getElementById('c9_quiz_fb');
+    fb.className='feedback show '+(ok?'ok':'bad');
+    fb.textContent=ok?`آفرین! (${score} از ${qs.length})`:'دقت کن! دوباره بررسی کن.';
+  });
+})();
+</script>
 </body>
 </html>

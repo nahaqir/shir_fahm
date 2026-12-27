@@ -68,6 +68,16 @@
   <p><span class="math" dir="ltr">i = [1 , 0]</span> و <span class="math" dir="ltr">j = [0 , 1]</span>. هر بردار <span class="math" dir="ltr">[x , y]</span> برابر است با <span class="math" dir="ltr">xi + yj</span>. در معادله‌های برداری می‌توانید همه بردارها را به شکل مختصاتی یا همه را برحسب <span class="math" dir="ltr">i, j</span> بنویسید و مجهول را تنها کنید.</p>
 </div>
 
+      
+<div class="notes-section">
+  <h3>۵. خلاصه طلایی مرور فصل ۵ (صفحه ۸۲ کتاب)</h3>
+  <ul>
+    <li><strong>مختصات بردار AB:</strong> همیشه <strong>مختصات انتها منهای مختصات ابتدا</strong> (<span dir="ltr">B − A</span>).</li>
+    <li><strong>جمع و تفریق بردارها:</strong> طول‌ها را با هم و عرض‌ها را با هم جمع یا تفریق می‌کنیم.</li>
+    <li><strong>ضرب عدد در بردار:</strong> عدد در هر دو مؤلفه ضرب می‌شود؛ اگر عدد منفی باشد جهت بردار قرینه می‌شود.</li>
+    <li><strong>بردارهای واحد مختصات:</strong> <span dir="ltr">i = [1, 0]</span> (افقی به راست) و <span dir="ltr">j = [0, 1]</span> (عمودی به بالا).</li>
+  </ul>
+</div>
       </article>
     </section>
 
@@ -79,6 +89,9 @@
 <button class="lab-pill" data-lab="lab5-eq">⚖️ معادله برداری (سعید و حمید)</button>
 <button class="lab-pill" data-lab="lab5-robot">🤖 ربات و خودرو (ص ۸۱)</button>
 
+      
+<button class="lab-pill" data-lab="c5-calc">🧮 محاسبه‌گر جمع و ضرب بردارها</button>
+<button class="lab-pill" data-lab="c5-quiz">📝 آزمون مرور فصل ۵ (ص ۸۲)</button>
       </div>
       
 <!-- آزمایشگاه ۱: جمع و ضرب بردارها -->
@@ -168,6 +181,35 @@
   </div>
 </div>
 
+    
+
+<div id="c5-calc" class="lab-panel">
+  <div class="quiz-box">
+    <h3>محاسبه‌گر مختصات و نمایش بر حسب بردارهای واحد i و j</h3>
+    <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:12px;direction:ltr;justify-content:center">
+      <span><strong>a</strong> = (</span>
+      <input id="c5_x1" type="number" value="2" style="width:60px;padding:5px;border:1px solid var(--border);border-radius:8px;text-align:center">
+      <span>,</span>
+      <input id="c5_y1" type="number" value="-3" style="width:60px;padding:5px;border:1px solid var(--border);border-radius:8px;text-align:center">
+      <span>) &nbsp;&nbsp; <strong>b</strong> = (</span>
+      <input id="c5_x2" type="number" value="-1" style="width:60px;padding:5px;border:1px solid var(--border);border-radius:8px;text-align:center">
+      <span>,</span>
+      <input id="c5_y2" type="number" value="5" style="width:60px;padding:5px;border:1px solid var(--border);border-radius:8px;text-align:center">
+      <span>) &nbsp;&nbsp; k =</span>
+      <input id="c5_k" type="number" value="-2" style="width:60px;padding:5px;border:1px solid var(--border);border-radius:8px;text-align:center">
+      <button type="button" class="btn btn-primary" onclick="calcC5Vec()">محاسبه</button>
+    </div>
+    <div id="c5_calc_out" class="feedback show ok" style="line-height:1.95;direction:ltr;text-align:center"></div>
+  </div>
+</div>
+
+<div id="c5-quiz" class="lab-panel">
+  <div class="quiz-box">
+    <h3>آزمون سریع مرور فصل ۵ (صفحه ۸۲ کتاب)</h3>
+    <div id="c5_quiz_items"></div>
+    <div id="c5_quiz_fb" class="feedback"></div>
+  </div>
+</div>
     </section>
   </main>
 
@@ -177,6 +219,31 @@
     title: "۱. جمع بردارها (روش مثلثی و متوازی‌الاضلاع)",
     html: `
       <p><span class="term">بردار</span> حرکت مستقیم از یک نقطه به نقطه دیگر است و با مختصات <span class="math rtl" dir="rtl">[طول، عرض]</span> نشان داده می‌شود.</p>
+      <figure class="sf-diagram">
+        <svg viewBox="0 0 380 175" role="img" aria-label="جمع بردارها به روش مثلثی">
+          <defs>
+            <marker id="vaBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 1L10 5L0 9z" fill="#2563EB"/></marker>
+            <marker id="vaAmb" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 1L10 5L0 9z" fill="#D97706"/></marker>
+            <marker id="vaGrn" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 1L10 5L0 9z" fill="#0C4A36"/></marker>
+          </defs>
+          <!-- شبکه کمرنگ -->
+          <g stroke="#E2E8F0" stroke-width="1">
+            <line x1="40" y1="30" x2="340" y2="30"/><line x1="40" y1="60" x2="340" y2="60"/><line x1="40" y1="90" x2="340" y2="90"/><line x1="40" y1="120" x2="340" y2="120"/><line x1="40" y1="150" x2="340" y2="150"/>
+            <line x1="70" y1="20" x2="70" y2="155"/><line x1="130" y1="20" x2="130" y2="155"/><line x1="190" y1="20" x2="190" y2="155"/><line x1="250" y1="20" x2="250" y2="155"/><line x1="310" y1="20" x2="310" y2="155"/>
+          </g>
+          <!-- بردار a -->
+          <line x1="70" y1="135" x2="190" y2="105" stroke="#2563EB" stroke-width="3.2" marker-end="url(#vaBlue)"/>
+          <!-- بردار b -->
+          <line x1="190" y1="105" x2="280" y2="42" stroke="#D97706" stroke-width="3.2" marker-end="url(#vaAmb)"/>
+          <!-- برآیند a + b -->
+          <line x1="70" y1="135" x2="280" y2="42" stroke="#0C4A36" stroke-width="3.4" stroke-dasharray="7 4" marker-end="url(#vaGrn)"/>
+          <circle cx="70" cy="135" r="4" fill="#0F172A"/>
+          <text x="122" y="138" font-size="13" font-weight="800" fill="#1D4ED8">a</text>
+          <text x="247" y="88" font-size="13" font-weight="800" fill="#B45309">b</text>
+          <text x="150" y="72" font-size="13" font-weight="800" fill="#065F46">a + b (برآیند)</text>
+        </svg>
+        <figcaption>روش مثلثی (سر به ته): ابتدای b را به انتهای a وصل می‌کنیم؛ بردار برآیند از ابتدا تا انتها رسم می‌شود.</figcaption>
+      </figure>
       <ul style="padding-right:22px;margin:10px 0">
         <li><strong>روش مثلثی (سر به ته):</strong> ابتدای بردار دوم را به انتهای بردار اول وصل کن؛ <span class="term">بردار برآیند</span> از ابتدای اولی به انتهای دومی است.</li>
         <li><strong>جمع مختصاتی:</strong> طول‌ها با هم، عرض‌ها با هم جمع می‌شوند!</li>
@@ -378,5 +445,50 @@ drawVecCanvas(); drawIJ(); drawRobot();
   </script>
 <script src="../assets/ui.js?v=3"></script>
 <script src="../assets/sf-persist.js?v=9"></script>
+<script>
+
+function fmtIJ(x,y){
+  const p=[];
+  if(x!==0) p.push(`${x}i`);
+  if(y!==0) p.push((y>0&&p.length?'+ ':'')+(y<0?'− '+Math.abs(y):y)+'j');
+  return p.length ? p.join(' ') : '0';
+}
+function calcC5Vec(){
+  const x1=+document.getElementById('c5_x1').value||0, y1=+document.getElementById('c5_y1').value||0;
+  const x2=+document.getElementById('c5_x2').value||0, y2=+document.getElementById('c5_y2').value||0;
+  const k=+document.getElementById('c5_k').value||0;
+  const sx=x1+x2, sy=y1+y2;
+  const dx=x1-x2, dy=y1-y2;
+  const kx=k*x1, ky=k*y1;
+  document.getElementById('c5_calc_out').innerHTML=`
+    <div><strong>a + b</strong> = (${sx}, ${sy}) = <strong>${fmtIJ(sx,sy)}</strong></div>
+    <div><strong>a − b</strong> = (${dx}, ${dy}) = <strong>${fmtIJ(dx,dy)}</strong></div>
+    <div><strong>k·a</strong> = ${k}×(${x1}, ${y1}) = (${kx}, ${ky}) = <strong>${fmtIJ(kx,ky)}</strong></div>`;
+  if(window.playTone) playTone('ok');
+}
+calcC5Vec();
+(function(){
+  const qs = [
+    ["۱. اگر <span dir='ltr'>A=(1,2)</span> و <span dir='ltr'>B=(4,−1)</span>، مختصات بردار <span dir='ltr'>AB</span>:", ["(3, −3)", "(−3, 3)"], 0],
+    ["۲. نمایش بردار <span dir='ltr'>(−2, 5)</span> بر حسب i و j:", ["−2i + 5j", "5i − 2j"], 0],
+    ["۳. ضرب <span dir='ltr'>−3 × (2, −4)</span>:", ["(−6, 12)", "(−6, −12)"], 0],
+    ["۴. دو بردار <span dir='ltr'>a</span> و <span dir='ltr'>−2a</span> چه نسبتی دارند؟", ["هم‌راستا و مختلف‌الجهت", "عمود بر هم"], 0],
+    ["۵. در معادله <span dir='ltr'>x + (2, −1) = (5, 3)</span>، بردار x:", ["(3, 4)", "(7, 2)"], 0],
+    ["۶. بردار صفر با کدام نمایش برابر است؟", ["0i + 0j", "i − j"], 0]
+  ];
+  const box=document.getElementById('c5_quiz_items'); if(!box) return;
+  let score=0; const done=new Set();
+  box.innerHTML=qs.map((q,i)=>`<div class="prac-item" style="margin-bottom:10px"><div style="font-weight:700;margin-bottom:6px">${q[0]}</div><div style="display:flex;gap:8px;flex-wrap:wrap">${q[1].map((o,oi)=>`<button type="button" class="btn btn-secondary btn-sm" data-c5q="${i}" data-c5o="${oi}">${o}</button>`).join('')}</div></div>`).join('');
+  box.addEventListener('click',e=>{
+    const b=e.target.closest('[data-c5q]'); if(!b) return;
+    const i=+b.dataset.c5q, ok=+b.dataset.c5o===qs[i][2];
+    b.style.background=ok?'var(--success-soft)':'var(--danger-soft)';
+    if(ok&&!done.has(i)){ done.add(i); score++; if(window.playTone) playTone('ok'); } else if(!ok&&window.playTone) playTone('bad');
+    const fb=document.getElementById('c5_quiz_fb');
+    fb.className='feedback show '+(ok?'ok':'bad');
+    fb.textContent=ok?`آفرین! (${score} از ${qs.length})`:'دقت کن! دوباره بررسی کن.';
+  });
+})();
+</script>
 </body>
 </html>

@@ -75,6 +75,16 @@
   <p>در ضرب: ابتدا علامت (هم‌علامت مثبت، غیرهم‌علامت منفی)، سپس ساده‌سازی و ضرب صورت در صورت و مخرج در مخرج. در تقسیم: کسر اول × <span class="term">معکوس</span> کسر دوم. حاصل‌ضرب هر عدد در معکوسش ۱ است و صفر معکوس ندارد.</p>
 </div>
 
+      
+<div class="notes-section">
+  <h3>۵. خلاصه طلایی مرور فصل ۱ (صفحه ۱۸ کتاب)</h3>
+  <ul>
+    <li><strong>قاعده عدد مخلوط منفی:</strong> علامت منفی برای کل عدد است: <span dir="ltr">−2 1/3 = −(2 + 1/3) = −7/3</span> (هرگز <span dir="ltr">−2 + 1/3</span> نیست!).</li>
+    <li><strong>مقایسه دو کسر:</strong> پس از هم‌مخرج کردن با مخرج مثبت، هر کدام صورت بزرگ‌تری داشته باشد بزرگ‌تر است؛ در عددهای منفی هر کدام به صفر نزدیک‌تر باشد بزرگ‌تر است.</li>
+    <li><strong>تقسیم و معکوس:</strong> صفر معکوس ندارد. برای تقسیم، کسر اول را در معکوس کسر دوم ضرب کنید (<span dir="ltr">(a/b) ÷ (c/d) = (a/b) × (d/c)</span>).</li>
+    <li><strong>ترتیب عملیات:</strong> ابتدا پرانتزها (از داخلی‌ترین)، سپس توان‌ها، بعد ضرب و تقسیم (از چپ به راست) و در پایان جمع و تفریق (از چپ به راست).</li>
+  </ul>
+</div>
       </article>
     </section>
 
@@ -87,6 +97,9 @@
 <button class="lab-pill" data-lab="lab1-magic">✨ مربع جادویی (ص ۵)</button>
 <button class="lab-pill" data-lab="lab1-signs">🎯 چالش علامت‌گذاری (ص ۴)</button>
 
+      
+<button class="lab-pill" data-lab="c1-calc">🧮 ماشین گام‌به‌گام کسرهای گویا</button>
+<button class="lab-pill" data-lab="c1-quiz">📝 آزمون مرور فصل ۱ (ص ۱۸)</button>
       </div>
       
 <!-- آزمایشگاه ۱: محور زنده -->
@@ -200,6 +213,42 @@
   </div>
 </div>
 
+    
+
+<div id="c1-calc" class="lab-panel">
+  <div class="quiz-box">
+    <h3>ماشین حساب گام‌به‌گام جمع، تفریق، ضرب و تقسیم عددهای گویا</h3>
+    <p style="color:var(--ink-muted);font-size:0.9rem;margin-bottom:12px">صورت و مخرج دو کسر را وارد کنید تا حاصل ساده‌شده و راه‌حل را ببینید.</p>
+    <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;direction:ltr;justify-content:center;margin-bottom:14px">
+      <div style="display:flex;flex-direction:column;gap:4px;align-items:center">
+        <input id="c1_a" type="number" value="-2" style="width:70px;text-align:center;padding:6px;border:1px solid var(--border);border-radius:8px">
+        <hr style="width:70px;margin:0;border:none;border-top:2px solid var(--ink)">
+        <input id="c1_b" type="number" value="3" style="width:70px;text-align:center;padding:6px;border:1px solid var(--border);border-radius:8px">
+      </div>
+      <select id="c1_op" style="padding:8px 12px;border:1px solid var(--border);border-radius:8px;font-size:1.1rem;font-weight:800">
+        <option value="+">+</option>
+        <option value="-">−</option>
+        <option value="*">×</option>
+        <option value="/">÷</option>
+      </select>
+      <div style="display:flex;flex-direction:column;gap:4px;align-items:center">
+        <input id="c1_c" type="number" value="1" style="width:70px;text-align:center;padding:6px;border:1px solid var(--border);border-radius:8px">
+        <hr style="width:70px;margin:0;border:none;border-top:2px solid var(--ink)">
+        <input id="c1_d" type="number" value="4" style="width:70px;text-align:center;padding:6px;border:1px solid var(--border);border-radius:8px">
+      </div>
+      <button type="button" class="btn btn-primary" onclick="calcC1Frac()">محاسبه</button>
+    </div>
+    <div id="c1_calc_out" class="feedback show ok" style="text-align:center;line-height:1.9"></div>
+  </div>
+</div>
+
+<div id="c1-quiz" class="lab-panel">
+  <div class="quiz-box">
+    <h3>آزمون سریع مرور فصل ۱ (صفحه ۱۸ کتاب)</h3>
+    <div id="c1_quiz_items"></div>
+    <div id="c1_quiz_fb" class="feedback"></div>
+  </div>
+</div>
     </section>
   </main>
 
@@ -493,5 +542,54 @@ evalSigns();
   </script>
 <script src="../assets/ui.js?v=3"></script>
 <script src="../assets/sf-persist.js?v=9"></script>
+<script>
+
+function gcdC1(x,y){ x=Math.abs(x); y=Math.abs(y); while(y){ const t=x%y; x=y; y=t; } return x||1; }
+function calcC1Frac(){
+  const a=parseInt(document.getElementById('c1_a').value,10);
+  const b=parseInt(document.getElementById('c1_b').value,10);
+  const c=parseInt(document.getElementById('c1_c').value,10);
+  const d=parseInt(document.getElementById('c1_d').value,10);
+  const op=document.getElementById('c1_op').value;
+  const out=document.getElementById('c1_calc_out');
+  if(!b||!d||Number.isNaN(a)||Number.isNaN(c)){ out.className='feedback show bad'; out.textContent='مخرج کسر نمی‌تواند صفر باشد.'; return; }
+  let n=0, den=1, step='';
+  if(op==='+'){ n=a*d+c*b; den=b*d; step=`مخرج مشترک: ${den} ← (${a*d} + ${c*b}) / ${den}`; }
+  else if(op==='-'){ n=a*d-c*b; den=b*d; step=`مخرج مشترک: ${den} ← (${a*d} − ${c*b}) / ${den}`; }
+  else if(op==='*'){ n=a*c; den=b*d; step=`ضرب صورت در صورت و مخرج در مخرج: ${n} / ${den}`; }
+  else {
+    if(c===0){ out.className='feedback show bad'; out.textContent='تقسیم بر صفر ممکن نیست!'; return; }
+    n=a*d; den=b*c; step=`ضرب در معکوس کسر دوم (${d}/${c}): ${n} / ${den}`;
+  }
+  if(den<0){ n=-n; den=-den; }
+  const g=gcdC1(n,den); const sn=n/g, sd=den/g;
+  out.className='feedback show ok';
+  out.innerHTML=`<div>${step}</div><div style="font-size:1.15rem;font-weight:800;margin-top:6px" dir="ltr">= ${sd===1 ? sn : sn+' / '+sd}</div>`;
+  if(window.playTone) playTone('ok');
+}
+calcC1Frac();
+(function(){
+  const qs = [
+    ["۱. حاصل عدد مخلوط منفی <span dir='ltr'>−3 1/2</span> به صورت کسر:", ["−5/2", "−7/2"], 1],
+    ["۲. کدام عدد معکوس ندارد؟", ["0", "−1"], 0],
+    ["۳. حاصل <span dir='ltr'>−4 × (−3) − 5</span>:", ["7", "−17"], 0],
+    ["۴. معکوس <span dir='ltr'>−2/5</span> چیست؟", ["5/2", "−5/2"], 1],
+    ["۵. بین دو کسر <span dir='ltr'>−1/2</span> و <span dir='ltr'>−1/3</span> کدام بزرگ‌تر است؟", ["−1/3", "−1/2"], 0],
+    ["۶. حاصل <span dir='ltr'>(2/3) ÷ (−4/3)</span>:", ["−1/2", "1/2"], 0]
+  ];
+  const box=document.getElementById('c1_quiz_items'); if(!box) return;
+  let score=0; const done=new Set();
+  box.innerHTML=qs.map((q,i)=>`<div class="prac-item" style="margin-bottom:10px"><div style="font-weight:700;margin-bottom:6px">${q[0]}</div><div style="display:flex;gap:8px;flex-wrap:wrap">${q[1].map((o,oi)=>`<button type="button" class="btn btn-secondary btn-sm" data-c1q="${i}" data-c1o="${oi}">${o}</button>`).join('')}</div></div>`).join('');
+  box.addEventListener('click',e=>{
+    const b=e.target.closest('[data-c1q]'); if(!b) return;
+    const i=+b.dataset.c1q, ok=+b.dataset.c1o===qs[i][2];
+    b.style.background=ok?'var(--success-soft)':'var(--danger-soft)';
+    if(ok&&!done.has(i)){ done.add(i); score++; if(window.playTone) playTone('ok'); } else if(!ok&&window.playTone) playTone('bad');
+    const fb=document.getElementById('c1_quiz_fb');
+    fb.className='feedback show '+(ok?'ok':'bad');
+    fb.textContent=ok?`آفرین! (${score} از ${qs.length})`:'دقت کن! دوباره بررسی کن.';
+  });
+})();
+</script>
 </body>
 </html>

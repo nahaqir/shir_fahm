@@ -25,7 +25,7 @@
     @media (max-width:680px) { .poem-grid { grid-template-columns:1fr; } }
   </style>
 </head>
-<body class="ar-lesson" data-ch="2">
+<body class="ar-lesson ar9-lesson" data-ch="2">
   <header class="topbar">
     <div class="topbar-right">
       <a class="btn-home" href="index.html">🏠 فهرست عربی ۹</a>
@@ -253,13 +253,31 @@ window.CHAPTER_SLIDES = [
   {
     title: "۶ تابلوی راهنمایی و رانندگی (ص ۲۴)",
     html: `
-      <div class="sign-grid">
-        <div class="sign-card"><div class="sign-icon">⛔</div><div class="ar">مَمْنوعُ الدُّخولِ</div><div style="font-size:0.85rem;color:var(--ink-muted)">ورود ممنوع</div></div>
-        <div class="sign-card"><div class="sign-icon">🚶🚦</div><div class="ar">إِشارَةُ مُرورِ الْمُشاةِ</div><div style="font-size:0.85rem;color:var(--ink-muted)">چراغ عبور عابر پیاده</div></div>
-        <div class="sign-card"><div class="sign-icon">🚫↪️</div><div class="ar">اَلدَّوَرانُ عَلَی الْيَمينِ مَمْنوعٌ</div><div style="font-size:0.85rem;color:var(--ink-muted)">گردش به راست ممنوع</div></div>
-        <div class="sign-card"><div class="sign-icon">🐄⚠️</div><div class="ar">مُرورُ حَيَواناتٍ أَهْلِيَّةٍ</div><div style="font-size:0.85rem;color:var(--ink-muted)">عبور حیوانات اهلی</div></div>
-        <div class="sign-card"><div class="sign-icon">🚫↩️</div><div class="ar">اَلدَّوَرانُ عَلَی الْيَسارِ مَمْنوعٌ</div><div style="font-size:0.85rem;color:var(--ink-muted)">گردش به چپ ممنوع</div></div>
-        <div class="sign-card"><div class="sign-icon">🚸</div><div class="ar">مَمَرُّ الْمُشاةِ</div><div style="font-size:0.85rem;color:var(--ink-muted)">گذرگاه عابر پیاده</div></div>
+      <div class="sign-grid" style="grid-template-columns:repeat(auto-fit, minmax(210px, 1fr));max-width:780px;margin:12px auto;">
+        <div class="sign-card">
+          <svg class="sf-sign-svg" viewBox="0 0 80 80" role="img" aria-label="تابلو ورود ممنوع"><circle cx="40" cy="40" r="34" fill="#DC2626" stroke="#991B1B" stroke-width="2"/><rect x="15" y="32" width="50" height="16" rx="3" fill="#FFFFFF"/></svg>
+          <div class="ar">مَمْنوعُ الدُّخولِ</div><div style="font-size:0.85rem;color:var(--ink-muted)">ورود ممنوع</div>
+        </div>
+        <div class="sign-card">
+          <svg class="sf-sign-svg" viewBox="0 0 80 80" role="img" aria-label="چراغ عبور عابر پیاده"><rect x="20" y="6" width="40" height="68" rx="10" fill="#1E293B" stroke="#0F172A" stroke-width="2"/><circle cx="40" cy="24" r="11" fill="#EF4444" fill-opacity="0.35"/><circle cx="40" cy="54" r="11" fill="#10B981"/><circle cx="40" cy="49" r="2.6" fill="#FFFFFF"/><path d="M40 52v5M36 55l4-2 4 2M37 61l3-4 3 4" stroke="#FFFFFF" stroke-width="1.9" stroke-linecap="round"/></svg>
+          <div class="ar">إِشارَةُ مُرورِ الْمُشاةِ</div><div style="font-size:0.85rem;color:var(--ink-muted)">چراغ عبور عابر پیاده</div>
+        </div>
+        <div class="sign-card">
+          <svg class="sf-sign-svg" viewBox="0 0 80 80" role="img" aria-label="تابلو گردش به راست ممنوع"><circle cx="40" cy="40" r="33" fill="#FFFFFF" stroke="#DC2626" stroke-width="7"/><path d="M31 55V37a7 7 0 0 1 7-7h12" fill="none" stroke="#0F172A" stroke-width="5.5" stroke-linecap="round"/><path d="M44 23l9 7-9 7" fill="none" stroke="#0F172A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><line x1="18" y1="18" x2="62" y2="62" stroke="#DC2626" stroke-width="7" stroke-linecap="round"/></svg>
+          <div class="ar">اَلدَّوَرانُ عَلَی الْيَمينِ مَمْنوعٌ</div><div style="font-size:0.85rem;color:var(--ink-muted)">گردش به راست ممنوع</div>
+        </div>
+        <div class="sign-card">
+          <svg class="sf-sign-svg" viewBox="0 0 80 80" role="img" aria-label="تابلو هشدار عبور حیوانات اهلی"><polygon points="40,10 72,66 8,66" fill="#FFFFFF" stroke="#DC2626" stroke-width="6" stroke-linejoin="round"/><g fill="#0F172A"><ellipse cx="38" cy="47" rx="10" ry="6"/><circle cx="50" cy="42" r="4"/><path d="M51 39l3-3M48 39l-2-3" stroke="#0F172A" stroke-width="1.8" stroke-linecap="round"/><rect x="30" y="51" width="3" height="9" rx="1"/><rect x="35" y="51" width="3" height="9" rx="1"/><rect x="42" y="51" width="3" height="9" rx="1"/><rect x="46" y="50" width="3" height="10" rx="1"/><path d="M29 45l-4 7" stroke="#0F172A" stroke-width="2" stroke-linecap="round"/></g></svg>
+          <div class="ar">مُرورُ حَيَواناتٍ أَهْلِيَّةٍ</div><div style="font-size:0.85rem;color:var(--ink-muted)">عبور حیوانات اهلی</div>
+        </div>
+        <div class="sign-card">
+          <svg class="sf-sign-svg" viewBox="0 0 80 80" role="img" aria-label="تابلو گردش به چپ ممنوع"><circle cx="40" cy="40" r="33" fill="#FFFFFF" stroke="#DC2626" stroke-width="7"/><path d="M49 55V37a7 7 0 0 0-7-7H30" fill="none" stroke="#0F172A" stroke-width="5.5" stroke-linecap="round"/><path d="M36 23l-9 7 9 7" fill="none" stroke="#0F172A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><line x1="18" y1="18" x2="62" y2="62" stroke="#DC2626" stroke-width="7" stroke-linecap="round"/></svg>
+          <div class="ar">اَلدَّوَرانُ عَلَی الْيَسارِ مَمْنوعٌ</div><div style="font-size:0.85rem;color:var(--ink-muted)">گردش به چپ ممنوع</div>
+        </div>
+        <div class="sign-card">
+          <svg class="sf-sign-svg" viewBox="0 0 80 80" role="img" aria-label="تابلو گذرگاه عابر پیاده"><rect x="8" y="8" width="64" height="64" rx="8" fill="#1D4ED8"/><polygon points="40,17 65,61 15,61" fill="#FFFFFF"/><g fill="#0F172A"><circle cx="40" cy="31" r="3.5"/><path d="M40 36v10M34 40l6-3 6 4M35 52l5-6 5 6" stroke="#0F172A" stroke-width="2.6" stroke-linecap="round"/><rect x="24" y="55" width="7" height="3.5"/><rect x="36.5" y="55" width="7" height="3.5"/><rect x="49" y="55" width="7" height="3.5"/></g></svg>
+          <div class="ar">مَمَرُّ الْمُشاةِ</div><div style="font-size:0.85rem;color:var(--ink-muted)">گذرگاه عابر پیاده</div>
+        </div>
       </div>`
   },
   {

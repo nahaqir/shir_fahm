@@ -76,6 +76,17 @@
   </ul>
 </div>
 
+      
+<div class="notes-section">
+  <h3>۵. فرمول‌های کلیدی و مرور فصل ۳ (صفحه ۵۰ کتاب)</h3>
+  <ul>
+    <li><strong>مجموع زاویه‌های داخلی n-ضلعی محدب:</strong> <span dir="ltr">(n − 2) × 180°</span></li>
+    <li><strong>هر زاویه داخلی n-ضلعی منتظم:</strong> <span dir="ltr">[(n − 2) × 180°] ÷ n</span></li>
+    <li><strong>مجموع زاویه‌های خارجی هر چندضلعی محدب:</strong> همیشه <strong>۳۶۰°</strong> (برای منتظم: هر زاویه خارجی <span dir="ltr">360° ÷ n</span>).</li>
+    <li><strong>تعداد قطرهای n-ضلعی:</strong> <span dir="ltr">n(n − 3) ÷ 2</span></li>
+    <li><strong>مرکز تقارن در چندضلعی‌های منتظم:</strong> فقط چندضلعی‌های منتظم با <strong>تعداد ضلع زوج</strong> (مربع، شش‌ضلعی، هشت‌ضلعی...) مرکز تقارن دارند. مثلث متساوی‌الاضلاع و پنج‌ضلعی منتظم مرکز تقارن ندارند!</li>
+  </ul>
+</div>
       </article>
     </section>
 
@@ -87,6 +98,9 @@
 <button class="lab-pill" data-lab="lab3-quad">🔷 خانواده چهارضلعی‌ها (ص ۵۰)</button>
 <button class="lab-pill" data-lab="lab3-turtle">🐢 لاک‌پشت باغچه و بشقاب ۱۳۵°</button>
 
+      
+<button class="lab-pill" data-lab="c3-poly">📐 محاسبه‌گر چندضلعی منتظم</button>
+<button class="lab-pill" data-lab="c3-quiz">📝 آزمون مرور فصل ۳ (ص ۵۰)</button>
       </div>
       
 <!-- آزمایشگاه ۱: کاغذ پوستی دوران ۱۸۰ درجه -->
@@ -182,6 +196,27 @@
   </div>
 </div>
 
+    
+
+<div id="c3-poly" class="lab-panel">
+  <div class="quiz-box">
+    <h3>محاسبه‌گر هوشمند ویژگی‌های چندضلعی منتظم</h3>
+    <div style="display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-bottom:12px">
+      <label style="font-weight:700">تعداد ضلع‌ها (n):</label>
+      <input id="c3_n" type="range" min="3" max="20" value="6" oninput="calcC3Poly()" style="width:180px">
+      <strong id="c3_n_lbl" style="font-size:1.1rem">۶ ضلعی</strong>
+    </div>
+    <div id="c3_poly_out" class="feedback show ok" style="line-height:1.95"></div>
+  </div>
+</div>
+
+<div id="c3-quiz" class="lab-panel">
+  <div class="quiz-box">
+    <h3>آزمون سریع مرور فصل ۳ (صفحه ۵۰ کتاب)</h3>
+    <div id="c3_quiz_items"></div>
+    <div id="c3_quiz_fb" class="feedback"></div>
+  </div>
+</div>
     </section>
   </main>
 
@@ -204,6 +239,49 @@
     title: "۲. دو خط موازی و خط مورب",
     html: `
       <p>وقتی یک <span class="term">خط مورب</span> دو خط موازی را قطع می‌کند، ۸ زاویه ساخته می‌شود که خیلی ساده فقط ۲ اندازه دارند:</p>
+      <figure class="sf-diagram">
+        <svg viewBox="0 0 460 210" role="img" aria-label="دو خط موازی و خط مورب متقاطع">
+          <defs>
+            <marker id="arrB" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+              <path d="M0 1L10 5L0 9z" fill="#0C4A36"/>
+            </marker>
+          </defs>
+          <!-- خطوط موازی -->
+          <line x1="28" y1="68" x2="432" y2="68" stroke="#0C4A36" stroke-width="3" marker-start="url(#arrB)" marker-end="url(#arrB)"/>
+          <line x1="28" y1="146" x2="432" y2="146" stroke="#0C4A36" stroke-width="3" marker-start="url(#arrB)" marker-end="url(#arrB)"/>
+          <!-- علامت موازی -->
+          <path d="M88 61l8 7-8 7M96 61l8 7-8 7" fill="none" stroke="#0C4A36" stroke-width="2"/>
+          <path d="M88 139l8 7-8 7M96 139l8 7-8 7" fill="none" stroke="#0C4A36" stroke-width="2"/>
+          <!-- زوایای تند (آبی) -->
+          <path d="M254 68 L280 68 A26 26 0 0 0 270 48 Z" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.6"/>
+          <path d="M254 68 L228 68 A26 26 0 0 0 238 88 Z" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.6"/>
+          <path d="M206 146 L232 146 A26 26 0 0 0 222 126 Z" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.6"/>
+          <path d="M206 146 L180 146 A26 26 0 0 0 190 166 Z" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.6"/>
+          <!-- زوایای باز (نارنجی) -->
+          <path d="M254 68 L270 48 A26 26 0 0 0 228 68 Z" fill="#FEF3C7" stroke="#D97706" stroke-width="1.6"/>
+          <path d="M254 68 L238 88 A26 26 0 0 0 280 68 Z" fill="#FEF3C7" stroke="#D97706" stroke-width="1.6"/>
+          <path d="M206 146 L222 126 A26 26 0 0 0 180 146 Z" fill="#FEF3C7" stroke="#D97706" stroke-width="1.6"/>
+          <path d="M206 146 L190 166 A26 26 0 0 0 232 146 Z" fill="#FEF3C7" stroke="#D97706" stroke-width="1.6"/>
+          <!-- خط مورب -->
+          <line x1="290" y1="12" x2="170" y2="202" stroke="#1E293B" stroke-width="2.8" stroke-linecap="round"/>
+          <!-- برچسب‌ها -->
+          <g font-size="12" font-weight="800" text-anchor="middle" paint-order="stroke" stroke="#FAFCFB" stroke-width="4" stroke-linejoin="round">
+            <text x="291" y="57" fill="#1D4ED8">50°</text>
+            <text x="216" y="88" fill="#1D4ED8">50°</text>
+            <text x="243" y="135" fill="#1D4ED8">50°</text>
+            <text x="168" y="166" fill="#1D4ED8">50°</text>
+            <text x="240" y="34" fill="#B45309">130°</text>
+            <text x="276" y="96" fill="#B45309">130°</text>
+            <text x="192" y="112" fill="#B45309">130°</text>
+            <text x="228" y="176" fill="#B45309">130°</text>
+          </g>
+          <text x="415" y="57" font-size="13" font-weight="800" fill="#0C4A36" text-anchor="middle">d₁</text>
+          <text x="415" y="135" font-size="13" font-weight="800" fill="#0C4A36" text-anchor="middle">d₂</text>
+          <text x="330" y="21" font-size="12" font-weight="800" fill="#334155" text-anchor="middle">خط مورب</text>
+          <text x="342" y="198" font-size="12" font-weight="800" fill="#334155" text-anchor="middle">تند (آبی) + باز (نارنجی) = 180°</text>
+        </svg>
+        <figcaption>همه زاویه‌های آبی با هم برابرند (متناظر، متقابل‌به‌رأس، تبادلی) و همه زاویه‌های نارنجی هم با هم برابرند.</figcaption>
+      </figure>
       <ul style="padding-right:22px;margin:10px 0">
         <li>همه زاویه‌های <strong>تند</strong> با هم برابرند.</li>
         <li>همه زاویه‌های <strong>باز</strong> با هم برابرند.</li>
@@ -248,6 +326,25 @@
     title: "۵. راز زاویه‌های خارجی (همیشه ۳۶۰ درجه!)",
     html: `
       <p><span class="term">زاویه خارجی</span> بین یک ضلع و امتداد ضلع مجاورش ساخته می‌شود (مکمل زاویه داخلی است).</p>
+      <figure class="sf-diagram">
+        <svg viewBox="0 0 380 190" role="img" aria-label="زاویه خارجی مثلث و چندضلعی">
+          <!-- مثلث -->
+          <polygon points="85,140 225,140 145,48" fill="#ECFDF5" stroke="#0C4A36" stroke-width="2.6" stroke-linejoin="round"/>
+          <!-- امتداد قاعده -->
+          <line x1="225" y1="140" x2="315" y2="140" stroke="#475569" stroke-width="2.2" stroke-dasharray="6 4"/>
+          <!-- زاویه داخلی غیرمجاور -->
+          <path d="M85,140 L114,140 A29,29 0 0 0 104,118 Z" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.5"/>
+          <path d="M145,48 L127,69 A28,28 0 0 0 163,69 Z" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.5"/>
+          <!-- زاویه خارجی -->
+          <path d="M225,140 L206,118 A29,29 0 0 1 254,140 Z" fill="#FEF3C7" stroke="#D97706" stroke-width="1.8"/>
+          <text x="116" y="131" font-size="12" font-weight="800" fill="#1D4ED8">α</text>
+          <text x="142" y="83" font-size="12" font-weight="800" fill="#1D4ED8">β</text>
+          <text x="234" y="121" font-size="12" font-weight="800" fill="#B45309">α + β</text>
+          <text x="260" y="160" font-size="11.5" font-weight="700" fill="#64748B">امتداد ضلع</text>
+          <text x="172" y="176" font-size="12" font-weight="800" fill="#0C4A36" text-anchor="middle">زاویه خارجی = مجموع دو زاویه داخلی غیرمجاور</text>
+        </svg>
+        <figcaption>در هر چندضلعی محدب، گردش دور تمام گوشه‌ها (جمع زوایای خارجی) همیشه دقیقاً یک دور کامل یعنی ۳۶۰ درجه است.</figcaption>
+      </figure>
       <div class="callout why">
         <div class="callout-title">🐢 قاعده طلایی (داستان لاک‌پشت ص ۴۹)</div>
         اگر لاک‌پشتی دور هر باغچه چندضلعی بگردد تا به نقطه شروع برگردد، در هر گوشه به اندازه <strong>زاویه خارجی</strong> می‌چرخد و در مجموع دقیقاً یک دور کامل یعنی <strong>۳۶۰ درجه</strong> می‌چرخد!
@@ -436,5 +533,45 @@ drawTurtlePoly(-1);
   </script>
 <script src="../assets/ui.js?v=3"></script>
 <script src="../assets/sf-persist.js?v=9"></script>
+<script>
+
+function calcC3Poly(){
+  const n=parseInt(document.getElementById('c3_n').value,10);
+  document.getElementById('c3_n_lbl').textContent=`${n} ضلعی منتظم`;
+  const sumInt=(n-2)*180;
+  const eachInt=(sumInt/n).toFixed(2).replace(/\.00$/,'');
+  const eachExt=(360/n).toFixed(2).replace(/\.00$/,'');
+  const diags=(n*(n-3))/2;
+  const hasCenter = n%2===0;
+  document.getElementById('c3_poly_out').innerHTML=`
+    <div>مجموع زوایای داخلی: <strong>${sumInt}°</strong> <span dir="ltr">(${n}−2)×180</span></div>
+    <div>هر زاویه داخلی: <strong>${eachInt}°</strong> | هر زاویه خارجی: <strong>${eachExt}°</strong></div>
+    <div>تعداد قطرها: <strong>${diags}</strong> | تعداد محورهای تقارن: <strong>${n}</strong></div>
+    <div>مرکز تقارن: <strong>${hasCenter ? 'دارد (تعداد ضلع زوج ✅)' : 'ندارد (تعداد ضلع فرد ❌)'}</strong></div>`;
+}
+calcC3Poly();
+(function(){
+  const qs = [
+    ["۱. کدام شکل منتظم «مرکز تقارن» ندارد؟", ["پنج‌ضلعی منتظم", "شش‌ضلعی منتظم"], 0],
+    ["۲. مجموع زاویه‌های خارجی یک ۲۰-ضلعی محدب چند درجه است؟", ["360°", "3240°"], 0],
+    ["۳. هر زاویه داخلی هشت‌ضلعی منتظم چند درجه است؟", ["135°", "120°"], 0],
+    ["۴. در کدام چهارضلعی، قطرها همیشه بر هم عمودند و یکدیگر را نصف می‌کنند؟", ["مستطیل", "لوزی"], 1],
+    ["۵. تعداد قطرهای یک شش‌ضلعی چند تاست؟", ["9", "6"], 0],
+    ["۶. اگر هر زاویه خارجی چندضلعی منتظمی 45° باشد، چند ضلعی است؟", ["8 ضلعی", "9 ضلعی"], 0]
+  ];
+  const box=document.getElementById('c3_quiz_items'); if(!box) return;
+  let score=0; const done=new Set();
+  box.innerHTML=qs.map((q,i)=>`<div class="prac-item" style="margin-bottom:10px"><div style="font-weight:700;margin-bottom:6px">${q[0]}</div><div style="display:flex;gap:8px;flex-wrap:wrap">${q[1].map((o,oi)=>`<button type="button" class="btn btn-secondary btn-sm" data-c3q="${i}" data-c3o="${oi}">${o}</button>`).join('')}</div></div>`).join('');
+  box.addEventListener('click',e=>{
+    const b=e.target.closest('[data-c3q]'); if(!b) return;
+    const i=+b.dataset.c3q, ok=+b.dataset.c3o===qs[i][2];
+    b.style.background=ok?'var(--success-soft)':'var(--danger-soft)';
+    if(ok&&!done.has(i)){ done.add(i); score++; if(window.playTone) playTone('ok'); } else if(!ok&&window.playTone) playTone('bad');
+    const fb=document.getElementById('c3_quiz_fb');
+    fb.className='feedback show '+(ok?'ok':'bad');
+    fb.textContent=ok?`آفرین! (${score} از ${qs.length})`:'دقت کن! دوباره بررسی کن.';
+  });
+})();
+</script>
 </body>
 </html>

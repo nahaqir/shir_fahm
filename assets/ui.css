@@ -1095,18 +1095,14 @@ body.sf-desktop-mode .wrap {
   content: "";
   display: block;
   flex: none;
-  height: 138px;
+  height: 162px;
   border-radius: calc(var(--r-xl) - 8px);
   background-color: var(--c, var(--sf-surface-3));
   background-image: var(--img);
   background-position: center;
-  background-size: auto 76%;
+  background-size: contain;
   background-repeat: no-repeat;
-  background-blend-mode: var(--bl, normal);
-}
-.ui-riazi .chapter-card:nth-child(5)::before,
-.ui-arabi .chapter-card:nth-child(1)::before {
-  background-size: cover;
+  background-blend-mode: normal;
 }
 
 .chapter-card-meta {
@@ -1189,29 +1185,40 @@ body.sf-desktop-mode .wrap {
   color: #FFFFFF;
 }
 
-/* نگاشت تصاویر نرم و هماهنگ فصل‌های ریاضی */
-.ui-riazi .chapter-card:nth-child(1) { --img: url(art/check.webp); --c: #ECF6EE; --bl: normal; }
-.ui-riazi .chapter-card:nth-child(2) { --img: url(art/two.webp); --c: #FCEFEF; --bl: normal; }
-.ui-riazi .chapter-card:nth-child(3) { --img: url(art/corner.webp); --c: #FDF2EA; --bl: normal; }
-.ui-riazi .chapter-card:nth-child(4) { --img: url(art/calc.webp); --c: #FBF4E4; --bl: multiply; }
-.ui-riazi .chapter-card:nth-child(5) { --img: url(art/voxel.webp); --c: #3A9FCB; --bl: normal; }
-.ui-riazi .chapter-card:nth-child(6) { --img: url(art/ruler.webp); --c: #EDF6F2; --bl: multiply; }
-.ui-riazi .chapter-card:nth-child(7) { --img: url(art/mathbook.webp); --c: #F1F6EA; --bl: normal; }
-.ui-riazi .chapter-card:nth-child(8) { --img: url(art/dice.webp); --c: #EDF2FC; --bl: normal; }
-.ui-riazi .chapter-card:nth-child(9) { --img: url(art/torus.webp); --c: #F2EEFB; --bl: normal; }
+/* نگاشت تصاویر سه‌بعدی پاستیلی-خمیری اختصاصی فصل‌های ریاضی هشتم (آفلاین) */
+.ui-riazi .chapter-card:nth-child(1) { --img: url(clay3d/riazi8_c1.jpg); --c: #B4E3CF; }
+.ui-riazi .chapter-card:nth-child(2) { --img: url(clay3d/riazi8_c2.jpg); --c: #E6B0AE; }
+.ui-riazi .chapter-card:nth-child(3) { --img: url(clay3d/riazi8_c3.jpg); --c: #FAD3AA; }
+.ui-riazi .chapter-card:nth-child(4) { --img: url(clay3d/riazi8_c4.jpg); --c: #F7E5A7; }
+.ui-riazi .chapter-card:nth-child(5) { --img: url(clay3d/riazi8_c5.jpg); --c: #B5DBEE; }
+.ui-riazi .chapter-card:nth-child(6) { --img: url(clay3d/riazi8_c6.jpg); --c: #ABECD8; }
+.ui-riazi .chapter-card:nth-child(7) { --img: url(clay3d/riazi8_c7.jpg); --c: #DBBCE5; }
+.ui-riazi .chapter-card:nth-child(8) { --img: url(clay3d/riazi8_c8.jpg); --c: #A0B4E9; }
+.ui-riazi .chapter-card:nth-child(9) { --img: url(clay3d/riazi8_c9.jpg); --c: #F3E5CB; }
 
-/* نگاشت تصاویر نرم و هماهنگ درس‌های عربی */
-.ui-arabi .chapter-card:nth-child(1) { --img: url(art/arabi.jpg); --c: #F8DFD4; --bl: normal; }
-.ui-arabi .chapter-card:nth-child(2) { --img: url(art/chat.webp); --c: #E8F5ED; --bl: normal; }
-.ui-arabi .chapter-card:nth-child(3) { --img: url(art/face.webp); --c: #DDEAF6; --bl: normal; }
-.ui-arabi .chapter-card:nth-child(4) { --img: url(art/drum.webp); --c: #FBF1E8; --bl: normal; }
-.ui-arabi .chapter-card:nth-child(5) { --img: url(art/friends.webp); --c: #ECF2FC; --bl: normal; }
-.ui-arabi .chapter-card:nth-child(6) { --img: url(art/teapot.webp); --c: #FCF6E5; --bl: normal; }
-.ui-arabi .chapter-card:nth-child(7) { --img: url(art/house.webp); --c: #F9F2E7; --bl: multiply; }
-.ui-arabi .chapter-card:nth-child(8) { --img: url(art/brain.webp); --c: #FCEEF2; --bl: normal; }
-.ui-arabi .chapter-card:nth-child(9) { --img: url(art/mat.webp); --c: #F0F6E7; --bl: normal; }
-.ui-arabi .chapter-card:nth-child(10) { --img: url(art/clock.webp); --c: #FCF1E8; --bl: normal; }
-.ui-arabi .chapter-card:nth-child(11) { --img: url(art/tasbih.webp); --c: #EBF5E8; --bl: normal; }
+/* نگاشت تصاویر سه‌بعدی پاستیلی-خمیری اختصاصی درس‌های عربی هشتم (آفلاین) */
+.ui-arabi .chapter-card:nth-child(1) { --img: url(clay3d/arabi8_l1.jpg); --c: #B7E3CC; }
+.ui-arabi .chapter-card:nth-child(2) { --img: url(clay3d/arabi8_l2.jpg); --c: #B1DBF3; }
+.ui-arabi .chapter-card:nth-child(3) { --img: url(clay3d/arabi8_l3.jpg); --c: #F6E6A8; }
+.ui-arabi .chapter-card:nth-child(4) { --img: url(clay3d/arabi8_l4.jpg); --c: #FDD5B1; }
+.ui-arabi .chapter-card:nth-child(5) { --img: url(clay3d/arabi8_l5.jpg); --c: #F5C5C5; }
+.ui-arabi .chapter-card:nth-child(6) { --img: url(clay3d/arabi8_l6.jpg); --c: #BAE8E6; }
+.ui-arabi .chapter-card:nth-child(7) { --img: url(clay3d/arabi8_l7.jpg); --c: #F4EDDA; }
+.ui-arabi .chapter-card:nth-child(8) { --img: url(clay3d/arabi8_l8.jpg); --c: #F1E3C9; }
+.ui-arabi .chapter-card:nth-child(9) { --img: url(clay3d/arabi8_l9.jpg); --c: #B9C8AB; }
+.ui-arabi .chapter-card:nth-child(10) { --img: url(clay3d/arabi8_l10.jpg); --c: #E9D39A; }
+
+/* نگاشت تصاویر سه‌بعدی پاستیلی-خمیری اختصاصی درس‌های عربی نهم (کاملاً متمایز از هشتم، آفلاین) */
+.ui-arabi9 .chapter-card:nth-child(1) { --img: url(clay3d/arabi9_l1.jpg); --c: #FDCFAD; }
+.ui-arabi9 .chapter-card:nth-child(2) { --img: url(clay3d/arabi9_l2.jpg); --c: #BCDFF2; }
+.ui-arabi9 .chapter-card:nth-child(3) { --img: url(clay3d/arabi9_l3.jpg); --c: #C2E8CF; }
+.ui-arabi9 .chapter-card:nth-child(4) { --img: url(clay3d/arabi9_l4.jpg); --c: #C3D7F0; }
+.ui-arabi9 .chapter-card:nth-child(5) { --img: url(clay3d/arabi9_l5.jpg); --c: #F5E8D5; }
+.ui-arabi9 .chapter-card:nth-child(6) { --img: url(clay3d/arabi9_l6.jpg); --c: #F8E8B4; }
+.ui-arabi9 .chapter-card:nth-child(7) { --img: url(clay3d/arabi9_l7.jpg); --c: #ECE1E7; }
+.ui-arabi9 .chapter-card:nth-child(8) { --img: url(clay3d/arabi9_l8.jpg); --c: #EFDFC5; }
+.ui-arabi9 .chapter-card:nth-child(9) { --img: url(clay3d/arabi9_l9.jpg); --c: #E7C6C1; }
+.ui-arabi9 .chapter-card:nth-child(10) { --img: url(clay3d/arabi9_l10.jpg); --c: #C5D2C1; }
 
 /* =====================================================================
    کارت مرجع جدول افعال عربی (جایگزین کارت زرشکی خشن)
@@ -1334,33 +1341,45 @@ body.sf-desktop-mode .slide-shell {
 .ar-lesson .slide-header::after,
 .ma-lesson .slide-header::after {
   content: "";
-  width: 56px;
-  height: 56px;
+  width: 60px;
+  height: 60px;
   flex: none;
   border-radius: var(--r-md);
-  background: var(--hi) center / 82% no-repeat;
-  background-blend-mode: var(--hb, normal);
+  background: var(--hi) center / cover no-repeat;
+  border: 1px solid rgba(15, 23, 42, 0.06);
   order: -1;
 }
-.ar-lesson[data-ch="1"] { --hi: #F8DFD4 url(art/arabi.jpg); --hb: normal; }
-.ar-lesson[data-ch="2"] { --hi: #E8F5ED url(art/chat.webp); --hb: normal; }
-.ar-lesson[data-ch="3"] { --hi: #DDEAF6 url(art/face.webp); --hb: normal; }
-.ar-lesson[data-ch="4"] { --hi: #FBF1E8 url(art/drum.webp); --hb: normal; }
-.ar-lesson[data-ch="5"] { --hi: #ECF2FC url(art/friends.webp); --hb: normal; }
-.ar-lesson[data-ch="6"] { --hi: #FCF6E5 url(art/teapot.webp); --hb: normal; }
-.ar-lesson[data-ch="7"] { --hi: #F9F2E7 url(art/house.webp); --hb: multiply; }
-.ar-lesson[data-ch="8"] { --hi: #FCEEF2 url(art/brain.webp); --hb: normal; }
-.ar-lesson[data-ch="9"] { --hi: #F0F6E7 url(art/mat.webp); --hb: normal; }
-.ar-lesson[data-ch="10"] { --hi: #FCF1E8 url(art/clock.webp); --hb: normal; }
-.ma-lesson[data-ch="1"] { --hi: #ECF6EE url(art/check.webp); --hb: normal; }
-.ma-lesson[data-ch="2"] { --hi: #FCEFEF url(art/two.webp); --hb: normal; }
-.ma-lesson[data-ch="3"] { --hi: #FDF2EA url(art/corner.webp); --hb: normal; }
-.ma-lesson[data-ch="4"] { --hi: #FBF4E4 url(art/calc.webp); --hb: multiply; }
-.ma-lesson[data-ch="5"] { --hi: #3A9FCB url(art/voxel.webp); --hb: normal; }
-.ma-lesson[data-ch="6"] { --hi: #EDF6F2 url(art/ruler.webp); --hb: multiply; }
-.ma-lesson[data-ch="7"] { --hi: #F1F6EA url(art/mathbook.webp); --hb: normal; }
-.ma-lesson[data-ch="8"] { --hi: #EDF2FC url(art/dice.webp); --hb: normal; }
-.ma-lesson[data-ch="9"] { --hi: #F2EEFB url(art/torus.webp); --hb: normal; }
+.ar-lesson[data-ch="1"] { --hi: #B7E3CC url(clay3d/arabi8_l1.jpg); }
+.ar-lesson[data-ch="2"] { --hi: #B1DBF3 url(clay3d/arabi8_l2.jpg); }
+.ar-lesson[data-ch="3"] { --hi: #F6E6A8 url(clay3d/arabi8_l3.jpg); }
+.ar-lesson[data-ch="4"] { --hi: #FDD5B1 url(clay3d/arabi8_l4.jpg); }
+.ar-lesson[data-ch="5"] { --hi: #F5C5C5 url(clay3d/arabi8_l5.jpg); }
+.ar-lesson[data-ch="6"] { --hi: #BAE8E6 url(clay3d/arabi8_l6.jpg); }
+.ar-lesson[data-ch="7"] { --hi: #F4EDDA url(clay3d/arabi8_l7.jpg); }
+.ar-lesson[data-ch="8"] { --hi: #F1E3C9 url(clay3d/arabi8_l8.jpg); }
+.ar-lesson[data-ch="9"] { --hi: #B9C8AB url(clay3d/arabi8_l9.jpg); }
+.ar-lesson[data-ch="10"] { --hi: #E9D39A url(clay3d/arabi8_l10.jpg); }
+
+.ar-lesson.ar9-lesson[data-ch="1"] { --hi: #FDCFAD url(clay3d/arabi9_l1.jpg); }
+.ar-lesson.ar9-lesson[data-ch="2"] { --hi: #BCDFF2 url(clay3d/arabi9_l2.jpg); }
+.ar-lesson.ar9-lesson[data-ch="3"] { --hi: #C2E8CF url(clay3d/arabi9_l3.jpg); }
+.ar-lesson.ar9-lesson[data-ch="4"] { --hi: #C3D7F0 url(clay3d/arabi9_l4.jpg); }
+.ar-lesson.ar9-lesson[data-ch="5"] { --hi: #F5E8D5 url(clay3d/arabi9_l5.jpg); }
+.ar-lesson.ar9-lesson[data-ch="6"] { --hi: #F8E8B4 url(clay3d/arabi9_l6.jpg); }
+.ar-lesson.ar9-lesson[data-ch="7"] { --hi: #ECE1E7 url(clay3d/arabi9_l7.jpg); }
+.ar-lesson.ar9-lesson[data-ch="8"] { --hi: #EFDFC5 url(clay3d/arabi9_l8.jpg); }
+.ar-lesson.ar9-lesson[data-ch="9"] { --hi: #E7C6C1 url(clay3d/arabi9_l9.jpg); }
+.ar-lesson.ar9-lesson[data-ch="10"] { --hi: #C5D2C1 url(clay3d/arabi9_l10.jpg); }
+
+.ma-lesson[data-ch="1"] { --hi: #B4E3CF url(clay3d/riazi8_c1.jpg); }
+.ma-lesson[data-ch="2"] { --hi: #E6B0AE url(clay3d/riazi8_c2.jpg); }
+.ma-lesson[data-ch="3"] { --hi: #FAD3AA url(clay3d/riazi8_c3.jpg); }
+.ma-lesson[data-ch="4"] { --hi: #F7E5A7 url(clay3d/riazi8_c4.jpg); }
+.ma-lesson[data-ch="5"] { --hi: #B5DBEE url(clay3d/riazi8_c5.jpg); }
+.ma-lesson[data-ch="6"] { --hi: #ABECD8 url(clay3d/riazi8_c6.jpg); }
+.ma-lesson[data-ch="7"] { --hi: #DBBCE5 url(clay3d/riazi8_c7.jpg); }
+.ma-lesson[data-ch="8"] { --hi: #A0B4E9 url(clay3d/riazi8_c8.jpg); }
+.ma-lesson[data-ch="9"] { --hi: #F3E5CB url(clay3d/riazi8_c9.jpg); }
 
 .slide-body {
   padding: 28px 32px;
@@ -1806,6 +1825,111 @@ input[type="text"]:focus, input[type="number"]:focus, select:focus {
   transform: translateY(-2px);
   border-color: var(--sf-border-strong);
 }
+.ar-vis-box {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 10px 10px 8px;
+  border-radius: 16px;
+  width: 100%;
+  max-width: 156px;
+  min-width: 104px;
+  margin: 0 auto;
+  border: 1px solid rgba(15, 23, 42, 0.06);
+  transition: transform 0.16s var(--sf-ease);
+}
+.vis-card:hover .ar-vis-box {
+  transform: scale(1.03);
+}
+.ar-vis-clay-wrap {
+  position: relative;
+  width: 96px;
+  height: 96px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.ar-vis-clay {
+  width: 96px;
+  height: 96px;
+  object-fit: contain;
+  mix-blend-mode: multiply;
+  display: block;
+  user-select: none;
+  pointer-events: none;
+}
+.ar-vis-badge {
+  position: absolute;
+  bottom: 2px;
+  left: -4px;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #FFFFFF;
+  border: 2px solid currentColor;
+  box-shadow: 0 3px 10px rgba(15, 23, 42, 0.12);
+}
+.ar-vis-badge svg {
+  width: 19px;
+  height: 19px;
+}
+.ar-vis-label {
+  font-size: 0.78rem;
+  font-weight: 800;
+  line-height: 1.35;
+  text-align: center;
+  padding: 2px 8px;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.78);
+}
+
+/* کادر تمیز نمودارها و اشکال هندسی SVG داخل اسلایدها */
+.sf-diagram {
+  margin: 14px auto;
+  padding: 14px 16px 10px;
+  background: #FAFCFB;
+  border: 1px solid var(--sf-border);
+  border-radius: var(--r-lg);
+  text-align: center;
+  max-width: 620px;
+}
+.sf-diagram svg {
+  width: 100%;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+}
+.sf-diagram figcaption {
+  margin-top: 8px;
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: var(--sf-muted);
+  line-height: 1.5;
+}
+.sf-diagram-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 12px;
+  margin: 14px 0;
+}
+.sf-diagram-row .sf-diagram {
+  margin: 0;
+  max-width: none;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.sf-sign-svg {
+  width: 72px;
+  height: 72px;
+  margin: 0 auto 8px;
+  display: block;
+}
 .vis3d { margin: 0; text-align: center; }
 .vis3d img {
   width: 100%;
@@ -2192,9 +2316,9 @@ tr.vt-group-motakallem:nth-child(even) td { background: #EBF6F0; }
     gap: 12px;
   }
   .chapter-card::before {
-    height: 112px;
+    height: 152px;
     border-radius: var(--r-md);
-    background-size: auto 82%;
+    background-size: contain;
   }
   .chapter-card h2 {
     font-size: 1.04rem;

@@ -72,6 +72,16 @@
   <p>در پرتاب دو سکه ۴ حالت، سه سکه ۸ حالت (<span class="math" dir="ltr">2³</span>) و دو تاس ۳۶ حالت (<span class="math" dir="ltr">6×6</span>) وجود دارد. در مسائل چندمرحله‌ای مثل کارخانه دوچرخه‌سازی (۲ مدل × ۳ رنگ × ۲ سایز = ۱۲ نوع)، تعداد کل حالت‌ها برابر حاصل‌ضرب حالت‌های هر مرحله است.</p>
 </div>
 
+      
+<div class="notes-section">
+  <h3>۵. خلاصه طلایی مرور فصل ۸ (صفحه ۱۳۶ کتاب)</h3>
+  <ul>
+    <li><strong>دامنه تغییرات:</strong> بزرگ‌ترین داده منهای کوچک‌ترین داده (<span dir="ltr">R = max − min</span>).</li>
+    <li><strong>مرکز هر دسته:</strong> میانگین دو سر دسته (<span dir="ltr">(ابتدا + انتها) ÷ 2</span>).</li>
+    <li><strong>میانگین تقریبی داده‌های دسته‌بندی‌شده:</strong> مجموع (فراوانی × مرکز دسته) تقسیم بر کل فراوانی‌ها.</li>
+    <li><strong>احتمال رخداد A (حالت‌های هم‌شانس):</strong> تعداد حالت‌های مطلوب تقسیم بر تعداد کل حالت‌های ممکن (<span dir="ltr">P(A) = n(A) / n(S)</span>)، همیشه بین <strong>۰ و ۱</strong>.</li>
+  </ul>
+</div>
       </article>
     </section>
 
@@ -83,6 +93,9 @@
 <button class="lab-pill" data-lab="lab8-coins">🪙 شبیه‌ساز بازی دو سکه (ص ۱۳۲)</button>
 <button class="lab-pill" data-lab="lab8-dice">🎲 جدول ۳۶ حالتی دو تاس (ص ۱۳۵)</button>
 
+      
+<button class="lab-pill" data-lab="c8-calc">🧮 محاسبه‌گر میانگین و دامنه تغییرات</button>
+<button class="lab-pill" data-lab="c8-quiz">📝 آزمون مرور فصل ۸ (ص ۱۳۶)</button>
       </div>
       
 <!-- آزمایشگاه ۱: جدول فراوانی و میانگین تقریبی -->
@@ -180,6 +193,27 @@
   </div>
 </div>
 
+    
+
+<div id="c8-calc" class="lab-panel">
+  <div class="quiz-box">
+    <h3>محاسبه‌گر آماری داده‌های عددی (میانگین، دامنه، کمینه، بیشینه)</h3>
+    <p style="color:var(--ink-muted);font-size:0.9rem;margin-bottom:8px">عددها را با ویرگول انگلیسی (,) از هم جدا کنید:</p>
+    <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:12px">
+      <input id="c8_data" type="text" value="12, 15, 18, 14, 20, 11, 15" dir="ltr" style="flex:1;min-width:220px;padding:7px 10px;border:1px solid var(--border);border-radius:8px">
+      <button type="button" class="btn btn-primary" onclick="calcC8Stats()">تحلیل آماری</button>
+    </div>
+    <div id="c8_calc_out" class="feedback show ok" style="line-height:1.95"></div>
+  </div>
+</div>
+
+<div id="c8-quiz" class="lab-panel">
+  <div class="quiz-box">
+    <h3>آزمون سریع مرور فصل ۸ (صفحه ۱۳۶ کتاب)</h3>
+    <div id="c8_quiz_items"></div>
+    <div id="c8_quiz_fb" class="feedback"></div>
+  </div>
+</div>
     </section>
   </main>
 
@@ -230,6 +264,31 @@
     title: "۵. شمارش همه حالت‌ها: جدول و نمودار درختی (ص ۱۳۳–۱۳۵)",
     html: `
       <p>برای آزمایش‌های دو مرحله‌ای (مثل دو تاس یا چرخنده و تاس) از <strong>جدول</strong> و برای چند مرحله‌ای (مثل ۳ سکه یا انتخاب دوچرخه) از <strong>نمودار درختی</strong> استفاده می‌کنیم.</p>
+      <figure class="sf-diagram">
+        <svg viewBox="0 0 400 155" role="img" aria-label="نمودار درختی پرتاب دو سکه">
+          <g stroke="#94A3B8" stroke-width="2.2">
+            <line x1="65" y1="78" x2="155" y2="42"/>
+            <line x1="65" y1="78" x2="155" y2="114"/>
+            <line x1="190" y1="42" x2="265" y2="22"/>
+            <line x1="190" y1="42" x2="265" y2="62"/>
+            <line x1="190" y1="114" x2="265" y2="94"/>
+            <line x1="190" y1="114" x2="265" y2="134"/>
+          </g>
+          <circle cx="52" cy="78" r="14" fill="#0C4A36"/>
+          <text x="52" y="82" font-size="10.5" font-weight="800" fill="#FFFFFF" text-anchor="middle">شروع</text>
+          <rect x="150" y="29" width="44" height="26" rx="8" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.6"/>
+          <text x="172" y="46" font-size="12" font-weight="800" fill="#1D4ED8" text-anchor="middle">رو</text>
+          <rect x="150" y="101" width="44" height="26" rx="8" fill="#FEF3C7" stroke="#D97706" stroke-width="1.6"/>
+          <text x="172" y="118" font-size="12" font-weight="800" fill="#B45309" text-anchor="middle">پشت</text>
+          <g font-size="11.5" font-weight="800">
+            <rect x="264" y="10" width="110" height="24" rx="7" fill="#EFF6FF" stroke="#BFDBFE"/><text x="319" y="26" fill="#1D4ED8" text-anchor="middle">(رو، رو)</text>
+            <rect x="264" y="50" width="110" height="24" rx="7" fill="#ECFDF5" stroke="#A7F3D0"/><text x="319" y="66" fill="#065F46" text-anchor="middle">(رو، پشت)</text>
+            <rect x="264" y="82" width="110" height="24" rx="7" fill="#ECFDF5" stroke="#A7F3D0"/><text x="319" y="98" fill="#065F46" text-anchor="middle">(پشت، رو)</text>
+            <rect x="264" y="122" width="110" height="24" rx="7" fill="#FFFBEB" stroke="#FDE68A"/><text x="319" y="138" fill="#B45309" text-anchor="middle">(پشت، پشت)</text>
+          </g>
+        </svg>
+        <figcaption>نمودار درختی دو سکه: از ۴ حالت هم‌شانس، ۲ حالت سبز رنگ (یکی رو و یکی پشت) هستند ← احتمال 2/4 = 1/2.</figcaption>
+      </figure>
       <div class="reveal-box">
         <strong>تفاوت مهم در دو تاس (تمرین ۴ ص ۱۳۵):</strong> احتمال «هر دو تاس ۵ بیاید» با «یکی ۳ و دیگری ۵ بیاید» چه فرقی دارد؟
         <div style="margin-top:8px"><button class="btn btn-secondary btn-sm" data-reveal>نمایش پاسخ</button></div>
@@ -397,5 +456,46 @@ drawGroupLab();
   </script>
 <script src="../assets/ui.js?v=3"></script>
 <script src="../assets/sf-persist.js?v=9"></script>
+<script>
+
+function calcC8Stats(){
+  const raw=document.getElementById('c8_data').value;
+  const nums=raw.split(/[,،\s]+/).map(Number).filter(v=>!Number.isNaN(v));
+  const out=document.getElementById('c8_calc_out');
+  if(!nums.length){ out.className='feedback show bad'; out.textContent='حداقل یک عدد معتبر وارد کنید.'; return; }
+  nums.sort((a,b)=>a-b);
+  const sum=nums.reduce((a,b)=>a+b,0);
+  const mean=sum/nums.length;
+  const mn=nums[0], mx=nums[nums.length-1];
+  out.className='feedback show ok';
+  out.innerHTML=`<div>تعداد داده‌ها: <strong>${nums.length}</strong> | مجموع: <strong>${sum}</strong> | میانگین: <strong>${mean.toFixed(2).replace(/\.00$/,'')}</strong></div>
+    <div>کمینه: <strong>${mn}</strong> | بیشینه: <strong>${mx}</strong> | دامنه تغییرات (R): <strong>${mx-mn}</strong></div>
+    <div>داده‌های مرتب‌شده: <span dir="ltr">${nums.join(', ')}</span></div>`;
+  if(window.playTone) playTone('ok');
+}
+calcC8Stats();
+(function(){
+  const qs = [
+    ["۱. احتمال همیشه عددی است بین:", ["0 و 1", "−1 و 1"], 0],
+    ["۲. در پرتاب یک تاس، احتمال آمدن عدد اول (2, 3, 5):", ["1/2", "1/3"], 0],
+    ["۳. در پرتاب دو تاس، تعداد کل حالت‌های ممکن:", ["36", "12"], 0],
+    ["۴. مرکز دسته <span dir='ltr'>[10, 20)</span>:", ["15", "10"], 0],
+    ["۵. دامنه تغییرات داده‌های <span dir='ltr'>5, 12, 8, 19, 7</span>:", ["14", "12"], 0],
+    ["۶. در ۴ پرتاب متوالی سکه که همه شیر آمده، احتمال شیر در پرتاب پنجم:", ["1/2", "کمتر از 1/2"], 0]
+  ];
+  const box=document.getElementById('c8_quiz_items'); if(!box) return;
+  let score=0; const done=new Set();
+  box.innerHTML=qs.map((q,i)=>`<div class="prac-item" style="margin-bottom:10px"><div style="font-weight:700;margin-bottom:6px">${q[0]}</div><div style="display:flex;gap:8px;flex-wrap:wrap">${q[1].map((o,oi)=>`<button type="button" class="btn btn-secondary btn-sm" data-c8q="${i}" data-c8o="${oi}">${o}</button>`).join('')}</div></div>`).join('');
+  box.addEventListener('click',e=>{
+    const b=e.target.closest('[data-c8q]'); if(!b) return;
+    const i=+b.dataset.c8q, ok=+b.dataset.c8o===qs[i][2];
+    b.style.background=ok?'var(--success-soft)':'var(--danger-soft)';
+    if(ok&&!done.has(i)){ done.add(i); score++; if(window.playTone) playTone('ok'); } else if(!ok&&window.playTone) playTone('bad');
+    const fb=document.getElementById('c8_quiz_fb');
+    fb.className='feedback show '+(ok?'ok':'bad');
+    fb.textContent=ok?`آفرین! (${score} از ${qs.length})`:'دقت کن! دوباره بررسی کن.';
+  });
+})();
+</script>
 </body>
 </html>

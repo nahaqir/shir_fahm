@@ -72,6 +72,16 @@
   <p>معلوم‌ها یک طرف و مجهول‌ها طرف دیگر (با تغییر علامت). در معادله کسری، دو طرف را در ک.م.م مخرج‌ها ضرب کنید و همیشه مراقب منفی پشت کسر باشید.</p>
 </div>
 
+      
+<div class="notes-section">
+  <h3>۵. خلاصه طلایی مرور فصل ۴ (صفحه ۶۸ کتاب)</h3>
+  <ul>
+    <li><strong>جمله‌های متشابه:</strong> فقط جمله‌هایی با متغیر و توان یکسان جمع و تفریق می‌شوند (<span dir="ltr">3x² − x² = 2x²</span>).</li>
+    <li><strong>اتحادهای پایه و تله توان:</strong> <span dir="ltr">(a + b)² = a² + 2ab + b²</span> و هرگز <span dir="ltr">a² + b²</span> نیست!</li>
+    <li><strong>تجزیه (فاکتورگیری):</strong> از ب.م.م ضریب‌ها و کمترین توان متغیر مشترک فاکتور می‌گیریم (<span dir="ltr">6x² + 9x = 3x(2x + 3)</span>).</li>
+    <li><strong>معادله کسری و منفی پشت کسر:</strong> حتماً صورت کسر دوم را داخل پرانتز بگذارید تا منفی روی همه جمله‌ها پخش شود!</li>
+  </ul>
+</div>
       </article>
     </section>
 
@@ -83,6 +93,9 @@
 <button class="lab-pill" data-lab="lab4-eq">⚖️ معادله کسری و تله منفی</button>
 <button class="lab-pill" data-lab="lab4-age">⏳ ماشین زمان سن پدر (ص ۶۷)</button>
 
+      
+<button class="lab-pill" data-lab="c4-eval">🧮 ماشین مقدار عبارت جبری</button>
+<button class="lab-pill" data-lab="c4-quiz">📝 آزمون مرور فصل ۴ (ص ۶۸)</button>
       </div>
       
 <!-- آزمایشگاه ۱: مدل مساحتی (a+b)² -->
@@ -197,6 +210,29 @@
   </div>
 </div>
 
+    
+
+<div id="c4-eval" class="lab-panel">
+  <div class="quiz-box">
+    <h3>محاسبه‌گر مقدار عددی عبارت‌های مهم فصل ۴</h3>
+    <div style="display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-bottom:12px">
+      <label style="font-weight:700">x =</label>
+      <input id="c4_x" type="number" value="3" style="width:76px;padding:6px;border:1px solid var(--border);border-radius:8px;text-align:center">
+      <label style="font-weight:700">y =</label>
+      <input id="c4_y" type="number" value="-2" style="width:76px;padding:6px;border:1px solid var(--border);border-radius:8px;text-align:center">
+      <button type="button" class="btn btn-primary" onclick="evalC4Expr()">محاسبه</button>
+    </div>
+    <div id="c4_eval_out" class="feedback show ok" style="line-height:1.95"></div>
+  </div>
+</div>
+
+<div id="c4-quiz" class="lab-panel">
+  <div class="quiz-box">
+    <h3>آزمون سریع مرور فصل ۴ (صفحه ۶۸ کتاب)</h3>
+    <div id="c4_quiz_items"></div>
+    <div id="c4_quiz_fb" class="feedback"></div>
+  </div>
+</div>
     </section>
   </main>
 
@@ -392,5 +428,45 @@ updateAge();
   </script>
 <script src="../assets/ui.js?v=3"></script>
 <script src="../assets/sf-persist.js?v=9"></script>
+<script>
+
+function evalC4Expr(){
+  const x=parseFloat(document.getElementById('c4_x').value)||0;
+  const y=parseFloat(document.getElementById('c4_y').value)||0;
+  const e1 = (x+y)**2;
+  const e2 = x**2 + y**2;
+  const e3 = 2*x*(x-y);
+  const e4 = 3*x - 2*y + 5;
+  document.getElementById('c4_eval_out').innerHTML=`
+    <div dir="ltr">(x + y)² = (${x} + ${y})² = <strong>${e1}</strong></div>
+    <div dir="ltr">x² + y² = ${x*x} + ${y*y} = <strong>${e2}</strong> ${e1!==e2 ? '← تفاوت با (x+y)² = 2xy = '+(2*x*y) : ''}</div>
+    <div dir="ltr">2x(x − y) = <strong>${e3}</strong></div>
+    <div dir="ltr">3x − 2y + 5 = <strong>${e4}</strong></div>`;
+  if(window.playTone) playTone('ok');
+}
+evalC4Expr();
+(function(){
+  const qs = [
+    ["۱. حاصل <span dir='ltr'>(x + 3)²</span> برابر است با:", ["x² + 9", "x² + 6x + 9"], 1],
+    ["۲. حاصل فاکتورگیری <span dir='ltr'>6a² + 9a</span>:", ["3a(2a + 3)", "3(2a² + 3)"], 0],
+    ["۳. جواب معادله <span dir='ltr'>3x − 7 = 2x + 4</span>:", ["x = 11", "x = 3"], 0],
+    ["۴. حاصل <span dir='ltr'>−(2x − 5)</span>:", ["−2x − 5", "−2x + 5"], 1],
+    ["۵. شکل کلی یک عدد فرد طبیعی (با k طبیعی/حسابی):", ["2k + 1", "2k"], 0],
+    ["۶. اگر <span dir='ltr'>x/2 − x/3 = 1</span> باشد، مقدار x:", ["6", "5"], 0]
+  ];
+  const box=document.getElementById('c4_quiz_items'); if(!box) return;
+  let score=0; const done=new Set();
+  box.innerHTML=qs.map((q,i)=>`<div class="prac-item" style="margin-bottom:10px"><div style="font-weight:700;margin-bottom:6px">${q[0]}</div><div style="display:flex;gap:8px;flex-wrap:wrap">${q[1].map((o,oi)=>`<button type="button" class="btn btn-secondary btn-sm" data-c4q="${i}" data-c4o="${oi}">${o}</button>`).join('')}</div></div>`).join('');
+  box.addEventListener('click',e=>{
+    const b=e.target.closest('[data-c4q]'); if(!b) return;
+    const i=+b.dataset.c4q, ok=+b.dataset.c4o===qs[i][2];
+    b.style.background=ok?'var(--success-soft)':'var(--danger-soft)';
+    if(ok&&!done.has(i)){ done.add(i); score++; if(window.playTone) playTone('ok'); } else if(!ok&&window.playTone) playTone('bad');
+    const fb=document.getElementById('c4_quiz_fb');
+    fb.className='feedback show '+(ok?'ok':'bad');
+    fb.textContent=ok?`آفرین! (${score} از ${qs.length})`:'دقت کن! دوباره بررسی کن.';
+  });
+})();
+</script>
 </body>
 </html>

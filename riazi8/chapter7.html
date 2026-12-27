@@ -77,6 +77,16 @@
   <p><span class="math" dir="ltr">√(ab) = √a · √b</span> و <span class="math" dir="ltr">√(a/b) = √a / √b</span>. برای ساده‌سازی رادیکال، بزرگ‌ترین شمارنده مربع کامل آن را جدا کرده و از زیر رادیکال بیرون می‌آوریم. فراموش نکنید: <span class="math" dir="ltr">√(a + b) ≠ √a + √b</span>.</p>
 </div>
 
+      
+<div class="notes-section">
+  <h3>۵. خلاصه طلایی مرور فصل ۷ (صفحه ۱۱۸ کتاب)</h3>
+  <ul>
+    <li><strong>ضرب و تقسیم با پایه مساوی:</strong> <span dir="ltr">a^m × a^n = a^(m+n)</span> و <span dir="ltr">a^m ÷ a^n = a^(m−n)</span>.</li>
+    <li><strong>ضرب و تقسیم با توان مساوی:</strong> <span dir="ltr">a^n × b^n = (a×b)^n</span> و <span dir="ltr">a^n ÷ b^n = (a÷b)^n</span>.</li>
+    <li><strong>توان صفر:</strong> برای هر عدد غیرصفر <span dir="ltr">a^0 = 1</span>.</li>
+    <li><strong>خواص رادیکال و تله جمع:</strong> <span dir="ltr">√(a×b) = √a × √b</span> و <span dir="ltr">√(a÷b) = √a ÷ √b</span>، اما هرگز <span dir="ltr">√(a+b) ≠ √a + √b</span>!</li>
+  </ul>
+</div>
       </article>
     </section>
 
@@ -88,6 +98,9 @@
 <button class="lab-pill" data-lab="lab7-axis">🧭 رسم رادیکال روی محور با پرگار</button>
 <button class="lab-pill" data-lab="lab7-rad">🧪 ساده‌ساز رادیکال + تله √(a+b)</button>
 
+      
+<button class="lab-pill" data-lab="c7-calc">🧮 محاسبه‌گر توان و جذر تقریبی</button>
+<button class="lab-pill" data-lab="c7-quiz">📝 آزمون مرور فصل ۷ (ص ۱۱۸)</button>
       </div>
       
 <!-- آزمایشگاه ۱: قوانین توان -->
@@ -210,6 +223,27 @@
   </div>
 </div>
 
+    
+
+<div id="c7-calc" class="lab-panel">
+  <div class="quiz-box">
+    <h3>محاسبه‌گر سریع جذر تقریبی و بازه بین دو عدد صحیح</h3>
+    <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:12px">
+      <label style="font-weight:700">عدد زیر رادیکال:</label>
+      <input id="c7_val" type="number" min="0" max="10000" value="30" style="width:100px;padding:6px;border:1px solid var(--border);border-radius:8px;text-align:center">
+      <button type="button" class="btn btn-primary" onclick="calcC7Sqrt()">محاسبه</button>
+    </div>
+    <div id="c7_calc_out" class="feedback show ok" style="line-height:1.95"></div>
+  </div>
+</div>
+
+<div id="c7-quiz" class="lab-panel">
+  <div class="quiz-box">
+    <h3>آزمون سریع مرور فصل ۷ (صفحه ۱۱۸ کتاب)</h3>
+    <div id="c7_quiz_items"></div>
+    <div id="c7_quiz_fb" class="feedback"></div>
+  </div>
+</div>
     </section>
   </main>
 
@@ -254,6 +288,35 @@
     title: "۴. نمایش اعداد رادیکالی روی محور با پرگار (ص ۱۱۴)",
     html: `
       <p>عددهایی مثل <span class="math" dir="ltr">√2</span> یا <span class="math" dir="ltr">√5</span> را می‌توانیم با کمک <strong>فیثاغورس و پرگار</strong> دقیقاً روی محور نشان دهیم:</p>
+      <figure class="sf-diagram">
+        <svg viewBox="0 0 380 170" role="img" aria-label="رسم عدد رادیکال ۲ روی محور اعداد با پرگار">
+          <!-- محور -->
+          <line x1="26" y1="132" x2="358" y2="132" stroke="#334155" stroke-width="2.4"/>
+          <path d="M352 126l8 6-8 6" fill="none" stroke="#334155" stroke-width="2.2" stroke-linejoin="round"/>
+          <!-- درجه‌ها: واحد = 90px، صفر در x=70 -->
+          <line x1="70" y1="125" x2="70" y2="139" stroke="#0F172A" stroke-width="2"/>
+          <line x1="160" y1="125" x2="160" y2="139" stroke="#0F172A" stroke-width="2"/>
+          <line x1="250" y1="125" x2="250" y2="139" stroke="#0F172A" stroke-width="2"/>
+          <line x1="340" y1="125" x2="340" y2="139" stroke="#0F172A" stroke-width="2"/>
+          <!-- مثلث 1 و 1 -->
+          <polygon points="70,132 160,132 160,42" fill="#ECFDF5" stroke="#0C4A36" stroke-width="2.4" stroke-linejoin="round"/>
+          <polyline points="148,132 148,120 160,120" fill="none" stroke="#DC2626" stroke-width="1.8"/>
+          <!-- وتر √2 -->
+          <line x1="70" y1="132" x2="160" y2="42" stroke="#2563EB" stroke-width="3"/>
+          <!-- کمان پرگار شعاع 90*sqrt(2)=127.3 -->
+          <path d="M160,42 A127.3,127.3 0 0 1 197.3,132" fill="none" stroke="#D97706" stroke-width="2.5" stroke-dasharray="6 4"/>
+          <circle cx="70" cy="132" r="4" fill="#0F172A"/>
+          <circle cx="197.3" cy="132" r="5.5" fill="#D97706"/>
+          <text x="70" y="156" font-size="12.5" font-weight="800" fill="#0F172A" text-anchor="middle">0</text>
+          <text x="160" y="156" font-size="12.5" font-weight="800" fill="#0F172A" text-anchor="middle">1</text>
+          <text x="250" y="156" font-size="12.5" font-weight="800" fill="#0F172A" text-anchor="middle">2</text>
+          <text x="340" y="156" font-size="12.5" font-weight="800" fill="#0F172A" text-anchor="middle">3</text>
+          <text x="172" y="90" font-size="12" font-weight="800" fill="#065F46">1</text>
+          <text x="104" y="79" font-size="13" font-weight="800" fill="#1D4ED8">√2</text>
+          <text x="201" y="121" font-size="12.5" font-weight="800" fill="#B45309">√2 ≈ 1.41</text>
+        </svg>
+        <figcaption>وتر مثلث قائم‌الزاویه با اضلاع ۱ و ۱ دقیقاً √۲ است؛ با چرخش پرگار، جای دقیق √۲ روی محور مشخص می‌شود.</figcaption>
+      </figure>
       <ul style="padding-right:22px;margin:10px 0">
         <li>برای <span class="math" dir="ltr">√2</span>: مثلث قائم‌الزاویه با اضلاع <span class="math" dir="ltr">1</span> و <span class="math" dir="ltr">1</span> بساز (<span class="math" dir="ltr">1²+1²=2</span>) و با پرگار وترش را روی محور بخوابان!</li>
         <li>برای <span class="math" dir="ltr">√5</span>: اضلاع <span class="math" dir="ltr">2</span> و <span class="math" dir="ltr">1</span> (<span class="math" dir="ltr">2²+1²=5</span>).</li>
@@ -463,5 +526,43 @@ drawRadAxis(1);
   </script>
 <script src="../assets/ui.js?v=3"></script>
 <script src="../assets/sf-persist.js?v=9"></script>
+<script>
+
+function calcC7Sqrt(){
+  const x=parseFloat(document.getElementById('c7_val').value);
+  const out=document.getElementById('c7_calc_out');
+  if(Number.isNaN(x)||x<0){ out.className='feedback show bad'; out.textContent='عدد زیر رادیکال نباید منفی باشد!'; return; }
+  const r=Math.sqrt(x);
+  const lo=Math.floor(r), hi=Math.ceil(r);
+  const exact = lo===hi;
+  out.className='feedback show ok';
+  out.innerHTML=`<div dir="ltr"><strong>√${x} ≈ ${r.toFixed(2).replace(/\.00$/,'')}</strong></div>
+    <div>${exact ? `مربع کامل است! (${lo} × ${lo} = ${x})` : `بین دو عدد صحیح <strong>${lo}</strong> و <strong>${hi}</strong> قرار دارد (<span dir="ltr">${lo}²=${lo*lo} &lt; ${x} &lt; ${hi}²=${hi*hi}</span>).`}</div>`;
+  if(window.playTone) playTone('ok');
+}
+calcC7Sqrt();
+(function(){
+  const qs = [
+    ["۱. حاصل <span dir='ltr'>2³ × 2⁴</span> برابر است با:", ["2⁷", "4⁷"], 0],
+    ["۲. حاصل <span dir='ltr'>√(9 + 16)</span> چند است؟", ["7", "5"], 1],
+    ["۳. <span dir='ltr'>√20</span> بین کدام دو عدد صحیح متوالی است؟", ["4 و 5", "3 و 4"], 0],
+    ["۴. حاصل <span dir='ltr'>5⁷ ÷ 5³</span>:", ["5⁴", "1⁴"], 0],
+    ["۵. حاصل <span dir='ltr'>√8 × √2</span>:", ["4", "√10"], 0],
+    ["۶. حاصل <span dir='ltr'>(−3)⁰</span>:", ["1", "0"], 0]
+  ];
+  const box=document.getElementById('c7_quiz_items'); if(!box) return;
+  let score=0; const done=new Set();
+  box.innerHTML=qs.map((q,i)=>`<div class="prac-item" style="margin-bottom:10px"><div style="font-weight:700;margin-bottom:6px">${q[0]}</div><div style="display:flex;gap:8px;flex-wrap:wrap">${q[1].map((o,oi)=>`<button type="button" class="btn btn-secondary btn-sm" data-c7q="${i}" data-c7o="${oi}">${o}</button>`).join('')}</div></div>`).join('');
+  box.addEventListener('click',e=>{
+    const b=e.target.closest('[data-c7q]'); if(!b) return;
+    const i=+b.dataset.c7q, ok=+b.dataset.c7o===qs[i][2];
+    b.style.background=ok?'var(--success-soft)':'var(--danger-soft)';
+    if(ok&&!done.has(i)){ done.add(i); score++; if(window.playTone) playTone('ok'); } else if(!ok&&window.playTone) playTone('bad');
+    const fb=document.getElementById('c7_quiz_fb');
+    fb.className='feedback show '+(ok?'ok':'bad');
+    fb.textContent=ok?`آفرین! (${score} از ${qs.length})`:'دقت کن! دوباره بررسی کن.';
+  });
+})();
+</script>
 </body>
 </html>
