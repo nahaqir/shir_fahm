@@ -86,6 +86,14 @@
   </ul>
 </div>
 
+      
+<div class="notes-section">
+  <h3>تکمیل کنز الحکمة و دو کاربرد «ما» (ص ۶۶ و ۶۹)</h3>
+  <ul>
+    <li><strong>ما پرسشی:</strong> <span class="ar">ما هٰذَا الْمِصْباحُ؟</span> (این چراغ چیست؟) | <strong>ما نفی:</strong> <span class="ar">أَنا ما رَأَيْتُهُ مِنْ قَبْلُ.</span> (من قبل آن را ندیدم.)</li>
+    <li><strong>کنز الحکمة (ص ۶۹):</strong> ۱. <span class="ar">اَلْعُلَماءُ مَصابيحُ الْأَرْضِ.</span> (دانشمندان چراغ‌های زمینند.) · ۲. <span class="ar">اَلْعِلْمُ خَزائِنُ وَ مِفْتاحُهَا السُّؤالُ.</span> (دانش گنج‌هاست و کلید آن پرسش است.)</li>
+  </ul>
+</div>
       </article>
     </section>
 
@@ -95,6 +103,7 @@
 <button class="lab-pill" data-lab="l5-odd">🎯 کلمه ناهماهنگ (تمرین ۳ ص ۶۸)</button>
 <button class="lab-pill" data-lab="l5-story">💬 درک متن دوستی (ص ۶۷)</button>
 <button class="lab-pill" data-lab="l5-prac">✍️ تمرین عملی منفی‌سازی با «ما»</button>
+<button class="lab-pill" data-lab="l5-kanz">📜 آزمون کنز الحکمة و ما (ص ۶۹)</button>
 <button class="lab-pill" data-lab="l5-fc">🗂 فلش‌کارت واژگان درس ۵</button>
 </div>
       
@@ -143,6 +152,13 @@
   </div>
 </div>
 
+<div id="l5-kanz" class="lab-panel">
+  <div class="quiz-box">
+    <h3>آزمون کنز الحکمة و تفاوت زمان‌ها (ص ۶۹)</h3>
+    <div id="l5_kanz_items"></div>
+    <div id="l5_kanz_fb" class="feedback"></div>
+  </div>
+</div>
 <div id="l5-fc" class="lab-panel">
   <h3 style="margin-bottom:10px">واژگان درس پنجم (روی هر کارت بزن)</h3>
   <div id="fc5" class="fc-grid"></div>
@@ -153,51 +169,117 @@
 
   <script>window.CHAPTER_SLIDES = [
   {
-    title: "۱. متن درس پنجم — بخش اول: آشنایی آیلار و اسرین (ص ۶۳)",
-    html: `
-      <div class="vis-grid">
-        <div class="vis-card"><div data-vis="girl"></div><div class="vis-ar">أَسرين (مِن سَنَندَج)</div><div class="vis-fa">به کردی: الدَّمع (اشک)</div></div>
-        <div class="vis-card"><div data-vis="girl"></div><div class="vis-ar">آيلار (مِن تَبريز)</div><div class="vis-fa">به ترکی: الأَقمار (ماه‌ها)</div></div>
-      </div>
-      <p>اسرین دانش‌آموز کلاس دوم متوسطه (هشتم) از سنندج است که به‌خاطر مأموریت اداری ۲ساله پدرش به تهران آمده و ۲ هفته تنها ماند. در هفته سوم، روز شنبه (<span class="ar">يَومَ السَّبتِ</span>)، آیلار در حیاط مدرسه با او گفت‌وگو را شروع کرد.</p>`
+    title: "۱. متن درس ۵ — بخش اول: آشنایی آیلار و اسرین (ص ۶۳)",
+    html: `<div class="story-intro">اسرین دانش‌آموز جدیدی است که از سنندج به تهران آمده. در هفته سوم، هم‌کلاسی‌اش آیلار (اهل تبریز) با او گفت‌وگو می‌کند.</div>
+<div class="sent-toolbar"><span>روی هر جمله کلیک کنید تا ترجمه و واژه‌های مهم آن باز شود.</span><button type="button" class="btn btn-secondary btn-sm" data-toggle-all-sents>نمایش همه ترجمه‌ها ▾</button></div>
+<div class="sent-list">
+<div class="sent-item" role="button" tabindex="0">
+              <div class="sent-ar"><span>«أَسْرين» طالِبَةٌ فِي الصَّفِّ الثّانِي الْمُتَوَسِّطِ. هِيَ جاءَتْ مِنْ «سَنَنْدَج» إِلىٰ «طِهْران». بَقِيَتْ مُدَّةَ أُسْبوعَيْنِ وَحيدَةً.</span><span class="sent-chevron">ترجمه ▾</span></div>
+              <div class="sent-detail">
+                <div class="sent-fa">«اسرین» دانش‌آموز پایه دوم متوسطه است. او از سنندج به تهران آمده است. به مدت دو هفته تنها ماند.</div>
+                <div class="sent-vocab"><span class="sv-chip"><b>بَقِيَتْ:</b> ماند</span><span class="sv-chip"><b>أُسْبوعَيْنِ:</b> دو هفته</span><span class="sv-chip"><b>وَحيدَة:</b> تنها</span></div>
+              </div>
+            </div>
+<div class="sent-item" role="button" tabindex="0">
+              <div class="sent-ar"><span>فِي الْأُسْبوعِ الثّالِثِ، جاءَتْ إِلَيْها إِحْدىٰ زَميلاتِها بِاسْمِ «آيلار» وَ بَدَأَتْ بِالْحِوارِ مَعَها في ساحَةِ الْمَدْرَسَةِ.</span><span class="sent-chevron">ترجمه ▾</span></div>
+              <div class="sent-detail">
+                <div class="sent-fa">در هفته سوم، یکی از هم‌کلاسی‌هایش به نام «آیلار» نزد او آمد و در حیاط مدرسه با او گفت‌وگو را آغاز کرد.</div>
+                <div class="sent-vocab"><span class="sv-chip"><b>بَدَأَتْ:</b> آغاز کرد</span><span class="sv-chip"><b>الْحِوار:</b> گفت‌وگو</span><span class="sv-chip"><b>ساحَة:</b> حیاط/میدان</span></div>
+              </div>
+            </div>
+<div class="sent-item" role="button" tabindex="0">
+              <div class="sent-ar"><span>كَيْفَ حالُكِ؟ — اَلْحَمْدُ لِلّٰهِ؛ جَيِّدَةٌ. مَا اسْمُكِ؟ — اِسْمي أَسْرين، بِالْكُرْدِيَّةِ بِمَعْنَى الدَّمْعِ.</span><span class="sent-chevron">ترجمه ▾</span></div>
+              <div class="sent-detail">
+                <div class="sent-fa">حالت چطور است؟ — خدا را شکر خوبم. اسمت چیست؟ — اسمم اسرین است، در کردی به معنای اشک.</div>
+                <div class="sent-vocab"><span class="sv-chip"><b>الدَّمْع:</b> اشک</span><span class="sv-chip"><b>بِمَعْنىٰ:</b> به معنای</span></div>
+              </div>
+            </div>
+<div class="sent-item" role="button" tabindex="0">
+              <div class="sent-ar"><span>اِسْمي آيلار؛ بِالتُّرْكِيَّةِ بِمَعْنَى الْأَقْمارِ.</span><span class="sent-chevron">ترجمه ▾</span></div>
+              <div class="sent-detail">
+                <div class="sent-fa">اسمم آیلار است؛ در ترکی به معنای ماه‌ها (جمع قمر).</div>
+                <div class="sent-vocab"><span class="sv-chip"><b>الْأَقْمار:</b> ماه‌ها</span><span class="sv-chip"><b>اِسْم جَميل:</b> اسم زیبا</span></div>
+              </div>
+            </div>
+<div class="sent-item" role="button" tabindex="0">
+              <div class="sent-ar"><span>مِنْ أَيِّ مَدينَةٍ أَنْتِ؟ — أَنا مِنْ سَنَنْدَج. أَ أَنْتِ مِنْ طِهْران؟ — لا؛ أَنا مِنْ تَبْريز وَ ساكِنَةٌ هُنا. فَأَنْتِ مِثْلي أَيْضاً.</span><span class="sent-chevron">ترجمه ▾</span></div>
+              <div class="sent-detail">
+                <div class="sent-fa">اهل کدام شهر هستی؟ — من از سنندجم. آیا تو از تهران هستی؟ — نه؛ من از تبریز هستم و اینجا ساکنم. پس تو هم مثل من هستی.</div>
+                <div class="sent-vocab"><span class="sv-chip"><b>ساكِنَة:</b> ساکن</span><span class="sv-chip"><b>مِثْلي:</b> مثل من</span></div>
+              </div>
+            </div>
+</div>`
   },
   {
-    title: "۲. متن درس پنجم — بخش دوم: همسایه و هم‌کلاسی! (ص ۶۴)",
-    html: `
-      <div class="qa-row"><strong>آيلار:</strong> أَينَ بَيتُكُم؟ — <strong>أَسرين:</strong> في ساحَةِ خُراسانَ. — <strong>آيلار:</strong> عَجَباً! بَيتُنا في نَفسِ المَكانِ! فَنَحنُ <span class="ar">جارَتانِ وَ زَميلَتانِ</span>.</div>
-      <div class="qa-row"><strong>آيلار:</strong> هَل تَأْتينَ إِلَی بَيتِنا؟ — <strong>أَسرين:</strong> بِكُلِّ سُرورٍ، بَعدَما يَسمَحُ لي والِدي وَ تَقبَلُ والِدَتي.</div>
-      <div class="callout why">
-        <div class="callout-title">💙 حدیث پایانی درس (امام علی ع)</div>
-        <span class="ar">الغَريبُ مَن لَيسَ لَهُ حَبيبٌ.</span> — غریب کسی است که دوستی ندارد.
-      </div>`
+    title: "۲. متن درس ۵ — بخش دوم: همسایه و هم‌کلاسی! (ص ۶۴)",
+    html: `<div class="story-intro">در ادامه گفت‌وگو، آیلار و اسرین متوجه می‌شوند که خانه هر دو در میدان خراسان است و همسایه یکدیگرند.</div>
+<div class="sent-toolbar"><span>روی هر جمله کلیک کنید تا ترجمه و واژه‌های مهم آن باز شود.</span><button type="button" class="btn btn-secondary btn-sm" data-toggle-all-sents>نمایش همه ترجمه‌ها ▾</button></div>
+<div class="sent-list">
+<div class="sent-item" role="button" tabindex="0">
+              <div class="sent-ar"><span>أَيْنَ بَيْتُكُمْ؟ — في ساحَةِ خُراسان. — عَجَباً! بَيْتُنا في نَفْسِ الْمَكانِ.</span><span class="sent-chevron">ترجمه ▾</span></div>
+              <div class="sent-detail">
+                <div class="sent-fa">خانه‌تان کجاست؟ — در میدان خراسان. — عجب! خانه ما هم در همان مکان است.</div>
+                <div class="sent-vocab"><span class="sv-chip"><b>نَفْسُ الْمَكان:</b> همان مکان</span><span class="sv-chip"><b>عَجَباً:</b> عجب!</span></div>
+              </div>
+            </div>
+<div class="sent-item" role="button" tabindex="0">
+              <div class="sent-ar"><span>أَ تَصْدُقينَ؟! — نَعَم؛ بِالتَّأْكيدِ؛ مَتىٰ جِئْتُمْ؟ — جِئْنا قَبْلَ شَهْرٍ.</span><span class="sent-chevron">ترجمه ▾</span></div>
+              <div class="sent-detail">
+                <div class="sent-fa">راست می‌گویی؟! — بله؛ به‌طور حتم؛ کی آمدید؟ — یک ماه پیش آمدیم.</div>
+                <div class="sent-vocab"><span class="sv-chip"><b>بِالتَّأْكيدِ:</b> حتماً</span><span class="sv-chip"><b>جِئْنا:</b> آمدیم</span></div>
+              </div>
+            </div>
+<div class="sent-item" role="button" tabindex="0">
+              <div class="sent-ar"><span>فَنَحْنُ جارَتانِ وَ زَميلَتانِ. — فَكَيْفَ ما رَأَيْتُكِ حَتَّى الْآنَ؟</span><span class="sent-chevron">ترجمه ▾</span></div>
+              <div class="sent-detail">
+                <div class="sent-fa">پس ما دو همسایه و دو هم‌کلاسی هستیم. — پس چطور تا الان تو را ندیده‌ام؟</div>
+                <div class="sent-vocab"><span class="sv-chip"><b>جارَتانِ:</b> دو همسایه زن</span><span class="sv-chip"><b>زَميلَتانِ:</b> دو هم‌کلاسی زن</span></div>
+              </div>
+            </div>
+<div class="sent-item" role="button" tabindex="0">
+              <div class="sent-ar"><span>هَلْ تَأْتينَ إِلىٰ بَيْتِنا؟ — بِكُلِّ سُرورٍ. — مَتىٰ؟ — بَعْدَما يَسْمَحُ لي والِدي وَ تَقْبَلُ والِدَتي.</span><span class="sent-chevron">ترجمه ▾</span></div>
+              <div class="sent-detail">
+                <div class="sent-fa">آیا به خانه ما می‌آیی؟ — با کمال میل. — کی؟ — بعد از اینکه پدرم اجازه دهد و مادرم بپذیرد.</div>
+                <div class="sent-vocab"><span class="sv-chip"><b>بِكُلِّ سُرورٍ:</b> با کمال میل</span><span class="sv-chip"><b>يَسْمَحُ:</b> اجازه می‌دهد</span></div>
+              </div>
+            </div>
+<div class="sent-item" role="button" tabindex="0">
+              <div class="sent-ar"><span>قالَ الْإِمامُ عَلِيٌّ: «اَلْغَريبُ مَنْ لَيْسَ لَهُ حَبيبٌ.»</span><span class="sent-chevron">ترجمه ▾</span></div>
+              <div class="sent-detail">
+                <div class="sent-fa">امام علی (ع) فرمود: «غریب کسی است که دوستی ندارد.»</div>
+                <div class="sent-vocab"><span class="sv-chip"><b>الْغَريب:</b> غریب/تنها</span><span class="sv-chip"><b>حَبيب:</b> دوست</span></div>
+              </div>
+            </div>
+</div>`
   },
   {
-    title: "۳. تثبیت فعل مضارع (۴) با تصاویر — ص ۶۵",
+    title: "۳. تثبیت فعل مضارع (۴) با ضمیرهای تا اینجا (ص ۶۵)",
     html: `
-      <div class="vis-grid">
-        <div class="vis-card"><div data-vis="boy"></div><div class="vis-ar">هذَا العُصفورُ <span class="hl">يَـ</span>شرَبُ الماءَ.</div><div class="vis-fa">این گنجشک (مذکر) آب می‌نوشد.</div></div>
-        <div class="vis-card"><div data-vis="girl"></div><div class="vis-ar">هذِهِ الزَّرافَةُ <span class="hl">تَـ</span>شرَبُ الماءَ.</div><div class="vis-fa">این زرافه (مؤنث) آب می‌نوشد.</div></div>
-        <div class="vis-card"><div data-vis="boys_group"></div><div class="vis-ar">نَحنُ <span class="hl">نَـ</span>لعَبُ / <span class="hl">نَـ</span>عمَلُ فِي المُختَبَرِ.</div><div class="vis-fa">ما بازی می‌کنیم / در آزمایشگاه کار می‌کنیم.</div></div>
-      </div>`
+      <p>در این درس، ۶ صیغه فعل مضارع (<span class="ar">أَفْعَلُ، تَفْعَلُ، تَفْعَلينَ، يَفْعَلُ، تَفْعَلُ، نَفْعَلُ</span>) در جمله‌های روزمره دوستی و خانواده مرور می‌شود:</p>
+      <table class="clean-table">
+        <tr><th>جمله</th><th>ضمیر و فعل</th><th>ترجمه</th></tr>
+        <tr><td class="ar">يَسْمَحُ لي والِدي</td><td>هُوَ يَسْمَحُ</td><td>پدرم به من اجازه می‌دهد</td></tr>
+        <tr><td class="ar">تَقْبَلُ والِدَتي</td><td>هِيَ تَقْبَلُ</td><td>مادرم می‌پذیرد</td></tr>
+        <tr><td class="ar">هَلْ تَأْتينَ إِلىٰ بَيْتِنا؟</td><td>أَنْتِ تَأْتينَ</td><td>آیا به خانه ما می‌آیی؟</td></tr>
+        <tr><td class="ar">سَأَسْأَلُهُما</td><td>أَنا سَأَسْأَلُ</td><td>از آن دو خواهم پرسید</td></tr>
+      </table>`
   },
   {
     title: "۴. فن ترجمه: دو کاربرد مهم کلمه «ما» (ص ۶۶)",
     html: `
       <table class="clean-table">
-        <tr><th>کاربرد «ما»</th><th>نشانه تشخیص</th><th>مثال قرآنی و ترجمه</th></tr>
-        <tr><td><strong>۱. «ما»ی نفی (منفی‌ساز)</strong></td><td>قبل از فعل ماضی می‌آید</td><td><span class="ar">ما سَمِعْنا</span> (نشنیدیم)<br><span class="ar">ما ظَلَمْناهُم وَلكِن ظَلَموا أَنفُسَهُم</span> (به آن‌ها ستم نکردیم ولی به خودشان ستم کردند)</td></tr>
-        <tr><td><strong>۲. «ما»ی پرسشی</strong></td><td>در اول سؤال می‌آید (چیست؟)</td><td><span class="ar">ما تِلكَ بِيَمينِكَ يا موسى؟</span> (ای موسی آن چیست در دست راستت؟)<br><span class="ar">ما ذلِكَ الشَّيءُ في يَدِكَ؟</span> (آن چیز در دستت چیست؟)</td></tr>
+        <tr><th>نوع «ما»</th><th>جایگاه در جمله</th><th>مثال</th><th>ترجمه</th></tr>
+        <tr><td><strong>ما استفهام (پرسشی)</strong></td><td>قبل از اسم</td><td class="ar">ما مِهْنَةُ أَبيكِ؟</td><td>شغل پدرت <strong>چیست</strong>؟</td></tr>
+        <tr><td><strong>ما نفی (منفی‌ساز)</strong></td><td>قبل از فعل ماضی</td><td class="ar">ما رَأَيْتُكِ حَتَّى الْآنَ</td><td>تا الان تو را <strong>ندیدم</strong></td></tr>
       </table>`
   },
   {
-    title: "۵. کنز الحکمة (۵ حدیث درباره علم و علما — ص ۶۹)",
+    title: "۵. کنز الحکمة (حدیث درباره علم و علما — ص ۶۹)",
     html: `
-      <ul style="padding-right:22px;margin:10px 0">
-        <li><span class="ar">العُلَماءُ مَصابيحُ الأَرضِ.</span> (پیامبر ﷺ: دانشمندان چراغ‌های زمین‌اند.)</li>
-        <li><span class="ar">العِلمُ خَزائِنُ وَ مِفتاحُهَا السُّؤالُ.</span> (پیامبر ﷺ: علم گنجینه‌هاست و کلید آن پرسیدن است.)</li>
-        <li><span class="ar">إِنَّ العِلمَ حَياةُ القُلوبِ وَ نورُ الأَبصارِ.</span> (امام علی ع: همانا دانش زندگی دل‌ها و روشنایی دیدگان است.)</li>
-        <li><span class="ar">أَعلَمُ النّاسِ مَن جَمَعَ عِلمَ النّاسِ إِلَی عِلمِهِ.</span> (پیامبر ﷺ: داناترین مردم کسی است که دانش مردم را به دانش خود بیفزاید.)</li>
-        <li><span class="ar">العِلمُ خَيرٌ مِنَ المالِ؛ العِلمُ يَحرُسُكَ وَ أَنتَ تَحرُسُ المالَ.</span> (امام علی ع: دانش از مال بهتر است؛ دانش تو را نگهبانی می‌دهد و تو از مال نگهبانی می‌کنی.)</li>
+      <ul>
+        <li><span class="ar">اَلْعُلَماءُ مَصابيحُ الْأَرْضِ.</span> ← دانشمندان چراغ‌های زمین هستند.</li>
+        <li><span class="ar">اَلْعِلْمُ خَزائِنُ وَ مِفْتاحُهَا السُّؤالُ.</span> ← دانش گنج‌هاست و کلید آن پرسیدن است.</li>
+        <li><span class="ar">اَلتَّفَكُّرُ في آياتِ اللّٰهِ عِبادَةٌ.</span> ← اندیشیدن در نشانه‌های خدا عبادت است.</li>
       </ul>`
   }
 ];</script>
@@ -297,5 +379,27 @@ renderFlashcards('fc5', [
 </script>
 <script src="../assets/ui.js?v=3"></script>
 <script src="../assets/sf-persist.js?v=9"></script>
+<script>
+(function(){
+  const qs = [
+    ["۱. «اَلْعُلَماءُ مَصابيحُ الْأَرْضِ.»", ["دانشمندان چراغ‌های زمینند.", "دانش گنج‌هاست."], 0],
+    ["۲. «اَلْعِلْمُ خَزائِنُ وَ مِفْتاحُهَا السُّؤالُ.»", ["غریب کسی است که دوستی ندارد.", "دانش گنج‌هاست و کلید آن پرسش است."], 1],
+    ["۳. در «ما رَأَيْتُهُ مِنْ قَبْلُ»، «ما» چه نقشی دارد؟", ["پرسشی (چیست)", "منفی‌ساز ماضی (نـ...)"], 1],
+    ["۴. «نَحْنُ سَنَرْجِعُ بَعْدَ ساعَةٍ»:", ["یک ساعت پیش برگشتیم.", "یک ساعت بعد برخواهیم گشت."], 1]
+  ];
+  const box = document.getElementById('l5_kanz_items'); if(!box) return;
+  let score = 0; const done = new Set();
+  box.innerHTML = qs.map((q,i)=>`<div class="prac-item" style="margin-bottom:10px"><div style="font-weight:700;margin-bottom:6px">${q[0]}</div><div style="display:flex;gap:8px;flex-wrap:wrap">${q[1].map((o,oi)=>`<button type="button" class="btn btn-secondary btn-sm" data-l5q="${i}" data-l5o="${oi}">${o}</button>`).join('')}</div></div>`).join('');
+  box.addEventListener('click', (e)=>{
+    const b = e.target.closest('[data-l5q]'); if(!b) return;
+    const i = +b.dataset.l5q, ok = +b.dataset.l5o === qs[i][2];
+    b.style.background = ok ? 'var(--success-soft)' : 'var(--danger-soft)';
+    if(ok && !done.has(i)){ done.add(i); score++; playTone('ok'); } else if(!ok) playTone('bad');
+    const fb = document.getElementById('l5_kanz_fb');
+    fb.className = 'feedback show ' + (ok ? 'ok' : 'bad');
+    fb.textContent = ok ? `آفرین! (${score} از ${qs.length})` : 'دقت کن! دوباره بررسی کن.';
+  });
+})();
+</script>
 </body>
 </html>

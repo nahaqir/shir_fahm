@@ -88,6 +88,17 @@
   </ul>
 </div>
 
+      
+<div class="notes-section">
+  <h3>۴. کنز الحکمة (۵ حدیث حضرت علی ع درباره عقل — ص ۴۴)</h3>
+  <ul>
+    <li><span class="ar">اَلْإِنْسانُ بِعَقْلِهِ.</span> ← انسان به عقلش است.</li>
+    <li><span class="ar">اَلْعَقْلُ حِفْظُ التَّجارِبِ.</span> ← عقل حفظ تجربه‌هاست.</li>
+    <li><span class="ar">ثَمَرَةُ الْعَقْلِ مُداراةُ النّاسِ.</span> ← میوه عقل، مدارا با مردم است.</li>
+    <li><span class="ar">كُلُّ شَيْءٍ يَحْتاجُ إِلَى الْعَقْلِ.</span> ← هر چیزی به عقل نیاز دارد.</li>
+    <li><span class="ar">غايَةُ الْعَقْلِ الِاعْتِرافُ بِالْجَهْلِ.</span> ← نهایت عقل، اعتراف به نادانی است.</li>
+  </ul>
+</div>
       </article>
     </section>
 
@@ -97,6 +108,7 @@
 <button class="lab-pill" data-lab="l3-jobs">👷 مسابقه تصویری شغل‌های عربی (ص ۴۲-۴۳)</button>
 <button class="lab-pill" data-lab="l3-comp">💬 درک متن درس ۳ (تمرین ۱ ص ۴۰)</button>
 <button class="lab-pill" data-lab="l3-prac">✍️ تمرین عملی آینده‌سازی و مؤنث‌سازی</button>
+<button class="lab-pill" data-lab="l3-kanz">📜 کنز الحکمة و تمرین ۳ (آینده و مضارع)</button>
 <button class="lab-pill" data-lab="l3-fc">🗂 فلش‌کارت واژگان درس ۳</button>
 </div>
       
@@ -167,6 +179,16 @@
   </div>
 </div>
 
+
+<div id="l3-kanz" class="lab-panel">
+  <div class="quiz-box">
+    <h3>آزمون ترجمه احادیث عقل (ص ۴۴) و تشخیص زمان (تمرین ۳ ص ۴۱-۴۲)</h3>
+    <p style="color:var(--ink-muted);font-size:0.9rem;margin-bottom:12px">گزینه صحیح را برای هر عبارت انتخاب کنید.</p>
+    <div id="l3_kanz_items"></div>
+    <div id="l3_kanz_fb" class="feedback"></div>
+  </div>
+</div>
+
 <div id="l3-fc" class="lab-panel">
   <h3 style="margin-bottom:10px">واژگان درس سوم (روی هر کارت بزن)</h3>
   <div id="fc3" class="fc-grid"></div>
@@ -177,68 +199,157 @@
 
   <script>window.CHAPTER_SLIDES = [
   {
-    title: "۱. متن درس سوم — بخش اول: گفت‌وگوی کلاس درباره شغل آینده (ص ۳۷)",
-    html: `
-      <p>معلم وارد کلاس شد و گفت: <span class="ar">دَرسُ اليَومِ حَولَ مِهنَةِ المُستَقبَلِ.</span> و پرسید: <span class="ar">أَيَّ مِهنَةٍ تُحِبُّ؟</span></p>
-      <ul style="padding-right:22px;margin:8px 0">
-        <li><strong>صادق:</strong> کشاورزی (<span class="ar">الزِّراعَة</span>) را دوست دارم چون برای پیشرفت کشور مهم است. مهندس کشاورزی خواهم شد (<span class="ar">سَوفَ أَصيرُ مُهَندِساً زِراعيّاً</span>).</li>
-        <li><strong>ناصر:</strong> فروش کتاب (<span class="ar">بَيعَ الكُتُبِ</span>) را دوست دارم چون کتاب‌ها گنج‌ها هستند و پیامبر ﷺ فرمود: <span class="ar">الكُتُبُ بَساتينُ العُلَماءِ.</span></li>
-        <li><strong>قاسم:</strong> مخترع خواهم شد (<span class="ar">سَأَصيرُ مُختَرِعاً</span>) و گوشی همراه جدیدی خواهم ساخت.</li>
-        <li><strong>منصور:</strong> ورزش را دوست دارم؛ من بازیکن ممتازی در فوتبال هستم.</li>
-      </ul>`
+    title: "۱. متن درس ۳ — بخش اول: شغل آینده من (ص ۳۷)",
+    html: `<div class="story-intro">معلم وارد کلاس می‌شود و از دانش‌آموزان می‌پرسد چه شغلی را در آینده دوست دارند؛ صادق، ناصر، قاسم و منصور پاسخ می‌دهند.</div>
+<div class="sent-toolbar"><span>روی هر جمله کلیک کنید تا ترجمه و واژه‌های مهم آن باز شود.</span><button type="button" class="btn btn-secondary btn-sm" data-toggle-all-sents>نمایش همه ترجمه‌ها ▾</button></div>
+<div class="sent-list">
+<div class="sent-item" role="button" tabindex="0">
+              <div class="sent-ar"><span>دَخَلَ الْمُدَرِّسُ فِي الصَّفِّ وَ قالَ: «دَرْسُ الْيَوْمِ حَوْلَ مِهْنَةِ الْمُسْتَقْبَلِ.» فَسَأَلَ: أَيَّ مِهْنَةٍ تُحِبُّ؟</span><span class="sent-chevron">ترجمه ▾</span></div>
+              <div class="sent-detail">
+                <div class="sent-fa">معلم وارد کلاس شد و گفت: «درس امروز درباره شغل آینده است.» پس پرسید: چه شغلی را دوست داری؟</div>
+                <div class="sent-vocab"><span class="sv-chip"><b>الْمُسْتَقْبَل:</b> آینده</span><span class="sv-chip"><b>مِهْنَة:</b> شغل</span><span class="sv-chip"><b>تُحِبُّ:</b> دوست داری</span></div>
+              </div>
+            </div>
+<div class="sent-item" role="button" tabindex="0">
+              <div class="sent-ar"><span>صادِقٌ: أَنا أُحِبُّ الزِّراعَةَ لِأَنَّها عَمَلٌ مُهِمٌّ لِتَقَدُّمِ الْبِلادِ. سَوْفَ أَصيرُ مُهَنْدِساً زِراعِيّاً.</span><span class="sent-chevron">ترجمه ▾</span></div>
+              <div class="sent-detail">
+                <div class="sent-fa">صادق: من کشاورزی را دوست دارم زیرا کاری مهم برای پیشرفت کشور است. مهندس کشاورزی خواهم شد.</div>
+                <div class="sent-vocab"><span class="sv-chip"><b>تَقَدُّم:</b> پیشرفت</span><span class="sv-chip"><b>الْبِلاد:</b> کشور</span><span class="sv-chip"><b>سَوْفَ أَصيرُ:</b> خواهم شد</span></div>
+              </div>
+            </div>
+<div class="sent-item" role="button" tabindex="0">
+              <div class="sent-ar"><span>ناصِرٌ: أَنا أُحِبُّ بَيْعَ الْكُتُبِ؛ لِأَنَّ الْكُتُبَ كُنوزٌ. قالَ رَسولُ اللّٰهِ عَنْها: «اَلْكُتُبُ بَساتينُ الْعُلَماءِ.»</span><span class="sent-chevron">ترجمه ▾</span></div>
+              <div class="sent-detail">
+                <div class="sent-fa">ناصر: من فروش کتاب را دوست دارم؛ زیرا کتاب‌ها گنج‌ها هستند. پیامبر خدا درباره آن‌ها فرمود: «کتاب‌ها بوستان‌های دانشمندانند.»</div>
+                <div class="sent-vocab"><span class="sv-chip"><b>بَيْع:</b> فروش</span><span class="sv-chip"><b>كُنوز:</b> گنج‌ها</span><span class="sv-chip"><b>بَساتين:</b> بوستان‌ها</span></div>
+              </div>
+            </div>
+<div class="sent-item" role="button" tabindex="0">
+              <div class="sent-ar"><span>قاسِمٌ: سَأَصيرُ مُخْتَرِعاً وَ سَوْفَ أَصْنَعُ جَوّالاً جَديداً.</span><span class="sent-chevron">ترجمه ▾</span></div>
+              <div class="sent-detail">
+                <div class="sent-fa">قاسم: مخترع خواهم شد و گوشی همراه جدیدی خواهم ساخت.</div>
+                <div class="sent-vocab"><span class="sv-chip"><b>سَأَصيرُ:</b> خواهم شد</span><span class="sv-chip"><b>مُخْتَرِع:</b> مخترع</span><span class="sv-chip"><b>جَوّال:</b> گوشی همراه</span></div>
+              </div>
+            </div>
+<div class="sent-item" role="button" tabindex="0">
+              <div class="sent-ar"><span>مَنصورٌ: أَنا أُحِبُّ الرِّياضَةَ. أَنا لاعِبٌ مُمتازٌ في كُرَةِ الْقَدَمِ.</span><span class="sent-chevron">ترجمه ▾</span></div>
+              <div class="sent-detail">
+                <div class="sent-fa">منصور: من ورزش را دوست دارم. من بازیکن ممتازی در فوتبال هستم.</div>
+                <div class="sent-vocab"><span class="sv-chip"><b>الرِّياضَة:</b> ورزش</span><span class="sv-chip"><b>لاعِب:</b> بازیکن</span></div>
+              </div>
+            </div>
+</div>`
   },
   {
-    title: "۲. متن درس سوم — بخش دوم: هدف از انتخاب شغل (ص ۳۸)",
-    html: `
-      <ul style="padding-right:22px;margin:8px 0">
-        <li><strong>امین:</strong> چشم‌پزشکی (<span class="ar">طِبَّ العُيونِ</span>) را دوست دارم؛ برای خدمت به مردم پزشک خواهم شد.</li>
-        <li><strong>عارف:</strong> هدف از انتخاب شغل، <strong>خدمت به مردم</strong> (<span class="ar">خِدمَةُ النّاسِ</span>) است؛ زیرا هر یک از ما به دیگران نیاز دارد.</li>
-        <li><strong>حامد:</strong> هر شغلی مهم است و کشور به همه شغل‌ها نیاز دارد.</li>
-      </ul>
-      <div class="callout why">
-        <div class="callout-title">🌟 حدیث پایانی متن درس (ص ۳۸)</div>
-        <span class="ar">عَلَينا بِاحتِرامِ كُلِّ المِهَنِ. قالَ رَسولُ اللهِ ﷺ: «خَيرُ النّاسِ أَنفَعُهُم لِلنّاسِ.»</span><br>
-        بر ماست که به همه شغل‌ها احترام بگذاریم. پیامبر ﷺ فرمود: «بهترین مردم، سودمندترین آن‌ها برای مردم است.»
-      </div>`
+    title: "۲. متن درس ۳ — بخش دوم: هدف از انتخاب شغل (ص ۳۸)",
+    html: `<div class="story-intro">امین چشم‌پزشکی را انتخاب می‌کند و معلم از هدف اصلی انتخاب شغل و اهمیت همه شغل‌ها در جامعه می‌پرسد.</div>
+<div class="sent-toolbar"><span>روی هر جمله کلیک کنید تا ترجمه و واژه‌های مهم آن باز شود.</span><button type="button" class="btn btn-secondary btn-sm" data-toggle-all-sents>نمایش همه ترجمه‌ها ▾</button></div>
+<div class="sent-list">
+<div class="sent-item" role="button" tabindex="0">
+              <div class="sent-ar"><span>أَمينٌ: أَنا أُحِبُّ طِبَّ الْعُيونِ. سَوْفَ أَصيرُ طَبيباً لِخِدْمَةِ النّاسِ.</span><span class="sent-chevron">ترجمه ▾</span></div>
+              <div class="sent-detail">
+                <div class="sent-fa">امین: من چشم‌پزشکی را دوست دارم. برای خدمت به مردم پزشک خواهم شد.</div>
+                <div class="sent-vocab"><span class="sv-chip"><b>طِبُّ الْعُيون:</b> چشم‌پزشکی</span><span class="sv-chip"><b>لِخِدْمَةِ النّاسِ:</b> برای خدمت به مردم</span></div>
+              </div>
+            </div>
+<div class="sent-item" role="button" tabindex="0">
+              <div class="sent-ar"><span>اَلطُّلّابُ ذَكَروا أَصْحابَ الْمِهَنِ كَالْمُدَرِّسِ وَ الْخَبّازِ وَ الشُّرْطِيِّ وَ الْحَلْوانِيِّ وَ الْبائِعِ وَ الْمُمَرِّضِ وَ الْحَدّادِ وَ غَيْرِهِمْ.</span><span class="sent-chevron">ترجمه ▾</span></div>
+              <div class="sent-detail">
+                <div class="sent-fa">دانش‌آموزان صاحبان شغل‌ها مانند معلم، نانوا، پلیس، شیرینی‌فروش، فروشنده، پرستار، آهنگر و غیر آن‌ها را نام بردند.</div>
+                <div class="sent-vocab"><span class="sv-chip"><b>أَصْحابُ الْمِهَن:</b> صاحبان شغل‌ها</span><span class="sv-chip"><b>الْخَبّاز:</b> نانوا</span><span class="sv-chip"><b>الْحَدّاد:</b> آهنگر</span></div>
+              </div>
+            </div>
+<div class="sent-item" role="button" tabindex="0">
+              <div class="sent-ar"><span>اَلْمُدَرِّسُ: ما هُوَ هَدَفُكُمْ مِنِ انْتِخابِ الشُّغْلِ؟ — عارِفٌ: خِدْمَةُ النّاسِ؛ لِأَنَّ كُلَّ واحِدٍ مِنّا بِحاجَةٍ إِلَى الْآخَرينَ.</span><span class="sent-chevron">ترجمه ▾</span></div>
+              <div class="sent-detail">
+                <div class="sent-fa">معلم: هدف شما از انتخاب شغل چیست؟ — عارف: خدمت به مردم؛ زیرا هر یک از ما به دیگران نیاز دارد.</div>
+                <div class="sent-vocab"><span class="sv-chip"><b>هَدَف:</b> هدف</span><span class="sv-chip"><b>الْآخَرينَ:</b> دیگران</span></div>
+              </div>
+            </div>
+<div class="sent-item" role="button" tabindex="0">
+              <div class="sent-ar"><span>اَلْمُدَرِّسُ: أَيُّ شُغْلٍ مُهِمٌّ؟ — حامِدٌ: كُلُّ مِهْنَةٍ مُهِمَّةٌ وَ الْبِلادُ بِحاجَةٍ إِلىٰ كُلِّ الْمِهَنِ.</span><span class="sent-chevron">ترجمه ▾</span></div>
+              <div class="sent-detail">
+                <div class="sent-fa">معلم: کدام شغل مهم است؟ — حامد: هر شغلی مهم است و کشور به همه شغل‌ها نیاز دارد.</div>
+                <div class="sent-vocab"><span class="sv-chip"><b>كُلُّ مِهْنَةٍ:</b> هر شغلی</span><span class="sv-chip"><b>بِحاجَةٍ إِلىٰ:</b> نیازمند به</span></div>
+              </div>
+            </div>
+<div class="sent-item" role="button" tabindex="0">
+              <div class="sent-ar"><span>اَلْمُدَرِّسُ: عَلَيْنا بِاحْتِرامِ كُلِّ الْمِهَنِ. قالَ رَسولُ اللّٰهِ: «خَيْرُ النّاسِ أَنْفَعُهُمْ لِلنّاسِ.»</span><span class="sent-chevron">ترجمه ▾</span></div>
+              <div class="sent-detail">
+                <div class="sent-fa">معلم: بر ماست که به همه شغل‌ها احترام بگذاریم. پیامبر فرمود: «بهترین مردم سودمندترین آن‌ها برای مردم است.»</div>
+                <div class="sent-vocab"><span class="sv-chip"><b>احْتِرام:</b> احترام</span><span class="sv-chip"><b>أَنْفَعُهُمْ:</b> سودمندترینشان</span></div>
+              </div>
+            </div>
+</div>`
   },
   {
-    title: "۳. قواعد جدید: ساختن فعل آینده (مُستَقبَل — بِدانيم ص ۳۸-۳۹)",
+    title: "۳. قواعد جدید: ساختن فعل آینده (مُسْتَقْبَل — ص ۳۸-۳۹)",
     html: `
-      <p>با افزودن <span class="ar">سَـ</span> (چسبیده به فعل) یا <span class="ar">سَوفَ</span> (جدا از فعل) بر سر فعل مضارع، زمان آن <strong>فقط آینده</strong> می‌شود و با <strong>«خواهـ...»</strong> ترجمه می‌شود:</p>
-      <div class="ar-block">
-        أَكتُبُ (می‌نویسم) ← <span class="hl">سَـ</span>أَكتُبُ / <span class="hl">سَوفَ</span> أَكتُبُ (خواهم نوشت)<br>
-        أَنا <span class="hl">سَـ</span>أَعمَلُ (کار خواهم کرد) | أَنتَ <span class="hl">سَوفَ</span> تَفرَحُ (شاد خواهی شد) | أَنتِ <span class="hl">سَوفَ</span> تَفحَصينَ (معاینه خواهی کرد)
-      </div>`
+      <p>با افزودن <strong>«سَـ»</strong> یا <strong>«سَوْفَ»</strong> بر سر فعل مضارع، آن فعل فقط بر <strong>آینده</strong> دلالت می‌کند و با «خواهـ...» ترجمه می‌شود:</p>
+      <table class="clean-table">
+        <tr><th>مضارع (حال)</th><th>آینده (مستقبل)</th><th>ترجمه فارسی</th></tr>
+        <tr><td class="ar">أَكْتُبُ</td><td class="ar">سَأَكْتُبُ / سَوْفَ أَكْتُبُ</td><td>خواهم نوشت</td></tr>
+        <tr><td class="ar">أَعْمَلُ</td><td class="ar">سَأَعْمَلُ / سَوْفَ أَعْمَلُ</td><td>کار خواهم کرد</td></tr>
+        <tr><td class="ar">تَفْرَحُ</td><td class="ar">سَتَفْرَحُ / سَوْفَ تَفْرَحُ</td><td>خوشحال خواهی شد</td></tr>
+        <tr><td class="ar">تَفْحَصينَ</td><td class="ar">سَتَفْحَصينَ / سَوْفَ تَفْحَصينَ</td><td>معاینه خواهی کرد (خانم)</td></tr>
+      </table>`
   },
   {
-    title: "۴. فعل مضارع (۲) با تصاویر شغل‌ها — ص ۳۹",
-    html: `
-      <div class="vis-grid">
-        <div class="vis-card"><div data-vis="baker"></div><div class="vis-ar">أَنا خَبّازٌ. أَعمَلُ لِتَهيِئَةِ الخُبزِ.</div><div class="vis-fa">من نانوا هستم. برای تهیه نان کار می‌کنم.</div></div>
-        <div class="vis-card"><div data-vis="teacher_f"></div><div class="vis-ar">أَنا مُدَرِّسَةُ الكيمياءِ. أَشرَحُ الدَّرسَ.</div><div class="vis-fa">من معلم شیمی هستم. درس را توضیح می‌دهم.</div></div>
-        <div class="vis-card"><div data-vis="police"></div><div class="vis-ar">أَنتَ شُرطيٌّ. تَحفَظُ الأَمنَ.</div><div class="vis-fa">تو پلیسی. امنیت را حفظ می‌کنی.</div></div>
-        <div class="vis-card"><div data-vis="doctor_f"></div><div class="vis-ar">أَنتِ طَبيبَةٌ. تَفحَصينَ المَرضَی.</div><div class="vis-fa">تو پزشکی. بیماران را معاینه می‌کنی.</div></div>
-      </div>`
+    title: "۴. فعل مضارع (۲) با جمله‌های شغل‌ها (ص ۳۹)",
+    html: `<div class="story-intro">چهار شغل معرفی‌شده در بخش فعل مضارع (۲) که کاربرد أَنا / أَنْتَ / أَنْتِ را در معرفی حرفه نشان می‌دهد.</div>
+<div class="sent-toolbar"><span>روی هر جمله کلیک کنید تا ترجمه و واژه‌های مهم آن باز شود.</span><button type="button" class="btn btn-secondary btn-sm" data-toggle-all-sents>نمایش همه ترجمه‌ها ▾</button></div>
+<div class="sent-list">
+<div class="sent-item" role="button" tabindex="0">
+              <div class="sent-ar"><span>أَنا خَبّازٌ. أَعْمَلُ لِتَهْيِئَةِ الْخُبْزِ مِنَ السّاعَةِ الْخامِسَةِ.</span><span class="sent-chevron">ترجمه ▾</span></div>
+              <div class="sent-detail">
+                <div class="sent-fa">من نانوا هستم. از ساعت پنج برای تهیه نان کار می‌کنم.</div>
+                <div class="sent-vocab"><span class="sv-chip"><b>خَبّاز:</b> نانوا</span><span class="sv-chip"><b>تَهْيِئَة:</b> تهیه</span><span class="sv-chip"><b>الْخُبْز:</b> نان</span></div>
+              </div>
+            </div>
+<div class="sent-item" role="button" tabindex="0">
+              <div class="sent-ar"><span>أَنْتَ شُرْطِيٌّ. تَحْفَظُ الْأَمْنَ فِي الْبِلادِ.</span><span class="sent-chevron">ترجمه ▾</span></div>
+              <div class="sent-detail">
+                <div class="sent-fa">تو پلیس هستی. امنیت را در کشور حفظ می‌کنی.</div>
+                <div class="sent-vocab"><span class="sv-chip"><b>شُرْطِيّ:</b> پلیس</span><span class="sv-chip"><b>تَحْفَظُ الْأَمْنَ:</b> امنیت را حفظ می‌کنی</span></div>
+              </div>
+            </div>
+<div class="sent-item" role="button" tabindex="0">
+              <div class="sent-ar"><span>أَنا مُدَرِّسَةُ الْكيمِياءِ. أَشْرَحُ الدَّرْسَ لِلطّالِباتِ.</span><span class="sent-chevron">ترجمه ▾</span></div>
+              <div class="sent-detail">
+                <div class="sent-fa">من معلم شیمی هستم. درس را برای دانش‌آموزان (دختر) توضیح می‌دهم.</div>
+                <div class="sent-vocab"><span class="sv-chip"><b>أَشْرَحُ:</b> توضیح می‌دهم</span><span class="sv-chip"><b>الطّالِبات:</b> دانش‌آموزان دختر</span></div>
+              </div>
+            </div>
+<div class="sent-item" role="button" tabindex="0">
+              <div class="sent-ar"><span>أَنْتِ طَبيبَةٌ. تَفْحَصينَ الْمَرْضىٰ بِدِقَّةٍ.</span><span class="sent-chevron">ترجمه ▾</span></div>
+              <div class="sent-detail">
+                <div class="sent-fa">تو پزشک (خانم) هستی. بیماران را با دقت معاینه می‌کنی.</div>
+                <div class="sent-vocab"><span class="sv-chip"><b>تَفْحَصينَ:</b> معاینه می‌کنی</span><span class="sv-chip"><b>الْمَرْضىٰ:</b> بیماران</span></div>
+              </div>
+            </div>
+</div>`
   },
   {
-    title: "۵. تمرین دوم (مصور): شغل‌های مذکر و مؤنث — ص ۴۰-۴۱",
+    title: "۵. شغل‌های مذکر و مؤنث (تمرین ۲ ص ۴۰-۴۱)",
     html: `
-      <div class="vis-grid">
-        <div class="vis-card"><div data-vis="chef_f"></div><div class="vis-ar">أَنا طَبّاخَةٌ. أَطبُخُ طَعاماً لَذيذاً.</div><div class="vis-fa">من آشپزم (خانم). غذایی خوشمزه می‌پزم.</div></div>
-        <div class="vis-card"><div data-vis="carpenter"></div><div class="vis-ar">أَنا نَجّارٌ. سَأَصنَعُ كُرسيّاً خَشَبيّاً.</div><div class="vis-fa">من نجارم. صندلی چوبی خواهم ساخت.</div></div>
-        <div class="vis-card"><div data-vis="doctor_m"></div><div class="vis-ar">أَنتَ طَبيبٌ مُجِدٌّ. تَفحَصُ المَرضَی.</div><div class="vis-fa">تو پزشک کوشایی. بیماران را معاینه می‌کنی.</div></div>
-        <div class="vis-card"><div data-vis="farmer_f"></div><div class="vis-ar">أَنتِ فَلّاحَةٌ مُجِدَّةٌ. تَحصُدينَ الرُّزَّ.</div><div class="vis-fa">تو کشاورز کوشایی (خانم). برنج درو می‌کنی.</div></div>
-      </div>`
+      <p>در عربی بسیاری از شغل‌ها با افزودن <strong>«ة»</strong> مؤنث می‌شوند:</p>
+      <table class="clean-table">
+        <tr><th>شغل مذکر</th><th>شغل مؤنث</th><th>ترجمه</th><th>مثال جمله (ص ۴۰-۴۱)</th></tr>
+        <tr><td class="ar">طَبّاخ</td><td class="ar">طَبّاخَة</td><td>آشپز</td><td class="ar">أَنا طَبّاخَةٌ. أَطْبُخُ طَعاماً لَذيذاً.</td></tr>
+        <tr><td class="ar">نَجّار</td><td class="ar">نَجّارَة</td><td>نجار</td><td class="ar">سَأَصْنَعُ كُرْسِيّاً خَشَبِيّاً.</td></tr>
+        <tr><td class="ar">طَبيب</td><td class="ar">طَبيبَة</td><td>پزشک</td><td class="ar">أَنْتَ تَفْحَصُ الْمَرْضىٰ بِدِقَّةٍ.</td></tr>
+        <tr><td class="ar">فَلّاح</td><td class="ar">فَلّاحَة</td><td>کشاورز</td><td class="ar">أَنْتِ تَحْصُدينَ الرُّزَّ.</td></tr>
+      </table>`
   },
   {
     title: "۶. کنز الحکمة (۵ حدیث حضرت علی ع درباره عقل — ص ۴۴)",
     html: `
-      <ul style="padding-right:22px;margin:10px 0">
-        <li><span class="ar">الإِنسانُ بِعَقلِهِ.</span> (انسان به عقلش است.)</li>
-        <li><span class="ar">العَقلُ حِفظُ التَّجارِبِ.</span> (عقل، نگه داشتن تجربه‌هاست.)</li>
-        <li><span class="ar">ثَمَرَةُ العَقلِ مُداراةُ النّاسِ.</span> (میوه عقل، مدارا کردن با مردم است.)</li>
-        <li><span class="ar">كُلُّ شَيءٍ يَحتاجُ إِلَی العَقلِ.</span> (هر چیزی به عقل نیاز دارد.)</li>
-        <li><span class="ar">غايَةُ العَقلِ الِاعتِرافُ بِالجَهلِ.</span> (نهایت عقل، اعتراف به نادانی است.)</li>
+      <ul>
+        <li><span class="ar">اَلْإِنْسانُ بِعَقْلِهِ.</span> ← انسان به عقلش (شناخته می‌شود / ارزش دارد).</li>
+        <li><span class="ar">اَلْعَقْلُ حِفْظُ التَّجارِبِ.</span> ← عقل، نگه داشتن تجربه‌هاست.</li>
+        <li><span class="ar">ثَمَرَةُ الْعَقْلِ مُداراةُ النّاسِ.</span> ← میوه عقل، مدارا کردن با مردم است.</li>
+        <li><span class="ar">كُلُّ شَيْءٍ يَحْتاجُ إِلَى الْعَقْلِ.</span> ← هر چیزی به عقل نیاز دارد.</li>
+        <li><span class="ar">غايَةُ الْعَقْلِ الِاعْتِرافُ بِالْجَهْلِ.</span> ← نهایت عقل، اعتراف به نادانی است.</li>
       </ul>`
   }
 ];</script>
@@ -350,5 +461,38 @@ renderFlashcards('fc3', [
 </script>
 <script src="../assets/ui.js?v=3"></script>
 <script src="../assets/sf-persist.js?v=9"></script>
+<script>
+(function(){
+  const qs = [
+    ["۱. «اَلْعَقْلُ حِفْظُ التَّجارِبِ.»", ["عقل حفظ تجربه‌هاست.", "عقل مدارا با مردم است."], 0],
+    ["۲. «غايَةُ الْعَقْلِ الِاعْتِرافُ بِالْجَهْلِ.»", ["هر چیزی به عقل نیاز دارد.", "نهایت عقل اعتراف به نادانی است."], 1],
+    ["۳. «ثَمَرَةُ الْعَقْلِ مُداراةُ النّاسِ.»", ["میوه عقل مدارا با مردم است.", "انسان به عقلش است."], 0],
+    ["۴. زمان فعل «سَوْفَ تَنْجَحينَ» چیست؟", ["مضارع (حال)", "مستقبل (آینده)"], 1],
+    ["۵. ترجمه «أَنْتَ تَصْنَعُ الْأَبوابَ وَ النَّوافِذَ»:", ["تو درها و پنجره‌ها را می‌سازی.", "من درها و پنجره‌ها را ساختم."], 0],
+    ["۶. معنای «اَلْكُتُبُ بَساتينُ الْعُلَماءِ»:", ["کتاب‌ها بوستان‌های دانشمندانند.", "کتاب‌ها گنج‌های زمین هستند."], 0]
+  ];
+  const box = document.getElementById('l3_kanz_items');
+  if(!box) return;
+  let score = 0; const done = new Set();
+  box.innerHTML = qs.map((q,i)=>`
+    <div class="prac-item" style="margin-bottom:10px">
+      <div style="font-weight:700;margin-bottom:6px">${q[0]}</div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap">
+        ${q[1].map((opt,oi)=>`<button type="button" class="btn btn-secondary btn-sm" data-l3q="${i}" data-l3o="${oi}">${opt}</button>`).join('')}
+      </div>
+    </div>`).join('');
+  box.addEventListener('click', (e)=>{
+    const b = e.target.closest('[data-l3q]'); if(!b) return;
+    const i = +b.dataset.l3q, oi = +b.dataset.l3o;
+    const ok = oi === qs[i][2];
+    b.style.background = ok ? 'var(--success-soft)' : 'var(--danger-soft)';
+    b.style.borderColor = ok ? 'var(--success)' : 'var(--danger)';
+    if(ok && !done.has(i)){ done.add(i); score++; playTone('ok'); } else if(!ok) playTone('bad');
+    const fb = document.getElementById('l3_kanz_fb');
+    fb.className = 'feedback show ' + (ok ? 'ok' : 'bad');
+    fb.textContent = ok ? `آفرین! درست است. (امتیاز: ${score} از ${qs.length})` : 'دقت کن! دوباره گزینه دیگر را بررسی کن.';
+  });
+})();
+</script>
 </body>
 </html>

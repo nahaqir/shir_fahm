@@ -80,6 +80,15 @@
   </table>
 </div>
 
+      
+<div class="notes-section">
+  <h3>تکمیل حل تمرین‌های ۱، ۲ و ۳ (ص ۱۳۰ تا ۱۳۲)</h3>
+  <ul>
+    <li><strong>تمرین ۱ (ص ۱۳۰):</strong> ۱. <span class="ar">الْأَوَّلِ</span> | ۲. <span class="ar">الْحادِيَ عَشَرَ</span> | ۳. <span class="ar">الْخَريفِ</span> | ۴. <span class="ar">الْخَميسِ</span> | ۵. <span class="ar">الثّامِنِ</span>.</li>
+    <li><strong>تمرین ۲ (ص ۱۳۱):</strong> میوه اول انار و دومی انگور و سومی سیب و چهارمی موز و پنجمی پرتقال و ششمی خرماست.</li>
+    <li><strong>تمرین ۳ (ص ۱۳۲ — تعریف‌ها):</strong> ۱. <span class="ar">الْعَرَبِيَّة</span> | ۲. <span class="ar">الرَّبيع</span> | ۳. <span class="ar">الْمُعْجَم</span> | ۴. <span class="ar">الدُّموع</span> | ۵. <span class="ar">الْمَسْجِد</span> | ۶. <span class="ar">الْفَطور</span> | ۷. <span class="ar">الْمُسْتَوْصَف</span> | ۸. <span class="ar">السَّنَة</span>.</li>
+  </ul>
+</div>
       </article>
     </section>
 
@@ -88,6 +97,8 @@
 <button class="lab-pill active" data-lab="l10-clock">🕒 آزمایشگاه زنده ساعت‌خوانی عربی (ص ۱۳۳)</button>
 <button class="lab-pill" data-lab="l10-final">🏆 خودآزمایی جامع ۲۰ سؤالی پایان کتاب (ص ۱۳۴)</button>
 <button class="lab-pill" data-lab="l10-prac">✍️ تمرین عملی اعداد ترتیبی و ساعت</button>
+<button class="lab-pill" data-lab="l10-ex3">🔗 وصل تعریف‌ها (تمرین ۳ ص ۱۳۲)</button>
+<button class="lab-pill" data-lab="l10-ex4">📜 ضرب‌المثل‌های عربی و فارسی (تمرین ۴)</button>
 <button class="lab-pill" data-lab="l10-fc">🗂 فلش‌کارت اعداد ترتیبی ۱ تا ۱۲</button>
 </div>
       
@@ -136,6 +147,22 @@
   </div>
 </div>
 
+
+<div id="l10-ex3" class="lab-panel">
+  <div class="quiz-box">
+    <h3>وصل هر توضیح عربی به واژه درست (تمرین ۳ ص ۱۳۲)</h3>
+    <div id="l10_ex3_items"></div>
+    <div id="l10_ex3_fb" class="feedback"></div>
+  </div>
+</div>
+<div id="l10-ex4" class="lab-panel">
+  <div class="quiz-box">
+    <h3>تطبیق ضرب‌المثل‌های عربی با ابیات فارسی (تمرین ۴ ص ۱۳۲)</h3>
+    <div id="l10_ex4_items"></div>
+    <div id="l10_ex4_fb" class="feedback"></div>
+  </div>
+</div>
+
 <div id="l10-fc" class="lab-panel">
   <h3 style="margin-bottom:10px">فلش‌کارت اعداد ترتیبی ۱ تا ۱۲ (مذکر و مؤنث)</h3>
   <div id="fc10" class="fc-grid"></div>
@@ -147,61 +174,104 @@
   <script>window.CHAPTER_SLIDES = [
   {
     title: "۱. متن درس دهم: المَراقِدُ الدّينيَّةُ (ص ۱۲۸-۱۲۹)",
-    html: `
-      <div class="vis-grid">
-        <div class="vis-card"><div data-vis="sparkles"></div><div class="vis-ar">مَرقَدُ الإِمامِ الأَوَّلِ</div><div class="vis-fa">فِي النَّجَفِ الأَشرَفِ</div></div>
-        <div class="vis-card"><div data-vis="sparkles"></div><div class="vis-ar">مَرقَدُ الإِمامِ الثّالِثِ</div><div class="vis-fa">في كَربَلاءَ</div></div>
-        <div class="vis-card"><div data-vis="sparkles"></div><div class="vis-ar">مَرقَدُ الإِمامِ الثّامِنِ</div><div class="vis-fa">في مَشهَدَ (خُراسان الرَّضَويَّة)</div></div>
-      </div>
-      <ul style="padding-right:22px;margin:8px 0">
-        <li>امام دوم، چهارم، پنجم و ششم (<span class="ar">الثّاني، الرّابِع، الخامِس، السّادِس</span>) در <strong>بقیع شریف</strong>.</li>
-        <li>امام هفتم و نهم (<span class="ar">السّابِع، التّاسِع</span>) در <strong>کاظمین</strong> | امام دهم و یازدهم (<span class="ar">العاشِر، الحاديَ عَشَرَ</span>) در <strong>سامرا</strong>.</li>
-        <li>و امام دوازدهم (<span class="ar">الثّانيَ عَشَرَ</span>) زنده و غایب از نظر است (<span class="ar">حَيٌّ غائِبٌ عَنِ النَّظَرِ</span>).</li>
-      </ul>`
+    html: `<div class="story-intro">این متن کوتاه به کمک اعداد ترتیبی عربی (اول تا دوازدهم)، مرقدهای شریف ائمه اطهار (ع) را معرفی می‌کند.</div>
+<div class="sent-toolbar"><span>روی هر جمله کلیک کنید تا ترجمه و واژه‌های مهم آن باز شود.</span><button type="button" class="btn btn-secondary btn-sm" data-toggle-all-sents>نمایش همه ترجمه‌ها ▾</button></div>
+<div class="sent-list">
+<div class="sent-item" role="button" tabindex="0">
+              <div class="sent-ar"><span>مَرْقَدُ الْإِمامِ الْأَوَّلِ فِي النَّجَفِ الْأَشْرَفِ؛ وَ مَرْقَدُ الْإِمامِ الثّاني وَ الرّابِعِ وَ الْخامِسِ وَ السّادِسِ فِي الْبَقيعِ الشَّريفِ.</span><span class="sent-chevron">ترجمه ▾</span></div>
+              <div class="sent-detail">
+                <div class="sent-fa">آرامگاه امام اول در نجف اشرف است؛ و آرامگاه امام دوم و چهارم و پنجم و ششم در بقیع شریف است.</div>
+                <div class="sent-vocab"><span class="sv-chip"><b>الْأَوَّل:</b> اول</span><span class="sv-chip"><b>الثّاني / الرّابِع / الْخامِس / السّادِس:</b> دوم / چهارم / پنجم / ششم</span></div>
+              </div>
+            </div>
+<div class="sent-item" role="button" tabindex="0">
+              <div class="sent-ar"><span>وَ مَرْقَدُ الْإِمامِ الثّالِثِ في كَرْبَلاءَ؛ وَ مَرْقَدُ الْإِمامِ السّابِعِ وَ التّاسِعِ فِي الْكاظِمِيَّةِ.</span><span class="sent-chevron">ترجمه ▾</span></div>
+              <div class="sent-detail">
+                <div class="sent-fa">و آرامگاه امام سوم در کربلاست؛ و آرامگاه امام هفتم و نهم در کاظمیه است.</div>
+                <div class="sent-vocab"><span class="sv-chip"><b>الثّالِث:</b> سوم</span><span class="sv-chip"><b>السّابِع / التّاسِع:</b> هفتم / نهم</span></div>
+              </div>
+            </div>
+<div class="sent-item" role="button" tabindex="0">
+              <div class="sent-ar"><span>وَ مَرْقَدُ الْإِمامِ الثّامِنِ في مَشْهَدَ في مُحافَظَةِ خُراسانَ الرَّضَوِيَّةِ.</span><span class="sent-chevron">ترجمه ▾</span></div>
+              <div class="sent-detail">
+                <div class="sent-fa">و آرامگاه امام هشتم در مشهد در استان خراسان رضوی است.</div>
+                <div class="sent-vocab"><span class="sv-chip"><b>الثّامِن:</b> هشتم</span><span class="sv-chip"><b>مُحافَظَة:</b> استان</span></div>
+              </div>
+            </div>
+<div class="sent-item" role="button" tabindex="0">
+              <div class="sent-ar"><span>وَ مَرْقَدُ الْإِمامِ الْعاشِرِ وَ الْحادِيَ عَشَرَ في سامَرّاءَ؛ وَ الْإِمامُ الثّانِيَ عَشَرَ حَيٌّ غائِبٌ عَنِ النَّظَرِ.</span><span class="sent-chevron">ترجمه ▾</span></div>
+              <div class="sent-detail">
+                <div class="sent-fa">و آرامگاه امام دهم و یازدهم در سامراست؛ و امام دوازدهم زنده و پنهان از دیدگان است.</div>
+                <div class="sent-vocab"><span class="sv-chip"><b>الْعاشِر:</b> دهم</span><span class="sv-chip"><b>الْحادِيَ عَشَرَ:</b> یازدهم</span><span class="sv-chip"><b>الثّانِيَ عَشَرَ:</b> دوازدهم</span></div>
+              </div>
+            </div>
+</div>`
   },
   {
-    title: "۲. قواعد جدید: الأَعدادُ التَّرتيبيَّةُ (اعداد ترتیبی ۱ تا ۱۲ — ص ۱۳۰)",
+    title: "۲. قواعد جدید: الأَعدادُ التَّرتيبيَّةُ (۱ تا ۱۲ — ص ۱۳۰)",
     html: `
       <table class="clean-table">
         <tr><th>عدد</th><th>مذکر</th><th>مؤنث</th><th>عدد</th><th>مذکر</th><th>مؤنث</th></tr>
-        <tr><td>۱</td><td><span class="ar">الأَوَّل</span></td><td><span class="ar">الأُولَی</span></td><td>۷</td><td><span class="ar">السّابِع</span></td><td><span class="ar">السّابِعَة</span></td></tr>
-        <tr><td>۲</td><td><span class="ar">الثّاني</span></td><td><span class="ar">الثّانِيَة</span></td><td>۸</td><td><span class="ar">الثّامِن</span></td><td><span class="ar">الثّامِنَة</span></td></tr>
-        <tr><td>۳</td><td><span class="ar">الثّالِث</span></td><td><span class="ar">الثّالِثَة</span></td><td>۹</td><td><span class="ar">التّاسِع</span></td><td><span class="ar">التّاسِعَة</span></td></tr>
-        <tr><td>۴</td><td><span class="ar">الرّابِع</span></td><td><span class="ar">الرّابِعَة</span></td><td>۱۰</td><td><span class="ar">العاشِر</span></td><td><span class="ar">العاشِرَة</span></td></tr>
-        <tr><td>۵</td><td><span class="ar">الخامِس</span></td><td><span class="ar">الخامِسَة</span></td><td>۱۱</td><td><span class="ar">الحاديَ عَشَرَ</span></td><td><span class="ar">الحادِيَةَ عَشرَةَ</span></td></tr>
-        <tr><td>۶</td><td><span class="ar">السّادِس</span></td><td><span class="ar">السّادِسَة</span></td><td>۱۲</td><td><span class="ar">الثّانيَ عَشَرَ</span></td><td><span class="ar">الثّانِيَةَ عَشرَةَ</span></td></tr>
+        <tr><td>۱</td><td class="ar">الْأَوَّل</td><td class="ar">الْأُولىٰ</td><td>۷</td><td class="ar">السّابِع</td><td class="ar">السّابِعَة</td></tr>
+        <tr><td>۲</td><td class="ar">الثّاني</td><td class="ar">الثّانِيَة</td><td>۸</td><td class="ar">الثّامِن</td><td class="ar">الثّامِنَة</td></tr>
+        <tr><td>۳</td><td class="ar">الثّالِث</td><td class="ar">الثّالِثَة</td><td>۹</td><td class="ar">التّاسِع</td><td class="ar">التّاسِعَة</td></tr>
+        <tr><td>۴</td><td class="ar">الرّابِع</td><td class="ar">الرّابِعَة</td><td>۱۰</td><td class="ar">الْعاشِر</td><td class="ar">الْعاشِرَة</td></tr>
+        <tr><td>۵</td><td class="ar">الْخامِس</td><td class="ar">الْخامِسَة</td><td>۱۱</td><td class="ar">الْحادِيَ عَشَرَ</td><td class="ar">الْحادِيَةَ عَشْرَةَ</td></tr>
+        <tr><td>۶</td><td class="ar">السّادِس</td><td class="ar">السّادِسَة</td><td>۱۲</td><td class="ar">الثّانِيَ عَشَرَ</td><td class="ar">الثّانِيَةَ عَشْرَةَ</td></tr>
       </table>`
   },
   {
-    title: "۳. ساعت‌خوانی در عربی (پاورقی طلایی ص ۱۳۳)",
+    title: "۳. ساعت‌خوانی در عربی (پاورقی ص ۱۳۳)",
     html: `
-      <div class="callout tip">
-        <div class="callout-title">🕒 قانون طلایی ساعت‌خوانی در عربی</div>
-        ساعت‌خوانی همیشه با <strong>عدد ترتیبی مؤنث</strong> است (فقط برای ساعت ۱ به‌جای الأُولَی می‌گوییم <span class="ar">الواحِدَة</span>)!
-      </div>
-      <div class="ar-block">
-        السّاعَةُ الواحِدَةُ (۱) | الثّانِيَةُ (۲) | الثّالِثَةُ (۳) | الرّابِعَةُ (۴) | الخامِسَةُ (۵) | السّادِسَةُ (۶)<br>
-        السّابِعَةُ (۷) | الثّامِنَةُ (۸) | التّاسِعَةُ (۹) | العاشِرَةُ (۱۰) | الحادِيَةَ عَشرَةَ (۱۱) | الثّانِيَةَ عَشرَةَ (۱۲)
-      </div>`
+      <p>ساعت‌خوانی در عربی همیشه با <strong>عدد ترتیبیِ مؤنث</strong> انجام می‌شود:</p>
+      <table class="clean-table">
+        <tr><th>ساعت</th><th>عربی</th><th>ساعت</th><th>عربی</th></tr>
+        <tr><td>۱</td><td class="ar">اَلْواحِدَةُ</td><td>۷</td><td class="ar">اَلسّابِعَةُ</td></tr>
+        <tr><td>۲</td><td class="ar">اَلثّانِيَةُ</td><td>۸</td><td class="ar">اَلثّامِنَةُ</td></tr>
+        <tr><td>۴</td><td class="ar">اَلرّابِعَةُ</td><td>۹</td><td class="ar">اَلتّاسِعَةُ</td></tr>
+        <tr><td>۵</td><td class="ar">اَلْخامِسَةُ</td><td>۱۰</td><td class="ar">اَلْعاشِرَةُ</td></tr>
+        <tr><td>۶</td><td class="ar">اَلسّادِسَةُ</td><td>۱۱</td><td class="ar">اَلْحادِيَةَ عَشْرَةَ</td></tr>
+      </table>`
   },
   {
     title: "۴. ضرب‌المثل‌های عربی و ابیات هم‌معنی فارسی (تمرین ۴ ص ۱۳۲)",
     html: `
-      <div class="qa-row"><strong>خَيرُ الأُمورِ أَوسَطُها.</strong> ← اندازه نگه‌دار که اندازه نکوست؛ هم لایق دشمن است و هم لایق دوست.</div>
-      <div class="qa-row"><strong>سُكوتُ اللِّسانِ سَلامَةُ الإِنسانِ.</strong> ← زبان سرخ سر سبز می‌دهد بر باد.</div>
-      <div class="qa-row"><strong>العالِمُ بِلا عَمَلٍ كَالشَّجَرِ بِلا ثَمَرٍ.</strong> ← عالم بی‌عمل به چه ماند؟ به زنبور بی‌عسل.</div>
-      <div class="qa-row"><strong>مَن زَرَعَ العُدوانَ حَصَدَ الخُسرانَ.</strong> ← درخت دوستی بنشان که کام دل به بار آرد؛ نهال دشمنی برکن که رنج بی‌شمار آرد.</div>
-      <div class="qa-row"><strong>زينَةُ الباطِنِ خَيرٌ مِن زينَةِ الظّاهِرِ.</strong> ← تن آدمی شریف است به جان آدمیت؛ نه همین لباس زیباست نشان آدمیت.</div>`
+      <table class="clean-table">
+        <tr><th>ضرب‌المثل عربی</th><th>معادل فارسی</th></tr>
+        <tr><td class="ar">خَيْرُ الْأُمورِ أَوْسَطُها.</td><td>اندازه نگه دار که اندازه نکوست.</td></tr>
+        <tr><td class="ar">سُكوتُ اللِّسانِ سَلامَةُ الْإِنْسانِ.</td><td>زبان سرخ سر سبز می‌دهد بر باد.</td></tr>
+        <tr><td class="ar">اَلْعالِمُ بِلا عَمَلٍ كَالشَّجَرِ بِلا ثَمَرٍ.</td><td>عالم بی‌عمل به زنبور بی‌عسل ماند.</td></tr>
+        <tr><td class="ar">مَنْ زَرَعَ الْعُدْوانَ حَصَدَ الْخُسْرانَ.</td><td>نهال دشمنی برکن که رنج بی‌شمار آرد.</td></tr>
+        <tr><td class="ar">زينَةُ الْباطِنِ خَيْرٌ مِنْ زينَةِ الظّاهِرِ.</td><td>تن آدمی شریف است به جان آدمیت.</td></tr>
+      </table>`
   },
   {
     title: "۵. خداحافظی پایان پایه هشتم (ص ۱۳۵)",
-    html: `
-      <div class="ar-block">
-        أَيُّهَا الأَصدِقاءُ؛ وَصَلنا إِلَی نِهايَةِ السَّنَةِ الدِّراسيَّةِ؛<br>
-        في أَمانِ اللهِ؛ وَ إِلَی اللِّقاءِ فِي الصَّفِّ التّاسِعِ؛<br>
-        اللهُ يَحفَظُكُم؛ مَعَ السَّلامَةِ!
-      </div>
-      <p style="text-align:center">ای دوستان، به پایان سال تحصیلی رسیدیم؛ در پناه خدا و به امید دیدار در کلاس نهم؛ خدا نگهبان شما باد، به سلامت!</p>`
+    html: `<div class="story-intro">پیام پایانی کتاب عربی هشتم برای خداحافظی و بدرقه دانش‌آموزان به پایه نهم.</div>
+<div class="sent-toolbar"><span>روی هر جمله کلیک کنید تا ترجمه و واژه‌های مهم آن باز شود.</span><button type="button" class="btn btn-secondary btn-sm" data-toggle-all-sents>نمایش همه ترجمه‌ها ▾</button></div>
+<div class="sent-list">
+<div class="sent-item" role="button" tabindex="0">
+              <div class="sent-ar"><span>أَيُّهَا الْأَصْدِقاءُ، وَصَلْنا إِلىٰ نِهايَةِ السَّنَةِ الدِّراسِيَّةِ.</span><span class="sent-chevron">ترجمه ▾</span></div>
+              <div class="sent-detail">
+                <div class="sent-fa">ای دوستان، به پایان سال تحصیلی رسیدیم.</div>
+                <div class="sent-vocab"><span class="sv-chip"><b>الْأَصْدِقاء:</b> دوستان</span><span class="sv-chip"><b>نِهايَة:</b> پایان</span></div>
+              </div>
+            </div>
+<div class="sent-item" role="button" tabindex="0">
+              <div class="sent-ar"><span>في أَمانِ اللّٰهِ؛ وَ إِلَى اللِّقاءِ فِي الصَّفِّ التّاسِعِ.</span><span class="sent-chevron">ترجمه ▾</span></div>
+              <div class="sent-detail">
+                <div class="sent-fa">در پناه خدا؛ و به امید دیدار در پایه نهم.</div>
+                <div class="sent-vocab"><span class="sv-chip"><b>في أَمانِ اللّٰهِ:</b> به امان خدا</span><span class="sv-chip"><b>الصَّفِّ التّاسِعِ:</b> کلاس نهم</span></div>
+              </div>
+            </div>
+<div class="sent-item" role="button" tabindex="0">
+              <div class="sent-ar"><span>اَللّٰهُ يَحْفَظُكُمْ؛ مَعَ السَّلامَةِ.</span><span class="sent-chevron">ترجمه ▾</span></div>
+              <div class="sent-detail">
+                <div class="sent-fa">خدا شما را حفظ کند؛ به سلامت.</div>
+                <div class="sent-vocab"><span class="sv-chip"><b>يَحْفَظُكُمْ:</b> شما را حفظ می‌کند</span><span class="sv-chip"><b>مَعَ السَّلامَةِ:</b> به سلامت</span></div>
+              </div>
+            </div>
+</div>`
   }
 ];</script>
   <script src="assets/visuals.js?n=7&v=6"></script>
@@ -299,5 +369,35 @@ renderFlashcards('fc10', [
 </script>
 <script src="../assets/ui.js?v=3"></script>
 <script src="../assets/sf-persist.js?v=9"></script>
+<script>
+(function(){
+  function buildMcq(boxId, fbId, qs, pfx){
+    const box = document.getElementById(boxId); if(!box) return;
+    let score = 0; const done = new Set();
+    box.innerHTML = qs.map((q,i)=>`<div class="prac-item" style="margin-bottom:10px"><div style="font-weight:700;margin-bottom:6px">${q[0]}</div><div style="display:flex;gap:8px;flex-wrap:wrap">${q[1].map((o,oi)=>`<button type="button" class="btn btn-secondary btn-sm" data-${pfx}q="${i}" data-${pfx}o="${oi}">${o}</button>`).join('')}</div></div>`).join('');
+    box.addEventListener('click', (e)=>{
+      const b = e.target.closest(`[data-${pfx}q]`); if(!b) return;
+      const i = +b.dataset[pfx+'q'], ok = +b.dataset[pfx+'o'] === qs[i][2];
+      b.style.background = ok ? 'var(--success-soft)' : 'var(--danger-soft)';
+      if(ok && !done.has(i)){ done.add(i); score++; playTone('ok'); } else if(!ok) playTone('bad');
+      const fb = document.getElementById(fbId);
+      fb.className = 'feedback show ' + (ok ? 'ok' : 'bad');
+      fb.textContent = ok ? `آفرین! (${score} از ${qs.length})` : 'دقت کن! دوباره بررسی کن.';
+    });
+  }
+  buildMcq('l10_ex3_items', 'l10_ex3_fb', [
+    ["۱. فَصْلُ الْأَزْهارِ وَ بِدايَةُ فُصولِ السَّنَةِ:", ["اَلرَّبيع", "اَلْمُعْجَم"], 0],
+    ["۲. كِتابٌ يَشْرَحُ مَعانِيَ الْكَلِماتِ:", ["اَلْمَسْجِد", "اَلْمُعْجَم"], 1],
+    ["۳. قَطَراتٌ جارِيَةٌ مِنَ الْعَيْنَيْنِ:", ["اَلدُّموع", "اَلْفَطور"], 0],
+    ["۴. مَكانٌ لِفَحْصِ الْمَرْضىٰ:", ["اَلْمَسْجِد", "اَلْمُسْتَوْصَف"], 1]
+  ], 'ex3');
+  buildMcq('l10_ex4_items', 'l10_ex4_fb', [
+    ["۱. خَيْرُ الْأُمورِ أَوْسَطُها.", ["اندازه نگه دار که اندازه نکوست.", "زبان سرخ سر سبز می‌دهد بر باد."], 0],
+    ["۲. سُكوتُ اللِّسانِ سَلامَةُ الْإِنْسانِ.", ["نهال دشمنی برکن.", "زبان سرخ سر سبز می‌دهد بر باد."], 1],
+    ["۳. اَلْعالِمُ بِلا عَمَلٍ كَالشَّجَرِ بِلا ثَمَرٍ.", ["عالم بی‌عمل به زنبور بی‌عسل ماند.", "تن آدمی شریف است به جان آدمیت."], 0],
+    ["۴. زينَةُ الْباطِنِ خَيْرٌ مِنْ زينَةِ الظّاهِرِ.", ["تن آدمی شریف است به جان آدمیت.", "اندازه نگه دار که اندازه نکوست."], 0]
+  ], 'ex4');
+})();
+</script>
 </body>
 </html>

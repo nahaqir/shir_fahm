@@ -87,6 +87,15 @@
   </ul>
 </div>
 
+      
+<div class="notes-section">
+  <h3>تکمیل نور السماء (۳ آیه قرآنی — ص ۸۳)</h3>
+  <ul>
+    <li>انعام ۵۰: <span class="ar">لا أَقـولُ لَكُمْ عِنْدي خَزائِنُ اللّٰهِ وَ لا أَعْلَمُ الْغَيْبَ.</span> ← نمی‌گویم گنج‌های خدا نزد من است و غیب نمی‌دانم.</li>
+    <li>نور ۳۵: <span class="ar">يَضْرِبُ اللّٰهُ الْأَمْثالَ لِلنّاسِ وَ اللّٰهُ بِكُلِّ شَيْءٍ عَلـيمٌ.</span> ← خدا مثل‌ها را برای مردم می‌زند و به هر چیزی داناست.</li>
+    <li>بقره ۲۱۶: <span class="ar">وَ اللّٰهُ يَعْلَمُ وَ أَنْتُمْ لا تَعْلَمونَ.</span> ← خدا می‌داند و شما نمی‌دانید.</li>
+  </ul>
+</div>
       </article>
     </section>
 
@@ -96,6 +105,7 @@
 <button class="lab-pill" data-lab="l6-quiz">🎯 تمرین ۵ صفحه ۸۲</button>
 <button class="lab-pill" data-lab="l6-tf">✅ درست یا نادرست سفر (ص ۷۹)</button>
 <button class="lab-pill" data-lab="l6-prac">✍️ تمرین عملی ساخت صیغه و نفی</button>
+<button class="lab-pill" data-lab="l6-nur">📖 آزمون نور السماء و مضارع منفی (ص ۸۳)</button>
 <button class="lab-pill" data-lab="l6-fc">🗂 فلش‌کارت واژگان درس ۶</button>
 </div>
       
@@ -176,6 +186,13 @@
   </div>
 </div>
 
+<div id="l6-nur" class="lab-panel">
+  <div class="quiz-box">
+    <h3>آزمون ۳ آیه قرآنی (ص ۸۳) و منفی‌سازی مضارع</h3>
+    <div id="l6_nur_items"></div>
+    <div id="l6_nur_fb" class="feedback"></div>
+  </div>
+</div>
 <div id="l6-fc" class="lab-panel">
   <h3 style="margin-bottom:10px">واژگان درس ششم (روی هر کارت بزن)</h3>
   <div id="fc6" class="fc-grid"></div>
@@ -186,83 +203,110 @@
 
   <script>window.CHAPTER_SLIDES = [
   {
-    title: "۱. متن درس ششم — بخش اول: سفر خانواده آقای فتاحی به عراق (ص ۷۳)",
-    html: `
-      <div class="vis-grid">
-        <div class="vis-card"><div data-vis="plane"></div><div class="vis-ar">المَرَّةُ الأُولَی بِالطّائِرَةِ</div><div class="vis-fa">بار اول با هواپیما</div></div>
-        <div class="vis-card"><div data-vis="bus"></div><div class="vis-ar">المَرَّةُ الثّانِيَةُ بِالحافِلَةِ</div><div class="vis-fa">بار دوم با اتوبوس</div></div>
-      </div>
-      <p>خانواده آقای فتاحی (کارمند، اهل <strong>کرمان</strong>، همسرش پرستار و دارای ۶ فرزند) در کاروان زائران برای زیارت نجف، کربلا، کاظمین و سامرا سفر کردند.</p>
-      <div class="qa-row"><strong>پدر:</strong> أَينَ تَذهَبونَ يا أَولادي؟ ← <strong>فرزندان:</strong> نَذهَبُ لِزِيارَةِ مَرقَدِ الإِمامِ الحُسَينِ (ع).</div>
-      <div class="qa-row"><strong>پدر:</strong> أَينَ تَذهَبنَ يا بَناتي؟ ← <strong>دختران:</strong> نَذهَبُ مَعَ إِخوَتِنا لِلزِّيارَةِ.</div>
-      <div class="qa-row"><strong>فرزند:</strong> أَينَ تَذهَبانِ يا أَبي وَ يا أُمّي؟ ← <strong>پدر:</strong> نَذهَبُ إِلَی المُستَوصَفِ؛ أُمُّكُم تَشعُرُ بِالصُّداعِ.</div>`
+    title: "۱. متن درس ۶ — بخش اول: سفر خانواده آقای فتاحی (ص ۷۳)",
+    html: `<div class="story-intro">خانواده آقای فتاحی از کرمان برای زیارت شهرهای مقدس عراق سفر کرده‌اند و درباره رفتن به حرم و درمانگاه گفت‌وگو می‌کنند.</div>
+<div class="sent-toolbar"><span>روی هر جمله کلیک کنید تا ترجمه و واژه‌های مهم آن باز شود.</span><button type="button" class="btn btn-secondary btn-sm" data-toggle-all-sents>نمایش همه ترجمه‌ها ▾</button></div>
+<div class="sent-list">
+<div class="sent-item" role="button" tabindex="0">
+              <div class="sent-ar"><span>سافَرَتْ أُسْرَةُ السَّيِّدِ فَتّاحِيّ مِنْ كِرْمان إِلَى الْعِراقِ في قافِلَةِ الزُّوّارِ لِزِيارَةِ الْمُدُنِ الْمُقَدَّسَةِ: اَلنَّجَفِ الْأَشْرَفِ وَ كَرْبَلاءَ وَ الْكاظِمِيَّةِ وَ سامَرّاءَ.</span><span class="sent-chevron">ترجمه ▾</span></div>
+              <div class="sent-detail">
+                <div class="sent-fa">خانواده آقای فتاحی از کرمان با کاروان زائران برای زیارت شهرهای مقدس نجف اشرف، کربلا، کاظمیه و سامرا به عراق سفر کردند.</div>
+                <div class="sent-vocab"><span class="sv-chip"><b>قافِلَةُ الزُّوّار:</b> کاروان زائران</span><span class="sv-chip"><b>الْمُدُنُ الْمُقَدَّسَة:</b> شهرهای مقدس</span></div>
+              </div>
+            </div>
+<div class="sent-item" role="button" tabindex="0">
+              <div class="sent-ar"><span>اَلسَّيِّدُ فَتّاحِيّ: «أَيْنَ تَذْهَبونَ يا أَوْلادي؟» — اَلْأَوْلادُ: «نَذْهَبُ لِزِيارَةِ مَرْقَدِ الْإِمامِ الْحُسَيْنِ.»</span><span class="sent-chevron">ترجمه ▾</span></div>
+              <div class="sent-detail">
+                <div class="sent-fa">آقای فتاحی: «ای فرزندانم، کجا می‌روید؟» — فرزندان: «برای زیارت حرم امام حسین می‌رویم.»</div>
+                <div class="sent-vocab"><span class="sv-chip"><b>تَذْهَبونَ:</b> می‌روید (جمع مذکر)</span><span class="sv-chip"><b>مَرْقَد:</b> آرامگاه/حرم</span></div>
+              </div>
+            </div>
+<div class="sent-item" role="button" tabindex="0">
+              <div class="sent-ar"><span>اَلسَّيِّدُ فَتّاحِيّ: «أَيْنَ تَذْهَبْنَ يا بَناتي؟» — اَلْبَناتُ: «نَذْهَبُ مَعَ إِخْوَتِنا لِلزِّيارَةِ.»</span><span class="sent-chevron">ترجمه ▾</span></div>
+              <div class="sent-detail">
+                <div class="sent-fa">آقای فتاحی: «ای دخترانم، کجا می‌روید؟» — دختران: «با برادرانمان برای زیارت می‌رویم.»</div>
+                <div class="sent-vocab"><span class="sv-chip"><b>تَذْهَبْنَ:</b> می‌روید (جمع مؤنث)</span><span class="sv-chip"><b>إِخْوَتِنا:</b> برادرانمان</span></div>
+              </div>
+            </div>
+<div class="sent-item" role="button" tabindex="0">
+              <div class="sent-ar"><span>أَحَدُ الْأَوْلادِ: «أَيْنَ تَذْهَبانِ يا أَبي وَ يا أُمّي؟» — اَلْوالِدُ: «نَذْهَبُ إِلَى الْمُسْتَوْصَفِ. أُمُّكُمْ تَشْعُرُ بِالصُّداعِ.»</span><span class="sent-chevron">ترجمه ▾</span></div>
+              <div class="sent-detail">
+                <div class="sent-fa">یکی از فرزندان: «ای پدر و مادرم، کجا می‌روید؟» — پدر: «به درمانگاه می‌رویم. مادرتان سردرد دارد.»</div>
+                <div class="sent-vocab"><span class="sv-chip"><b>تَذْهَبانِ:</b> می‌روید (مثنی)</span><span class="sv-chip"><b>الْمُسْتَوْصَف:</b> درمانگاه</span><span class="sv-chip"><b>الصُّداع:</b> سردرد</span></div>
+              </div>
+            </div>
+</div>`
   },
   {
-    title: "۲. متن درس ششم — بخش دوم: گفت‌وگو در درمانگاه (ص ۷۴)",
-    html: `
-      <div class="vis-grid">
-        <div class="vis-card"><div data-vis="doctor_m"></div><div class="vis-ar">ما بِكِ يا سَيِّدَةُ فاطِمَةُ؟</div><div class="vis-fa">خانم فاطمه شما را چه می‌شود؟</div></div>
-        <div class="vis-card"><div data-vis="nurse_f"></div><div class="vis-ar">أَشعُرُ بِالصُّداعِ فَقَط.</div><div class="vis-fa">فقط احساس سردرد می‌کنم (۴۰ ساله).</div></div>
-      </div>
-      <div class="qa-row"><strong>پزشک:</strong> أَضَغطُ الدَّمِ عِندَكِ أَم مَرَضُ السُّكَّرِ؟ (آیا فشار خون دارید یا بیماری قند؟) ← فقط سردرد دارم.</div>
-      <div class="qa-row"><strong>نسخه پزشک (<span class="ar">الوَصفَة</span>):</strong> قرص‌های مسکن (<span class="ar">الحُبوبُ المُسَكِّنَة</span>) روزی ۳ عدد (صبح، ظهر، شب) و شربت (<span class="ar">الشَّراب</span>) روزی ۲ بار (<span class="ar">مَرَّتَينِ في كُلِّ يَومٍ</span>).</div>`
+    title: "۲. متن درس ۶ — بخش دوم: گفت‌وگو در درمانگاه (ص ۷۴)",
+    html: `<div class="story-intro">پزشک از خانم فاطمه درباره سن، فشار خون و دیابت می‌پرسد و در نسخه قرص مسکن و شربت می‌نویسد.</div>
+<div class="sent-toolbar"><span>روی هر جمله کلیک کنید تا ترجمه و واژه‌های مهم آن باز شود.</span><button type="button" class="btn btn-secondary btn-sm" data-toggle-all-sents>نمایش همه ترجمه‌ها ▾</button></div>
+<div class="sent-list">
+<div class="sent-item" role="button" tabindex="0">
+              <div class="sent-ar"><span>اَلطَّبيبُ: «مَا اسْمُ الْمَريضِ؟ ما بِكِ يا سَيِّدَةُ فاطِمَةُ؟» — اَلسَّيِّدَةُ فاطِمَةُ: «أَشْعُرُ بِالصُّداعِ.»</span><span class="sent-chevron">ترجمه ▾</span></div>
+              <div class="sent-detail">
+                <div class="sent-fa">پزشک: «نام بیمار چیست؟ چه شده ای خانم فاطمه؟» — خانم فاطمه: «احساس سردرد می‌کنم.»</div>
+                <div class="sent-vocab"><span class="sv-chip"><b>ما بِكِ:</b> چه شده است</span><span class="sv-chip"><b>أَشْعُرُ بِـ:</b> احساس می‌کنم</span></div>
+              </div>
+            </div>
+<div class="sent-item" role="button" tabindex="0">
+              <div class="sent-ar"><span>كَمْ عُمْرُكِ؟ — أَرْبَعونَ سَنَةً. — أَ ضَغْطُ الدَّمِ عِنْدَكِ أَمْ مَرَضُ السُّكَّرِ؟ — أَشْعُرُ بِالصُّداعِ فَقَطْ.</span><span class="sent-chevron">ترجمه ▾</span></div>
+              <div class="sent-detail">
+                <div class="sent-fa">چند سالتان است؟ — چهل سال. — آیا فشار خون دارید یا بیماری قند؟ — فقط سردرد دارم.</div>
+                <div class="sent-vocab"><span class="sv-chip"><b>ضَغْطُ الدَّمِ:</b> فشار خون</span><span class="sv-chip"><b>مَرَضُ السُّكَّرِ:</b> بیماری قند/دیابت</span></div>
+              </div>
+            </div>
+<div class="sent-item" role="button" tabindex="0">
+              <div class="sent-ar"><span>أَكْتُبُ لَكِ وَصْفَةً. — ماذا تَكْتُبُ فِي الْوَصْفَةِ؟ — اَلْحُبوبَ الْمُسَكِّنَةَ وَ الشَّرابَ.</span><span class="sent-chevron">ترجمه ▾</span></div>
+              <div class="sent-detail">
+                <div class="sent-fa">برایتان نسخه می‌نویسم. — در نسخه چه می‌نویسید؟ — قرص‌های مسکن و شربت.</div>
+                <div class="sent-vocab"><span class="sv-chip"><b>وَصْفَة:</b> نسخه پزشک</span><span class="sv-chip"><b>الْحُبوبُ الْمُسَكِّنَة:</b> قرص‌های مسکن</span></div>
+              </div>
+            </div>
+<div class="sent-item" role="button" tabindex="0">
+              <div class="sent-ar"><span>كَيْفَ الِاسْتِفادَةُ مِنْها؟ — ثَلاثَةُ حُبوبٍ في كُلِّ يَوْمٍ صَباحاً وَ ظُهْراً وَ مَساءً، وَ الشَّرابُ مَرَّتَيْنِ في كُلِّ يَوْمٍ.</span><span class="sent-chevron">ترجمه ▾</span></div>
+              <div class="sent-detail">
+                <div class="sent-fa">چگونه از آن‌ها استفاده کنم؟ — روزی سه قرص صبح و ظهر و شب، و شربت روزی دو بار.</div>
+                <div class="sent-vocab"><span class="sv-chip"><b>الِاسْتِفادَة:</b> استفاده</span><span class="sv-chip"><b>مَرَّتَيْنِ:</b> دو بار</span></div>
+              </div>
+            </div>
+</div>`
   },
   {
-    title: "۳. قواعد جدید (مصور): فعل مضارع (۵) — صیغه‌های «شما» (ص ۷۵-۷۷)",
+    title: "۳. قواعد جدید: فعل مضارع (۵) — صیغه‌های «شما» (ص ۷۵-۷۷)",
     html: `
-      <div class="vis-grid">
-        <div class="vis-card"><div data-vis="boys_group"></div><div class="vis-ar">أَنتُم <span class="hl">تَـ</span>فعَل<span class="hl">ونَ</span></div><div class="vis-fa">يا رِجالُ، ماذا تَأْكُلونَ؟</div></div>
-        <div class="vis-card"><div data-vis="girls_group"></div><div class="vis-ar">أَنتُنَّ <span class="hl">تَـ</span>فعَل<span class="hl">ْنَ</span></div><div class="vis-fa">يا نِساءُ، ماذا تَأْكُلنَ؟</div></div>
-        <div class="vis-card"><div data-vis="two_boys"></div><div class="vis-ar">أَنتُما <span class="hl">تَـ</span>فعَل<span class="hl">انِ</span></div><div class="vis-fa">أَيُّهَا الوَلَدانِ، ماذا تَفعَلانِ؟</div></div>
-        <div class="vis-card"><div data-vis="two_girls"></div><div class="vis-ar">أَنتُما <span class="hl">تَـ</span>فعَل<span class="hl">انِ</span></div><div class="vis-fa">أَيَّتُهَا البِنتانِ، ماذا تَفعَلانِ؟</div></div>
-      </div>
       <table class="clean-table">
-        <tr><th>ضمیر</th><th>ماضی (گذشته)</th><th>مضارع (حال و آینده)</th><th>ترجمه فارسی</th></tr>
-        <tr><td><strong>أَنتُم</strong> (جمع مذکر / ترکیبی)</td><td>فَعَلْتُم</td><td><span class="ar"><span class="hl">تَـ</span>فعَل<span class="hl">ونَ</span></span></td><td>شما انجام می‌دهید</td></tr>
-        <tr><td><strong>أَنتُنَّ</strong> (جمع مؤنث)</td><td>فَعَلْتُنَّ</td><td><span class="ar"><span class="hl">تَـ</span>فعَل<span class="hl">ْنَ</span></span></td><td>شما انجام می‌دهید</td></tr>
-        <tr><td><strong>أَنتُما</strong> (مثنی مذکر و مؤنث)</td><td>فَعَلْتُما</td><td><span class="ar"><span class="hl">تَـ</span>فعَل<span class="hl">انِ</span></span></td><td>شما دو نفر انجام می‌دهید</td></tr>
-      </table>
-      <div class="callout tip">
-        <div class="callout-title">💡 نکته طلایی پاورقی ص ۷۶</div>
-        هرگاه در جمعی <strong>مذکر و مؤنث با هم</strong> باشند (مثل خانواده)، فعل و ضمیر <strong>مذکر</strong> می‌آید: <span class="ar">أَيَّتُهَا الأُسرَةُ، ماذا تَعمَلونَ؟</span>
-      </div>`
+        <tr><th>ضمیر</th><th>نشانه مضارع</th><th>مثال با ذَهَبَ</th><th>ترجمه</th></tr>
+        <tr><td class="ar">أَنْتُما (شما دو نفر)</td><td class="ar">تَـ ... ـانِ</td><td class="ar">تَذْهَبانِ</td><td>می‌روید (۲ نفر)</td></tr>
+        <tr><td class="ar">أَنْتُمْ (شما مردان)</td><td class="ar">تَـ ... ـونَ</td><td class="ar">تَذْهَبونَ</td><td>می‌روید (جمع مذکر)</td></tr>
+        <tr><td class="ar">أَنْتُنَّ (شما زنان)</td><td class="ar">تَـ ... ـْنَ</td><td class="ar">تَذْهَبْنَ</td><td>می‌روید (جمع مؤنث)</td></tr>
+      </table>`
   },
   {
     title: "۴. فن ترجمه (۱): پاسخ به کلمه پرسشی «لِماذا» (ص ۷۸)",
     html: `
-      <p>در پاسخ به <span class="ar">لِماذا</span> (چرا؟) از <span class="ar">لِأَنَّ</span> (برای اینکه) یا <span class="ar">لِـ</span> (برای) استفاده می‌کنیم:</p>
-      <div class="qa-row"><strong>لِماذا تَنظُرُ إِلَی البَعيدِ؟</strong> ← لِأَنّي أَبحَثُ عَن هُدهُدٍ. (زیرا به دنبال هدهدی می‌گردم.)</div>
-      <div class="qa-row"><strong>لِماذا تَكتُبانِ دَرسَكُما خارِجَ الغُرفَةِ؟</strong> ← لِأَنَّ الجَوَّ لَطيفٌ جِدّاً. (زیرا هوا بسیار لطیف است.)</div>
-      <div class="qa-row"><strong>لِماذا أَنتُم مَسرورونَ؟</strong> ← لِأَنَّنا ناجِحونَ فِي المُسابَقَةِ. (زیرا ما در مسابقه موفق هستیم.)</div>
-      <div class="qa-row"><strong>لِماذا ذَهَبتِ إِلَی السّوقِ؟</strong> ← ذَهَبتُ لِشِراءِ خاتَمٍ ذَهَبيٍّ. (برای خرید انگشتر طلایی رفتم.)</div>`
+      <p>پاسخ سؤال با <span class="ar">لِماذا</span> (چرا؟) معمولاً با <span class="ar">لِـ</span> (برای) یا <span class="ar">لِأَنَّ</span> (زیرا) شروع می‌شود:</p>
+      <div class="callout"><span class="ar">لِماذا تَذْهَبونَ إِلَى الْعِراقِ؟</span> ← <span class="ar">لِزِيارَةِ الْمُدُنِ الْمُقَدَّسَةِ.</span> (برای زیارت شهرهای مقدس.)</div>`
   },
   {
-    title: "۵. فن ترجمه (۲): منفی کردن فعل مضارع با «لا» (ص ۷۹)",
+    title: "۵. فن ترجمه (۲): منفی کردن مضارع با «لا» (ص ۷۹)",
     html: `
-      <div class="callout trap">
-        <div class="callout-title">⚠️ مقایسه منفی‌سازی ماضی و مضارع</div>
-        • <strong>فعل ماضی</strong> با <span class="ar">ما</span> منفی می‌شود: <span class="ar">ما نَدِمتُ</span> (پشیمان نشدم).<br>
-        • <strong>فعل مضارع</strong> غالباً با <span class="ar">لا</span> منفی می‌شود: <span class="ar">أَنا لا أَكذِبُ</span> (من دروغ نمی‌گویم).<br>
-        • گاهی در قرآن <span class="ar">ما</span> هم مضارع را منفی می‌کند: <span class="ar">ما يَعلَمُ</span> (نمی‌داند).
-      </div>
-      <ul style="padding-right:22px;margin:8px 0">
-        <li><span class="ar">وَ ما يَخفَی عَلَی اللهِ مِن شَيءٍ فِي الأَرضِ وَ لا فِي السَّماءِ</span> (ابراهیم: ۳۸) ← و هیچ چیزی در زمین و آسمان بر خدا پنهان نمی‌ماند.</li>
-        <li><span class="ar">لِماذا لا تَكتُبينَ واجِباتِكِ؟</span> ← چرا تکالیفت را نمی‌نویسی؟</li>
-        <li><span class="ar">أَنتَ لا تَظلِمُ النّاسَ.</span> ← تو به مردم ستم نمی‌کنی.</li>
+      <p>برای منفی کردن فعل مضارع، <strong>«لا»</strong> قبل از فعل می‌آید و ظاهر فعل هیچ تغییری نمی‌کند:</p>
+      <table class="clean-table">
+        <tr><th>مثبت</th><th>منفی</th><th>ترجمه</th></tr>
+        <tr><td class="ar">أَقـولُ</td><td class="ar">لا أَقـولُ</td><td>نمی‌گویم</td></tr>
+        <tr><td class="ar">أَعْلَمُ</td><td class="ar">لا أَعْلَمُ</td><td>نمی‌دانم</td></tr>
+        <tr><td class="ar">تَعْلَمونَ</td><td class="ar">لا تَعْلَمونَ</td><td>نمی‌دانید</td></tr>
+      </table>`
+  },
+  {
+    title: "۶. نور السماء (۳ آیه قرآنی) و جمع‌بندی درس ۲ تا ۶ (ص ۸۳)",
+    html: `
+      <ul>
+        <li><span class="ar">لا أَقـولُ لَكُمْ عِنْدي خَزائِنُ اللّٰهِ وَ لا أَعْلَمُ الْغَيْبَ.</span> (انعام: ۵۰) ← به شما نمی‌گویم گنج‌های خدا نزد من است و غیب را نمی‌دانم.</li>
+        <li><span class="ar">يَضْرِبُ اللّٰهُ الْأَمْثالَ لِلنّاسِ وَ اللّٰهُ بِكُلِّ شَيْءٍ عَلـيمٌ.</span> (نور: ۳۵) ← خدا مثل‌ها را برای مردم می‌زند و خدا به هر چیزی داناست.</li>
+        <li><span class="ar">وَ اللّٰهُ يَعْلَمُ وَ أَنْتُمْ لا تَعْلَمونَ.</span> (بقره: ۲۱۶) ← و خدا می‌داند و شما نمی‌دانید.</li>
       </ul>`
-  },
-  {
-    title: "۶. نور السماء (۳ آیه قرآنی) و ساختار درس ۲ تا ۶ (ص ۸۳)",
-    html: `
-      <ul style="padding-right:22px;margin:8px 0">
-        <li><span class="ar">لا أَقولُ لَكُم عِندي خَزائِنُ اللهِ وَ لا أَعلَمُ الغَيبَ</span> (الأنعام: ۵۰) — به شما نمی‌گویم گنجینه‌های خدا نزد من است و غیب نیز نمی‌دانم.</li>
-        <li><span class="ar">يَضرِبُ اللهُ الأَمثالَ لِلنّاسِ وَ اللهُ بِكُلِّ شَيءٍ عَليمٌ</span> (النور: ۳۵) — خداوند مثل‌ها را برای مردم می‌زند و خدا به هر چیزی داناست.</li>
-        <li><span class="ar">وَ اللهُ يَعلَمُ وَ أَنتُم لا تَعلَمونَ</span> (البقرة: ۲۱۶) — و خدا می‌داند و شما نمی‌دانید.</li>
-      </ul>
-      <div class="callout why">
-        <div class="callout-title">📌 جمع‌بندی ۹ صیغه خوانده‌شده تا پایان درس ۶</div>
-        أَنا أَفرَحُ | أَنتَ تَفرَحُ | أَنتِ تَفرَحينَ | هُوَ يَفرَحُ | هِيَ تَفرَحُ | نَحنُ نَفرَحُ | أَنتُم تَفرَحونَ | أَنتُنَّ تَفرَحنَ | أَنتُما تَفرَحانِ.
-      </div>`
   }
 ];</script>
   <script src="assets/visuals.js?n=7&v=6"></script>
@@ -360,5 +404,27 @@ renderFlashcards('fc6', [
 </script>
 <script src="../assets/ui.js?v=3"></script>
 <script src="../assets/sf-persist.js?v=9"></script>
+<script>
+(function(){
+  const qs = [
+    ["۱. «وَ اللّٰهُ يَعْلَمُ وَ أَنْتُمْ لا تَعْلَمونَ.»", ["خدا می‌داند و شما نمی‌دانید.", "خدا می‌داند و شما بدانید."], 0],
+    ["۲. کدام فعل برای «شما دختران (أَنْتُنَّ)» است؟", ["تَذْهَبونَ", "تَذْهَبْنَ"], 1],
+    ["۳. منفی «أَقـولُ» کدام است؟", ["لا أَقـولُ", "ما أَقـولُ"], 0],
+    ["۴. «أَيْنَ تَذْهَبانِ يا أَبي وَ يا أُمّي؟»", ["کجا می‌روید (۲ نفر)؟", "کجا می‌روید (همه)؟"], 0]
+  ];
+  const box = document.getElementById('l6_nur_items'); if(!box) return;
+  let score = 0; const done = new Set();
+  box.innerHTML = qs.map((q,i)=>`<div class="prac-item" style="margin-bottom:10px"><div style="font-weight:700;margin-bottom:6px">${q[0]}</div><div style="display:flex;gap:8px;flex-wrap:wrap">${q[1].map((o,oi)=>`<button type="button" class="btn btn-secondary btn-sm" data-l6q="${i}" data-l6o="${oi}">${o}</button>`).join('')}</div></div>`).join('');
+  box.addEventListener('click', (e)=>{
+    const b = e.target.closest('[data-l6q]'); if(!b) return;
+    const i = +b.dataset.l6q, ok = +b.dataset.l6o === qs[i][2];
+    b.style.background = ok ? 'var(--success-soft)' : 'var(--danger-soft)';
+    if(ok && !done.has(i)){ done.add(i); score++; playTone('ok'); } else if(!ok) playTone('bad');
+    const fb = document.getElementById('l6_nur_fb');
+    fb.className = 'feedback show ' + (ok ? 'ok' : 'bad');
+    fb.textContent = ok ? `آفرین! (${score} از ${qs.length})` : 'دقت کن! دوباره بررسی کن.';
+  });
+})();
+</script>
 </body>
 </html>

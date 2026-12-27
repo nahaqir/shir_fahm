@@ -93,6 +93,16 @@
   </table>
 </div>
 
+      
+<div class="notes-section">
+  <h3>۵. تکمیل حل تمرین‌های ۱، ۸، ۱۰ و ۱۱ (ص ۱۳ و ۱۹ تا ۲۱)</h3>
+  <ul>
+    <li><strong>تمرین ۱ (ص ۱۳ — ترجمه اسم‌های اشاره):</strong> ۱. این پلیس ایرانی است. ۲. این شیرینی‌فروش (زن) ماهر است. ۳. آن آشپز تمیز است. ۴. آن اتوبوس بزرگ است. ۵. این دو کارمند راستگو هستند. ۶. این دو پرستار (زن) صبورند. ۷. این هم‌کلاسی‌ها ایستاده‌اند.</li>
+    <li><strong>تمرین ۸ (ص ۱۹ — کلمه ناهماهنگ):</strong> ۱. مَلَكَ (فعل است؛ بقیه اسم مکان) | ۲. شَعَرْنَ (فعل است؛ بقیه اسم) | ۳. وَراءَ (ظرف مکان است؛ بقیه فعل ماضی) | ۴. رَجُلانِ (مثنی است؛ بقیه جمع مکسر) | ۵. هَرَبَ (فعل است؛ بقیه اسم اشاره) | ۶. وَردَة (اسم است؛ بقیه ضمیر) | ۷. صورَة (اسم است؛ بقیه کلمه پرسشی) | ۸. رُبَّ (حرف است؛ بقیه فعل ماضی).</li>
+    <li><strong>تمرین ۱۰ (ص ۲۰ — دسته‌بندی اسم‌ها):</strong> مثنی مذکر: <span class="ar">يَومانِ، غُرابَيْنِ</span> | جمع مذکر سالم: <span class="ar">واقِفينَ، فائِزونَ</span> | جمع مؤنث سالم: <span class="ar">شَجَرات، جالِسات</span> | جمع مکسر: <span class="ar">أَشجار، كُتُب</span>.</li>
+    <li><strong>تمرین ۱۱ (ص ۲۱ — واژگان جدول):</strong> ۱. ثَمانِيَة (هشت) · ۲. شَهْر (ماه) · ۳. وَصَلَ (رسید) · ۴. أُسبوع (هفته) · ۵. أَسرار (رازها) · ۶. لَيْتَ (ای کاش) · ۷. ما ذَهَبْنا (نرفتیم) · ۸. طَريق (راه) · ۹. وَحْدَة (تنهایی/یگانگی) · ۱۰. شَبَكَة (تور) · ۱۱. نار (آتش) · ۱۲. كُلّ (همه) · ۱۳. مَدينَة (شهر) · ۱۴. ما أَكَلْنا (نخوردیم) · ۱۵. نَجْم (ستاره) · ۱۶. صَفّ (کلاس) · ۱۷. سَفينَة (کشتی) · ۱۸. سَمَكَة (ماهی) · ۱۹. قَصر (کاخ) · ۲۰. مُساعَدَة (کمک) · ۲۱. عَمَل (کار) · ۲۲. عِنْدَ (نزد) · ۲۳. باب (در) · ۲۴. مَزرَعَةُ العِنَب (تاکستان) · ۲۵. يَوم (روز) · ۲۶. رَأَيتُ (دیدم).</li>
+  </ul>
+</div>
       </article>
     </section>
 
@@ -103,6 +113,7 @@
 <button class="lab-pill" data-lab="l1-syn">⚡ بازی مترادف و متضاد (ص ۱۹)</button>
 <button class="lab-pill" data-lab="l1-odd">🎯 کلمه ناهماهنگ (تمرین ۸ ص ۱۹)</button>
 <button class="lab-pill" data-lab="l1-prac">✍️ تمرین عملی ساخت و تبدیل</button>
+<button class="lab-pill" data-lab="l1-mcq">📝 آزمون گزینه‌ای (تمرین ۹ ص ۲۰)</button>
 <button class="lab-pill" data-lab="l1-fc">🗂 فلش‌کارت واژگان درس ۱</button>
 </div>
       
@@ -191,6 +202,16 @@
   </div>
 </div>
 
+
+<div id="l1-mcq" class="lab-panel">
+  <div class="quiz-box">
+    <h3>آزمون سریع واژگان و درک مطلب (تمرین ۹ ص ۲۰)</h3>
+    <p style="color:var(--ink-muted);font-size:0.9rem;margin-bottom:12px">گزینه درست عربی را برای هر عبارت انتخاب کنید.</p>
+    <div id="l1_mcq_items"></div>
+    <div id="l1_mcq_fb" class="feedback"></div>
+  </div>
+</div>
+
 <div id="l1-fc" class="lab-panel">
   <h3 style="margin-bottom:10px">واژگان درس اول (روی هر کارت بزن تا معنایش باز شود)</h3>
   <div id="fc1" class="fc-grid"></div>
@@ -201,125 +222,181 @@
 
   <script>window.CHAPTER_SLIDES = [
   {
-    title: "۱. آغاز سال هشتم و متن کامل درس اول (ص ۱۱-۱۲)",
-    html: `
-      <div class="ar-block">
-        السَّلامُ عَلَيكُم أَيُّهَا الطُّلّابُ؛ أَهلاً وَ سَهلاً بِكُم فِي الصَّفِّ الثّامِنِ؛ كَيفَ حالُكُم؟<br>
-        السَّنَةُ الدِّراسيَّةُ الجَديدَةُ مُبارَكَةٌ. الحَمدُ لِلّهِ لِأَنَّكُم قادِرونَ عَلَی فَهمِ النُّصوصِ وَ العِباراتِ البَسيطَةِ.
-      </div>
-      <p><strong>ترجمه:</strong> سلام بر شما ای دانش‌آموزان؛ به کلاس هشتم خوش آمدید؛ حال شما چطور است؟ سال تحصیلی جدید مبارک است. سپاس خدا را زیرا شما بر فهم متن‌ها و عبارت‌های ساده توانا هستید.</p>
-      <div class="callout tip">
-        <div class="callout-title">🏛️ نکته تصویری آغاز درس (ص ۱۱)</div>
-        <span class="ar">لِمَن هذَا البَيتُ؟ — لِلشّاعِرَةِ الإيرانيَّةِ بروين اعتصامي.</span> (این خانه برای کیست؟ برای شاعر ایرانی، پروین اعتصامی.)
-      </div>`
+    title: "۱. آغاز سال هشتم و متن درس اول (ص ۱۱-۱۲)",
+    html: `<div class="story-intro">معلم در آغاز سال تحصیلی جدید به دانش‌آموزان کلاس هشتم خوش‌آمد می‌گوید و از توانایی آن‌ها در فهم متن‌های ساده عربی ابراز خرسندی می‌کند.</div>
+<div class="sent-toolbar"><span>روی هر جمله کلیک کنید تا ترجمه و واژه‌های مهم آن باز شود.</span><button type="button" class="btn btn-secondary btn-sm" data-toggle-all-sents>نمایش همه ترجمه‌ها ▾</button></div>
+<div class="sent-list">
+<div class="sent-item" role="button" tabindex="0">
+              <div class="sent-ar"><span>لِمَنْ هٰذَا الْبَيْتُ؟ — لِلشّاعِرَةِ الْإيرانِيَّةِ بروين إعتصامي.</span><span class="sent-chevron">ترجمه ▾</span></div>
+              <div class="sent-detail">
+                <div class="sent-fa">این خانه برای کیست؟ — برای شاعر ایرانی، پروین اعتصامی.</div>
+                <div class="sent-vocab"><span class="sv-chip"><b>لِمَنْ:</b> برای کیست</span><span class="sv-chip"><b>الْبَيْت:</b> خانه</span><span class="sv-chip"><b>الشّاعِرَة:</b> شاعر (خانم)</span></div>
+              </div>
+            </div>
+<div class="sent-item" role="button" tabindex="0">
+              <div class="sent-ar"><span>اَلسَّلامُ عَلَيْكُمْ أَيُّهَا الطُّلّابُ؛ أَهْلاً وَ سَهْلاً بِكُمْ فِي الصَّفِّ الثّامِنِ؛ كَيْفَ حالُكُمْ؟</span><span class="sent-chevron">ترجمه ▾</span></div>
+              <div class="sent-detail">
+                <div class="sent-fa">سلام بر شما ای دانش‌آموزان؛ به کلاس هشتم خوش آمدید؛ حال شما چطور است؟</div>
+                <div class="sent-vocab"><span class="sv-chip"><b>الطُّلّاب:</b> دانش‌آموزان</span><span class="sv-chip"><b>أَهْلاً وَ سَهْلاً:</b> خوش آمدید</span><span class="sv-chip"><b>الثّامِن:</b> هشتم</span></div>
+              </div>
+            </div>
+<div class="sent-item" role="button" tabindex="0">
+              <div class="sent-ar"><span>اَلسَّنَةُ الدِّراسِيَّةُ الْجَديدَةُ مُبارَكَةٌ.</span><span class="sent-chevron">ترجمه ▾</span></div>
+              <div class="sent-detail">
+                <div class="sent-fa">سال تحصیلی جدید مبارک است.</div>
+                <div class="sent-vocab"><span class="sv-chip"><b>سَنَة دِراسِيَّة:</b> سال تحصیلی</span><span class="sv-chip"><b>الْجَديدَة:</b> جدید</span><span class="sv-chip"><b>مُبارَكَة:</b> مبارک</span></div>
+              </div>
+            </div>
+<div class="sent-item" role="button" tabindex="0">
+              <div class="sent-ar"><span>اَلْحَمْدُ لِلّٰهِ لِأَنَّكُمْ قادِرونَ عَلىٰ فَهْمِ النُّصوصِ وَ الْعِباراتِ الْبَسيطَةِ.</span><span class="sent-chevron">ترجمه ▾</span></div>
+              <div class="sent-detail">
+                <div class="sent-fa">سپاس خدا را زیرا شما بر فهم متن‌ها و عبارت‌های ساده توانا هستید.</div>
+                <div class="sent-vocab"><span class="sv-chip"><b>لِأَنَّكُمْ:</b> زیرا شما</span><span class="sv-chip"><b>قادِرونَ:</b> تواناها</span><span class="sv-chip"><b>النُّصوص:</b> متن‌ها (م: نَصّ)</span><span class="sv-chip"><b>الْبَسيطَة:</b> ساده</span></div>
+              </div>
+            </div>
+</div>`
   },
   {
-    title: "۲. جدول کامل اسم‌های اشاره (نزدیک و دور — ص ۱۳)",
+    title: "۲. جدول کامل اسم‌های اشاره نزدیک و دور (ص ۱۳)",
     html: `
-      <p>در عربی، اسم اشاره بر اساس <strong>جنسیت (مذکر/مؤنث)</strong>، <strong>تعداد (مفرد/مثنی/جمع)</strong> و <strong>فاصله (نزدیک/دور)</strong> انتخاب می‌شود:</p>
+      <p>در عربی، اسم اشاره بر اساس <strong>فاصله (نزدیک/دور)</strong>، <strong>جنس (مذکر/مؤنث)</strong> و <strong>تعداد (مفرد/مثنی/جمع)</strong> تغییر می‌کند:</p>
       <table class="clean-table">
-        <tr>
-          <th>تعداد و جنس</th>
-          <th>اشاره نزدیک (این)</th>
-          <th>اشاره دور (آن)</th>
-          <th>مثال از کتاب</th>
-        </tr>
-        <tr>
-          <td><strong>مفرد مذکر (۱)</strong></td>
-          <td><span class="ar">هذا</span></td>
-          <td><span class="ar">ذلِكَ</span></td>
-          <td>هذا الشُّرطيُّ / ذلِكَ الطَّبّاخُ</td>
-        </tr>
-        <tr>
-          <td><strong>مفرد مؤنث (۱)</strong></td>
-          <td><span class="ar">هذِهِ</span></td>
-          <td><span class="ar">تِلكَ</span></td>
-          <td>هذِهِ الحَلوانيَّةُ / تِلكَ الحافِلَةُ</td>
-        </tr>
-        <tr>
-          <td><strong>مثنی مذکر (۲)</strong></td>
-          <td><span class="ar">هذانِ</span></td>
-          <td>—</td>
-          <td>هذانِ المُوَظَّفانِ صادِقانِ</td>
-        </tr>
-        <tr>
-          <td><strong>مثنی مؤنث (۲)</strong></td>
-          <td><span class="ar">هاتانِ</span></td>
-          <td>—</td>
-          <td>هاتانِ المُمَرِّضَتانِ صابِرَتانِ</td>
-        </tr>
-        <tr>
-          <td><strong>جمع مذکر و مؤنث (+۳)</strong></td>
-          <td><span class="ar">هؤُلاءِ</span></td>
-          <td><span class="ar">أُولئِكَ</span></td>
-          <td>هؤُلاءِ الزُّمَلاءُ / أُولئِكَ الأُمَّهاتُ</td>
-        </tr>
+        <tr><th>تعداد</th><th>نزدیک مذکر</th><th>نزدیک مؤنث</th><th>دور مذکر</th><th>دور مؤنث</th></tr>
+        <tr><td>مفرد (۱ نفر/چیز)</td><td class="ar">هٰذا (این)</td><td class="ar">هٰذِهِ (این)</td><td class="ar">ذٰلِكَ (آن)</td><td class="ar">تِلْكَ (آن)</td></tr>
+        <tr><td>مثنی (۲ نفر/چیز)</td><td class="ar">هٰذانِ (این دو)</td><td class="ar">هاتانِ (این دو)</td><td class="ar">—</td><td class="ar">—</td></tr>
+        <tr><td>جمع (۳ تا و بیشتر)</td><td class="ar" colspan="2">هٰؤُلاءِ (این‌ها — فقط برای انسان)</td><td class="ar" colspan="2">أُولٰئِكَ (آن‌ها — فقط برای انسان)</td></tr>
       </table>
-      <div class="callout tip">
-        <div class="callout-title">💡 نکته کلیدی</div>
-        برای <strong>جمع (عاقل)</strong> چه مذکر باشد و چه مؤنث، از یک کلمه مشترک استفاده می‌شود: نزدیک <span class="ar">هؤُلاءِ</span> و دور <span class="ar">أُولئِكَ</span>.
-      </div>`
+      <div class="callout">برای جمع غیرانسان (مثل کتاب‌ها یا درخت‌ها) همیشه از <strong>اسم اشاره مفرد مؤنث</strong> (<span class="ar">هٰذِهِ</span> یا <span class="ar">تِلْكَ</span>) استفاده می‌کنیم!</div>`
   },
   {
-    title: "۳. تمرین اول (ص ۱۳): مثال‌های اسم اشاره در جمله",
-    html: `
-      <table class="clean-table">
-        <tr><th>جمله عربی</th><th>ترجمه فارسی</th><th>نکته دستوری</th></tr>
-        <tr><td><span class="ar">هذا الشُّرطيُّ إيرانيٌّ.</span></td><td>این پلیس ایرانی است.</td><td>مفرد مذکر نزدیک</td></tr>
-        <tr><td><span class="ar">هذِهِ الحَلوانيَّةُ ماهِرَةٌ.</span></td><td>این شیرینی‌فروش (خانم) ماهر است.</td><td>مفرد مؤنث نزدیک (ة)</td></tr>
-        <tr><td><span class="ar">ذلِكَ الطَّبّاخُ نَظيفٌ.</span></td><td>آن آشپز تمیز است.</td><td>مفرد مذکر دور</td></tr>
-        <tr><td><span class="ar">تِلكَ الحافِلَةُ كَبيرَةٌ.</span></td><td>آن اتوبوس بزرگ است.</td><td>مفرد مؤنث دور</td></tr>
-        <tr><td><span class="ar">هذانِ المُوَظَّفانِ صادِقانِ.</span></td><td>این دو کارمند راستگو هستند.</td><td>مثنی مذکر (ـانِ)</td></tr>
-        <tr><td><span class="ar">هاتانِ المُمَرِّضَتانِ صابِرَتانِ.</span></td><td>این دو پرستار (خانم) صبورند.</td><td>مثنی مؤنث (ـتانِ)</td></tr>
-        <tr><td><span class="ar">هؤُلاءِ الزُّمَلاءُ واقِفونَ.</span></td><td>این هم‌کلاسی‌ها ایستاده‌اند.</td><td>جمع مذکر نزدیک</td></tr>
-        <tr><td><span class="ar">أُولئِكَ الأُمَّهاتُ جالِساتٌ.</span></td><td>آن مادران نشسته‌اند.</td><td>جمع مؤنث دور</td></tr>
-      </table>`
+    title: "۳. تمرین ۱ (ص ۱۳): اسم‌های اشاره در جمله",
+    html: `<div class="story-intro">هفت جمله تمرین اول کتاب که کاربرد اسم‌های اشاره نزدیک و دور را در کنار مشاغل و افراد مختلف نشان می‌دهد.</div>
+<div class="sent-toolbar"><span>روی هر جمله کلیک کنید تا ترجمه و واژه‌های مهم آن باز شود.</span><button type="button" class="btn btn-secondary btn-sm" data-toggle-all-sents>نمایش همه ترجمه‌ها ▾</button></div>
+<div class="sent-list">
+<div class="sent-item" role="button" tabindex="0">
+              <div class="sent-ar"><span>۱. هٰذَا الشُّرْطِيُّ، إيرانِيٌّ. / ۲. هٰذِهِ الْحَلْوانِيَّةُ، ماهِرَةٌ.</span><span class="sent-chevron">ترجمه ▾</span></div>
+              <div class="sent-detail">
+                <div class="sent-fa">۱. این پلیس، ایرانی است. / ۲. این خانم شیرینی‌فروش، ماهر است.</div>
+                <div class="sent-vocab"><span class="sv-chip"><b>الشُّرْطِيّ:</b> پلیس</span><span class="sv-chip"><b>الْحَلْوانِيَّة:</b> شیرینی‌فروش (زن)</span><span class="sv-chip"><b>ماهِرَة:</b> ماهر</span></div>
+              </div>
+            </div>
+<div class="sent-item" role="button" tabindex="0">
+              <div class="sent-ar"><span>۳. ذٰلِكَ الطَّبّاخُ، نَظيفٌ. / ۴. تِلْكَ الْحافِلَةُ، كَبيرَةٌ.</span><span class="sent-chevron">ترجمه ▾</span></div>
+              <div class="sent-detail">
+                <div class="sent-fa">۳. آن آشپز، تمیز است. / ۴. آن اتوبوس، بزرگ است.</div>
+                <div class="sent-vocab"><span class="sv-chip"><b>الطَّبّاخ:</b> آشپز</span><span class="sv-chip"><b>نَظيف:</b> تمیز</span><span class="sv-chip"><b>الْحافِلَة:</b> اتوبوس</span></div>
+              </div>
+            </div>
+<div class="sent-item" role="button" tabindex="0">
+              <div class="sent-ar"><span>۵. هٰذانِ الْمُوَظَّفانِ، صادِقانِ. / ۶. هاتانِ الْمُمَرِّضَتانِ، صابِرَتانِ.</span><span class="sent-chevron">ترجمه ▾</span></div>
+              <div class="sent-detail">
+                <div class="sent-fa">۵. این دو کارمند، راستگو هستند. / ۶. این دو پرستار (زن)، شکیبا هستند.</div>
+                <div class="sent-vocab"><span class="sv-chip"><b>الْمُوَظَّفانِ:</b> دو کارمند</span><span class="sv-chip"><b>صادِقانِ:</b> راستگو</span><span class="sv-chip"><b>الْمُمَرِّضَتانِ:</b> دو پرستار زن</span></div>
+              </div>
+            </div>
+<div class="sent-item" role="button" tabindex="0">
+              <div class="sent-ar"><span>۷. هٰؤُلاءِ الزُّمَلاءُ، واقِفونَ.</span><span class="sent-chevron">ترجمه ▾</span></div>
+              <div class="sent-detail">
+                <div class="sent-fa">۷. این هم‌کلاسی‌ها، ایستاده هستند.</div>
+                <div class="sent-vocab"><span class="sv-chip"><b>الزُّمَلاء:</b> هم‌کلاسی‌ها (م: زَميل)</span><span class="sv-chip"><b>واقِفونَ:</b> ایستاده‌ها</span></div>
+              </div>
+            </div>
+</div>`
   },
   {
     title: "۴. کلمات پرسشی و عددهای ۱ تا ۱۲ (ص ۱۳-۱۵)",
     html: `
-      <p><strong>کلمات پرسشی پرکاربرد:</strong> <span class="ar">ما</span> (چیست) | <span class="ar">مَن</span> (کیست) | <span class="ar">لِمَن</span> (برای کیست) | <span class="ar">أَينَ</span> (کجا) | <span class="ar">كَم</span> (چند) | <span class="ar">هَل / أَ</span> (آیا) | <span class="ar">كَيفَ</span> (چگونه).</p>
-      <div class="callout why">
-        <div class="callout-title">🔢 عددهای ۱ تا ۱۲ (تمرین ۳ ص ۱۴-۱۵)</div>
-        ۱: واحِد | ۲: اِثنانِ | ۳: ثَلاثَة | ۴: أَربَعَة | ۵: خَمسَة | ۶: سِتَّة | ۷: سَبعَة | ۸: ثَمانِيَة | ۹: تِسعَة | ۱۰: عَشَرَة | ۱۱: أَحَدَ عَشَرَ | ۱۲: اِثنا عَشَرَ.
-      </div>
-      <p><strong>مثال‌های تصویری ص ۱۴-۱۵:</strong> ثَمانِيَةُ جُنودٍ (۸ سرباز) | خَمسَةُ شُهَداءَ (۵ شهید) | سِتَّةُ لاعِبينَ (۶ بازیکن) | تِسعَةُ أَلوانٍ (۹ رنگ) | اِثنا عَشَرَ شَهراً (۱۲ ماه) | سَبعَةُ كُتُبٍ (۷ کتاب).</p>`
+      <table class="clean-table">
+        <tr><th>کلمه پرسشی</th><th>معنا</th><th>مثال از کتاب</th></tr>
+        <tr><td class="ar">مَنْ / لِمَنْ</td><td>چه کسی / برای چه کسی</td><td class="ar">لِمَنْ هٰذَا الْبَيْتُ؟</td></tr>
+        <tr><td class="ar">ما / ماذا</td><td>چه چیز / چه</td><td class="ar">ما هٰذِهِ؟ نافِذَة.</td></tr>
+        <tr><td class="ar">أَيْنَ</td><td>کجا</td><td class="ar">أَيْنَ جَلَسَتْ هٰذِهِ الْمَرْأَةُ؟</td></tr>
+        <tr><td class="ar">كَمْ</td><td>چند</td><td class="ar">كَمْ عَدَدُ الْأَحْجارِ؟ ثَلاثَةٌ.</td></tr>
+        <tr><td class="ar">هَلْ / أَ ... أَمْ</td><td>آیا / آیا ... یا</td><td class="ar">أَ هٰذا قَميصٌ أَمْ سِروالٌ؟</td></tr>
+      </table>
+      <p style="margin-top:12px"><strong>عددهای ۱ تا ۱۲ (تمرین ۳ ص ۱۴):</strong><br>
+      <span class="ar">واحِد (۱) · اِثنانِ (۲) · ثَلاثَة (۳) · أَرْبَعَة (۴) · خَمْسَة (۵) · سِتَّة (۶) · سَبْعَة (۷) · ثَمانِيَة (۸) · تِسْعَة (۹) · عَشَرَة (۱۰) · أَحَدَ عَشَرَ (۱۱) · اِثنا عَشَرَ (۱۲)</span></p>`
   },
   {
-    title: "۵. انواع اسم از نظر تعداد (مفرد، مثنی، جمع — تمرین ۱۰ ص ۲۰)",
+    title: "۵. انواع اسم از نظر تعداد (تمرین ۱۰ ص ۲۰)",
     html: `
-      <ul style="padding-right:22px;margin:10px 0">
-        <li><strong>مثنی (دوتایی):</strong> با <span class="ar">ـانِ</span> یا <span class="ar">ـَينِ</span> ساخته می‌شود ← <span class="ar">يَومانِ</span> (دو روز)، <span class="ar">غُرابَينِ</span> (دو کلاغ).</li>
-        <li><strong>جمع مذکر سالم:</strong> با <span class="ar">ـونَ</span> یا <span class="ar">ـينَ</span> ← <span class="ar">فائِزونَ</span>، <span class="ar">واقِفينَ</span>.</li>
-        <li><strong>جمع مؤنث سالم:</strong> با <span class="ar">ـات</span> ← <span class="ar">شَجَرات</span>، <span class="ar">جالِسات</span>.</li>
-        <li><strong>جمع مکسر (شکسته):</strong> نشانه ثابت ندارد و شکل مفرد می‌شکند ← <span class="ar">أَشجار</span>، <span class="ar">كُتُب</span>، <span class="ar">رَسائِل</span>، <span class="ar">نُصوص</span>.</li>
-      </ul>
-      <div class="callout trap">
-        <div class="callout-title">⚠️ تله امتحانی مثنی و جمع</div>
-        فقط به ظاهر «ـون / ـين / ـان» نگاه نکن! کلمه‌ای مثل <span class="ar">شَعَرنَ</span> یا <span class="ar">هَرَبَ</span> <strong>فعل</strong> است، نه اسم جمع!
-      </div>`
+      <p>هر اسم عربی از نظر تعداد در یکی از این چهار دسته قرار می‌گیرد:</p>
+      <table class="clean-table">
+        <tr><th>نوع اسم</th><th>نشانه ظاهری</th><th>مثال‌های تمرین ۱۰ (ص ۲۰)</th></tr>
+        <tr><td>مثنّی مذکر</td><td class="ar">ـانِ / ـَيْنِ</td><td class="ar">يَومانِ · غُرابَيْنِ</td></tr>
+        <tr><td>جمع مذکر سالم</td><td class="ar">ـونَ / ـينَ</td><td class="ar">واقِفينَ · فائِزونَ</td></tr>
+        <tr><td>جمع مؤنث سالم</td><td class="ar">ـات</td><td class="ar">شَجَرات · جالِسات</td></tr>
+        <tr><td>جمع مکسر</td><td>تغییر شکل کلمه</td><td class="ar">أَشجار · كُتُب</td></tr>
+      </table>`
   },
   {
-    title: "۶. شناسه‌های فعل ماضی با راهنمای تصویری (ص ۱۵-۱۶ و ۲۲)",
+    title: "۶. شناسه‌های فعل ماضی — ۱۴ صیغه (ص ۱۵-۱۶ و ۲۲)",
     html: `
-      <p>در فعل ماضی، <strong>شناسه همیشه به آخر فعل</strong> می‌چسبد:</p>
-      <div class="vis-grid">
-        <div class="vis-card"><div data-vis="boy"></div><div class="vis-ar">هُوَ ذَهَبَ / أَنتَ ذَهَب<span class="hl">ْتَ</span></div><div class="vis-fa">او رفت / تو رفتی (مذکر)</div></div>
-        <div class="vis-card"><div data-vis="girl"></div><div class="vis-ar">هِيَ ذَهَب<span class="hl">َتْ</span> / أَنتِ ذَهَب<span class="hl">ْتِ</span></div><div class="vis-fa">او رفت / تو رفتی (مؤنث)</div></div>
-        <div class="vis-card"><div data-vis="boys_group"></div><div class="vis-ar">هُم ذَهَب<span class="hl">وا</span> / أَنتُم ذَهَب<span class="hl">ْتُم</span></div><div class="vis-fa">آن‌ها رفتند / شما رفتید</div></div>
-        <div class="vis-card"><div data-vis="girls_group"></div><div class="vis-ar">هُنَّ ذَهَب<span class="hl">ْنَ</span> / أَنتُنَّ ذَهَب<span class="hl">ْتُنَّ</span></div><div class="vis-fa">آن‌ها رفتند / شما رفتید (خانم‌ها)</div></div>
-      </div>`
+      <p>در فعل ماضی، شناسه به <strong>آخر فعل</strong> اضافه می‌شود تا شخص، جنس و تعداد را مشخص کند:</p>
+      <table class="clean-table">
+        <tr><th>دسته</th><th>صیغه‌ها</th><th>مثال با ذَهَبَ</th></tr>
+        <tr><td>غایب مذکر</td><td>هُوَ / هُما / هُمْ</td><td class="ar">ذَهَبَ / ذَهَبا / ذَهَبوا</td></tr>
+        <tr><td>غایب مؤنث</td><td>هِيَ / هُما / هُنَّ</td><td class="ar">ذَهَبَتْ / ذَهَبَتا / ذَهَبْنَ</td></tr>
+        <tr><td>مخاطب مذکر</td><td>أَنْتَ / أَنْتُما / أَنْتُمْ</td><td class="ar">ذَهَبْتَ / ذَهَبْتُما / ذَهَبْتُمْ</td></tr>
+        <tr><td>مخاطب مؤنث</td><td>أَنْتِ / أَنْتُما / أَنْتُنَّ</td><td class="ar">ذَهَبْتِ / ذَهَبْتُما / ذَهَبْتُنَّ</td></tr>
+        <tr><td>متکلم</td><td>أَنا / نَحْنُ</td><td class="ar">ذَهَبْتُ / ذَهَبْنا</td></tr>
+      </table>`
   },
   {
-    title: "۷. مکالمه دو نفره فاطمه و سمیره (تمرین ۵ ص ۱۶)",
-    html: `
-      <div class="qa-row"><strong>فاطمة:</strong> السَّلامُ عَلَيكِ. ← <strong>سميرة:</strong> وَ عَلَيكِ السَّلامُ وَ رَحمَةُ اللهِ وَ بَرَكاتُهُ.</div>
-      <div class="qa-row"><strong>فاطمة:</strong> صَباحَ الخَيرِ. ← <strong>سميرة:</strong> صَباحَ النّورِ.</div>
-      <div class="qa-row"><strong>فاطمة:</strong> كَيفَ حالُكِ؟ ← <strong>سميرة:</strong> أَنا بِخَيرٍ.</div>
-      <div class="qa-row"><strong>فاطمة:</strong> مَا اسمُكِ؟ ← <strong>سميرة:</strong> اِسمي سَميرَةُ.</div>
-      <div class="qa-row"><strong>فاطمة:</strong> هَل أَنتِ مِنَ العِراقِ؟ ← <strong>سميرة:</strong> لا؛ أَنا مِنَ الكُوَيتِ.</div>
-      <div class="qa-row"><strong>فاطمة:</strong> أَينَ أُسرَتُكِ؟ ← <strong>سميرة:</strong> هُم جالِسونَ هُناكَ.</div>
-      <div class="qa-row"><strong>فاطمة:</strong> في أَمانِ اللهِ. ← <strong>سميرة:</strong> مَعَ السَّلامَةِ، إِلَی اللِّقاءِ.</div>`
+    title: "۷. مکالمه تعاملی فاطمه و سمیره (تمرین ۵ ص ۱۶)",
+    html: `<div class="story-intro">آشنایی و احوال‌پرسی ساده میان دو دانش‌آموز (فاطمه و سمیره) که هر جمله آن تمرین مکالمه درس اول است.</div>
+<div class="sent-toolbar"><span>روی هر جمله کلیک کنید تا ترجمه و واژه‌های مهم آن باز شود.</span><button type="button" class="btn btn-secondary btn-sm" data-toggle-all-sents>نمایش همه ترجمه‌ها ▾</button></div>
+<div class="sent-list">
+<div class="sent-item" role="button" tabindex="0">
+              <div class="sent-ar"><span>فاطمة: اَلسَّلامُ عَلَيْكِ. — سميرة: وَ عَلَيْكِ السَّلامُ وَ رَحْمَةُ اللّٰهِ وَ بَرَكاتُهُ.</span><span class="sent-chevron">ترجمه ▾</span></div>
+              <div class="sent-detail">
+                <div class="sent-fa">فاطمه: سلام بر تو (خانم). — سمیره: و بر تو سلام و رحمت و برکات خدا باد.</div>
+                <div class="sent-vocab"><span class="sv-chip"><b>عَلَيْكِ:</b> بر تو (مؤنث)</span><span class="sv-chip"><b>رَحْمَةُ اللّٰهِ:</b> رحمت خدا</span></div>
+              </div>
+            </div>
+<div class="sent-item" role="button" tabindex="0">
+              <div class="sent-ar"><span>فاطمة: صَباحَ الْخَيْرِ. — سميرة: صَباحَ النّورِ.</span><span class="sent-chevron">ترجمه ▾</span></div>
+              <div class="sent-detail">
+                <div class="sent-fa">فاطمه: صبح بخیر. — سمیره: صبح بخیر (پاسخ).</div>
+                <div class="sent-vocab"><span class="sv-chip"><b>صَباح:</b> صبح</span><span class="sv-chip"><b>الْخَيْر / النّور:</b> خیر / نور</span></div>
+              </div>
+            </div>
+<div class="sent-item" role="button" tabindex="0">
+              <div class="sent-ar"><span>فاطمة: كَيْفَ حالُكِ؟ — سميرة: أَنا بِخَيْرٍ.</span><span class="sent-chevron">ترجمه ▾</span></div>
+              <div class="sent-detail">
+                <div class="sent-fa">فاطمه: حالت چطور است؟ — سمیره: من خوب هستم.</div>
+                <div class="sent-vocab"><span class="sv-chip"><b>كَيْفَ حالُكِ:</b> حالت چطور است</span><span class="sv-chip"><b>بِخَيْرٍ:</b> خوب</span></div>
+              </div>
+            </div>
+<div class="sent-item" role="button" tabindex="0">
+              <div class="sent-ar"><span>فاطمة: مَا اسْمُكِ؟ — سميرة: اِسْمي سَميرَةُ.</span><span class="sent-chevron">ترجمه ▾</span></div>
+              <div class="sent-detail">
+                <div class="sent-fa">فاطمه: اسمت چیست؟ — سمیره: اسم من سمیره است.</div>
+                <div class="sent-vocab"><span class="sv-chip"><b>مَا اسْمُكِ:</b> اسمت چیست</span><span class="sv-chip"><b>اِسْمي:</b> اسم من</span></div>
+              </div>
+            </div>
+<div class="sent-item" role="button" tabindex="0">
+              <div class="sent-ar"><span>فاطمة: هَلْ أَنْتِ مِنَ الْعِراقِ؟ — سميرة: لا؛ أَنا مِنَ الْكُوَيْتِ.</span><span class="sent-chevron">ترجمه ▾</span></div>
+              <div class="sent-detail">
+                <div class="sent-fa">فاطمه: آیا تو اهل عراق هستی؟ — سمیره: نه؛ من اهل کویت هستم.</div>
+                <div class="sent-vocab"><span class="sv-chip"><b>هَلْ:</b> آیا</span><span class="sv-chip"><b>مِنَ الْعِراقِ:</b> از عراق</span></div>
+              </div>
+            </div>
+<div class="sent-item" role="button" tabindex="0">
+              <div class="sent-ar"><span>فاطمة: أَيْنَ أُسْرَتُكِ؟ — سميرة: هُمْ جالِسونَ هُناكَ.</span><span class="sent-chevron">ترجمه ▾</span></div>
+              <div class="sent-detail">
+                <div class="sent-fa">فاطمه: خانواده‌ات کجا هستند؟ — سمیره: آن‌ها آنجا نشسته‌اند.</div>
+                <div class="sent-vocab"><span class="sv-chip"><b>أُسْرَتُكِ:</b> خانواده‌ات</span><span class="sv-chip"><b>جالِسونَ هُناكَ:</b> آنجا نشسته‌اند</span></div>
+              </div>
+            </div>
+<div class="sent-item" role="button" tabindex="0">
+              <div class="sent-ar"><span>فاطمة: في أَمانِ اللّٰهِ. — سميرة: مَعَ السَّلامَةِ، إِلَى اللِّقاءِ.</span><span class="sent-chevron">ترجمه ▾</span></div>
+              <div class="sent-detail">
+                <div class="sent-fa">فاطمه: به امان خدا. — سمیره: به سلامت، به امید دیدار.</div>
+                <div class="sent-vocab"><span class="sv-chip"><b>في أَمانِ اللّٰهِ:</b> در پناه خدا</span><span class="sv-chip"><b>إِلَى اللِّقاءِ:</b> به امید دیدار</span></div>
+              </div>
+            </div>
+</div>`
   }
 ];</script>
   <script src="assets/visuals.js?n=7&v=5"></script>
@@ -446,5 +523,39 @@ renderFlashcards('fc1', [
 </script>
 <script src="../assets/ui.js?v=3"></script>
 <script src="../assets/sf-persist.js?v=9"></script>
+<script>
+(function(){
+  const qs = [
+    ["۱. مِنْ مَلابِسِ النِّساءِ وَ الْبَناتِ:", ["اَلْفُسْتان", "اَللَّوْحَة"], 0],
+    ["۲. قيمَتُهُ غالِيَةٌ جِدّاً:", ["اَلْقَميص", "اَلذَّهَب"], 1],
+    ["۳. عَدَدُ أَيّامِ الْأُسْبوعِ:", ["تِسْعَة", "سَبْعَة"], 1],
+    ["۴. مَكانُ الْأَشْجارِ:", ["اَلْحَديقَة", "اَلْفَلّاح"], 0],
+    ["۵. أُمُّ الْأَبِ:", ["اَلْجَدَّة", "اَلْجَدّ"], 0],
+    ["۶. اسم اشاره جمع نزدیک (انسان):", ["هٰذِهِ", "هٰؤُلاءِ"], 1]
+  ];
+  const box = document.getElementById('l1_mcq_items');
+  if(!box) return;
+  let score = 0; const done = new Set();
+  box.innerHTML = qs.map((q,i)=>`
+    <div class="prac-item" style="margin-bottom:10px">
+      <div style="font-weight:700;margin-bottom:6px">${q[0]}</div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap">
+        ${q[1].map((opt,oi)=>`<button type="button" class="btn btn-secondary btn-sm" data-l1q="${i}" data-l1o="${oi}">${opt}</button>`).join('')}
+      </div>
+    </div>`).join('');
+  box.addEventListener('click', (e)=>{
+    const b = e.target.closest('[data-l1q]'); if(!b) return;
+    const i = +b.dataset.l1q, oi = +b.dataset.l1o;
+    const ok = oi === qs[i][2];
+    b.classList.remove('btn-secondary');
+    b.style.background = ok ? 'var(--success-soft)' : 'var(--danger-soft)';
+    b.style.borderColor = ok ? 'var(--success)' : 'var(--danger)';
+    if(ok && !done.has(i)){ done.add(i); score++; playTone('ok'); } else if(!ok) playTone('bad');
+    const fb = document.getElementById('l1_mcq_fb');
+    fb.className = 'feedback show ' + (ok ? 'ok' : 'bad');
+    fb.textContent = ok ? `آفرین! درست است. (امتیاز: ${score} از ${qs.length})` : 'دقت کن! گزینه دیگر را امتحان کن.';
+  });
+})();
+</script>
 </body>
 </html>

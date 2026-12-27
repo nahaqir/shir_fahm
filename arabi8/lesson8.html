@@ -84,6 +84,14 @@
   </ul>
 </div>
 
+      
+<div class="notes-section">
+  <h3>تکمیل نور السماء و تفاوت «تَفْعَلانِ» (ص ۱۰۲ و ۱۰۷)</h3>
+  <ul>
+    <li>یوسف ۴: <span class="ar">إِنّي رَأَيْتُ أَحَدَ عَشَرَ كَوْكَباً ...</span> (یازده ستاره را دیدم.)</li>
+    <li>منافقون ۸: <span class="ar">وَ لٰكِنَّ الْمُنافِقينَ لا يَعْلَمونَ.</span> (ولی منافقان نمی‌دانند.)</li>
+  </ul>
+</div>
       </article>
     </section>
 
@@ -94,6 +102,7 @@
 <button class="lab-pill" data-lab="l8-quiz">🎯 تمرین ۵ صفحه ۱۰۶</button>
 <button class="lab-pill" data-lab="l8-story">💬 درک متن داستان گنجشک (ص ۱۰۳)</button>
 <button class="lab-pill" data-lab="l8-prac">✍️ تمرین عملی ساخت فعل «آن‌ها»</button>
+<button class="lab-pill" data-lab="l8-nur">📖 آزمون نور السماء و جمع غایب (ص ۱۰۷)</button>
 <button class="lab-pill" data-lab="l8-fc">🗂 فلش‌کارت واژگان درس ۸</button>
 </div>
       
@@ -176,6 +185,13 @@
   </div>
 </div>
 
+<div id="l8-nur" class="lab-panel">
+  <div class="quiz-box">
+    <h3>آزمون آیات درس ۸ (ص ۱۰۷) و صیغه‌های «آن‌ها»</h3>
+    <div id="l8_nur_items"></div>
+    <div id="l8_nur_fb" class="feedback"></div>
+  </div>
+</div>
 <div id="l8-fc" class="lab-panel">
   <h3 style="margin-bottom:10px">واژگان درس هشتم (روی هر کارت بزن)</h3>
   <div id="fc8" class="fc-grid"></div>
@@ -186,62 +202,94 @@
 
   <script>window.CHAPTER_SLIDES = [
   {
-    title: "۱. متن درس هشتم — بخش اول: گزارش سه جوجه گنجشک (ص ۹۸-۹۹)",
-    html: `
-      <div class="vis-grid">
-        <div class="vis-card"><div data-vis="home"></div><div class="vis-ar">عُصفورَةٌ في عُشِّها</div><div class="vis-fa">گنجشک مادر و ۳ جوجه‌اش در مزرعه گندم</div></div>
-        <div class="vis-card"><div data-vis="boys_group"></div><div class="vis-ar">الجيرانُ يَجلِسونَ عَلَی اليَمينِ</div><div class="vis-fa">مردان هیزم جمع می‌کنند و آب می‌آورند</div></div>
-        <div class="vis-card"><div data-vis="girls_group"></div><div class="vis-ar">الجاراتُ يَجلِسنَ عَلَی اليَسارِ</div><div class="vis-fa">زنان غذا و نان می‌آورند</div></div>
-      </div>
-      <p>گنجشک مادر از لانه‌اش خارج شد و به جوجه‌ها گفت مراقب کارهای صاحب مزرعه باشند. روز اول صاحب مزرعه از <strong>همسایه‌ها</strong> (<span class="ar">جيرانِهِ</span>) برای جمع‌آوری گندم کمک خواست؛ جوجه‌ها گفتند «فرار کنیم!» اما مادر گفت: <span class="ar">لا؛ نَحنُ في أَمانٍ في عُشِّنا.</span></p>`
+    title: "۱. متن درس ۸ — بخش اول: گزارش سه جوجه گنجشک (ص ۹۹)",
+    html: `<div class="story-intro">سه جوجه گنجشک از بالای لانه، آمدن همسایه‌های کشاورز برای کمک در درو را می‌بینند و با نگرانی به مادرشان گزارش می‌دهند.</div>
+<div class="sent-toolbar"><span>روی هر جمله کلیک کنید تا ترجمه و واژه‌های مهم آن باز شود.</span><button type="button" class="btn btn-secondary btn-sm" data-toggle-all-sents>نمایش همه ترجمه‌ها ▾</button></div>
+<div class="sent-list">
+<div class="sent-item" role="button" tabindex="0">
+              <div class="sent-ar"><span>اَلْفَرْخُ الثّالِثُ: «اَلْجيرانُ يَجْلِسونَ عَلَى الْيَمينِ.» — اَلْفَرْخُ الْأَوَّلُ: «اَلْجاراتُ يَجْلِسْنَ عَلَى الْيَسارِ.»</span><span class="sent-chevron">ترجمه ▾</span></div>
+              <div class="sent-detail">
+                <div class="sent-fa">جوجه سوم: «همسایه‌های مرد سمت راست می‌نشینند.» — جوجه اول: «همسایه‌های زن سمت چپ می‌نشینند.»</div>
+                <div class="sent-vocab"><span class="sv-chip"><b>يَجْلِسونَ:</b> می‌نشینند (مذکر)</span><span class="sv-chip"><b>يَجْلِسْنَ:</b> می‌نشینند (مؤنث)</span></div>
+              </div>
+            </div>
+<div class="sent-item" role="button" tabindex="0">
+              <div class="sent-ar"><span>اَلنِّساءُ يَجْلِبْنَ الطَّعامَ وَ الْخُبْزَ وَ يَجْلِسْنَ جَنْبَ الْمائِدَةِ. اَلرِّجالُ يَجْمَعونَ الْحَطَبَ وَ يَجْلِبونَ الْماءَ وَ بَعْدَ ذٰلِكَ يَلْعَبونَ.</span><span class="sent-chevron">ترجمه ▾</span></div>
+              <div class="sent-detail">
+                <div class="sent-fa">زنان غذا و نان می‌آورند و کنار سفره می‌نشینند. مردان هیزم جمع می‌کنند و آب می‌آورند و بعد از آن بازی می‌کنند.</div>
+                <div class="sent-vocab"><span class="sv-chip"><b>يَجْلِبْنَ:</b> می‌آورند (زنان)</span><span class="sv-chip"><b>الْمائِدَة:</b> سفره</span><span class="sv-chip"><b>يَجْمَعونَ:</b> جمع می‌کنند</span></div>
+              </div>
+            </div>
+<div class="sent-item" role="button" tabindex="0">
+              <div class="sent-ar"><span>صاحِبُ الْمَزْرَعَةِ طَلَبَ الْمُساعَدَةَ مِنْ جيرانِهِ لِجَمْعِ الْقَمْحِ. عَلَيْنا بِالْفِرارِ. — أُمُّ الْفِراخِ: «لا؛ نَحْنُ في أَمانٍ في عُشِّنا.»</span><span class="sent-chevron">ترجمه ▾</span></div>
+              <div class="sent-detail">
+                <div class="sent-fa">صاحب مزرعه از همسایه‌هایش برای جمع‌آوری گندم کمک خواست. باید فرار کنیم. — مادر جوجه‌ها: «نه؛ ما در لانه‌مان در امانیم.»</div>
+                <div class="sent-vocab"><span class="sv-chip"><b>الْقَمْح:</b> گندم</span><span class="sv-chip"><b>الْفِرار:</b> فرار</span><span class="sv-chip"><b>عُشّ:</b> لانه</span></div>
+              </div>
+            </div>
+</div>`
   },
   {
-    title: "۲. متن درس هشتم — بخش دوم: روز دوم و سوم (تکیه به خود — ص ۱۰۰)",
-    html: `
-      <div class="qa-row"><strong>روز دوم:</strong> صاحب مزرعه از <strong>خویشاوندانش</strong> (<span class="ar">أَقرِبائِهِ</span>) کمک خواست. مادر دوباره گفت: «ما در امانیم!»</div>
-      <div class="qa-row"><strong>روز سوم:</strong> جوجه‌ها شنیدند صاحب مزرعه می‌گوید: <span class="ar">سَأَبدَأُ بِجَمعِ القَمحِ بِنَفسي غَداً.</span> (فردا خودم جمع‌آوری گندم را شروع می‌کنم!) ← مادر ترسید و گفت: <strong>«الآنَ عَلَينا بِالمُهاجَرَةِ!»</strong></div>
-      <div class="callout why">
-        <div class="callout-title">🌟 درس بزرگ داستان (ص ۱۰۰)</div>
-        <span class="ar">عِندَما يَعتَمِدُ الإِنسانُ عَلَی غَيرِهِ، لا يَفعَلُ شَيئاً مُهِمّاً؛ وَ عِندَما يَعتَمِدُ عَلَی نَفسِهِ يَقدِرُ عَلَی كُلِّ شَيءٍ.</span><br>
-        وقتی انسان به دیگری تکیه کند، کار مهمی انجام نمی‌دهد؛ و وقتی به خودش تکیه کند، بر هر کاری توانا می‌شود.
-      </div>`
+    title: "۲. متن درس ۸ — بخش دوم: روز دوم و سوم (تکیه به خود — ص ۱۰۰)",
+    html: `<div class="story-intro">روز دوم کشاورز از خویشاوندانش کمک می‌طلبد، اما روز سوم تصمیم می‌گیرد خودش دست به کار شود و همین‌جاست که مادر تصمیم به کوچ می‌گیرد.</div>
+<div class="sent-toolbar"><span>روی هر جمله کلیک کنید تا ترجمه و واژه‌های مهم آن باز شود.</span><button type="button" class="btn btn-secondary btn-sm" data-toggle-all-sents>نمایش همه ترجمه‌ها ▾</button></div>
+<div class="sent-list">
+<div class="sent-item" role="button" tabindex="0">
+              <div class="sent-ar"><span>«عَلَيْكُنَّ بِالْمُراقَبَةِ؛ إِضاعَةُ الْفُرْصَةِ غُصَّةٌ.»</span><span class="sent-chevron">ترجمه ▾</span></div>
+              <div class="sent-detail">
+                <div class="sent-fa">«باید مراقب باشید؛ از دست دادن فرصت حسرت/غصه است.»</div>
+                <div class="sent-vocab"><span class="sv-chip"><b>الْمُراقَبَة:</b> مراقبت</span><span class="sv-chip"><b>إِضاعَةُ الْفُرْصَةِ:</b> از دست دادن فرصت</span></div>
+              </div>
+            </div>
+<div class="sent-item" role="button" tabindex="0">
+              <div class="sent-ar"><span>فِي الْيَوْمِ الثّاني: «صاحِبُ الْمَزْرَعَةِ طَلَبَ الْمُساعَدَةَ مِنْ أَقْرِبائِهِ لِجَمْعِ الْمَحْصولِ.» — أُمُّ الْفِراخِ: «نَحْنُ في أَمانٍ.»</span><span class="sent-chevron">ترجمه ▾</span></div>
+              <div class="sent-detail">
+                <div class="sent-fa">در روز دوم: «صاحب مزرعه از نزدیکانش برای جمع‌آوری محصول کمک خواست.» — مادر: «ما در امانیم.»</div>
+                <div class="sent-vocab"><span class="sv-chip"><b>أَقْرِباء:</b> نزدیکان/فامیل</span><span class="sv-chip"><b>الْمَحْصول:</b> محصول</span></div>
+              </div>
+            </div>
+<div class="sent-item" role="button" tabindex="0">
+              <div class="sent-ar"><span>فِي الْيَوْمِ الثّالِثِ: «سَمِعْنا أَنَّ صاحِبَ الْمَزْرَعَةِ يَقولُ: سَأَبْدَأُ بِجَمْعِ الْقَمْحِ بِنَفْسي غَداً.» — اَلْأُمُّ: «اَلْآنَ عَلَيْنا بِالْمُهاجَرَةِ.»</span><span class="sent-chevron">ترجمه ▾</span></div>
+              <div class="sent-detail">
+                <div class="sent-fa">در روز سوم: «شنیدیم که صاحب مزرعه می‌گوید: فردا خودم جمع‌آوری گندم را شروع خواهم کرد.» — مادر: «اکنون باید کوچ کنیم.»</div>
+                <div class="sent-vocab"><span class="sv-chip"><b>بِنَفْسي:</b> به تنهایی/خودم</span><span class="sv-chip"><b>الْمُهاجَرَة:</b> کوچ کردن</span></div>
+              </div>
+            </div>
+<div class="sent-item" role="button" tabindex="0">
+              <div class="sent-ar"><span>اَلْأُمُّ: «عِنْدَما يَعْتَمِدُ الْإِنْسانُ عَلىٰ غَيْرِهِ، لا يَفْعَلُ شَيْئاً مُهِمّاً؛ وَ عِنْدَما يَعْتَمِدُ عَلىٰ نَفْسِهِ، يَقْدِرُ عَلىٰ كُلِّ شَيْءٍ.»</span><span class="sent-chevron">ترجمه ▾</span></div>
+              <div class="sent-detail">
+                <div class="sent-fa">مادر: «وقتی انسان به دیگران تکیه می‌کند، کار مهمی انجام نمی‌دهد؛ و وقتی به خودش تکیه می‌کند، بر هر کاری توانا می‌شود.»</div>
+                <div class="sent-vocab"><span class="sv-chip"><b>يَعْتَمِدُ عَلىٰ:</b> تکیه می‌کند بر</span><span class="sv-chip"><b>نَفْسِهِ:</b> خودش</span></div>
+              </div>
+            </div>
+</div>`
   },
   {
-    title: "۳. قواعد جدید (مصور): فعل مضارع (۷) — صیغه‌های «آن‌ها» (ص ۱۰۱-۱۰۲)",
+    title: "۳. قواعد جدید: فعل مضارع (۷) — صیغه‌های «آن‌ها» (ص ۱۰۱-۱۰۲)",
     html: `
-      <div class="vis-grid">
-        <div class="vis-card"><div data-vis="boys_group"></div><div class="vis-ar">هُم <span class="hl">يَـ</span>فعَل<span class="hl">ونَ</span></div><div class="vis-fa">هُم يَحصُدونَ القَمحَ.</div></div>
-        <div class="vis-card"><div data-vis="girls_group"></div><div class="vis-ar">هُنَّ <span class="hl">يَـ</span>فعَل<span class="hl">ْنَ</span></div><div class="vis-fa">هُنَّ يَرفَعنَ جَوائِزَهُنَّ.</div></div>
-        <div class="vis-card"><div data-vis="two_boys"></div><div class="vis-ar">هُما <span class="hl">يَـ</span>فعَل<span class="hl">انِ</span></div><div class="vis-fa">هُما يَذهَبانِ إِلَی بَيتِهِما.</div></div>
-        <div class="vis-card"><div data-vis="two_girls"></div><div class="vis-ar">هُما <span class="hl">تَـ</span>فعَل<span class="hl">انِ</span></div><div class="vis-fa">هُما تَنظُرانِ إِلَی صورَتَينِ.</div></div>
-      </div>
       <table class="clean-table">
-        <tr><th>ضمیر</th><th>ماضی (گذشته)</th><th>مضارع (حال و آینده)</th><th>ترجمه فارسی</th></tr>
-        <tr><td><strong>هُم</strong> (جمع مذکر غایب)</td><td>فَعَلوا</td><td><span class="ar"><span class="hl">يَـ</span>فعَل<span class="hl">ونَ</span></span></td><td>آن‌ها انجام می‌دهند</td></tr>
-        <tr><td><strong>هُنَّ</strong> (جمع مؤنث غایب)</td><td>فَعَلْنَ</td><td><span class="ar"><span class="hl">يَـ</span>فعَل<span class="hl">ْنَ</span></span></td><td>آن‌ها انجام می‌دهند</td></tr>
-        <tr><td><strong>هُما</strong> (مثنی مذکر غایب)</td><td>فَعَلا</td><td><span class="ar"><span class="hl">يَـ</span>فعَل<span class="hl">انِ</span></span></td><td>آن دو انجام می‌دهند</td></tr>
-        <tr><td><strong>هُما</strong> (مثنی مؤنث غایب)</td><td>فَعَلَتا</td><td><span class="ar"><span class="hl">تَـ</span>فعَل<span class="hl">انِ</span></span></td><td>آن دو (خانم) انجام می‌دهند</td></tr>
+        <tr><th>ضمیر</th><th>نشانه مضارع</th><th>مثال با سَمِعَ</th><th>ترجمه</th></tr>
+        <tr><td class="ar">هُما (آن دو مذکر)</td><td class="ar">يَـ ... ـانِ</td><td class="ar">يَسْمَعانِ</td><td>می‌شنوند (۲ مذکر)</td></tr>
+        <tr><td class="ar">هُما (آن دو مؤنث)</td><td class="ar">تَـ ... ـانِ</td><td class="ar">تَسْمَعانِ</td><td>می‌شنوند (۲ مؤنث)</td></tr>
+        <tr><td class="ar">هُمْ (آن مردان)</td><td class="ar">يَـ ... ـونَ</td><td class="ar">يَسْمَعونَ</td><td>می‌شنوند (جمع مذکر)</td></tr>
+        <tr><td class="ar">هُنَّ (آن زنان)</td><td class="ar">يَـ ... ـْنَ</td><td class="ar">يَسْمَعْنَ</td><td>می‌شنوند (جمع مؤنث)</td></tr>
       </table>`
   },
   {
-    title: "۴. فن ترجمه: تشخیص «تَفعَلانِ» (شما دو نفر یا آن دو خانم؟ — ص ۱۰۲-۱۰۳)",
+    title: "۴. فن ترجمه: تشخیص «تَفْعَلانِ» (شما دو نفر یا آن دو خانم؟ — ص ۱۰۲)",
     html: `
-      <div class="callout trap">
-        <div class="callout-title">⚠️ تله امتحانی: دو صیغه دقیقاً شبیه هم!</div>
-        فعل <span class="ar">تَعمَلانِ</span> هم برای <strong>أَنتُما</strong> (شما دو نفر) و هم برای <strong>هُما مؤنث</strong> (آن دو خانم) به کار می‌رود. تشخیص آن فقط از روی <strong>فاعل یا مخاطب جمله</strong> است!
-      </div>
-      <div class="qa-row"><strong>أَنتُما تَعمَلانِ جَيِّداً.</strong> ← <strong>شما</strong> به‌خوبی کار می‌کنید. &nbsp;|&nbsp; <strong>هُما تَعمَلانِ جَيِّداً.</strong> ← <strong>آن‌ها</strong> به‌خوبی کار می‌کنند.</div>
-      <div class="qa-row"><strong>تمرین ص ۱۰۳:</strong> <span class="ar">هاتانِ البِنتانِ تَكتُبانِ واجِبَهُما؛ أَأَنتُما تَكتُبانِ أَيضاً؟</span> ← این دو دختر تکلیفشان را می‌نویسند؛ آیا شما هم می‌نویسید؟</div>
-      <div class="qa-row"><span class="ar">هُما جارَتانِ نَظيفَتانِ. إِنَّهُما تَغسِلانِ ساحَةَ البَيتِ. أَأَنتُما تَعرِفانِهِما؟</span> ← آن دو همسایه‌هایی تمیز هستند. همانا آن‌ها حیاط خانه را می‌شویند. آیا شما آن دو را می‌شناسید؟</div>`
+      <p>صیغه <span class="ar">تَفْعَلانِ</span> هم برای <strong>أَنْتُما</strong> (شما دو نفر) و هم برای <strong>هُما مؤنث</strong> (آن دو خانم) به کار می‌رود! قرینه جمله (مثل <span class="ar">يا</span> یا اسم دو خانم) معنی را مشخص می‌کند.</p>
+      <table class="clean-table">
+        <tr><th>مثال با أَنْتُما</th><th>ترجمه</th><th>مثال با هُما (مؤنث)</th><th>ترجمه</th></tr>
+        <tr><td class="ar">أَينَ تَذْهَبانِ يا أَبي وَ يا أُمّي؟</td><td>کجا <strong>می‌روید</strong>؟</td><td class="ar">فاطِمَةُ وَ زَهْراءُ تَذْهَبانِ</td><td>آن دو <strong>می‌روند</strong></td></tr>
+      </table>`
   },
   {
-    title: "۵. نور السماء (۴ آیه قرآنی درس ۸ — ص ۱۰۷)",
+    title: "۵. نور السماء (آیات قرآنی درس ۸ — ص ۱۰۷)",
     html: `
-      <ul style="padding-right:22px;margin:10px 0">
-        <li><span class="ar">إِنّي رَأَيتُ أَحَدَ عَشَرَ كَوكَباً وَ الشَّمسَ وَ القَمَرَ رَأَيتُهُم لي ساجِدينَ</span> (یوسف: ۴) — همانا من یازده ستاره و خورشید و ماه را دیدم که برایم سجده می‌کنند.</li>
-        <li><span class="ar">وَ لِلّهِ العِزَّةُ وَ لِرَسولِهِ وَ لِلمُؤمِنينَ وَلكِنَّ المُنافِقينَ لا يَعلَمونَ</span> (المنافقون: ۸) — و عزت برای خدا و پیامبرش و مؤمنان است، ولی منافقان نمی‌دانند.</li>
-        <li><span class="ar">لا يَعلَمُ مَن فِي السَّماواتِ وَ الأَرضِ الغَيبَ إِلَّا اللهُ</span> (النمل: ۶۵) — هر که در آسمان‌ها و زمین است غیب نمی‌داند جز خدا.</li>
-        <li><span class="ar">إِنَّمَا المُؤمِنونَ إِخوَةٌ</span> (الحجرات: ۱۰) — جز این نیست که مؤمنان برادرانند.</li>
+      <ul>
+        <li><span class="ar">إِنّي رَأَيْتُ أَحَدَ عَشَرَ كَوْكَباً وَ الشَّمْسَ وَ الْقَمَرَ رَأَيْتُهُمْ لي ساجِدينَ.</span> (یوسف: ۴) ← همانا یازده ستاره و خورشید و ماه را دیدم که برایم سجده می‌کردند.</li>
+        <li><span class="ar">وَ لِلّٰهِ الْعِزَّةُ وَ لِرَسولِهِ وَ لِلْمُؤْمِنينَ وَلٰكِنَّ الْمُنافِقينَ لا يَعْلَمونَ.</span> (منافقون: ۸) ← و عزت از آنِ خدا و پیامبرش و مؤمنان است ولی منافقان نمی‌دانند.</li>
       </ul>`
   }
 ];</script>
@@ -353,5 +401,27 @@ renderFlashcards('fc8', [
 </script>
 <script src="../assets/ui.js?v=3"></script>
 <script src="../assets/sf-persist.js?v=9"></script>
+<script>
+(function(){
+  const qs = [
+    ["۱. «اَلْجاراتُ يَجْلِسْنَ عَلَى الْيَسارِ.» — «يَجْلِسْنَ»:", ["جمع مذکر غایب", "جمع مؤنث غایب"], 1],
+    ["۲. «وَلٰكِنَّ الْمُنافِقينَ لا يَعْلَمونَ»:", ["منافقان نمی‌دانند.", "منافقان بدانند."], 0],
+    ["۳. در «يا أَبي وَ أُمّي، أَيْنَ تَذْهَبانِ؟»، فاعل چیست؟", ["أَنْتُما (شما دو نفر)", "هُما (آن دو)"], 0],
+    ["۴. معنای «إِضاعَةُ الْفُرْصَةِ غُصَّةٌ»:", ["از دست دادن فرصت غصه/حسرت است.", "دوستی نعمت است."], 0]
+  ];
+  const box = document.getElementById('l8_nur_items'); if(!box) return;
+  let score = 0; const done = new Set();
+  box.innerHTML = qs.map((q,i)=>`<div class="prac-item" style="margin-bottom:10px"><div style="font-weight:700;margin-bottom:6px">${q[0]}</div><div style="display:flex;gap:8px;flex-wrap:wrap">${q[1].map((o,oi)=>`<button type="button" class="btn btn-secondary btn-sm" data-l8q="${i}" data-l8o="${oi}">${o}</button>`).join('')}</div></div>`).join('');
+  box.addEventListener('click', (e)=>{
+    const b = e.target.closest('[data-l8q]'); if(!b) return;
+    const i = +b.dataset.l8q, ok = +b.dataset.l8o === qs[i][2];
+    b.style.background = ok ? 'var(--success-soft)' : 'var(--danger-soft)';
+    if(ok && !done.has(i)){ done.add(i); score++; playTone('ok'); } else if(!ok) playTone('bad');
+    const fb = document.getElementById('l8_nur_fb');
+    fb.className = 'feedback show ' + (ok ? 'ok' : 'bad');
+    fb.textContent = ok ? `آفرین! (${score} از ${qs.length})` : 'دقت کن! دوباره بررسی کن.';
+  });
+})();
+</script>
 </body>
 </html>

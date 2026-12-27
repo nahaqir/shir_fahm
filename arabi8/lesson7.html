@@ -85,6 +85,15 @@
   </ul>
 </div>
 
+      
+<div class="notes-section">
+  <h3>تکمیل کنز الحکمة (ص ۹۵)</h3>
+  <ul>
+    <li><span class="ar">إِنَّ الْحَسَدَ يَأْكُلُ الْحَسَناتِ كَما تَأْكُلُ النّارُ الْحَطَبَ.</span> ← حسادت نیکی‌ها را مثل خوردن هیزم توسط آتش از بین می‌برد.</li>
+    <li><span class="ar">إِنَّ حَوائِجَ النّاسِ إِلَيْكُمْ نِعْمَةٌ مِنَ اللّٰهِ.</span> ← نیازهای مردم به شما نعمتی از طرف خداست.</li>
+    <li><span class="ar">اَلْأَمانَةُ تَجْلِبُ الرِّزْقَ وَ الْخِيانَةُ تَجْلِبُ الْفَقْرَ.</span> ← امانت‌داری روزی و خیانت فقر می‌آورد.</li>
+  </ul>
+</div>
       </article>
     </section>
 
@@ -94,6 +103,7 @@
 <button class="lab-pill" data-lab="l7-tr">🔄 آزمون تبدیل و ترجمه (ص ۹۴)</button>
 <button class="lab-pill" data-lab="l7-tf">✅ درست یا نادرست داستان آهو (ص ۹۳)</button>
 <button class="lab-pill" data-lab="l7-prac">✍️ تمرین عملی ساخت و تبدیل فعل</button>
+<button class="lab-pill" data-lab="l7-kanz">📜 آزمون کنز الحکمة و قید زمان (ص ۹۱ و ۹۵)</button>
 <button class="lab-pill" data-lab="l7-fc">🗂 فلش‌کارت واژگان درس ۷</button>
 </div>
       
@@ -144,6 +154,13 @@
   </div>
 </div>
 
+<div id="l7-kanz" class="lab-panel">
+  <div class="quiz-box">
+    <h3>آزمون کنز الحکمة (ص ۹۵) و قیدهای زمان (ص ۹۱)</h3>
+    <div id="l7_kanz_items"></div>
+    <div id="l7_kanz_fb" class="feedback"></div>
+  </div>
+</div>
 <div id="l7-fc" class="lab-panel">
   <h3 style="margin-bottom:10px">واژگان درس هفتم (روی هر کارت بزن)</h3>
   <div id="fc7" class="fc-grid"></div>
@@ -154,67 +171,112 @@
 
   <script>window.CHAPTER_SLIDES = [
   {
-    title: "۱. متن درس هفتم — بخش اول: حمله گرگ‌ها و جست‌وجوی آهوی کوچک (ص ۸۷-۸۸)",
-    html: `
-      <div class="ar-block">... أَرضُ اللهِ واسِعَةٌ ... (النساء: ۹۷)</div>
-      <p>گروهی از آهوها در جنگلی میان کوه‌ها و رودها بودند. روزی <strong>پنج گرگ</strong> به آن‌ها حمله کردند (<span class="ar">هَجَمَتْ خَمسَةُ ذِئابٍ عَلَی الغِزلانِ</span>). آهوی کوچک ناامید نشد (<span class="ar">ما يَئِسَتْ</span>) و با خود گفت: <span class="ar">ما هُوَ الحَلُّ؟ عَلَيَّ بِالتَّفَكُّرِ. سَأَنجَحُ.</span></p>
-      <div class="qa-row"><strong>از گنجشک (<span class="ar">عُصفور</span>) و کبوتر (<span class="ar">حَمامَة</span>) پرسید:</strong> آیا پشت کوه‌ها دنیای دیگری هست؟ ← هر دو گفتند: <strong>«لا»!</strong></div>
-      <div class="qa-row"><strong>از هدهد (<span class="ar">هُدهُد</span>) پرسید:</strong> هَل خَلفَ الجِبالِ عالَمٌ غَيرُ عالَمِنا؟ ← هدهد گفت: <strong>«نَعَم»!</strong></div>`
+    title: "۱. متن درس ۷ — بخش اول: حمله گرگ‌ها و آهوی کوچک (ص ۸۷)",
+    html: `<div class="story-intro">پنج گرگ به گله آهوها حمله می‌کنند. یک آهوی کوچک ناامید نمی‌شود و برای یافتن سرزمین تازه از پرندگان پرس‌وجو می‌کند.</div>
+<div class="sent-toolbar"><span>روی هر جمله کلیک کنید تا ترجمه و واژه‌های مهم آن باز شود.</span><button type="button" class="btn btn-secondary btn-sm" data-toggle-all-sents>نمایش همه ترجمه‌ها ▾</button></div>
+<div class="sent-list">
+<div class="sent-item" role="button" tabindex="0">
+              <div class="sent-ar"><span>كانَتْ مَجْموعَةٌ مِنَ الْغِزْلانِ في غابَةٍ بَيْنَ الْجِبالِ وَ الْأَنْهارِ. في يَوْمٍ مِنَ الْأَيّامِ هَجَمَتْ خَمْسَةُ ذِئابٍ عَلَى الْغِزْلانِ.</span><span class="sent-chevron">ترجمه ▾</span></div>
+              <div class="sent-detail">
+                <div class="sent-fa">گروهی از آهوها در جنگلی میان کوه‌ها و رودخانه‌ها بودند. روزی از روزها پنج گرگ به آهوها حمله کردند.</div>
+                <div class="sent-vocab"><span class="sv-chip"><b>الْغِزْلان:</b> آهوها</span><span class="sv-chip"><b>هَجَمَتْ:</b> حمله کردند</span><span class="sv-chip"><b>ذِئاب:</b> گرگ‌ها</span></div>
+              </div>
+            </div>
+<div class="sent-item" role="button" tabindex="0">
+              <div class="sent-ar"><span>اَلْغَزالُ الْأَوَّلُ: «إِلٰهي، ماذا نَفْعَلُ؟» — اَلْغَزالُ الثّاني: «لا نَقْدِرُ عَلَى الدِّفاعِ.»</span><span class="sent-chevron">ترجمه ▾</span></div>
+              <div class="sent-detail">
+                <div class="sent-fa">آهوی اول: «خدای من، چه کنیم؟» — آهوی دوم: «توان دفاع کردن نداریم.»</div>
+                <div class="sent-vocab"><span class="sv-chip"><b>نَقْدِرُ عَلىٰ:</b> می‌توانیم</span><span class="sv-chip"><b>الدِّفاع:</b> دفاع</span></div>
+              </div>
+            </div>
+<div class="sent-item" role="button" tabindex="0">
+              <div class="sent-ar"><span>قالَتْ غَزالَةٌ صَغيرَةٌ في نَفْسِها: «ما هُوَ الْحَلُّ؟ عَلَيَّ بِالتَّفَكُّرِ. سَأَنْجَحُ.»</span><span class="sent-chevron">ترجمه ▾</span></div>
+              <div class="sent-detail">
+                <div class="sent-fa">آهوی کوچکی با خود گفت: «راه‌حل چیست؟ باید بیندیشم. موفق خواهم شد.»</div>
+                <div class="sent-vocab"><span class="sv-chip"><b>التَّفَكُّر:</b> اندیشیدن</span><span class="sv-chip"><b>سَأَنْجَحُ:</b> موفق خواهم شد</span></div>
+              </div>
+            </div>
+<div class="sent-item" role="button" tabindex="0">
+              <div class="sent-ar"><span>شاهَدَتْ عُصْفوراً فَسَأَلَتْهُ: «هَلْ خَلْفَ تِلْكَ الْجِبالِ عالَمٌ آخَرُ؟» — أَجابَ الْعُصْفورُ: «لا.»</span><span class="sent-chevron">ترجمه ▾</span></div>
+              <div class="sent-detail">
+                <div class="sent-fa">گنجشکی را دید و از او پرسید: «آیا پشت آن کوه‌ها جهان دیگری هست؟» — گنجشک پاسخ داد: «نه.»</div>
+                <div class="sent-vocab"><span class="sv-chip"><b>خَلْفَ:</b> پشت</span><span class="sv-chip"><b>عالَمٌ آخَرُ:</b> جهان دیگر</span></div>
+              </div>
+            </div>
+</div>`
   },
   {
-    title: "۲. متن درس هفتم — بخش دوم: کشف جنگل جدید و مهاجرت (ص ۸۸-۸۹)",
-    html: `
-      <div class="vis-grid">
-        <div class="vis-card"><div data-vis="mountain"></div><div class="vis-ar">صَعِدَتِ الغَزالَةُ الجَبَلَ المُرتَفِعَ</div><div class="vis-fa">آهو از کوه بلند بالا رفت و جنگلی گسترده دید.</div></div>
-        <div class="vis-card"><div data-vis="boys_group"></div><div class="vis-ar">أَتَعرِفونَ / أَتَعرِفنَ؟</div><div class="vis-fa">به پدران و مادران آهوها خبر داد!</div></div>
-      </div>
-      <p>چند آهو با خشم گفتند «تو دروغ می‌گویی (<span class="ar">أَنتِ تَكذِبينَ</span>)»، اما <strong>رئیس آهوها</strong> گفت: «او راستگوست؛ وقتی کوچک بودم پرنده‌ای عاقل همین را به من گفت. بر ماست که مهاجرت کنیم (<span class="ar">فَعَلَينا بِالمُهاجَرَةِ</span>).» همه از کوه بالا رفتند و دنیای جدیدی یافتند.</p>`
+    title: "۲. متن درس ۷ — بخش دوم: هدهد و سرزمین جدید (ص ۸۸-۸۹)",
+    html: `<div class="story-intro">آهوی کوچک از کبوتر هم همان پاسخ را می‌شنود، اما با راهنمایی هدهد بالای کوه می‌رود و جنگل وسیعی پیدا می‌کند.</div>
+<div class="sent-toolbar"><span>روی هر جمله کلیک کنید تا ترجمه و واژه‌های مهم آن باز شود.</span><button type="button" class="btn btn-secondary btn-sm" data-toggle-all-sents>نمایش همه ترجمه‌ها ▾</button></div>
+<div class="sent-list">
+<div class="sent-item" role="button" tabindex="0">
+              <div class="sent-ar"><span>اَلْغَزالَةُ الصَّغيرَةُ ما يَئِسَتْ فَشاهَدَتْ حَمامَةً وَ سَأَلَتْها: «يا أُمَّ الْفَرْخَيْنِ، هَلْ وَراءَ تِلْكَ الْجِبالِ عالَمٌ غَيْرُ عالَمِنا؟»</span><span class="sent-chevron">ترجمه ▾</span></div>
+              <div class="sent-detail">
+                <div class="sent-fa">آهوی کوچک ناامید نشد و کبوتری را دید و از او پرسید: «ای مادر دو جوجه، آیا پشت آن کوه‌ها جهانی جز جهان ما هست؟»</div>
+                <div class="sent-vocab"><span class="sv-chip"><b>ما يَئِسَتْ:</b> ناامید نشد</span><span class="sv-chip"><b>الْفَرْخَيْنِ:</b> دو جوجه</span><span class="sv-chip"><b>وَراءَ:</b> پشت</span></div>
+              </div>
+            </div>
+<div class="sent-item" role="button" tabindex="0">
+              <div class="sent-ar"><span>شاهَدَتْ هُدْهُداً وَ سَأَلَتْهُ: «هَلْ خَلْفَ الْجِبالِ عالَمٌ غَيْرُ عالَمِنا؟» — أَجابَ الْهُدْهُدُ: «نَعَم.»</span><span class="sent-chevron">ترجمه ▾</span></div>
+              <div class="sent-detail">
+                <div class="sent-fa">هدهدی را دید و پرسید: «آیا پشت کوه‌ها جهانی جز جهان ما هست؟» — هدهد پاسخ داد: «بله.»</div>
+                <div class="sent-vocab"><span class="sv-chip"><b>هُدْهُد:</b> هدهد/شانه‌به‌سر</span><span class="sv-chip"><b>نَعَم:</b> بله</span></div>
+              </div>
+            </div>
+<div class="sent-item" role="button" tabindex="0">
+              <div class="sent-ar"><span>فَصَعِدَتِ الْغَزالَةُ الْجَبَلَ الْمُرْتَفِعَ وَ وَصَلَتْ فَوْقَهُ فَشاهَدَتْ غابَةً واسِعَةً.</span><span class="sent-chevron">ترجمه ▾</span></div>
+              <div class="sent-detail">
+                <div class="sent-fa">پس آهو از کوه بلند بالا رفت و به بالای آن رسید و جنگلی وسیع را مشاهده کرد.</div>
+                <div class="sent-vocab"><span class="sv-chip"><b>صَعِدَتْ:</b> بالا رفت</span><span class="sv-chip"><b>الْمُرْتَفِع:</b> بلند</span><span class="sv-chip"><b>واسِعَة:</b> وسیع</span></div>
+              </div>
+            </div>
+<div class="sent-item" role="button" tabindex="0">
+              <div class="sent-ar"><span>قالَتْ لِآباءِ الْغِزْلانِ: «أَ تَعْرِفونَ أَنَّ خَلْفَ الْجِبالِ عالَماً آخَرَ؟» — وَ لِأُمَّهاتِ الْغِزْلانِ: «أَ تَعْرِفْنَ ...؟»</span><span class="sent-chevron">ترجمه ▾</span></div>
+              <div class="sent-detail">
+                <div class="sent-fa">به پدران آهوها گفت: «آیا می‌دانید پشت کوه‌ها جهان دیگری است؟» — و به مادران آهوها گفت: «آیا می‌دانید ...؟»</div>
+                <div class="sent-vocab"><span class="sv-chip"><b>تَعْرِفونَ:</b> می‌دانید (مذکر)</span><span class="sv-chip"><b>تَعْرِفْنَ:</b> می‌دانید (مؤنث)</span></div>
+              </div>
+            </div>
+</div>`
   },
   {
-    title: "۳. تثبیت فعل مضارع (۶) با آیکون‌های تشخیص شخص — ص ۹۰",
-    html: `
-      <div class="vis-grid">
-        <div class="vis-card"><div data-vis="soldier"></div><div class="vis-ar">أَيُّهَا الرِّجالُ، أَينَ تَذهَبونَ؟</div><div class="vis-fa">نَذهَبُ إِلَی الحُدودِ لِلدِّفاعِ عَنِ الوَطَنِ.</div></div>
-        <div class="vis-card"><div data-vis="girls_group"></div><div class="vis-ar">أَيَّتُهَا الطّالِباتُ، ماذا تَفعَلنَ؟</div><div class="vis-fa">نَصنَعُ بَيتاً خَشَبيّاً.</div></div>
-        <div class="vis-card"><div data-vis="two_boys"></div><div class="vis-ar">أَيُّهَا الزَّميلانِ، مَتَى تَلعَبانِ؟</div><div class="vis-fa">نَلعَبُ بَعدَ دَقيقَةٍ.</div></div>
-        <div class="vis-card"><div data-vis="two_girls"></div><div class="vis-ar">أَيَّتُهَا المَرأَتانِ، أَينَ تَذهَبانِ؟</div><div class="vis-fa">نَذهَبُ إِلَی عَينِ الماءِ.</div></div>
-      </div>`
-  },
-  {
-    title: "۴. کلمه پرسشی «مَتَى» (چه وقت؟) و قیدهای زمان (بِدانيم ص ۹۱)",
+    title: "۳. تثبیت فعل مضارع (۶) — تشخیص شخص و عدد (ص ۹۰)",
     html: `
       <table class="clean-table">
+        <tr><th>شخص</th><th>مضارع</th><th>نشانه تشخیص</th><th>مثال</th></tr>
+        <tr><td>أَنا / نَحْنُ</td><td class="ar">أَفْعَلُ / نَفْعَلُ</td><td>أَ / نَـ</td><td class="ar">سَأَنْجَحُ · نَفْعَلُ</td></tr>
+        <tr><td>أَنْتَ / أَنْتِ</td><td class="ar">تَفْعَلُ / تَفْعَلينَ</td><td>تَـ / تَـ...ينَ</td><td class="ar">تَقولينَ · تَكْذِبينَ</td></tr>
+        <tr><td>أَنْتُمْ / أَنْتُنَّ</td><td class="ar">تَفْعَلونَ / تَفْعَلْنَ</td><td>تَـ...ونَ / تَـ...ْنَ</td><td class="ar">تَعْرِفونَ · تَعْرِفْنَ</td></tr>
+      </table>`
+  },
+  {
+    title: "۴. کلمه پرسشی «مَتىٰ» و قیدهای زمان (ص ۹۱)",
+    html: `
+      <p><span class="ar">مَتىٰ</span> به معنای <strong>«چه وقت؟ / کی؟»</strong> است و با قیدهای زمان پاسخ داده می‌شود:</p>
+      <table class="clean-table">
         <tr><th>قید زمان عربی</th><th>معنا</th><th>قید زمان عربی</th><th>معنا</th></tr>
-        <tr><td><span class="ar">اليَومَ / أَمسِ / غَد</span></td><td>امروز / دیروز / فردا</td><td><span class="ar">قَبلَ سَنَتَينِ</span></td><td>دو سال پیش</td></tr>
-        <tr><td><span class="ar">صَباح / عَصر / مَساء / لَيل</span></td><td>صبح / عصر / شب</td><td><span class="ar">بَعدَ أُسبوعَينِ</span></td><td>دو هفته بعد</td></tr>
-        <tr><td><span class="ar">فِي الشَّهرِ الماضي</span></td><td>در ماه گذشته</td><td><span class="ar">فِي الشَّهرِ القادِمِ</span></td><td>در ماه آینده</td></tr>
-      </table>
-      <p style="margin-top:8px"><strong>آیه ص ۹۱:</strong> <span class="ar">مَتَى نَصرُ اللهِ أَلا إِنَّ نَصرَ اللهِ قَريبٌ</span> (البقرة: ۲۱۴) — یاری خدا چه وقت است؟ آگاه باش که همانا یاری خدا نزدیک است.</p>`
+        <tr><td class="ar">صَباحاً / ظُهْراً</td><td>صبح / ظهر</td><td class="ar">مَساءً / لَيْلاً</td><td>عصر/شب / شب هنگام</td></tr>
+        <tr><td class="ar">أَمْسِ / الْيَوْمَ</td><td>دیروز / امروز</td><td class="ar">غَداً / الْآنَ</td><td>فردا / اکنون</td></tr>
+      </table>`
   },
   {
     title: "۵. فن ترجمه طلایی درس ۷: فعل مفرد در اول جمله! (ص ۹۲)",
     html: `
-      <div class="callout trap">
-        <div class="callout-title">⚠️ قانون طلایی امتحانی (بسیار پرتکرار!)</div>
-        اگر فعل در <strong>ابتدای جمله</strong> بیاید و فاعلش اسم <strong>مثنی یا جمع</strong> باشد، در عربی فعل به شکل <strong>مفرد</strong> می‌آید، اما در فارسی حتماً باید <strong>جمع</strong> ترجمه شود!
-      </div>
+      <p>هرگاه <strong>فعل مفرد</strong> در <strong>اول جمله</strong> قبل از اسم جمع بیاید، در فارسی به‌صورت <strong>جمع</strong> ترجمه می‌شود!</p>
       <table class="clean-table">
-        <tr><th>جمله عربی (فعل اول جمله = مفرد)</th><th>ترجمه درست فارسی (جمع)</th></tr>
-        <tr><td><span class="ar">تَعمَلُ هاتانِ الفَلّاحَتانِ فِي المَزرَعَةِ.</span></td><td>این دو خانم کشاورز در مزرعه کار <strong>می‌کنند</strong>.</td></tr>
-        <tr><td><span class="ar">تَطبُخُ النِّساءُ طَعامَ السَّفَرِ.</span></td><td>زنان غذای سفر را <strong>می‌پزند</strong>.</td></tr>
-        <tr><td><span class="ar">رَجَعَتْ أَخَواتي مِن بَيتِ جَدّي.</span></td><td>خواهرانم از خانه پدربزرگم <strong>برگشتند</strong>.</td></tr>
-        <tr><td><span class="ar">يَخرُجُ اللّاعِبانِ مِن ساحَةِ المُسابَقَةِ.</span></td><td>دو بازیکن از میدان مسابقه خارج <strong>می‌شوند</strong>.</td></tr>
+        <tr><th>جمله عربی (فعل مفرد در ابتدا)</th><th>ترجمه درست (جمع در فارسی)</th></tr>
+        <tr><td class="ar">هَجَمَتْ خَمْسَةُ ذِئابٍ</td><td>پنج گرگ <strong>حمله کردند</strong></td></tr>
+        <tr><td class="ar">ذَهَبَ الطُّلّابُ إِلَى الْمَدْرَسَةِ</td><td>دانش‌آموزان به مدرسه <strong>رفتند</strong></td></tr>
       </table>`
   },
   {
-    title: "۶. کنز الحکمة (۵ حدیث پرمغز — ص ۹۵)",
+    title: "۶. کنز الحکمة (احادیث ص ۹۵)",
     html: `
-      <ul style="padding-right:22px;margin:10px 0">
-        <li><span class="ar">إِنَّ الحَسَدَ يَأْكُلُ الحَسَناتِ كَما تَأْكُلُ النّارُ الحَطَبَ.</span> (پیامبر ﷺ: همانا حسادت نیکی‌ها را می‌خورد همان‌طور که آتش هیزم را می‌خورد.)</li>
-        <li><span class="ar">إِنَّ حَوائِجَ النّاسِ إِلَيكُم نِعمَةٌ مِنَ اللهِ.</span> (امام علی ع: همانا نیازهای مردم به شما نعمتی از سوی خداست.)</li>
-        <li><span class="ar">الأَمانَةُ تَجلِبُ الرِّزقَ وَ الخِيانَةُ تَجلِبُ الفَقرَ.</span> (پیامبر ﷺ: امانت‌داری روزی می‌آورد و خیانت فقر می‌آورد.)</li>
-        <li><span class="ar">إِنَّ اللهَ جَميلٌ يُحِبُّ الجَمالَ.</span> (پیامبر ﷺ: همانا خدا زیباست و زیبایی را دوست دارد.)</li>
-        <li><span class="ar">إِضاعَةُ الفُرصَةِ غُصَّةٌ.</span> (امام علی ع: تباه کردن فرصت، مایه اندوه است.)</li>
+      <ul>
+        <li><span class="ar">إِنَّ الْحَسَدَ يَأْكُلُ الْحَسَناتِ كَما تَأْكُلُ النّارُ الْحَطَبَ.</span> ← همانا حسادت نیکی‌ها را می‌خورد همان‌گونه که آتش هیزم را می‌خورد.</li>
+        <li><span class="ar">إِنَّ حَوائِجَ النّاسِ إِلَيْكُمْ نِعْمَةٌ مِنَ اللّٰهِ.</span> ← همانا نیازهای مردم به شما نعمتی از سوی خداست.</li>
+        <li><span class="ar">اَلْأَمانَةُ تَجْلِبُ الرِّزْقَ وَ الْخِيانَةُ تَجْلِبُ الْفَقْرَ.</span> ← امانت‌داری روزی می‌آورد و خیانت فقر می‌آورد.</li>
       </ul>`
   }
 ];</script>
@@ -316,5 +378,27 @@ renderFlashcards('fc7', [
 </script>
 <script src="../assets/ui.js?v=3"></script>
 <script src="../assets/sf-persist.js?v=9"></script>
+<script>
+(function(){
+  const qs = [
+    ["۱. ترجمه درست «هَجَمَتْ خَمْسَةُ ذِئابٍ»:", ["پنج گرگ حمله کرد.", "پنج گرگ حمله کردند."], 1],
+    ["۲. «اَلْأَمانَةُ تَجْلِبُ الرِّزْقَ»:", ["امانت‌داری روزی می‌آورد.", "خیانت فقر می‌آورد."], 0],
+    ["۳. کلمه پرسشی «چه وقت؟» در عربی:", ["أَيْنَ", "مَتىٰ"], 1],
+    ["۴. متضاد «أَمْسِ» (دیروز):", ["غَداً", "صَباحاً"], 0]
+  ];
+  const box = document.getElementById('l7_kanz_items'); if(!box) return;
+  let score = 0; const done = new Set();
+  box.innerHTML = qs.map((q,i)=>`<div class="prac-item" style="margin-bottom:10px"><div style="font-weight:700;margin-bottom:6px">${q[0]}</div><div style="display:flex;gap:8px;flex-wrap:wrap">${q[1].map((o,oi)=>`<button type="button" class="btn btn-secondary btn-sm" data-l7q="${i}" data-l7o="${oi}">${o}</button>`).join('')}</div></div>`).join('');
+  box.addEventListener('click', (e)=>{
+    const b = e.target.closest('[data-l7q]'); if(!b) return;
+    const i = +b.dataset.l7q, ok = +b.dataset.l7o === qs[i][2];
+    b.style.background = ok ? 'var(--success-soft)' : 'var(--danger-soft)';
+    if(ok && !done.has(i)){ done.add(i); score++; playTone('ok'); } else if(!ok) playTone('bad');
+    const fb = document.getElementById('l7_kanz_fb');
+    fb.className = 'feedback show ' + (ok ? 'ok' : 'bad');
+    fb.textContent = ok ? `آفرین! (${score} از ${qs.length})` : 'دقت کن! دوباره بررسی کن.';
+  });
+})();
+</script>
 </body>
 </html>

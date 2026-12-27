@@ -126,4 +126,31 @@
       .replace(/\s+/g, ' ');
   };
 
+
+  // INTERACTIVE_SENTENCES_V1
+  document.addEventListener('click', (e) => {
+    const toggleAllBtn = e.target.closest('[data-toggle-all-sents]');
+    if (toggleAllBtn) {
+      playTone('click');
+      const wrap = toggleAllBtn.closest('.slide-body') || document;
+      const items = wrap.querySelectorAll('.sent-item');
+      const anyClosed = Array.from(items).some(it => !it.classList.contains('open'));
+      items.forEach(it => it.classList.toggle('open', anyClosed));
+      toggleAllBtn.textContent = anyClosed ? 'بستن همه ترجمه‌ها ▲' : 'نمایش همه ترجمه‌ها ▾';
+      return;
+    }
+    const sent = e.target.closest('.sent-item');
+    if (sent) {
+      playTone('click');
+      sent.classList.toggle('open');
+    }
+  });
+  document.addEventListener('keydown', (e) => {
+    if ((e.key === 'Enter' || e.key === ' ') && e.target.classList?.contains('sent-item')) {
+      e.preventDefault();
+      playTone('click');
+      e.target.classList.toggle('open');
+    }
+  });
+
 })();

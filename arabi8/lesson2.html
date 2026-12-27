@@ -88,6 +88,14 @@
   </ul>
 </div>
 
+      
+<div class="notes-section">
+  <h3>تکمیل حل تمرین‌های ۴ و ۶ (ص ۳۰ و ۳۱) + تمرین خانه (ص ۳۴)</h3>
+  <ul>
+    <li><strong>تمرین ۴ (ص ۳۰ — ترجمه و تشخیص ماضی/مضارع):</strong> ۱. <span class="ar">جَعَلْنا</span> (ماضی): و هر چیز زنده‌ای را از آب قرار دادیم. ۲. <span class="ar">قَبِلْتَ</span> (ماضی) / <span class="ar">تَعْمَلُ</span> (مضارع): تو سخن پدرت را پذیرفتی و اکنون به آن عمل می‌کنی. ۳. <span class="ar">حَفِظْتِ</span> (ماضی) / <span class="ar">تَحْفَظينَ</span> (مضارع): تو (خانم) سوره نصر را حفظ کردی و اکنون سوره قدر را حفظ می‌کنی. ۴. <span class="ar">دَخَلْتُ</span> (ماضی) / <span class="ar">تَدْخُلُ</span> (مضارع): من وارد کلاس هشتم شدم و تو وارد کلاس پنجم می‌شوی.</li>
+    <li><strong>تمرین ۶ (ص ۳۱ — صرف سه صیغه مضارع):</strong> سَأَلَ: <span class="ar">أَسْأَلُ</span> (می‌پرسم)، <span class="ar">تَسْأَلُ</span> (می‌پرسی مذکر)، <span class="ar">تَسْأَلينَ</span> (می‌پرسی مؤنث) | سَمَحَ: <span class="ar">أَسْمَحُ / تَسْمَحُ / تَسْمَحينَ</span> | ذَكَرَ: <span class="ar">أَذْكُرُ / تَذْكُرُ / تَذْكُرينَ</span>.</li>
+  </ul>
+</div>
       </article>
     </section>
 
@@ -98,6 +106,7 @@
 <button class="lab-pill" data-lab="l2-match">🔗 وصل کردن حکمت‌ها (تمرین ۳ ص ۳۰)</button>
 <button class="lab-pill" data-lab="l2-tf">✅ درست یا نادرست متن (ص ۲۸)</button>
 <button class="lab-pill" data-lab="l2-prac">✍️ تمرین عملی تبدیل به مضارع</button>
+<button class="lab-pill" data-lab="l2-ex4">⚖️ تشخیص ماضی و مضارع (تمرین ۴)</button>
 <button class="lab-pill" data-lab="l2-fc">🗂 فلش‌کارت واژگان درس ۲</button>
 </div>
       
@@ -185,6 +194,16 @@
   </div>
 </div>
 
+
+<div id="l2-ex4" class="lab-panel">
+  <div class="quiz-box">
+    <h3>تشخیص فعل ماضی و مضارع در جمله‌های تمرین ۴ و ص ۳۱</h3>
+    <p style="color:var(--ink-muted);font-size:0.9rem;margin-bottom:12px">زمان هر فعل مشخص‌شده را انتخاب کنید.</p>
+    <div id="l2_ex4_items"></div>
+    <div id="l2_ex4_fb" class="feedback"></div>
+  </div>
+</div>
+
 <div id="l2-fc" class="lab-panel">
   <h3 style="margin-bottom:10px">واژگان درس دوم (روی هر کارت بزن)</h3>
   <div id="fc2" class="fc-grid"></div>
@@ -195,71 +214,149 @@
 
   <script>window.CHAPTER_SLIDES = [
   {
-    title: "۱. متن درس دوم — بخش اول: چرا زبان عربی مهم است؟ (ص ۲۴-۲۵)",
-    html: `
-      <div class="ar-block">
-        نَحنُ بِحاجَةٍ إِلَی تَعَلُّمِ اللُّغَةِ العَرَبيَّةِ، لِأَنَّها لُغَةُ دينِنا، وَ اللُّغَةُ الفارِسيَّةُ مَمزوجَةٌ بِها كَثيراً.<br>
-        إِنَّ اللُّغَةَ العَرَبيَّةَ مِنَ اللُّغاتِ العالَميَّةِ. القُرآنُ وَ الأَحاديثُ بِلِسانٍ عَرَبيٍّ مُبينٍ.
-      </div>
-      <p><strong>ترجمه:</strong> ما به یادگیری زبان عربی نیاز داریم، زیرا زبان دین ماست و زبان فارسی بسیار با آن آمیخته است. همانا زبان عربی از زبان‌های جهانی است. قرآن و احادیث به زبان عربی آشکار است. عربی از زبان‌های رسمی در <strong>سازمان ملل متحد</strong> (<span class="ar">مُنَظَّمَةُ الأُمَمِ المُتَّحِدَةِ</span>) است.</p>`
+    title: "۱. متن درس ۲ — بخش اول: اهمیت زبان عربی (ص ۲۴-۲۵)",
+    html: `<div class="story-intro">این متن توضیح می‌دهد چرا یادگیری زبان عربی برای ما مهم است و دو دانشمند ایرانی بزرگ را که به زبان عربی خدمت کرده‌اند معرفی می‌کند.</div>
+<div class="sent-toolbar"><span>روی هر جمله کلیک کنید تا ترجمه و واژه‌های مهم آن باز شود.</span><button type="button" class="btn btn-secondary btn-sm" data-toggle-all-sents>نمایش همه ترجمه‌ها ▾</button></div>
+<div class="sent-list">
+<div class="sent-item" role="button" tabindex="0">
+              <div class="sent-ar"><span>اَلْحَمْدُ لِلّٰهِ رَبِّ الْعالَمينَ، لِأَنَّنا نَجَحْنا فِي السَّنَةِ الْماضِيَةِ وَ قادِرونَ عَلىٰ قِراءَةِ الْعِباراتِ وَ النُّصوصِ الْبَسيطَةِ.</span><span class="sent-chevron">ترجمه ▾</span></div>
+              <div class="sent-detail">
+                <div class="sent-fa">ستایش خدا را پروردگار جهانیان، زیرا در سال گذشته موفق شدیم و بر خواندن عبارت‌ها و متن‌های ساده توانا هستیم.</div>
+                <div class="sent-vocab"><span class="sv-chip"><b>الْعالَمينَ:</b> جهانیان</span><span class="sv-chip"><b>نَجَحْنا:</b> موفق شدیم</span><span class="sv-chip"><b>قادِرونَ:</b> توانایان</span></div>
+              </div>
+            </div>
+<div class="sent-item" role="button" tabindex="0">
+              <div class="sent-ar"><span>نَحْنُ بِحاجَةٍ إِلىٰ تَعَلُّمِ اللُّغَةِ الْعَرَبِيَّةِ، لِأَنَّها لُغَةُ دينِنا، وَ اللُّغَةُ الْفارِسِيَّةُ مَمْزوجَةٌ بِها كَثيراً.</span><span class="sent-chevron">ترجمه ▾</span></div>
+              <div class="sent-detail">
+                <div class="sent-fa">ما به یادگیری زبان عربی نیاز داریم، زیرا زبان دین ماست و زبان فارسی بسیار با آن آمیخته است.</div>
+                <div class="sent-vocab"><span class="sv-chip"><b>تَعَلُّم:</b> یاد گرفتن</span><span class="sv-chip"><b>مَمْزوجَة:</b> آمیخته</span></div>
+              </div>
+            </div>
+<div class="sent-item" role="button" tabindex="0">
+              <div class="sent-ar"><span>إِنَّ اللُّغَةَ الْعَرَبِيَّةَ مِنَ اللُّغاتِ الْعالَمِيَّةِ. اَلْقُرْآنُ وَ الْأَحاديثُ بِـلِسانٍ عَرَبِيٍّ مُبينٍ.</span><span class="sent-chevron">ترجمه ▾</span></div>
+              <div class="sent-detail">
+                <div class="sent-fa">همانا زبان عربی از زبان‌های جهانی است. قرآن و احادیث به زبان عربی آشکار است.</div>
+                <div class="sent-vocab"><span class="sv-chip"><b>الْعالَمِيَّة:</b> جهانی</span><span class="sv-chip"><b>لِسان:</b> زبان</span><span class="sv-chip"><b>مُبين:</b> آشکار</span></div>
+              </div>
+            </div>
+<div class="sent-item" role="button" tabindex="0">
+              <div class="sent-ar"><span>اَلْعَرَبِيَّةُ مِنَ اللُّغاتِ الرَّسْمِيَّةِ في مُنَظَّمَةِ الْأُمَمِ الْمُتَّحِدَةِ.</span><span class="sent-chevron">ترجمه ▾</span></div>
+              <div class="sent-detail">
+                <div class="sent-fa">زبان عربی از زبان‌های رسمی در سازمان ملل متحد است.</div>
+                <div class="sent-vocab"><span class="sv-chip"><b>مُنَظَّمَةُ الْأُمَمِ الْمُتَّحِدَةِ:</b> سازمان ملل متحد</span></div>
+              </div>
+            </div>
+<div class="sent-item" role="button" tabindex="0">
+              <div class="sent-ar"><span>اَلْإيرانِيّونَ خَدَمُوا اللُّغَةَ الْعَرَبِيَّةَ كَثيراً: اَلْفيروزآبادِيُّ كَتَبَ مُعْجَمَ «الْقاموسُ الْمُحيطُ»، وَ سيبَوَيْهِ كَتَبَ «الْكِتابُ».</span><span class="sent-chevron">ترجمه ▾</span></div>
+              <div class="sent-detail">
+                <div class="sent-fa">ایرانیان به زبان عربی بسیار خدمت کردند: فیروزآبادی فرهنگ لغت «القاموس المحیط» را نوشت و سیبویه کتاب «الکتاب» (نخستین کتاب کامل قواعد عربی) را نوشت.</div>
+                <div class="sent-vocab"><span class="sv-chip"><b>خَدَمُوا:</b> خدمت کردند</span><span class="sv-chip"><b>مُعْجَم:</b> فرهنگ لغت</span><span class="sv-chip"><b>قَواعِد:</b> دستور زبان</span></div>
+              </div>
+            </div>
+</div>`
   },
   {
-    title: "۲. متن درس دوم — بخش دوم: خدمت ایرانیان و گفت‌وگو (ص ۲۵)",
-    html: `
-      <ul style="padding-right:22px;margin:8px 0">
-        <li><strong>فیروزآبادی:</strong> لغت‌نامه <span class="ar">القاموسُ المُحيط</span> را نوشت.</li>
-        <li><strong>سیبویه:</strong> اولین کتاب کامل قواعد عربی <span class="ar">الكِتاب</span> را نوشت.</li>
-        <li>بیشتر نام‌های پسران و دختران در جهان اسلام عربی است و کلمات عربی در فارسی زیاد است.</li>
-      </ul>
-      <div class="vis-grid">
-        <div class="vis-card"><div data-vis="boy_book"></div><div class="vis-ar">يا أَخي، أَتَعرِفُ مَعنَی كَلِماتِ الكِتابِ الأَوَّلِ؟</div><div class="vis-fa">ای برادرم، آیا معنای کلمات کتاب اول را می‌دانی؟</div></div>
-        <div class="vis-card"><div data-vis="girl_book"></div><div class="vis-ar">يا أُختي، أَتَفهَمينَ مَعنَی الآياتِ السَّهلَةِ؟</div><div class="vis-fa">ای خواهرم، آیا معنای آیات آسان را می‌فهمی؟</div></div>
-      </div>`
+    title: "۲. متن درس ۲ — بخش دوم: گفت‌وگو و ضرب‌المثل (ص ۲۵)",
+    html: `<div class="story-intro">در ادامه متن، دو نوجوان درباره دانسته‌های عربی خود گفت‌وگو می‌کنند و ضرب‌المثل معروف درباره یادگیری در کودکی آورده می‌شود.</div>
+<div class="sent-toolbar"><span>روی هر جمله کلیک کنید تا ترجمه و واژه‌های مهم آن باز شود.</span><button type="button" class="btn btn-secondary btn-sm" data-toggle-all-sents>نمایش همه ترجمه‌ها ▾</button></div>
+<div class="sent-list">
+<div class="sent-item" role="button" tabindex="0">
+              <div class="sent-ar"><span>أَكْثَرُ أَسْماءِ الْأَوْلادِ وَ الْبَناتِ فِي الْعالَمِ الْإِسْلامِيِّ عَرَبِيَّةٌ.</span><span class="sent-chevron">ترجمه ▾</span></div>
+              <div class="sent-detail">
+                <div class="sent-fa">بیشتر نام‌های پسران و دختران در جهان اسلام عربی است.</div>
+                <div class="sent-vocab"><span class="sv-chip"><b>أَسْماء:</b> نام‌ها</span><span class="sv-chip"><b>الْأَوْلاد وَ الْبَنات:</b> پسران و دختران</span></div>
+              </div>
+            </div>
+<div class="sent-item" role="button" tabindex="0">
+              <div class="sent-ar"><span>أَنا أَعْرِفُ مَعْنىٰ كَلِماتٍ كَثيرَةٍ وَ أَذْكُرُ كُلَّ كَلِماتِ السَّنَةِ الْماضِيَةِ وَ أَقْدِرُ عَلىٰ قِراءَةِ النُّصوصِ الْبَسيطَةِ.</span><span class="sent-chevron">ترجمه ▾</span></div>
+              <div class="sent-detail">
+                <div class="sent-fa">من معنای واژه‌های بسیاری را می‌دانم و همه واژه‌های سال گذشته را به یاد می‌آورم و می‌توانم متن‌های ساده را بخوانم.</div>
+                <div class="sent-vocab"><span class="sv-chip"><b>أَعْرِفُ:</b> می‌دانم</span><span class="sv-chip"><b>أَذْكُرُ:</b> به یاد می‌آورم</span><span class="sv-chip"><b>أَقْدِرُ:</b> می‌توانم</span></div>
+              </div>
+            </div>
+<div class="sent-item" role="button" tabindex="0">
+              <div class="sent-ar"><span>جاءَ فِي الْأَمْثالِ: «اَلْعِلْمُ فِي الصِّغَرِ كَالنَّقْشِ فِي الْحَجَرِ.»</span><span class="sent-chevron">ترجمه ▾</span></div>
+              <div class="sent-detail">
+                <div class="sent-fa">در ضرب‌المثل‌ها آمده است: «دانش در کودکی مانند نقش بر سنگ است.»</div>
+                <div class="sent-vocab"><span class="sv-chip"><b>الصِّغَر:</b> کودکی</span><span class="sv-chip"><b>النَّقْش:</b> نقش</span><span class="sv-chip"><b>الْحَجَر:</b> سنگ</span></div>
+              </div>
+            </div>
+<div class="sent-item" role="button" tabindex="0">
+              <div class="sent-ar"><span>يا أَخي، أَ تَعْرِفُ مَعْنىٰ كَلِماتِ الْكِتابِ الْأَوَّلِ أَيْضاً؟ / يا أُخْتي، أَ تَفْهَمينَ مَعْنَى الْآياتِ وَ الْأَحاديثِ السَّهْلَةِ؟</span><span class="sent-chevron">ترجمه ▾</span></div>
+              <div class="sent-detail">
+                <div class="sent-fa">ای برادرم، آیا معنای واژه‌های کتاب اول را هم می‌دانی؟ / ای خواهرم، آیا معنای آیات و احادیث آسان را می‌فهمی؟</div>
+                <div class="sent-vocab"><span class="sv-chip"><b>تَعْرِفُ:</b> می‌دانی</span><span class="sv-chip"><b>أَيْضاً:</b> همچنین</span><span class="sv-chip"><b>تَفْهَمينَ:</b> می‌فهمی (مؤنث)</span><span class="sv-chip"><b>السَّهْلَة:</b> آسان</span></div>
+              </div>
+            </div>
+</div>`
   },
   {
-    title: "۳. قواعد جدید (مصور): فعل مضارع (۱) — أَفعَلُ، تَفعَلُ، تَفعَلينَ (ص ۲۶)",
+    title: "۳. قواعد جدید: فعل مضارع (۱) — أَفْعَلُ، تَفْعَلُ، تَفْعَلينَ (ص ۲۶-۲۷)",
     html: `
-      <div class="vis-grid">
-        <div class="vis-card"><div data-vis="boy"></div><div class="vis-ar">أَنا <span class="hl">أَ</span>كتُبُ بِالقَلَمِ الأَسوَدِ.</div><div class="vis-fa">من با خودکار سیاه می‌نویسم.</div></div>
-        <div class="vis-card"><div data-vis="girl"></div><div class="vis-ar">أَنا <span class="hl">أَ</span>كتُبُ بِالقَلَمِ الأَحمَرِ.</div><div class="vis-fa">من با خودکار سرخ می‌نویسم. (أَنا برای هر دو یکسان است!)</div></div>
-        <div class="vis-card"><div data-vis="boy_book"></div><div class="vis-ar">أَنتَ <span class="hl">تَ</span>حفَظُ القُرآنَ جَيِّداً.</div><div class="vis-fa">تو (پسر) قرآن را خوب حفظ می‌کنی.</div></div>
-        <div class="vis-card"><div data-vis="girl_book"></div><div class="vis-ar">أَنتِ <span class="hl">تَ</span>حفَظ<span class="hl">ينَ</span> القُرآنَ بِدِقَّةٍ.</div><div class="vis-fa">تو (دختر) قرآن را با دقت حفظ می‌کنی.</div></div>
-      </div>`
-  },
-  {
-    title: "۴. مقایسه دقیق ماضی و مضارع (بِدانيم — ص ۲۷-۲۸)",
-    html: `
-      <p><strong>ماضی</strong> = گذشته (شناسه در آخر فعل) &nbsp;|&nbsp; <strong>مضارع</strong> = حال و آینده (حروف <span class="ar">أَـ ، تَـ ، يَـ ، نَـ</span> در اول فعل).</p>
+      <p>فعل <strong>ماضی</strong> بر زمان گذشته و فعل <strong>مضارع</strong> بر زمان <strong>حال و آینده</strong> دلالت دارد. برای ساختن مضارع یکی از حروف <strong>«أَ، تَـ، يَـ، نَـ»</strong> به اول فعل اضافه می‌شود:</p>
       <table class="clean-table">
         <tr><th>ضمیر</th><th>ماضی</th><th>ترجمه ماضی</th><th>مضارع</th><th>ترجمه مضارع</th></tr>
-        <tr><td><strong>أَنا</strong> (من)</td><td>ذَهَبْتُ / صَنَعْتُ</td><td>رفتم / ساختم</td><td><span class="ar"><span class="hl">أَ</span>ذهَبُ / <span class="hl">أَ</span>صنَعُ</span></td><td>می‌روم / می‌سازم</td></tr>
-        <tr><td><strong>أَنتَ</strong> (تو مذکر)</td><td>عَلِمْتَ / زَرَعْتَ</td><td>دانستی / کاشتی</td><td><span class="ar"><span class="hl">تَ</span>علَمُ / <span class="hl">تَ</span>زرَعُ</span></td><td>می‌دانی / می‌کاری</td></tr>
-        <tr><td><strong>أَنتِ</strong> (تو مؤنث)</td><td>عَرَفْتِ / قَبِلْتِ</td><td>شناختی / پذیرفتی</td><td><span class="ar"><span class="hl">تَ</span>عرِف<span class="hl">ينَ</span> / <span class="hl">تَ</span>قبَل<span class="hl">ينَ</span></span></td><td>می‌شناسی / می‌پذیری</td></tr>
-      </table>`
+        <tr><td class="ar">أَنا (من)</td><td class="ar">فَعَلْتُ</td><td>انجام دادم</td><td class="ar">أَفْعَلُ</td><td>انجام می‌دهم</td></tr>
+        <tr><td class="ar">أَنْتَ (تو مذکر)</td><td class="ar">فَعَلْتَ</td><td>انجام دادی</td><td class="ar">تَفْعَلُ</td><td>انجام می‌دهی</td></tr>
+        <tr><td class="ar">أَنْتِ (تو مؤنث)</td><td class="ar">فَعَلْتِ</td><td>انجام دادی</td><td class="ar">تَفْعَلينَ</td><td>انجام می‌دهی</td></tr>
+      </table>
+      <div class="callout">نمونه ص ۲۸: <span class="ar">ذَهَبْتُ / أَذْهَبُ</span> (رفتم / می‌روم) · <span class="ar">عَلِمْتَ / تَعْلَمُ</span> (دانستی / می‌دانی) · <span class="ar">عَرَفْتِ / تَعْرِفينَ</span> (شناختی / می‌شناسی)</div>`
+  },
+  {
+    title: "۴. گفت‌وگوهای تمرین ۲ (ص ۲۹)",
+    html: `<div class="story-intro">چهار پرسش و پاسخ کوتاه از تمرین دوم کتاب برای تثبیت ترجمه فعل‌های مضارع (أَنا، أَنْتَ، أَنْتِ).</div>
+<div class="sent-toolbar"><span>روی هر جمله کلیک کنید تا ترجمه و واژه‌های مهم آن باز شود.</span><button type="button" class="btn btn-secondary btn-sm" data-toggle-all-sents>نمایش همه ترجمه‌ها ▾</button></div>
+<div class="sent-list">
+<div class="sent-item" role="button" tabindex="0">
+              <div class="sent-ar"><span>يا وَلَدُ، ماذا تَفْعَلُ؟ — أَنْظُرُ إِلىٰ صورَةٍ.</span><span class="sent-chevron">ترجمه ▾</span></div>
+              <div class="sent-detail">
+                <div class="sent-fa">ای پسر، چه کار می‌کنی؟ — به یک تصویر نگاه می‌کنم.</div>
+                <div class="sent-vocab"><span class="sv-chip"><b>تَفْعَلُ:</b> انجام می‌دهی</span><span class="sv-chip"><b>أَنْظُرُ:</b> نگاه می‌کنم</span></div>
+              </div>
+            </div>
+<div class="sent-item" role="button" tabindex="0">
+              <div class="sent-ar"><span>هَلْ تَصْنَعُ كُرْسِيّاً؟ — لا؛ أَصْنَعُ مِنْضَدَةً.</span><span class="sent-chevron">ترجمه ▾</span></div>
+              <div class="sent-detail">
+                <div class="sent-fa">آیا صندلی می‌سازی؟ — نه؛ میز می‌سازم.</div>
+                <div class="sent-vocab"><span class="sv-chip"><b>تَصْنَعُ:</b> می‌سازی</span><span class="sv-chip"><b>مِنْضَدَة:</b> میز</span></div>
+              </div>
+            </div>
+<div class="sent-item" role="button" tabindex="0">
+              <div class="sent-ar"><span>يا سَيِّدَةُ، ماذا تَفْعَلينَ؟ — أَقْرَأُ آياتٍ مِنَ الْقُرْآنِ.</span><span class="sent-chevron">ترجمه ▾</span></div>
+              <div class="sent-detail">
+                <div class="sent-fa">ای خانم، چه کار می‌کنی؟ — آیاتی از قرآن می‌خوانم.</div>
+                <div class="sent-vocab"><span class="sv-chip"><b>تَفْعَلينَ:</b> انجام می‌دهی (خانم)</span><span class="sv-chip"><b>أَقْرَأُ:</b> می‌خوانم</span></div>
+              </div>
+            </div>
+<div class="sent-item" role="button" tabindex="0">
+              <div class="sent-ar"><span>أَ تَذْهَبينَ مَعَ أُخْتِكِ؟ — لا؛ أَذْهَبُ مَعَ صَديقَتي.</span><span class="sent-chevron">ترجمه ▾</span></div>
+              <div class="sent-detail">
+                <div class="sent-fa">آیا با خواهرت می‌روی؟ — نه؛ با دوستم می‌روم.</div>
+                <div class="sent-vocab"><span class="sv-chip"><b>تَذْهَبينَ:</b> می‌روی (خانم)</span><span class="sv-chip"><b>صَديقَتي:</b> دوست دخترم</span></div>
+              </div>
+            </div>
+</div>`
   },
   {
     title: "۵. تله امتحانی زمان‌ها و تفاوت مذکر/مؤنث (ص ۳۰-۳۱)",
     html: `
-      <div class="callout trap">
-        <div class="callout-title">⚠️ کلیدواژه‌های تشخیص زمان در امتحان</div>
-        • قیدهای <strong>گذشته</strong> (فعل ماضی): <span class="ar">أَمسِ</span> (دیروز)، <span class="ar">قَبلَ دَقيقَتَينِ</span>، <span class="ar">قَبلَ دَقيقَةٍ</span>.<br>
-        • قیدهای <strong>حال و آینده</strong> (فعل مضارع): <span class="ar">الآنَ</span> (اکنون)، <span class="ar">بَعدَ دَقائِقَ</span>، <span class="ar">بَعدَ يَومَينِ</span>.
-      </div>
-      <div class="reveal-box">
-        <strong>تمرین ۴ ص ۳۰:</strong> تفاوت دو فعل در جمله <span class="ar">أَنتِ حَفِظتِ سورَةَ النَّصرِ وَ الآنَ تَحفَظينَ سورَةَ القَدرِ</span> چیست؟
-        <div style="margin-top:8px"><button class="btn btn-secondary btn-sm" data-reveal>نمایش پاسخ</button></div>
-        <div class="reveal-content"><strong>حَفِظتِ</strong> ماضی (حفظ کردی) و <strong>تَحفَظينَ</strong> مضارع (حفظ می‌کنی — هر دو برای مخاطب مؤنث).</div>
-      </div>`
+      <p>در تمرین ۵ (ص ۳۱) به <strong>قید زمان</strong> و <strong>مذکر یا مؤنث بودن مخاطب</strong> دقت کن:</p>
+      <table class="clean-table">
+        <tr><th>نشانه زمان در جمله</th><th>زمان فعل</th><th>مثال</th></tr>
+        <tr><td class="ar">أَمْسِ · قَبْلَ دَقيقَةٍ</td><td>ماضی (گذشته)</td><td class="ar">طَرَقْتَ · عَمِلْتَ · أَكَلْتِ</td></tr>
+        <tr><td class="ar">الْآنَ · في حَياتي</td><td>مضارع (حال)</td><td class="ar">أَبْحَثُ · تَعْمَلُ</td></tr>
+        <tr><td class="ar">بَعْدَ يَوْمَيْنِ · بَعْدَ دَقائِقَ</td><td>مضارع (آینده)</td><td class="ar">تَبْدَئينَ · تَعْمَلُ</td></tr>
+      </table>`
   },
   {
-    title: "۶. کنز الحکمة (۵ حدیث گوهربار درباره علم — ص ۳۲)",
+    title: "۶. کنز الحکمة (۵ حدیث درباره علم — ص ۳۲)",
     html: `
-      <ul style="padding-right:22px;margin:10px 0">
-        <li><span class="ar">لِكُلِّ شَيءٍ طَريقٌ وَ طَريقُ الجَنَّةِ العِلمُ.</span> (برای هر چیزی راهی است و راه بهشت دانش است.)</li>
-        <li><span class="ar">العِلمُ أَفضَلُ مِنَ العِبادَةِ.</span> (دانش از عبادت برتر است.)</li>
-        <li><span class="ar">زَكاةُ العِلمِ نَشرُهُ.</span> (زکات علم، گسترش دادن آن است.)</li>
-        <li><span class="ar">مَن سَأَلَ، عَلِمَ.</span> (هر کس پرسید، دانست.)</li>
-        <li><span class="ar">مَن كَتَمَ عِلماً، فَكَأَنَّهُ جاهِلٌ.</span> (هر کس دانشی را پنهان کرد، پس گویا نادان است.)</li>
+      <ul>
+        <li><span class="ar">لِكُلِّ شَيْءٍ طَريقٌ وَ طَريقُ الْجَنَّةِ الْعِلْمُ.</span> ← برای هر چیزی راهی است و راه بهشت دانش است. (رسول اللّه)</li>
+        <li><span class="ar">اَلْعِلْمُ أَفْضَلُ مِنَ الْعِبادَةِ.</span> ← دانش برتر از عبادت است. (رسول اللّه)</li>
+        <li><span class="ar">زَكاةُ الْعِلْمِ نَشْرُهُ.</span> ← زکات دانش پخش کردن آن است. (امام علی ع)</li>
+        <li><span class="ar">مَنْ كَتَمَ عِلْماً، فَكَأَنَّهُ جاهِلٌ.</span> ← هر کس دانشی را پنهان کرد، گویا نادان است. (امام علی ع)</li>
+        <li><span class="ar">قَليلٌ مِنَ الْعِلْمِ يَحْتاجُ إِلىٰ كَثيرٍ مِنَ الْعَمَلِ.</span> ← دانش اندک نیازمند عمل بسیار است.</li>
       </ul>`
   }
 ];</script>
@@ -382,5 +479,38 @@ renderFlashcards('fc2', [
 </script>
 <script src="../assets/ui.js?v=3"></script>
 <script src="../assets/sf-persist.js?v=9"></script>
+<script>
+(function(){
+  const qs = [
+    ["وَ جَعَلْنا مِنَ الْماءِ كُلَّ شَيْءٍ حَيٍّ ← «جَعَلْنا»", "ماضی"],
+    ["أَنْتَ تَعْمَلُ بِكلامِ والِدِكَ ← «تَعْمَلُ»", "مضارع"],
+    ["أَنْتِ حَفِظْتِ سورَةَ النَّصْرِ ← «حَفِظْتِ»", "ماضی"],
+    ["أَنْتِ تَحْفَظينَ سورَةَ الْقَدْرِ ← «تَحْفَظينَ»", "مضارع"],
+    ["أَنا دَخَلْتُ الصَّفَّ الثّامِنَ ← «دَخَلْتُ»", "ماضی"],
+    ["أَنا أَذْهَبُ مَعَ صَديقَتي ← «أَذْهَبُ»", "مضارع"]
+  ];
+  const box = document.getElementById('l2_ex4_items');
+  if(!box) return;
+  let score = 0; const done = new Set();
+  box.innerHTML = qs.map((q,i)=>`
+    <div class="prac-item" style="margin-bottom:10px;display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap">
+      <div style="font-weight:700">${q[0]}</div>
+      <div style="display:flex;gap:8px">
+        <button type="button" class="btn btn-secondary btn-sm" data-l2q="${i}" data-l2a="ماضی">ماضی</button>
+        <button type="button" class="btn btn-secondary btn-sm" data-l2q="${i}" data-l2a="مضارع">مضارع</button>
+      </div>
+    </div>`).join('');
+  box.addEventListener('click', (e)=>{
+    const b = e.target.closest('[data-l2q]'); if(!b) return;
+    const i = +b.dataset.l2q, ok = b.dataset.l2a === qs[i][1];
+    b.style.background = ok ? 'var(--success-soft)' : 'var(--danger-soft)';
+    b.style.borderColor = ok ? 'var(--success)' : 'var(--danger)';
+    if(ok && !done.has(i)){ done.add(i); score++; playTone('ok'); } else if(!ok) playTone('bad');
+    const fb = document.getElementById('l2_ex4_fb');
+    fb.className = 'feedback show ' + (ok ? 'ok' : 'bad');
+    fb.textContent = ok ? `درست است! (${score} از ${qs.length})` : `دوباره دقت کن! به حرف اول و شناسه آخر فعل نگاه کن.`;
+  });
+})();
+</script>
 </body>
 </html>

@@ -83,6 +83,14 @@
   </ul>
 </div>
 
+      
+<div class="notes-section">
+  <h3>تکمیل نور السماء (ص ۱۲۱)</h3>
+  <ul>
+    <li>حج ۱۸: <span class="ar">يَسْجُدُ لَهُ مَنْ فِي السَّماواتِ وَ مَنْ فِي الْأَرْضِ...</span> (همه موجودات آسمان‌ها و زمین برای خدا سجده می‌کنند.)</li>
+    <li>حجر ۹۶: <span class="ar">اَلَّذينَ يَجْعَلونَ مَعَ اللّٰهِ إِلٰهاً آخَرَ فَسَوْفَ يَعْلَمونَ.</span> (کسانی که با خدا معبود دیگری قرار می‌دهند به‌زودی خواهند دانست.)</li>
+  </ul>
+</div>
       </article>
     </section>
 
@@ -92,6 +100,7 @@
 <button class="lab-pill" data-lab="l9-own">💎 آزمایشگاه مالکیت (عِندَ و لِـ)</button>
 <button class="lab-pill" data-lab="l9-quiz">🎯 تمرین ۴ صفحه ۱۱۷ (واژه‌شناسی)</button>
 <button class="lab-pill" data-lab="l9-prac">✍️ تمرین عملی مالکیت و مضارع</button>
+<button class="lab-pill" data-lab="l9-nur">📖 آزمون نور السماء و مالکیت (ص ۱۱۴ و ۱۲۱)</button>
 <button class="lab-pill" data-lab="l9-fc">🗂 فلش‌کارت واژگان درس ۹</button>
 </div>
       
@@ -161,6 +170,13 @@
   </div>
 </div>
 
+<div id="l9-nur" class="lab-panel">
+  <div class="quiz-box">
+    <h3>آزمون آیات درس ۹ (ص ۱۲۱) و ساختار مالکیت</h3>
+    <div id="l9_nur_items"></div>
+    <div id="l9_nur_fb" class="feedback"></div>
+  </div>
+</div>
 <div id="l9-fc" class="lab-panel">
   <h3 style="margin-bottom:10px">واژگان درس نهم (روی هر کارت بزن)</h3>
   <div id="fc9" class="fc-grid"></div>
@@ -171,76 +187,111 @@
 
   <script>window.CHAPTER_SLIDES = [
   {
-    title: "۱. متن درس نهم — بخش اول: اعلام اردوی علمی شیراز به یاسوج (ص ۱۱۱)",
-    html: `
-      <div class="vis-grid">
-        <div class="vis-card"><div data-vis="bus"></div><div class="vis-ar">بِالحافِلَةِ (با اتوبوس)</div><div class="vis-fa">از شیراز به یاسوج (پنج‌شنبه تا شنبه)</div></div>
-        <div class="vis-card"><div data-vis="mountain"></div><div class="vis-ar">غابات وَ شَلّالات جَميلَة</div><div class="vis-fa">هوای یاسوج سرد است (بارِد)</div></div>
-      </div>
-      <p><strong>توصیه‌های مدیره مدرسه به دانش‌آموزان:</strong></p>
-      <ul style="padding-right:22px;margin:6px 0">
-        <li>تهیه لباس‌های مناسب (<span class="ar">المَلابِسُ المُناسِبَةُ</span>) زیرا هوای یاسوج سرد است.</li>
-        <li>تهیه حوله کوچک و بزرگ (<span class="ar">مِنشَفَة</span>)، مسواک (<span class="ar">فُرشاة</span>) و خمیردندان (<span class="ar">مَعجونُ أَسنان</span>).</li>
-        <li>حضور در حیاط مدرسه ساعت ۷ صبح (<span class="ar">فِي السّاعَةِ السّابِعَةِ صَباحاً</span>).</li>
-      </ul>`
+    title: "۱. متن درس ۹ — بخش اول: اعلام اردوی علمی شیراز به یاسوج (ص ۱۱۱)",
+    html: `<div class="story-intro">مدیر مدرسه از اردوی علمی سه‌روزه از شیراز به یاسوج خبر می‌دهد و نکته‌های لازم برای سفر (لباس گرم، وسایل شخصی و ساعت حضور) را بیان می‌کند.</div>
+<div class="sent-toolbar"><span>روی هر جمله کلیک کنید تا ترجمه و واژه‌های مهم آن باز شود.</span><button type="button" class="btn btn-secondary btn-sm" data-toggle-all-sents>نمایش همه ترجمه‌ها ▾</button></div>
+<div class="sent-list">
+<div class="sent-item" role="button" tabindex="0">
+              <div class="sent-ar"><span>طالِباتُ الْمَدْرَسَةِ مَسْروراتٌ؛ لِأَنَّهُنَّ سَوْفَ يَذْهَبْنَ لِسَفْرَةٍ عِلْمِيَّةٍ مِنْ شيراز إِلىٰ ياسوج.</span><span class="sent-chevron">ترجمه ▾</span></div>
+              <div class="sent-detail">
+                <div class="sent-fa">دانش‌آموزان دختر مدرسه خوشحالند؛ زیرا آن‌ها به اردوی علمی از شیراز به یاسوج خواهند رفت.</div>
+                <div class="sent-vocab"><span class="sv-chip"><b>مَسْرورات:</b> خوشحال‌ها</span><span class="sv-chip"><b>سَفْرَة عِلْمِيَّة:</b> اردوی علمی</span></div>
+              </div>
+            </div>
+<div class="sent-item" role="button" tabindex="0">
+              <div class="sent-ar"><span>اَلْمُديرَةُ: «سَنَذْهَبُ إِلىٰ سَفْرَةٍ عِلْمِيَّةٍ يَوْمَ الْخَميسِ فِي الْأُسْبوعِ الْقادِمِ. عَلَيْكُنَّ بِمُراعاةِ بَعْضِ الْأُمورِ.»</span><span class="sent-chevron">ترجمه ▾</span></div>
+              <div class="sent-detail">
+                <div class="sent-fa">مدیر: «روز پنج‌شنبه هفته آینده به اردوی علمی خواهیم رفت. باید برخی کارها را رعایت کنید.»</div>
+                <div class="sent-vocab"><span class="sv-chip"><b>الْأُسْبوعُ الْقادِم:</b> هفته آینده</span><span class="sv-chip"><b>مُراعاة:</b> رعایت کردن</span></div>
+              </div>
+            </div>
+<div class="sent-item" role="button" tabindex="0">
+              <div class="sent-ar"><span>تَهْيِئَةُ الْمَلابِسِ الْمُناسِبَةِ، لِأَنَّ الْجَوَّ في ياسوج بارِدٌ. تَهْيِئَةُ مِنْشَفَةٍ وَ فُرْشاةٍ وَ مَعْجونِ أَسْنانٍ.</span><span class="sent-chevron">ترجمه ▾</span></div>
+              <div class="sent-detail">
+                <div class="sent-fa">تهیه لباس‌های مناسب زیرا هوا در یاسوج سرد است. تهیه حوله، مسواک و خمیردندان.</div>
+                <div class="sent-vocab"><span class="sv-chip"><b>مِنْشَفَة:</b> حوله</span><span class="sv-chip"><b>فُرْشاة وَ مَعْجونُ أَسْنان:</b> مسواک و خمیردندان</span></div>
+              </div>
+            </div>
+<div class="sent-item" role="button" tabindex="0">
+              <div class="sent-ar"><span>اَلْحُضورُ في ساحَةِ الْمَدْرَسَةِ فِي السّاعَةِ السّابِعَةِ صَباحاً.</span><span class="sent-chevron">ترجمه ▾</span></div>
+              <div class="sent-detail">
+                <div class="sent-fa">حضور در حیاط مدرسه در ساعت هفت صبح.</div>
+                <div class="sent-vocab"><span class="sv-chip"><b>الْحُضور:</b> حضور</span><span class="sv-chip"><b>السّابِعَة:</b> هفت</span></div>
+              </div>
+            </div>
+</div>`
   },
   {
-    title: "۲. متن درس نهم — بخش دوم: پرسش و پاسخ ۸ دانش‌آموز (ص ۱۱۱-۱۱۲)",
-    html: `
-      <div class="qa-row"><strong>۱ و ۲. کجا و چند روز؟</strong> به یاسوج و اطرافش؛ ۳ روز از پنج‌شنبه (<span class="ar">الخَميس</span>) تا شنبه (<span class="ar">السَّبت</span>).</div>
-      <div class="qa-row"><strong>۳ و ۴. کی برمی‌گردیم و با چه؟</strong> صبح یکشنبه ساعت ۷ (<span class="ar">صَباحَ يَومِ الأَحَدِ</span>)؛ با اتوبوس (<span class="ar">بِالحافِلَةِ</span>).</div>
-      <div class="qa-row"><strong>۵ و ۶. غذا و گوشی؟</strong> صبحانه (<span class="ar">فَطور</span>)، ناهار (<span class="ar">غَداء</span>) و شام (<span class="ar">عَشاء</span>) در رستوران تمیز؛ گوشی هم مجاز (<span class="ar">مَسموح</span>) است!</div>
-      <div class="qa-row"><strong>۷ و ۸. استراحت و ورزشگاه؟</strong> در هتل معلمان (<span class="ar">فُندُقُ المُعَلِّمينَ</span>)؛ بله، ۳ زمین بازی (<span class="ar">ثَلاثَةُ مَلاعِبَ</span>) هست.</div>`
+    title: "۲. متن درس ۹ — بخش دوم: پرسش و پاسخ ۸ دانش‌آموز (ص ۱۱۱-۱۱۲)",
+    html: `<div class="story-intro">هشت دانش‌آموز درباره مقصد، مدت اقامت، زمان بازگشت، وسیله سفر، غذا، موبایل، محل استراحت و زمین بازی سؤال می‌کنند.</div>
+<div class="sent-toolbar"><span>روی هر جمله کلیک کنید تا ترجمه و واژه‌های مهم آن باز شود.</span><button type="button" class="btn btn-secondary btn-sm" data-toggle-all-sents>نمایش همه ترجمه‌ها ▾</button></div>
+<div class="sent-list">
+<div class="sent-item" role="button" tabindex="0">
+              <div class="sent-ar"><span>إِلىٰ أَيْنَ نَذْهَبُ؟ — إِلىٰ ياسوج وَ حَوْلَها. كَمْ يَوْماً نَبْقىٰ؟ — ثَلاثَةَ أَيّامٍ مِنَ الْخَميسِ إِلَى السَّبْتِ.</span><span class="sent-chevron">ترجمه ▾</span></div>
+              <div class="sent-detail">
+                <div class="sent-fa">به کجا می‌رویم؟ — به یاسوج و اطرافش. چند روز می‌مانیم؟ — سه روز از پنج‌شنبه تا شنبه.</div>
+                <div class="sent-vocab"><span class="sv-chip"><b>نَبْقىٰ:</b> می‌مانیم</span><span class="sv-chip"><b>حَوْلَها:</b> اطرافش</span></div>
+              </div>
+            </div>
+<div class="sent-item" role="button" tabindex="0">
+              <div class="sent-ar"><span>مَتىٰ نَرْجِعُ؟ — صَباحَ يَوْمِ الْأَحَدِ فِي السّاعَةِ السّابِعَةِ. بِمَ نَذْهَبُ؟ — بِالْحافِلَةِ.</span><span class="sent-chevron">ترجمه ▾</span></div>
+              <div class="sent-detail">
+                <div class="sent-fa">کی برمی‌گردیم؟ — صبح یکشنبه ساعت هفت. با چه می‌رویم؟ — با اتوبوس.</div>
+                <div class="sent-vocab"><span class="sv-chip"><b>بِمَ:</b> با چه وسیله‌ای</span><span class="sv-chip"><b>الْحافِلَة:</b> اتوبوس</span></div>
+              </div>
+            </div>
+<div class="sent-item" role="button" tabindex="0">
+              <div class="sent-ar"><span>أَيْنَ نَأْكُلُ الْفَطورَ وَ الْغَداءَ وَ الْعَشاءَ؟ — في مَطْعَمٍ نَظيفٍ وَ جَيِّدٍ. هَلِ الْجَوّالُ مَسْموحٌ لَنا؟ — نَعَمْ.</span><span class="sent-chevron">ترجمه ▾</span></div>
+              <div class="sent-detail">
+                <div class="sent-fa">صبحانه، ناهار و شام را کجا می‌خوریم؟ — در رستورانی تمیز و خوب. آیا گوشی همراه برای ما مجاز است؟ — بله.</div>
+                <div class="sent-vocab"><span class="sv-chip"><b>الْفَطور / الْغَداء / الْعَشاء:</b> صبحانه / ناهار / شام</span><span class="sv-chip"><b>مَسْموح:</b> مجاز</span></div>
+              </div>
+            </div>
+<div class="sent-item" role="button" tabindex="0">
+              <div class="sent-ar"><span>أَيْنَ نَبْقىٰ لِلِاسْتِراحَةِ؟ — في فُنْدُقِ الْمُعَلِّمينَ. هَلْ هُناكَ مَلْعَبٌ؟ — نَعَمْ؛ ثَلاثَةُ مَلاعِبَ.</span><span class="sent-chevron">ترجمه ▾</span></div>
+              <div class="sent-detail">
+                <div class="sent-fa">برای استراحت کجا می‌مانیم؟ — در هتل معلمان. آیا آنجا زمین بازی هست؟ — بله؛ سه زمین بازی.</div>
+                <div class="sent-vocab"><span class="sv-chip"><b>فُنْدُق:</b> هتل</span><span class="sv-chip"><b>مَلْعَب (ج: مَلاعِب):</b> زمین بازی/ورزشگاه</span></div>
+              </div>
+            </div>
+</div>`
   },
   {
-    title: "۳. تثبیت مضارع (۸) و پرسش با «كَيفَ» (بِدانيم ص ۱۱۲-۱۱۳)",
+    title: "۳. تثبیت مضارع (۸) و پرسش با «كَيْفَ» و «بِمَ» (ص ۱۱۲-۱۱۳)",
     html: `
-      <div class="vis-grid">
-        <div class="vis-card"><div data-vis="boys_group"></div><div class="vis-ar">هُم يَسمَعونَ القُرآنَ</div><div class="vis-fa">آن‌ها (مذکر) قرآن می‌شنوند</div></div>
-        <div class="vis-card"><div data-vis="girls_group"></div><div class="vis-ar">هُنَّ يَسمَعنَ القُرآنَ</div><div class="vis-fa">آن‌ها (خانم‌ها) قرآن می‌شنوند</div></div>
-        <div class="vis-card"><div data-vis="two_boys"></div><div class="vis-ar">هُما يَجمَعانِ الأَزهارَ</div><div class="vis-fa">آن دو (آقا) گل‌ها را جمع می‌کنند</div></div>
-        <div class="vis-card"><div data-vis="two_girls"></div><div class="vis-ar">هُما تَجمَعانِ وَرَقَ الشّايِ</div><div class="vis-fa">آن دو (خانم) برگ چای می‌چینند</div></div>
-      </div>
-      <p style="margin-top:8px"><strong>پرسش با «كَيفَ» (چگونه؟):</strong> <span class="ar">كَيفَ وَصَلتَ؟ بِسُرعَةٍ</span> | <span class="ar">كَيفَ يَخرُجُ الوَلَدُ؟ يَخرُجُ سَريعاً</span> | <span class="ar">كَيفَ تَسأَلُ الطّالِبَةُ؟ تَسأَلُ مَسرورَةً</span>.</p>`
-  },
-  {
-    title: "۴. فن ترجمه: بیان مالکیت با «عِندَ» و «لِـ / لَـ» (ص ۱۱۴)",
-    html: `
-      <div class="callout why">
-        <div class="callout-title">💎 نکته طلایی ترجمه مالکیت</div>
-        وقتی <span class="ar">عِندَ</span> (نزد) یا <span class="ar">لِـ / لَـ</span> (برای) در ابتدای جمله بیاید، به معنای <strong>«داشتن»</strong> ترجمه می‌شود!
-      </div>
       <table class="clean-table">
-        <tr><th>جمله عربی</th><th>ترجمه فارسی</th></tr>
-        <tr><td><span class="ar">لِلّهِ الأَسماءُ الحُسنَی</span></td><td>خدا نام‌های نیکو <strong>دارد</strong>.</td></tr>
-        <tr><td><span class="ar">لَنا مَكتَبَةٌ واسِعَةٌ</span></td><td>ما کتابخانه‌ای وسیع <strong>داریم</strong>.</td></tr>
-        <tr><td><span class="ar">عِندَكَ صَديقٌ صادِقٌ</span></td><td>تو دوستی راستگو <strong>داری</strong>.</td></tr>
-        <tr><td><span class="ar">عِندَكُم بَيتٌ كَبيرٌ</span></td><td>شما خانه‌ای بزرگ <strong>دارید</strong>.</td></tr>
-        <tr><td><span class="ar">لِأُمّي عَباءَةٌ جَميلَةٌ</span></td><td>مادرم چادری زیبا <strong>دارد</strong>.</td></tr>
-        <tr><td><span class="ar">لَهُم حَديقَةٌ صَغيرَةٌ</span></td><td>آن‌ها باغی کوچک <strong>دارند</strong>.</td></tr>
+        <tr><th>کلمه پرسشی</th><th>معنا</th><th>مثال از درس ۹</th></tr>
+        <tr><td class="ar">بِمَ</td><td>با چه (وسیله)؟</td><td class="ar">بِمَ نَذْهَبُ؟ بِالْحافِلَةِ.</td></tr>
+        <tr><td class="ar">كَمْ يَوْماً</td><td>چند روز؟</td><td class="ar">كَمْ يَوْماً نَبْقىٰ؟ ثَلاثَةَ أَيّامٍ.</td></tr>
+        <tr><td class="ar">مَتىٰ</td><td>چه وقت؟</td><td class="ar">مَتىٰ نَرْجِعُ؟ يَوْمَ الْأَحَدِ.</td></tr>
       </table>`
   },
   {
-    title: "۵. جمع‌بندی کامل ۱۴ صیغه فعل مضارع (ص ۱۲۳-۱۲۵)",
+    title: "۴. فن ترجمه: بیان مالکیت با «عِنْدَ» و «لِـ / لَـ» (ص ۱۱۴)",
     html: `
+      <p>در عربی برای ترجمه <strong>«دارم / داری / دارد ...»</strong> از <span class="ar">عِنْدَ</span> (نزد) یا <span class="ar">لِـ / لَـ</span> (برای) + ضمیر متصل استفاده می‌شود:</p>
       <table class="clean-table">
-        <tr><th>شخص</th><th>مفرد</th><th>مثنی</th><th>جمع</th></tr>
-        <tr><td><strong>غایب مذکر</strong></td><td>هُوَ يَفعَلُ</td><td>هُما يَفعَلانِ</td><td>هُم يَفعَلونَ</td></tr>
-        <tr><td><strong>غایب مؤنث</strong></td><td>هِيَ تَفعَلُ</td><td>هُما تَفعَلانِ</td><td>هُنَّ يَفعَلنَ</td></tr>
-        <tr><td><strong>مخاطب مذکر</strong></td><td>أَنتَ تَفعَلُ</td><td>أَنتُما تَفعَلانِ</td><td>أَنتُم تَفعَلونَ</td></tr>
-        <tr><td><strong>مخاطب مؤنث</strong></td><td>أَنتِ تَفعَلينَ</td><td>أَنتُما تَفعَلانِ</td><td>أَنتُنَّ تَفعَلنَ</td></tr>
-        <tr><td><strong>متکلم</strong></td><td>أَنا أَفعَلُ</td><td>—</td><td>نَحنُ نَفعَلُ</td></tr>
+        <tr><th>عبارت عربی</th><th>ترجمه درست</th></tr>
+        <tr><td class="ar">عِنْدي كِتابٌ</td><td>من کتاب <strong>دارم</strong></td></tr>
+        <tr><td class="ar">لَها أُسْرَةٌ كَبيرَةٌ</td><td>او خانواده بزرگی <strong>دارد</strong></td></tr>
+        <tr><td class="ar">عِنْدَنا سَفْرَةٌ عِلْمِيَّةٌ</td><td>ما اردوی علمی <strong>داریم</strong></td></tr>
       </table>`
   },
   {
-    title: "۶. نور السماء (۵ آیه قرآنی درس ۹ — ص ۱۲۱-۱۲۲)",
+    title: "۵. جمع‌بندی کامل ۱۴ صیغه فعل مضارع (ص ۱۲۱)",
     html: `
-      <ul style="padding-right:22px;margin:8px 0">
-        <li><span class="ar">يَسجُدُ لَهُ مَن فِي السَّماواتِ وَ مَن فِي الأَرضِ وَ الشَّمسُ وَ القَمَرُ وَ النُّجومُ وَ الجِبالُ وَ الشَّجَرُ</span> (الحج: ۱۸)</li>
-        <li><span class="ar">الَّذينَ يَجعَلونَ مَعَ اللهِ إِلهاً آخَرَ فَسَوفَ يَعلَمونَ</span> (الحجر: ۹۶) — کسانی که با خدا معبودی دیگر قرار می‌دهند، به‌زودی خواهند دانست.</li>
-        <li><span class="ar">أَلا إِنَّ أَولياءَ اللهِ لا خَوفٌ عَلَيهِم وَ لا هُم يَحزَنونَ</span> (یونس: ۶۲) — آگاه باش همانا بر دوستان خدا نه ترسی است و نه غمگین می‌شوند.</li>
-        <li><span class="ar">إِنَّ اللهَ يَغفِرُ الذُّنوبَ جَميعاً</span> (الزمر: ۵۳) — همانا خدا همه گناهان را می‌آمرزد.</li>
-        <li><span class="ar">إِنَّ اللهَ مَعَنا</span> (التوبة: ۴۰) — همانا خدا با ماست.</li>
+      <table class="clean-table">
+        <tr><th>غایب</th><th>مخاطب</th><th>متکلم</th></tr>
+        <tr><td class="ar">هُوَ يَجْلِسُ · هُما يَجْلِسانِ · هُمْ يَجْلِسونَ</td><td class="ar">أَنْتَ تَجْلِسُ · أَنْتُما تَجْلِسانِ · أَنْتُمْ تَجْلِسونَ</td><td class="ar">أَنا أَجْلِسُ</td></tr>
+        <tr><td class="ar">هِيَ تَجْلِسُ · هُما تَجْلِسانِ · هُنَّ يَجْلِسْنَ</td><td class="ar">أَنْتِ تَجْلِسينَ · أَنْتُما تَجْلِسانِ · أَنْتُنَّ تَجْلِسْنَ</td><td class="ar">نَحْنُ نَجْلِسُ</td></tr>
+      </table>`
+  },
+  {
+    title: "۶. نور السماء (آیات درس ۹ — ص ۱۲۱-۱۲۲)",
+    html: `
+      <ul>
+        <li><span class="ar">يَسْجُدُ لَهُ مَنْ فِي السَّماواتِ وَ مَنْ فِي الْأَرْضِ وَ الشَّمْسُ وَ الْقَمَرُ وَ النُّجومُ وَ الْجِبالُ وَ الشَّجَرُ.</span> (حج: ۱۸) ← هر که در آسمان‌ها و زمین است و خورشید و ماه و ستارگان و کوه‌ها و درختان برای او سجده می‌کنند.</li>
+        <li><span class="ar">اَلَّذينَ يَجْعَلونَ مَعَ اللّٰهِ إِلٰهاً آخَرَ فَسَوْفَ يَعْلَمونَ.</span> (حجر: ۹۶) ← کسانی که با خدا خدای دیگری قرار می‌دهند، پس به‌زودی خواهند دانست.</li>
       </ul>`
   }
 ];</script>
@@ -337,5 +388,27 @@ renderFlashcards('fc9', [
 </script>
 <script src="../assets/ui.js?v=3"></script>
 <script src="../assets/sf-persist.js?v=9"></script>
+<script>
+(function(){
+  const qs = [
+    ["۱. ترجمه «عِنْدي مِنْشَفَةٌ وَ فُرْشاةٌ»:", ["من حوله و مسواک دارم.", "من حوله و مسواک خریدم."], 0],
+    ["۲. «فَسَوْفَ يَعْلَمونَ» یعنی:", ["پس می‌دانند.", "پس به‌زودی خواهند دانست."], 1],
+    ["۳. کلمه پرسشی «بِمَ نَذْهَبُ؟»:", ["با چه وسیله‌ای می‌رویم؟", "چه وقت می‌رویم؟"], 0],
+    ["۴. «اَلْجَوُّ في ياسوج بارِدٌ»:", ["هوا در یاسوج سرد است.", "هوا در یاسوج گرم است."], 0]
+  ];
+  const box = document.getElementById('l9_nur_items'); if(!box) return;
+  let score = 0; const done = new Set();
+  box.innerHTML = qs.map((q,i)=>`<div class="prac-item" style="margin-bottom:10px"><div style="font-weight:700;margin-bottom:6px">${q[0]}</div><div style="display:flex;gap:8px;flex-wrap:wrap">${q[1].map((o,oi)=>`<button type="button" class="btn btn-secondary btn-sm" data-l9q="${i}" data-l9o="${oi}">${o}</button>`).join('')}</div></div>`).join('');
+  box.addEventListener('click', (e)=>{
+    const b = e.target.closest('[data-l9q]'); if(!b) return;
+    const i = +b.dataset.l9q, ok = +b.dataset.l9o === qs[i][2];
+    b.style.background = ok ? 'var(--success-soft)' : 'var(--danger-soft)';
+    if(ok && !done.has(i)){ done.add(i); score++; playTone('ok'); } else if(!ok) playTone('bad');
+    const fb = document.getElementById('l9_nur_fb');
+    fb.className = 'feedback show ' + (ok ? 'ok' : 'bad');
+    fb.textContent = ok ? `آفرین! (${score} از ${qs.length})` : 'دقت کن! دوباره بررسی کن.';
+  });
+})();
+</script>
 </body>
 </html>

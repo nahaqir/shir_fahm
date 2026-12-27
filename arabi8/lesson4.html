@@ -89,6 +89,17 @@
   </ul>
 </div>
 
+      
+<div class="notes-section">
+  <h3>تکمیل کنز الحکمة (ص ۵۷)</h3>
+  <ul>
+    <li><span class="ar">لا خَيْرَ في قَوْلٍ إِلّا مَعَ الْفِعْلِ.</span> ← در گفتار بدون عمل خیری نیست.</li>
+    <li><span class="ar">اَلسُّكوتُ ذَهَبٌ وَ الْكَلامُ فِضَّةٌ.</span> ← سکوت طلا و سخن نقره است.</li>
+    <li><span class="ar">أَكْثَرُ خَطايَا ابْنِ آدَمَ في لِسانِهِ.</span> ← بیشتر خطاهای انسان در زبانش است.</li>
+    <li><span class="ar">اَلْكَلامُ كَالدَّواءِ؛ قَليلُهُ يَنْفَعُ وَ كَثيرُهُ قاتِلٌ.</span> ← سخن چون داروست؛ کمش سود می‌دهد و زیادش کشنده است.</li>
+    <li><span class="ar">خَيْرُ الْكَلامِ ما قَلَّ وَ دَلَّ.</span> ← بهترین سخن آن است که کوتاه و پرمعنا باشد.</li>
+  </ul>
+</div>
       </article>
     </section>
 
@@ -99,6 +110,7 @@
 <button class="lab-pill" data-lab="l4-quiz">🎯 تمرین ۵ صفحه ۵۶</button>
 <button class="lab-pill" data-lab="l4-tf">✅ درست یا نادرست داستان (ص ۵۳)</button>
 <button class="lab-pill" data-lab="l4-prac">✍️ تمرین عملی ساخت فعل</button>
+<button class="lab-pill" data-lab="l4-kanz">📜 آزمون کنز الحکمة (ص ۵۷)</button>
 <button class="lab-pill" data-lab="l4-fc">🗂 فلش‌کارت واژگان درس ۴</button>
 </div>
       
@@ -183,6 +195,13 @@
   </div>
 </div>
 
+<div id="l4-kanz" class="lab-panel">
+  <div class="quiz-box">
+    <h3>آزمون ترجمه احادیث سخن و سکوت (ص ۵۷)</h3>
+    <div id="l4_kanz_items"></div>
+    <div id="l4_kanz_fb" class="feedback"></div>
+  </div>
+</div>
 <div id="l4-fc" class="lab-panel">
   <h3 style="margin-bottom:10px">واژگان درس چهارم (روی هر کارت بزن)</h3>
   <div id="fc4" class="fc-grid"></div>
@@ -193,75 +212,128 @@
 
   <script>window.CHAPTER_SLIDES = [
   {
-    title: "۱. متن درس چهارم — بخش اول: مأموریت اسب کوچک (ص ۴۹)",
-    html: `
-      <div class="ar-block">تَفَكُّرُ ساعَةٍ خَيرٌ مِن عِبادَةِ سَبعينَ سَنَةً. (رسولُ اللهِ ﷺ)</div>
-      <div class="qa-row"><strong>مادر اسب:</strong> <span class="ar">نَحنُ نَعيشُ مَعَ الإِنسانِ وَ نَخدِمُهُ؛ لِذا أَطلُبُ مِنكَ حَملَ هذِهِ الحَقيبَةِ إِلَی القَريَةِ المُجاوِرَةِ.</span><br>ما با انسان زندگی می‌کنیم و به او خدمت می‌کنیم؛ بنابراین از تو می‌خواهم این کیف را به روستای مجاور ببری.</div>
-      <div class="qa-row"><strong>در کنار رودخانه:</strong> <span class="ar">يَخافُ الفَرَسُ وَ يَسأَلُ بَقَرَةً واقِفَةً جَنبَ النَّهرِ: «هَل أَقدِرُ عَلَی العُبورِ؟»</span><br>اسب می‌ترسد و از گاو می‌پرسد: «آیا می‌توانم عبور کنم؟»</div>
-      <div class="qa-row"><strong>گاو:</strong> <span class="ar">نَعَم؛ لَيسَ النَّهرُ عَميقاً.</span> (بله؛ رودخانه عمیق نیست.) &nbsp;|&nbsp; <strong>سنجاب:</strong> <span class="ar">لا أَيُّهَا الفَرَسُ الصَّغيرُ، أَنتَ سَتَغرَقُ فِي الماءِ، هذَا النَّهرُ عَميقٌ جِدّاً! عَلَيكَ بِالرُّجوعِ!</span></div>`
+    title: "۱. متن درس ۴ — بخش اول: مأموریت اسب کوچک (ص ۴۹)",
+    html: `<div class="story-intro">مادر اسب کوچک از او می‌خواهد کیفی را به روستای مجاور ببرد. در راه، گاو و سنجاب درباره عمق رودخانه دو نظر کاملاً متفاوت می‌دهند.</div>
+<div class="sent-toolbar"><span>روی هر جمله کلیک کنید تا ترجمه و واژه‌های مهم آن باز شود.</span><button type="button" class="btn btn-secondary btn-sm" data-toggle-all-sents>نمایش همه ترجمه‌ها ▾</button></div>
+<div class="sent-list">
+<div class="sent-item" role="button" tabindex="0">
+              <div class="sent-ar"><span>كانَ فَرَسٌ صَغيرٌ مَعَ أُمِّهِ في قَرْيَةٍ. قالَتْ أُمُّ الْفَرَسِ لِوَلَدِها: «نَحْنُ نَعيشُ مَعَ الْإِنْسانِ وَ نَخْدِمُهُ؛ لِذا أَطْلُبُ مِنْكَ حَمْلَ هٰذِهِ الْحَقيبَةِ إِلَى الْقَرْيَةِ الْمُجاوِرَةِ.»</span><span class="sent-chevron">ترجمه ▾</span></div>
+              <div class="sent-detail">
+                <div class="sent-fa">اسب کوچکی با مادرش در روستایی بود. مادر اسب به فرزندش گفت: «ما با انسان زندگی می‌کنیم و به او خدمت می‌کنیم؛ بنابراین از تو می‌خواهم این کیف را به روستای مجاور ببری.»</div>
+                <div class="sent-vocab"><span class="sv-chip"><b>فَرَس:</b> اسب</span><span class="sv-chip"><b>نَعيشُ:</b> زندگی می‌کنیم</span><span class="sv-chip"><b>الْمُجاوِرَة:</b> مجاور/همسایه</span></div>
+              </div>
+            </div>
+<div class="sent-item" role="button" tabindex="0">
+              <div class="sent-ar"><span>هُوَ يَحْمِلُ الْحَقيبَةَ وَ يَذْهَبُ إِلَى الْقَرْيَةِ الْمُجاوِرَةِ. في طَريقِهِ يُشاهِدُ نَهْراً.</span><span class="sent-chevron">ترجمه ▾</span></div>
+              <div class="sent-detail">
+                <div class="sent-fa">او کیف را برمی‌دارد و به روستای مجاور می‌رود. در راهش رودخانه‌ای می‌بیند.</div>
+                <div class="sent-vocab"><span class="sv-chip"><b>يَحْمِلُ:</b> حمل می‌کند</span><span class="sv-chip"><b>يُشاهِدُ:</b> می‌بیند</span><span class="sv-chip"><b>نَهْر:</b> رودخانه</span></div>
+              </div>
+            </div>
+<div class="sent-item" role="button" tabindex="0">
+              <div class="sent-ar"><span>يَخافُ الْفَرَسُ وَ يَسْأَلُ بَقَرَةً واقِفَةً جَنْبَ النَّهْرِ: «هَلْ أَقْدِرُ عَلَى الْعُبورِ؟» — قالَتِ الْبَقَرَةُ: «نَعَم؛ لَيْسَ النَّهْرُ عَميقاً.»</span><span class="sent-chevron">ترجمه ▾</span></div>
+              <div class="sent-detail">
+                <div class="sent-fa">اسب می‌ترسد و از گاوی که کنار رودخانه ایستاده می‌پرسد: «آیا می‌توانم عبور کنم؟» — گاو گفت: «بله؛ رودخانه عمیق نیست.»</div>
+                <div class="sent-vocab"><span class="sv-chip"><b>يَخافُ:</b> می‌ترسد</span><span class="sv-chip"><b>بَقَرَة:</b> گاو</span><span class="sv-chip"><b>عَميق:</b> عمیق</span></div>
+              </div>
+            </div>
+<div class="sent-item" role="button" tabindex="0">
+              <div class="sent-ar"><span>يَسْمَعُ سِنْجابٌ كَلامَهُما وَ يَقولُ: «لا؛ أَيُّهَا الْفَرَسُ الصَّغيرُ، أَنْتَ سَتَغْرَقُ فِي الْماءِ، هٰذَا النَّهْرُ عَميقٌ جِدّاً. عَلَيْكَ بِالرُّجوعِ. أَ تَفْهَمُ؟»</span><span class="sent-chevron">ترجمه ▾</span></div>
+              <div class="sent-detail">
+                <div class="sent-fa">سنجابی سخن آن دو را می‌شنود و می‌گوید: «نه؛ ای اسب کوچک، تو در آب غرق خواهی شد، این رودخانه خیلی عمیق است. باید برگردی. آیا می‌فهمی؟»</div>
+                <div class="sent-vocab"><span class="sv-chip"><b>سِنْجاب:</b> سنجاب</span><span class="sv-chip"><b>سَتَغْرَقُ:</b> غرق خواهی شد</span><span class="sv-chip"><b>الرُّجوع:</b> بازگشت</span></div>
+              </div>
+            </div>
+<div class="sent-item" role="button" tabindex="0">
+              <div class="sent-ar"><span>اَلْفَرَسُ يَسْمَعُ كَلامَ الْحَيَوانَيْنِ وَ يَقولُ في نَفْسِهِ: «ماذا أَفْعَلُ يا إِلٰهي؟!»</span><span class="sent-chevron">ترجمه ▾</span></div>
+              <div class="sent-detail">
+                <div class="sent-fa">اسب سخن دو حیوان را می‌شنود و با خود می‌گوید: «چه کار کنم ای خدای من؟!»</div>
+                <div class="sent-vocab"><span class="sv-chip"><b>الْحَيَوانَيْنِ:</b> دو حیوان</span><span class="sv-chip"><b>في نَفْسِهِ:</b> با خودش</span></div>
+              </div>
+            </div>
+</div>`
   },
   {
-    title: "۲. متن درس چهارم — بخش دوم: کشف حقیقت و عبور (ص ۵۰)",
-    html: `
-      <div class="qa-row"><strong>مادر اسب:</strong> <span class="ar">لِماذا رَجَعتَ؟! ما هُوَ رَأْيُكَ؟ أَتَقدِرُ عَلَی العُبورِ أَم لا؟ مَن يَصدُقُ وَ مَن يَكذِبُ؟</span><br>چرا برگشتی؟! نظر تو چیست؟ آیا می‌توانی عبور کنی یا نه؟ چه کسی راست می‌گوید و چه کسی دروغ؟</div>
-      <div class="callout why">
-        <div class="callout-title">💡 پاسخ هوشمندانه اسب کوچک (پس از ۲ دقیقه تفکر)</div>
-        <span class="ar">البَقَرَةُ تَصدُقُ وَ السِّنجابُ يَصدُقُ أَيضاً. البَقَرَةُ كَبيرَةٌ وَ السِّنجابُ صَغيرٌ. كُلٌّ مِنهُما يَقولُ رَأْيَهُ. فَهِمتُ المَوضوعَ.</span><br>
-        گاو راست می‌گوید و سنجاب هم راست می‌گوید. گاو بزرگ است و سنجاب کوچک؛ هر کدام نظر خودش را می‌گوید. موضوع را فهمیدم.
-      </div>
-      <p>اسب کوچک به رودخانه برگشت، دید گاو و سنجاب مشغول جر و بحث‌اند (<span class="ar">مَشغولَينِ بِالجَدَلِ</span>)، اما او به‌آسانی عبور کرد (<span class="ar">يَعبُرُ الفَرَسُ ذلِكَ النَّهرَ بِسُهولَةٍ</span>) و برای تجربه جدید شاد شد.</p>`
+    title: "۲. متن درس ۴ — بخش دوم: کشف حقیقت و عبور (ص ۵۰)",
+    html: `<div class="story-intro">اسب کوچک پیش مادرش برمی‌گردد و با راهنمایی او خودش می‌فهمد هر دو حیوان راست می‌گفته‌اند؛ تفاوت در قد و اندازه خودشان بوده است.</div>
+<div class="sent-toolbar"><span>روی هر جمله کلیک کنید تا ترجمه و واژه‌های مهم آن باز شود.</span><button type="button" class="btn btn-secondary btn-sm" data-toggle-all-sents>نمایش همه ترجمه‌ها ▾</button></div>
+<div class="sent-list">
+<div class="sent-item" role="button" tabindex="0">
+              <div class="sent-ar"><span>فَيَرْجِعُ إِلىٰ والِدَتِهِ وَ يَبْحَثُ عَنِ الْحَلِّ. اَلْأُمُّ تَسْأَلُهُ: «لِماذا رَجَعْتَ؟!»</span><span class="sent-chevron">ترجمه ▾</span></div>
+              <div class="sent-detail">
+                <div class="sent-fa">پس پیش مادرش برمی‌گردد و دنبال راه‌حل می‌گردد. مادرش از او می‌پرسد: «چرا برگشتی؟!»</div>
+                <div class="sent-vocab"><span class="sv-chip"><b>يَبْحَثُ عَنْ:</b> جست‌وجو می‌کند</span><span class="sv-chip"><b>الْحَلّ:</b> راه‌حل</span><span class="sv-chip"><b>لِماذا:</b> چرا</span></div>
+              </div>
+            </div>
+<div class="sent-item" role="button" tabindex="0">
+              <div class="sent-ar"><span>اَلْأُمُّ تَسْأَلُ وَلَدَها: «ما هُوَ رَأْيُكَ؟ أَ تَقْدِرُ عَلَى الْعُبورِ أَمْ لا؟ مَنْ يَصْدُقُ؟ وَ مَنْ يَكْذِبُ؟»</span><span class="sent-chevron">ترجمه ▾</span></div>
+              <div class="sent-detail">
+                <div class="sent-fa">مادر از فرزندش می‌پرسد: «نظر تو چیست؟ آیا می‌توانی عبور کنی یا نه؟ چه کسی راست می‌گوید و چه کسی دروغ؟»</div>
+                <div class="sent-vocab"><span class="sv-chip"><b>رَأْيُكَ:</b> نظر تو</span><span class="sv-chip"><b>يَصْدُقُ:</b> راست می‌گوید</span><span class="sv-chip"><b>يَكْذِبُ:</b> دروغ می‌گوید</span></div>
+              </div>
+            </div>
+<div class="sent-item" role="button" tabindex="0">
+              <div class="sent-ar"><span>قالَ بَعْدَ دَقيقَتَيْنِ: «اَلْبَقَرَةُ تَصْدُقُ وَ السِّنْجابُ يَصْدُقُ أَيْضاً. اَلْبَقَرَةُ كَبيرَةٌ وَ السِّنْجابُ صَغيرٌ. كُلٌّ مِنْهُما يَقولُ رَأْيَهُ. فَهِمْتُ الْمَوْضوعَ.»</span><span class="sent-chevron">ترجمه ▾</span></div>
+              <div class="sent-detail">
+                <div class="sent-fa">بعد از دو دقیقه گفت: «گاو راست می‌گوید و سنجاب هم راست می‌گوید. گاو بزرگ است و سنجاب کوچک. هر کدام نظر خودش را می‌گوید. موضوع را فهمیدم.»</div>
+                <div class="sent-vocab"><span class="sv-chip"><b>دَقيقَتَيْنِ:</b> دو دقیقه</span><span class="sv-chip"><b>كُلٌّ مِنْهُما:</b> هر یک از آن دو</span><span class="sv-chip"><b>الْمَوْضوع:</b> موضوع</span></div>
+              </div>
+            </div>
+<div class="sent-item" role="button" tabindex="0">
+              <div class="sent-ar"><span>اَلْبَقَرَةُ: «أَنا أَصْدُقُ وَ أَنْتَ تَكْذِبُ.» — اَلسِّنْجابُ: «لا؛ أَنا أَصْدُقُ وَ أَنْتِ تَكْذِبينَ.»</span><span class="sent-chevron">ترجمه ▾</span></div>
+              <div class="sent-detail">
+                <div class="sent-fa">گاو: «من راست می‌گویم و تو دروغ می‌گویی.» — سنجاب: «نه؛ من راست می‌گویم و تو (خانم) دروغ می‌گویی.»</div>
+                <div class="sent-vocab"><span class="sv-chip"><b>أَصْدُقُ:</b> راست می‌گویم</span><span class="sv-chip"><b>تَكْذِبينَ:</b> دروغ می‌گویی (مؤنث)</span></div>
+              </div>
+            </div>
+<div class="sent-item" role="button" tabindex="0">
+              <div class="sent-ar"><span>يَعْبُرُ الْفَرَسُ ذٰلِكَ النَّهْرَ بِسُهولَةٍ؛ ثُمَّ يَرْجِعُ وَ يَفْرَحُ لِلتَّجْرِبَةِ الْجَديدَةِ.</span><span class="sent-chevron">ترجمه ▾</span></div>
+              <div class="sent-detail">
+                <div class="sent-fa">اسب از آن رودخانه به‌آسانی عبور می‌کند؛ سپس برمی‌گردد و برای تجربه جدید خوشحال می‌شود.</div>
+                <div class="sent-vocab"><span class="sv-chip"><b>يَعْبُرُ:</b> عبور می‌کند</span><span class="sv-chip"><b>بِسُهولَةٍ:</b> به‌آسانی</span><span class="sv-chip"><b>التَّجْرِبَة:</b> تجربه</span></div>
+              </div>
+            </div>
+</div>`
   },
   {
-    title: "۳. قواعد جدید (مصور): فعل مضارع (۳) — يَفعَلُ، تَفعَلُ، نَفعَلُ (ص ۵۱-۵۲)",
+    title: "۳. قواعد جدید: فعل مضارع (۳) — يَفْعَلُ، تَفْعَلُ، نَفْعَلُ (ص ۵۱-۵۲)",
     html: `
-      <div class="vis-grid">
-        <div class="vis-card"><div data-vis="boy"></div><div class="vis-ar">هُوَ <span class="hl">يَـ</span>فعَلُ</div><div class="vis-fa">هذَا الوَلَدُ يَلعَبُ بِسَيّارَتِهِ.</div></div>
-        <div class="vis-card"><div data-vis="girl"></div><div class="vis-ar">هِيَ <span class="hl">تَـ</span>فعَلُ</div><div class="vis-fa">تِلكَ المَرأَةُ تَنفَعُ أُسرَتَها.</div></div>
-        <div class="vis-card"><div data-vis="boys_group"></div><div class="vis-ar">نَحنُ <span class="hl">نَـ</span>فعَلُ</div><div class="vis-fa">نَحنُ نَقرَأُ القُرآنَ / نَذهَبُ إِلَی بَيتِ اللهِ.</div></div>
-      </div>
       <table class="clean-table">
-        <tr><th>ضمیر</th><th>ماضی (گذشته)</th><th>مضارع (حال و آینده)</th><th>ترجمه مضارع</th></tr>
-        <tr><td><strong>هُوَ</strong> (مفرد مذکر غایب)</td><td>فَعَلَ</td><td><span class="ar"><span class="hl">يَـ</span>فعَلُ</span></td><td>او انجام می‌دهد</td></tr>
-        <tr><td><strong>هِيَ</strong> (مفرد مؤنث غایب)</td><td>فَعَلَتْ</td><td><span class="ar"><span class="hl">تَـ</span>فعَلُ</span></td><td>او انجام می‌دهد (خانم)</td></tr>
-        <tr><td><strong>نَحنُ</strong> (متکلم مع الغیر)</td><td>فَعَلْنا</td><td><span class="ar"><span class="hl">نَـ</span>فعَلُ</span></td><td>ما انجام می‌دهیم</td></tr>
+        <tr><th>ضمیر</th><th>ماضی</th><th>مضارع</th><th>ترجمه فارسی</th></tr>
+        <tr><td class="ar">هُوَ (او مذکر)</td><td class="ar">فَعَلَ</td><td class="ar">يَفْعَلُ</td><td>انجام می‌دهد</td></tr>
+        <tr><td class="ar">هِيَ (او مؤنث)</td><td class="ar">فَعَلَتْ</td><td class="ar">تَفْعَلُ</td><td>انجام می‌دهد</td></tr>
+        <tr><td class="ar">نَحْنُ (ما)</td><td class="ar">فَعَلْنا</td><td class="ar">نَفْعَلُ</td><td>انجام می‌دهیم</td></tr>
       </table>`
   },
   {
-    title: "۴. فن ترجمه: تشخیص «تَفعَلُ» (تو مذکر یا او مؤنث؟ — ص ۵۲-۵۳)",
+    title: "۴. فن ترجمه: تشخیص «تَفْعَلُ» (تو مذکر یا او مؤنث؟ — ص ۵۲-۵۳)",
     html: `
-      <div class="callout trap">
-        <div class="callout-title">⚠️ تله امتحانی: دو صیغه دقیقاً یکسان!</div>
-        فعل <span class="ar">تَعمَلُ</span> هم برای <strong>أَنتَ</strong> (تو کار می‌کنی) و هم برای <strong>هِيَ</strong> (او کار می‌کند) می‌آید. فقط از روی <strong>فاعل یا مخاطب جمله</strong> قابل تشخیص است!
-      </div>
-      <div class="vis-grid">
-        <div class="vis-card"><div data-vis="carpenter"></div><div class="vis-ar">يا نَجّارُ، أَنتَ <span class="hl">تَعمَلُ</span> جَيِّداً.</div><div class="vis-fa">ای نجار، <strong>تو</strong> خوب کار می‌کنی.</div></div>
-        <div class="vis-card"><div data-vis="girl"></div><div class="vis-ar">هذِهِ البِنتُ <span class="hl">تَعمَلُ</span> فِي المُختَبَرِ.</div><div class="vis-fa">این دختر در آزمایشگاه <strong>کار می‌کند</strong>.</div></div>
-      </div>
-      <div class="reveal-box">
-        <strong>تمرین ص ۵۳:</strong> <span class="ar">أَنتَ تَجلِسُ عَلَی الأَرضِ وَ والِدَتُكَ تَجلِسُ عَلَی الكُرسيِّ.</span>
-        <div style="margin-top:8px"><button class="btn btn-secondary btn-sm" data-reveal>نمایش ترجمه</button></div>
-        <div class="reveal-content">تو روی زمین <strong>می‌نشینی</strong> (أَنتَ) و مادرت روی صندلی <strong>می‌نشیند</strong> (هِيَ).</div>
-      </div>`
+      <p>صیغه <span class="ar">تَفْعَلُ</span> هم برای <strong>أَنْتَ (تو مذکر)</strong> و هم برای <strong>هِيَ (او مؤنث)</strong> به کار می‌رود! برای تشخیص درست به <strong>ضمیر یا نام شخص</strong> در جمله نگاه کن:</p>
+      <table class="clean-table">
+        <tr><th>مثال با «أَنْتَ» (تو مذکر)</th><th>ترجمه</th><th>مثال با «هِيَ» (او مؤنث)</th><th>ترجمه</th></tr>
+        <tr><td class="ar">أَنْتَ تَكْذِبُ</td><td>تو دروغ می‌گویی</td><td class="ar">اَلْبَقَرَةُ تَصْدُقُ</td><td>گاو (او) راست می‌گوید</td></tr>
+        <tr><td class="ar">يا أَخي، تَعْمَلُ</td><td>ای برادرم، کار می‌کنی</td><td class="ar">اَلْأُمُّ تَسْأَلُ</td><td>مادر (او) می‌پرسد</td></tr>
+      </table>`
   },
   {
-    title: "۵. ساختار جمع‌بندی درس ۲ تا ۴ (۶ صیغه مضارع — ص ۵۸)",
+    title: "۵. ساختار جمع‌بندی درس ۲ تا ۴ — ۶ صیغه مضارع (ص ۵۸)",
     html: `
       <table class="clean-table">
-        <tr><th>ضمیر</th><th>مضارع</th><th>ترجمه</th><th>ضمیر</th><th>مضارع</th><th>ترجمه</th></tr>
-        <tr><td><strong>أَنا</strong></td><td><span class="ar">أَرجِعُ</span></td><td>من برمی‌گردم</td><td><strong>نَحنُ</strong></td><td><span class="ar">نَرجِعُ</span></td><td>ما برمی‌گردیم</td></tr>
-        <tr><td><strong>أَنتَ</strong></td><td><span class="ar">تَرجِعُ</span></td><td>تو برمی‌گردی (مذکر)</td><td><strong>هُوَ</strong></td><td><span class="ar">يَرجِعُ</span></td><td>او برمی‌گردد (مذکر)</td></tr>
-        <tr><td><strong>أَنتِ</strong></td><td><span class="ar">تَرجِعينَ</span></td><td>تو برمی‌گردی (مؤنث)</td><td><strong>هِيَ</strong></td><td><span class="ar">تَرجِعُ</span></td><td>او برمی‌گردد (مؤنث)</td></tr>
+        <tr><th>شخص</th><th>مفرد</th><th>ترجمه</th><th>شخص</th><th>ضمیر و فعل</th><th>ترجمه</th></tr>
+        <tr><td>من</td><td class="ar">أَنا أَفْعَلُ</td><td>انجام می‌دهم</td><td>او (مذکر)</td><td class="ar">هُوَ يَفْعَلُ</td><td>انجام می‌دهد</td></tr>
+        <tr><td>تو (مذکر)</td><td class="ar">أَنْتَ تَفْعَلُ</td><td>انجام می‌دهی</td><td>او (مؤنث)</td><td class="ar">هِيَ تَفْعَلُ</td><td>انجام می‌دهد</td></tr>
+        <tr><td>تو (مؤنث)</td><td class="ar">أَنْتِ تَفْعَلينَ</td><td>انجام می‌دهی</td><td>ما</td><td class="ar">نَحْنُ نَفْعَلُ</td><td>انجام می‌دهیم</td></tr>
       </table>`
   },
   {
     title: "۶. کنز الحکمة (۵ حدیث درباره سخن و سکوت — ص ۵۷)",
     html: `
-      <ul style="padding-right:22px;margin:10px 0">
-        <li><span class="ar">لا خَيرَ في قَولٍ إِلّا مَعَ الفِعلِ.</span> (پیامبر ﷺ: در گفتاری جز با عمل، خیری نیست.)</li>
-        <li><span class="ar">السُّكوتُ ذَهَبٌ وَ الكَلامُ فِضَّةٌ.</span> (پیامبر ﷺ: سکوت طلاست و سخن نقره است.)</li>
-        <li><span class="ar">أَكثَرُ خَطايا ابنِ آدَمَ في لِسانِهِ.</span> (پیامبر ﷺ: بیشتر خطاهای آدمیزاد در زبان اوست.)</li>
-        <li><span class="ar">الكَلامُ كَالدَّواءِ؛ قَليلُهُ يَنفَعُ وَ كَثيرُهُ قاتِلٌ.</span> (امام علی ع: سخن مانند داروست؛ کمِ آن سود می‌رساند و زیادش کشنده است.)</li>
-        <li><span class="ar">لِسانُ العاقِلِ وَراءَ قَلبِهِ وَ قَلبُ الأَحمَقِ وَراءَ لِسانِهِ.</span> (امام علی ع: زبان عاقل پشت قلبش و قلب احمق پشت زبانش است.)</li>
+      <ul>
+        <li><span class="ar">لا خَيْرَ في قَوْلٍ إِلّا مَعَ الْفِعْلِ.</span> ← در سخنی جز با عمل خیری نیست.</li>
+        <li><span class="ar">اَلسُّكوتُ ذَهَبٌ وَ الْكَلامُ فِضَّةٌ.</span> ← سکوت طلا و سخن نقره است.</li>
+        <li><span class="ar">أَكْثَرُ خَطايَا ابْنِ آدَمَ في لِسانِهِ.</span> ← بیشتر خطاهای فرزند آدم در زبانش است.</li>
+        <li><span class="ar">اَلْكَلامُ كَالدَّواءِ؛ قَليلُهُ يَنْفَعُ وَ كَثيرُهُ قاتِلٌ.</span> ← سخن مانند داروست؛ اندکش سودمند و بسیارش کشنده است.</li>
+        <li><span class="ar">خَيْرُ الْكَلامِ ما قَلَّ وَ دَلَّ.</span> ← بهترین سخن آن است که کم باشد و رسا (دلالت‌کننده) باشد.</li>
       </ul>`
   }
 ];</script>
@@ -377,5 +449,27 @@ renderFlashcards('fc4', [
 </script>
 <script src="../assets/ui.js?v=3"></script>
 <script src="../assets/sf-persist.js?v=9"></script>
+<script>
+(function(){
+  const qs = [
+    ["۱. «اَلسُّكوتُ ذَهَبٌ وَ الْكَلامُ فِضَّةٌ.»", ["سکوت طلا و سخن نقره است.", "سخن مانند داروست."], 0],
+    ["۲. «لا خَيْرَ في قَوْلٍ إِلّا مَعَ الْفِعْلِ.»", ["بهترین سخن کوتاه است.", "در سخنی جز با عمل خیری نیست."], 1],
+    ["۳. «قَليلُهُ يَنْفَعُ وَ كَثيرُهُ قاتِلٌ.»", ["اندکش سودمند و بسیارش کشنده است.", "بیشتر خطاها در زبان است."], 0],
+    ["۴. «خَيْرُ الْكَلامِ ما قَلَّ وَ دَلَّ.»", ["بهترین سخن آن است که کم و رسا باشد.", "سکوت علامت رضایت است."], 0]
+  ];
+  const box = document.getElementById('l4_kanz_items'); if(!box) return;
+  let score = 0; const done = new Set();
+  box.innerHTML = qs.map((q,i)=>`<div class="prac-item" style="margin-bottom:10px"><div style="font-weight:700;margin-bottom:6px">${q[0]}</div><div style="display:flex;gap:8px;flex-wrap:wrap">${q[1].map((o,oi)=>`<button type="button" class="btn btn-secondary btn-sm" data-l4q="${i}" data-l4o="${oi}">${o}</button>`).join('')}</div></div>`).join('');
+  box.addEventListener('click', (e)=>{
+    const b = e.target.closest('[data-l4q]'); if(!b) return;
+    const i = +b.dataset.l4q, ok = +b.dataset.l4o === qs[i][2];
+    b.style.background = ok ? 'var(--success-soft)' : 'var(--danger-soft)';
+    if(ok && !done.has(i)){ done.add(i); score++; playTone('ok'); } else if(!ok) playTone('bad');
+    const fb = document.getElementById('l4_kanz_fb');
+    fb.className = 'feedback show ' + (ok ? 'ok' : 'bad');
+    fb.textContent = ok ? `آفرین! (${score} از ${qs.length})` : 'دقت کن! گزینه دیگر را امتحان کن.';
+  });
+})();
+</script>
 </body>
 </html>

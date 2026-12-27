@@ -348,3 +348,118 @@ input[type="text"]:focus {
   text-align: center;
 }
 /* استایل‌های واکنش‌گرا و ساختار یکپارچه در assets/ui.css مدیریت می‌شوند */
+
+/* INTERACTIVE_SENTENCES_V1 */
+.story-intro {
+  background: var(--bg-soft);
+  border-right: 4px solid var(--accent);
+  border-radius: 10px;
+  padding: 10px 14px;
+  margin-bottom: 10px;
+  font-size: 0.96rem;
+  color: var(--ink);
+  line-height: 1.75;
+}
+.sent-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 10px;
+  font-size: 0.84rem;
+  color: var(--ink-muted);
+}
+.sent-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.sent-item {
+  background: #FFFEFC;
+  border: 1.5px solid var(--border);
+  border-radius: 12px;
+  padding: 11px 14px;
+  cursor: pointer;
+  transition: border-color 0.16s ease, background 0.16s ease, box-shadow 0.16s ease;
+  text-align: right;
+}
+.sent-item:hover {
+  border-color: var(--accent);
+  box-shadow: var(--shadow-sm);
+}
+.sent-item.open {
+  border-color: var(--accent);
+  background: #FFFDF8;
+}
+.sent-ar {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+  font-size: 1.12rem;
+  font-weight: 800;
+  color: var(--ink);
+  line-height: 1.85;
+}
+.sent-chevron {
+  flex-shrink: 0;
+  font-size: 0.85rem;
+  color: var(--accent-dark);
+  background: var(--accent-soft);
+  border-radius: 99px;
+  padding: 2px 9px;
+  margin-top: 4px;
+  transition: transform 0.18s ease;
+}
+.sent-item.open .sent-chevron {
+  transform: rotate(180deg);
+}
+.sent-detail {
+  display: none;
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px dashed var(--border-strong);
+}
+.sent-item.open .sent-detail {
+  display: block;
+  animation: fadeIn 0.2s ease;
+}
+.sent-fa {
+  font-size: 0.96rem;
+  font-weight: 700;
+  color: var(--accent-dark);
+  line-height: 1.75;
+  margin-bottom: 8px;
+}
+.sent-vocab {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.sv-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  background: var(--bg-soft);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 3px 9px;
+  font-size: 0.83rem;
+  color: var(--ink);
+}
+.sv-chip b {
+  color: var(--accent-dark);
+}
+
+/* FIX_TABLE_AR_CELLS_V1 */
+table.clean-table td.ar,
+table.clean-table th.ar {
+  display: table-cell !important;
+  margin: 0 !important;
+  border-radius: 0 !important;
+  padding: 11px 12px !important;
+  background: transparent;
+  color: var(--accent-dark);
+  font-weight: 800;
+}
